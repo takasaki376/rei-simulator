@@ -1,11 +1,22 @@
 'use client';
 import {PropertyWarrantyEnrollmentFields} from '../forms/PropertyWarrantyEnrollmentFields';
-import {PropertyInputTabs} from "../navigation/PropertyInputTabs";
-import {changeWarrantyPeriod,type RepairWarranty} from "../../../repairWarranty";
-import {Card,Heading,Button,Note,PropertyTabs,Steps,Rows} from "../ui/components";
-import {useProperty,Month} from "../forms/PropertyDataPage";
-import {MaintenanceSavedSummary,MaintenanceTargetInfo} from "../../screens/16-maintenance/MaintenanceSavedSummary";
-import {useData} from "../data/DataContext";
-import {Input,Choice,Check,Fold,Pending} from "../ui/Inputs";
-export function MaintenanceDataPage(){const c=useProperty(),{f,set}=c,targets=c.data!.portfolio.repairTargets??[],w=f.repairWarranty;const events=f.repairEvents??[];function editEvent(id:string,patch:any){set('repairEvents',events.map(e=>e.id===id?{...e,...patch}:e));}return <div className="v2-maintenance-page" data-maintenance-connected><Heading title="メンテ計画を設定" crumb={`登録物件 / ${f.name}`} description="設備ごとの修繕・故障予定を設定し、計画から算出される内部積立を確認します。" actions={<Button href="/v2">結果を確認</Button>}/><PropertyInputTabs step={3}/><Note><b>管理組合の修繕積立金とは別です</b><p>管理組合へ支払う修繕積立金は運営費用です。オーナーの内部積立は、修繕・故障予定に備えて自分の口座で確保するお金です。</p></Note><Card title="この物件の台数・箇所数"><MaintenanceTargetInfo/><div className="v2-grid two">{targets.filter(t=>t.scope==='all'||f.propertyType==='apartmentBuilding').map(t=><Input key={t.id} id={`repairUnits.${t.id}`} label={`${t.name} 台数・箇所数`} value={f.repairUnits?.[t.id]??0} numeric integer min={0} max={10000} unit="台・箇所" onChange={v=>{const values={...f.repairUnits};if(v===undefined)delete values[t.id];else values[t.id]=v;set('repairUnits',values);}}/>)}</div><Button href="/v2/settings/maintenance-master">全物件共通の対象・時期・単価へ</Button></Card><Card title="設備故障の保証"><PropertyWarrantyEnrollmentFields/></Card><MaintenanceSavedSummary section="failures"/><Card title="旧メンテ予定（互換設定）">{!events.length&&<p>旧メンテ予定は登録されていません。</p>}{events.map((e,i)=><Fold title={`予定 ${i+1}：${e.name}`} key={e.id} open><Input label={`予定${i+1} 内容`} value={e.name} onChange={v=>editEvent(e.id,{name:v})}/><div className="v2-grid two"><Month label={`予定${i+1} 初回の実施年月`} year={e.year} month={e.month} onChange={(year,month)=>editEvent(e.id,{year,month})}/><Input label={`予定${i+1} 初回のメンテ費用`} value={e.amount} numeric integer max={1e10} unit="円" onChange={v=>editEvent(e.id,{amount:v})}/></div><Check label={`予定${i+1} ２回目を設定`} value={!!e.second} onChange={v=>editEvent(e.id,{second:v?{year:Math.min(2300,e.year+15),month:e.month}:undefined})}/>{e.second&&<div className="v2-grid two"><Month label={`予定${i+1} ２回目の実施年月`} year={e.second.year} month={e.second.month} onChange={(year,month)=>editEvent(e.id,{second:{...e.second,year,month}})}/><Input label={`予定${i+1} ２回目のメンテ費用（空欄は初回と同額）`} value={e.second.amount??e.amount} numeric integer optional max={1e10} unit="円" onChange={v=>editEvent(e.id,{second:{...e.second,amount:v}})}/></div>}<Button onClick={()=>set('repairEvents',events.filter(x=>x.id!==e.id))}>予定{i+1}を削除</Button></Fold>)}<Button disabled={events.length>=200} onClick={()=>set('repairEvents',[...events,{id:crypto.randomUUID(),name:'新しいメンテ予定',year:2026,month:1,amount:0}])}>メンテ予定を追加</Button><Note>旧予定の経費属性・積立開始月など、編集対象でない保存値も保持します。</Note></Card><MaintenanceSavedSummary section="fund"/><div className="v2-actions"><Button href="/v2/finance-conditions">委託先・融資へ戻る</Button><Button href="/v2/conditions">物件情報・費用へ戻る</Button><Button primary href="/v2">結果を確認</Button></div></div>;}
+import {PropertyInputTabs} from '../navigation/PropertyInputTabs';
+import {Card,Heading,Button,Note,TextLink} from '../ui/components';
+import {useProperty} from '../forms/PropertyDataPage';
+import {MaintenanceSavedSummary,MaintenanceTargetInfo} from '../../screens/16-maintenance/MaintenanceSavedSummary';
+import {MaintenanceLegacyEditor} from '../../screens/16-maintenance/MaintenanceLegacyEditor';
+export function MaintenanceDataPage(){
+ const {f,data}=useProperty(),w=f.repairWarranty,names=new Map((data!.portfolio.repairTargets??[]).map(t=>[t.id,t.name]));
+ return <div className="v2-maintenance-page v2-maintenance16" data-maintenance-connected>
+ <Heading title="メンテ計画を設定" crumb={'登録物件 / '+f.name} description="設備ごとの修繕・故障予定を設定し、計画から算出される内部積立を確認します。" actions={<Button href="/v2">結果を確認</Button>}/>
+ <PropertyInputTabs step={3}/>
+ <Note><b>管理組合の修繕積立金とは別です</b><p>管理組合へ支払う修繕積立金は運営費用です。オーナーの内部積立は、修繕・故障予定に備えて自分の口座で確保するお金です。</p></Note>
+ <Card title="この物件の台数・箇所数"><MaintenanceTargetInfo/></Card>
+ <Card><PropertyWarrantyEnrollmentFields maintenance/>
+ <details className="v2-disclosure" data-legacy-warranty><summary>以前の物件別登録値（参照のみ）</summary>{w?<div className="v2-maintenance-panel"><p>旧加入：{w.enabled?'加入':'未加入'} ／ 加入日：{w.startDate??'未登録'}</p><p>旧保証料：{w.amount.toLocaleString('ja-JP')}円／{w.period==='year'?'年':'月'}</p><p>旧補償：{w.coverage.map(t=>(names.get(t.targetId)??t.targetId)+'：'+(t.mode==='full'?'全額補償':t.limit.toLocaleString('ja-JP')+'円／1台・1故障が上限')).join('、')||'未登録'}</p><p className="v2-muted">互換保存の参照用です。現在の保証料・補償には会社の条件を使い、旧値へ戻しません。</p></div>:<p>以前の物件別登録値はありません。</p>}</details>
+ <TextLink href="/v2/purchase-conditions">管理組合の支払計画は購入時の条件へ →</TextLink></Card>
+ <MaintenanceSavedSummary section="failures"/><MaintenanceLegacyEditor/><MaintenanceSavedSummary section="fund"/>
+ <div className="v2-actions v2-detail-gap"><Button href="/v2/finance-conditions">委託先・融資へ戻る</Button><Button href="/v2/conditions">物件情報・費用へ戻る</Button><Button primary href="/v2">結果を確認</Button></div>
+ </div>;
+}
 export {MaintenanceMaster34DataPage as MasterDataPage} from '../../screens/34-maintenance-master/MaintenanceMaster34DataPage';

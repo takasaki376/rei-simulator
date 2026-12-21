@@ -2324,7 +2324,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-一棟アパート・対象別補償-1440.svg",
+      "file": "ui/finish/16-一棟アパート・対象別補償-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2334,7 +2334,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-以前の物件別登録値-1440.svg",
+      "file": "ui/finish/16-以前の物件別登録値-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2344,7 +2344,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-以前の物件別登録値-480.svg",
+      "file": "ui/finish/16-以前の物件別登録値-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2354,7 +2354,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-会社の保証提供なし-1440.svg",
+      "file": "ui/finish/16-会社の保証提供なし-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2364,7 +2364,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-会社の保証提供なし-480.svg",
+      "file": "ui/finish/16-会社の保証提供なし-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2374,7 +2374,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-保有期間内の故障予定なし-1440.svg",
+      "file": "ui/finish/16-保有期間内の故障予定なし-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2384,7 +2384,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-保証未加入・月額0円の初期値-1440.svg",
+      "file": "ui/finish/16-保証未加入・月額0円の初期値-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2394,7 +2394,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-加入・全額保証で負担0円-1440.svg",
+      "file": "ui/finish/16-加入・全額保証で負担0円-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2404,7 +2404,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-台数すべて0-1440.svg",
+      "file": "ui/finish/16-台数すべて0-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2414,7 +2414,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-委託先未設定-1440.svg",
+      "file": "ui/finish/16-委託先未設定-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2424,7 +2424,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-委託先未設定-480.svg",
+      "file": "ui/finish/16-委託先未設定-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2434,7 +2434,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-建築年月未登録-1440.svg",
+      "file": "ui/finish/16-建築年月未登録-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2444,7 +2444,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-日付カレンダー-1440.svg",
+      "file": "ui/finish/16-日付カレンダー-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2454,7 +2454,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-日付カレンダー-480.svg",
+      "file": "ui/finish/16-日付カレンダー-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2464,7 +2464,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定なし-1440.svg",
+      "file": "ui/finish/16-旧予定なし-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2474,7 +2474,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・2回目あり-1440.svg",
+      "file": "ui/finish/16-旧予定・2回目あり-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2484,7 +2484,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・2回目あり-480.svg",
+      "file": "ui/finish/16-旧予定・2回目あり-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2494,7 +2494,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・入力エラー-1440.svg",
+      "file": "ui/finish/16-旧予定・入力エラー-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2504,7 +2504,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・初回のみ-1440.svg",
+      "file": "ui/finish/16-旧予定・初回のみ-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2514,7 +2514,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・月カレンダー展開-1440.svg",
+      "file": "ui/finish/16-旧予定・月カレンダー展開-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2524,7 +2524,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・期間外の予定を保持-1440.svg",
+      "file": "ui/finish/16-旧予定・期間外の予定を保持-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2534,7 +2534,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-旧予定・複数3件-1440.svg",
+      "file": "ui/finish/16-旧予定・複数3件-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2544,7 +2544,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-未加入-1440.svg",
+      "file": "ui/finish/16-未加入-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2554,7 +2554,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-未加入-480.svg",
+      "file": "ui/finish/16-未加入-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2564,7 +2564,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-未加入・保証条件を保持-1440.svg",
+      "file": "ui/finish/16-未加入・保証条件を保持-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2574,7 +2574,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-未加入・保証条件を保持-480.svg",
+      "file": "ui/finish/16-未加入・保証条件を保持-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -2584,7 +2584,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-通常-1440.svg",
+      "file": "ui/finish/16-通常-1440.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 1440,
@@ -2594,7 +2594,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/16-通常-480.svg",
+      "file": "ui/finish/16-通常-480.svg",
       "number": "16",
       "route": "/v2/maintenance",
       "width": 480,
@@ -6795,7 +6795,7 @@
       "number": "16",
       "count": 30,
       "route": "/v2/maintenance",
-      "primary": "ui/16-通常-1440.svg"
+      "primary": "ui/finish/16-通常-1440.svg"
     },
     {
       "number": "17",

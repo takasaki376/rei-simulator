@@ -89,3 +89,7 @@
 ## 画面15の専用部品（2026-12-21）
 
 通常画面の入口は[FinanceDataPage](../src/v2/screens/15-finance-conditions/FinanceDataPage.tsx)、画面専用の余白・保存状態・狭幅配置は[finance.css](../src/v2/screens/15-finance-conditions/finance.css)。SharedDataPagesからの再exportを維持。共通計算はloanPeriod・withSharedFinance・operatingCosts・calculateV2PropertyResultsを参照し、保存はDataContextを使用する。検証：scripts/check-v2-15-alignment.mjs、check-v2-15-completion.mjs。
+
+## 画面16の専用部品（2026-12-21）
+
+通常画面の入口は[MaintenanceDataPage](../src/v2/common/maintenance/MaintenanceDataPage.tsx)。[MaintenanceSavedSummary](../src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx)で設備枠・共通計算結果を表示し、[MaintenanceLegacyEditor](../src/v2/screens/16-maintenance/MaintenanceLegacyEditor.tsx)で旧予定の開閉・年月検証・複数行メモと部分更新を行う。保証の共通PropertyWarrantyEnrollmentには画面16専用のmaintenance指定を渡し、48・旧画面へ入力無効化を広げない。検証：scripts/check-v2-16-alignment.mjs、check-v2-16-data.mjs、check-v2-16-completion.mjs。

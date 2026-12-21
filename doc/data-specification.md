@@ -1,6 +1,10 @@
 # データ構造・論理テーブル定義
 
-最終更新：2026-12-21（画面15の入力・参照・旧年数保持を同期）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
+最終更新：2026-12-21（画面16の入力制御と旧値保持を同期）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
+
+## 画面16の入力と互換保持（2026-12-21）
+
+保存型・キー・共有範囲・移行処理の変更はない。画面16では会社の保証提供がない場合（会社なし・条件なしを含む）repairEnrollmentの加入・加入日を編集不可にし、既存値は保持する。旧repairWarrantyは開閉式の読取専用参照とし、会社条件を旧物件値へ複写しない。旧予定repairEventsはnameを複数行で編集する。年月1900〜2300年・金額0〜100億円の整数、2回目は初回より後。不正な編集中の値は保存データへ反映せず、DataContextへエラーを報告し自動保存を止める。2回目amount省略は初回参照を維持する。未知の台数キー・経費属性・積立開始月／期間は部分更新で保持する。閲覧・開閉では保存しない。実装：MaintenanceLegacyEditor.tsx、PropertyWarrantyEnrollment.tsx（maintenance指定）、MaintenanceDataPage.tsx。検証：scripts/check-v2-16-alignment.mjs、check-v2-16-data.mjs、check-company-warranty-enrollment.mjs。
 
 ## 保存単位
 

@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/maintenance`。原本：[1440](../ui/16-通常-1440.svg)、[480](../ui/16-通常-480.svg)。実装：`src/v2/common/maintenance/MaintenanceDataPage.tsx`、`src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx`、`src/v2/common/forms/PropertyWarrantyEnrollmentFields.tsx`。
+確認日：2026-12-06。URL：`/v2/maintenance`。原本：[1440](../ui/finish/16-通常-1440.svg)、[480](../ui/finish/16-通常-480.svg)。実装：`src/v2/common/maintenance/MaintenanceDataPage.tsx`、`src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx`、`src/v2/common/forms/PropertyWarrantyEnrollmentFields.tsx`。
 
 通常1440／480の全体画像と実画面を確認。会社保証あり・２設備・旧予定２件の分離データを使用。計算値の違いは配置の欠落とは扱わない。以下は調査結果であり実装変更の指示ではない。
 

@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-21",
+  "route": "/v2/maintenance",
+  "mode": "normal",
+  "scope": "N01-N05, approved F01-F03. Chapter/state visual review with preserved sharing, calculations, and approved exceptions; not pixel equality.",
+  "excluded": [
+    {
+      "file": "ui/16-1440.svg",
+      "reason": "Old property-specific guarantee editing layout: excluded by task R001/R002."
+    },
+    {
+      "file": "ui/16-480.svg",
+      "reason": "Old property-specific guarantee editing layout: excluded by task R001/R002."
+    }
+  ],
+  "exceptions": [
+    "Company guarantee conditions remain read-only; old values are read-only even where SVG shows editable old controls.",
+    "F02 retains empty legacy section; F03 retains autosave and current links; removed screen13 link stays removed.",
+    "Initial fund balance remains zero, using common results instead of SVG placeholders.",
+    "Native date/month pickers replace illustrated calendars. Popup appearance and physical-device testing are not certified.",
+    "Fixture names, amounts, counts, dates, and historical SVG unconnected labels are not copied."
+  ],
+  "records": [
+    {
+      "file": "ui/finish/16-一棟アパート・対象別補償-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "building",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/building-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-一棟アパート・対象別補償-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-以前の物件別登録値-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "normal",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/normal-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-以前の物件別登録値-1440.png",
+      "note": "Read-only old-value disclosure; editable old SVG fields intentionally not restored."
+    },
+    {
+      "file": "ui/finish/16-以前の物件別登録値-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "normal",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/normal-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-以前の物件別登録値-480.png",
+      "note": "Read-only old-value disclosure; editable old SVG fields intentionally not restored."
+    },
+    {
+      "file": "ui/finish/16-会社の保証提供なし-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "off",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/off-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-会社の保証提供なし-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-会社の保証提供なし-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "off",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/off-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-会社の保証提供なし-480.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-保有期間内の故障予定なし-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "no-failures",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/no-failures-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-保有期間内の故障予定なし-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-保証未加入・月額0円の初期値-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "uninsured",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/uninsured-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-保証未加入・月額0円の初期値-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-加入・全額保証で負担0円-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "full",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/full-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-加入・全額保証で負担0円-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-台数すべて0-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "zero",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/zero-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-台数すべて0-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-委託先未設定-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "none",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/none-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-委託先未設定-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-委託先未設定-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "none",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/none-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-委託先未設定-480.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-建築年月未登録-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "no-built",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/no-built-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-建築年月未登録-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-日付カレンダー-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "normal",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/normal-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-日付カレンダー-1440.png",
+      "note": "Native picker exception; corresponding date/month fields and selected-value persistence tested."
+    },
+    {
+      "file": "ui/finish/16-日付カレンダー-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "normal",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/normal-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-日付カレンダー-480.png",
+      "note": "Native picker exception; corresponding date/month fields and selected-value persistence tested."
+    },
+    {
+      "file": "ui/finish/16-旧予定なし-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "normal",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/normal-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定なし-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・2回目あり-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "legacy",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/legacy-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・2回目あり-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・2回目あり-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "legacy",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/legacy-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・2回目あり-480.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・入力エラー-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "invalid-second",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/invalid-second-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・入力エラー-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・初回のみ-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "first",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/first-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・初回のみ-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・月カレンダー展開-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "legacy",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/legacy-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・月カレンダー展開-1440.png",
+      "note": "Native picker exception; corresponding date/month fields and selected-value persistence tested."
+    },
+    {
+      "file": "ui/finish/16-旧予定・期間外の予定を保持-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "outside",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/outside-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・期間外の予定を保持-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-旧予定・複数3件-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "multiple",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/multiple-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-旧予定・複数3件-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-未加入-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "uninsured",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/uninsured-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-未加入-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-未加入-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "uninsured",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/uninsured-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-未加入-480.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-未加入・保証条件を保持-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "uninsured",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/uninsured-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-未加入・保証条件を保持-1440.png",
+      "note": "SVG file name differs from illustrated enrollment; test verifies preserved company/legacy values without copying sample state."
+    },
+    {
+      "file": "ui/finish/16-未加入・保証条件を保持-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "uninsured",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/uninsured-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-未加入・保証条件を保持-480.png",
+      "note": "SVG file name differs from illustrated enrollment; test verifies preserved company/legacy values without copying sample state."
+    },
+    {
+      "file": "ui/finish/16-通常-1440.svg",
+      "status": "task-scope-reviewed",
+      "state": "closed",
+      "width": 1440,
+      "live": "tmp/maintenance16-alignment/closed-1440.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-通常-1440.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    },
+    {
+      "file": "ui/finish/16-通常-480.svg",
+      "status": "task-scope-reviewed",
+      "state": "closed",
+      "width": 480,
+      "live": "tmp/maintenance16-alignment/closed-480.png",
+      "svg": "tmp/maintenance16-alignment/svg-16-通常-480.png",
+      "note": "N/F scope reviewed against normal screenshots; common/approved differences recorded above."
+    }
+  ]
+}

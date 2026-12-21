@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-21",
+  "task": "tasks/finish/v2-svg-align-16-maintenance_new.md",
+  "basis": "N01-N05 and F01-F03 reviewed in normal mode; two old guarantee layouts excluded; not pixel-equality certification.",
+  "moves": [
+    {
+      "from": "ui/16-一棟アパート・対象別補償-1440.svg",
+      "to": "ui/finish/16-一棟アパート・対象別補償-1440.svg",
+      "sha256": "88a7449457c45589402aa712c2f3d8f1f634c2e14c50a917ecaaf63f4dcd9e57"
+    },
+    {
+      "from": "ui/16-以前の物件別登録値-1440.svg",
+      "to": "ui/finish/16-以前の物件別登録値-1440.svg",
+      "sha256": "e2379aa33710aa32a6ca18332488254caa5dcb1d708f15bdee77c0c75a4706a0"
+    },
+    {
+      "from": "ui/16-以前の物件別登録値-480.svg",
+      "to": "ui/finish/16-以前の物件別登録値-480.svg",
+      "sha256": "ebd11c39a3bf1c0c5f1136a531ba253375178df064cb8788c688ab3cfe78b996"
+    },
+    {
+      "from": "ui/16-会社の保証提供なし-1440.svg",
+      "to": "ui/finish/16-会社の保証提供なし-1440.svg",
+      "sha256": "13b885b516fcc3e5e4f72b64e39aef5e8cb3d0b496531801798bcabd18370085"
+    },
+    {
+      "from": "ui/16-会社の保証提供なし-480.svg",
+      "to": "ui/finish/16-会社の保証提供なし-480.svg",
+      "sha256": "2dcc272c36f6bffcc992b2de6a705b0e5cf9b60cdff59862a51b959f710a3d58"
+    },
+    {
+      "from": "ui/16-保有期間内の故障予定なし-1440.svg",
+      "to": "ui/finish/16-保有期間内の故障予定なし-1440.svg",
+      "sha256": "604591a9df4e7e3753a6d5a0eec6f906088e6afc56e83e5c122ba98472381078"
+    },
+    {
+      "from": "ui/16-保証未加入・月額0円の初期値-1440.svg",
+      "to": "ui/finish/16-保証未加入・月額0円の初期値-1440.svg",
+      "sha256": "6dbf0aab3a249737e2160f2056a60d4666bacdeaa240999d08db0dfe3a9227a4"
+    },
+    {
+      "from": "ui/16-加入・全額保証で負担0円-1440.svg",
+      "to": "ui/finish/16-加入・全額保証で負担0円-1440.svg",
+      "sha256": "041450a5ea24716fa18697608d5bbf8222e88f3d9867c7e06f4854ee8ec7ad09"
+    },
+    {
+      "from": "ui/16-台数すべて0-1440.svg",
+      "to": "ui/finish/16-台数すべて0-1440.svg",
+      "sha256": "8df7c17cdc54d6bb2c5a40d7e0c4a91ed82f1b41fa1f6f32eacb26217decacb1"
+    },
+    {
+      "from": "ui/16-委託先未設定-1440.svg",
+      "to": "ui/finish/16-委託先未設定-1440.svg",
+      "sha256": "09455c6ca17ab19aacd26cc00abef710090b5671af35bd2b1c193079f61eca79"
+    },
+    {
+      "from": "ui/16-委託先未設定-480.svg",
+      "to": "ui/finish/16-委託先未設定-480.svg",
+      "sha256": "239fd888bf32f80e2fcf65879c336c1ee7ec534c61a2a7ecac01d70bf8715443"
+    },
+    {
+      "from": "ui/16-建築年月未登録-1440.svg",
+      "to": "ui/finish/16-建築年月未登録-1440.svg",
+      "sha256": "cc4de03a82dd8e7394b0342a19ca77044b9ef69a6f21e1be97f385deca81d831"
+    },
+    {
+      "from": "ui/16-日付カレンダー-1440.svg",
+      "to": "ui/finish/16-日付カレンダー-1440.svg",
+      "sha256": "63fde2f4d6d1db5fd53240430c30074b56b3a53f6fe3389c64d25c6ffd524131"
+    },
+    {
+      "from": "ui/16-日付カレンダー-480.svg",
+      "to": "ui/finish/16-日付カレンダー-480.svg",
+      "sha256": "d2cac6191e11c0a023c0f40855b81d85b4ed46a65cf941dbe6dc0e62cf311420"
+    },
+    {
+      "from": "ui/16-旧予定なし-1440.svg",
+      "to": "ui/finish/16-旧予定なし-1440.svg",
+      "sha256": "6dbf0aab3a249737e2160f2056a60d4666bacdeaa240999d08db0dfe3a9227a4"
+    },
+    {
+      "from": "ui/16-旧予定・2回目あり-1440.svg",
+      "to": "ui/finish/16-旧予定・2回目あり-1440.svg",
+      "sha256": "e695f45a51e8f04d4df310c91c66185a06b2dbf48c13e0bf7a255b9a3ea9760f"
+    },
+    {
+      "from": "ui/16-旧予定・2回目あり-480.svg",
+      "to": "ui/finish/16-旧予定・2回目あり-480.svg",
+      "sha256": "f62ce73c952fd1dd46f080846183a15608c73aa512af8703b62831d1385802dd"
+    },
+    {
+      "from": "ui/16-旧予定・入力エラー-1440.svg",
+      "to": "ui/finish/16-旧予定・入力エラー-1440.svg",
+      "sha256": "8bf7ca70db0a43477738f7e1faff9b79c2a555082127d14cadf79fd98c3edc5e"
+    },
+    {
+      "from": "ui/16-旧予定・初回のみ-1440.svg",
+      "to": "ui/finish/16-旧予定・初回のみ-1440.svg",
+      "sha256": "d2ceb06d6a550d14ef621e9828741c4a7af27334be6d66af8848e63eed760ea2"
+    },
+    {
+      "from": "ui/16-旧予定・月カレンダー展開-1440.svg",
+      "to": "ui/finish/16-旧予定・月カレンダー展開-1440.svg",
+      "sha256": "6c68732479799ed6cadfbceadbc997015b0c19bb6c546cc02d1369cd094925a3"
+    },
+    {
+      "from": "ui/16-旧予定・期間外の予定を保持-1440.svg",
+      "to": "ui/finish/16-旧予定・期間外の予定を保持-1440.svg",
+      "sha256": "e0d77c3c395ac00bf3ba81322f16c6b426ec1e935abd9d2d2f93364fe88ff7e9"
+    },
+    {
+      "from": "ui/16-旧予定・複数3件-1440.svg",
+      "to": "ui/finish/16-旧予定・複数3件-1440.svg",
+      "sha256": "a0a02769bb5b822224251dfca1e2a6f6c70eb4f2bcf304c2f6837357d1a2f272"
+    },
+    {
+      "from": "ui/16-未加入-1440.svg",
+      "to": "ui/finish/16-未加入-1440.svg",
+      "sha256": "da10dd2843e2e8e224cf756e09d9e7e3aa19e8d62f4727ea76ed794d0846594e"
+    },
+    {
+      "from": "ui/16-未加入-480.svg",
+      "to": "ui/finish/16-未加入-480.svg",
+      "sha256": "3651796586551ce74d51beda061ddc01c9a5184e9d24007e0975023554a7688e"
+    },
+    {
+      "from": "ui/16-未加入・保証条件を保持-1440.svg",
+      "to": "ui/finish/16-未加入・保証条件を保持-1440.svg",
+      "sha256": "6dbf0aab3a249737e2160f2056a60d4666bacdeaa240999d08db0dfe3a9227a4"
+    },
+    {
+      "from": "ui/16-未加入・保証条件を保持-480.svg",
+      "to": "ui/finish/16-未加入・保証条件を保持-480.svg",
+      "sha256": "28c278ca471976e2aa366e1e5222a0afefd0b81c549290d26b81578203ca831d"
+    },
+    {
+      "from": "ui/16-通常-1440.svg",
+      "to": "ui/finish/16-通常-1440.svg",
+      "sha256": "19beb889e74f39d91dd3a66a09e0ad5ba464bfbe92b34184246d475cfef20091"
+    },
+    {
+      "from": "ui/16-通常-480.svg",
+      "to": "ui/finish/16-通常-480.svg",
+      "sha256": "2f5648bbb2649517c16899c280241ae1aa2cc1e891163493780b2a1cd8ba0200"
+    }
+  ]
+}

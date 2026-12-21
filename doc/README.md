@@ -1,5 +1,7 @@
 # 開発再開時の入口
 
+2026-12-21：画面16のN01〜N05・決定済みF01〜F03を通常画面へ反映。台数設備枠、会社保証参照と加入入力の無効化、旧値参照、故障／旧予定の開閉と入力、結果2カードを整備。自動保存・開始残高0円・共通計算・保存型を維持。対象SVG28件と今回タスクをfinishへ移動し、除外の旧2件は保持。通常1440/480の13状態と操作・保存互換、16/48/旧画面の連携を検証。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-16-maintenance_new.md)／[移動台帳](../docs/svg-finish-moves-16-2026-12-21.json)。検証入口：scripts/check-v2-16-alignment.mjs、check-v2-16-completion.mjs。
+
 2026-12-21：画面15のN01〜N09を通常画面へ反映。上部選択・保存カード、左右２列と狭幅縦積み、共有一覧、物件参考結果、会社料金、保存状態を整備。返済期間は共通算出値を表示し1〜40年で編集、方式切替・物件別費用編集は決定により追加しない。旧41〜50年は保存値を保持。現行28 SVGと指定タスクをfinishへ移動し、除外の旧2 SVGは保持。[完了記録](../tasks/finish/v2-svg-align-15-finance-conditions_new.md)／[移動台帳](../docs/svg-finish-moves-15-2026-12-21.json)。検証入口：scripts/check-v2-15-alignment.mjs、check-v2-15-completion.mjs。
 
 2026-12-21：画面14のN01〜N05・決定済みF01〜F03を通常画面へ反映。状態要約・複数行入力・修繕／資金の統合・対象範囲クリアと実取込・設備分類・共通計算サマリーの結果ダイアログを実装し、自動保存と両幅の基本情報だけの初期展開を採用。採点式・保存型・CF・Excel/PDF処理は変更なし。対象SVG24件（同名原本20件保持）と今回タスクをfinishへ移動した。[完了記録](../tasks/finish/v2-svg-align-14-assessment_new.md)／[移動台帳](../docs/svg-finish-moves-14-2026-12-21.json)。通常1440/480の操作・保存検証、対象SVGの章別・状態別照合を実施。完全ピクセル一致の認定ではない。検証入口：scripts/check-v2-14-alignment.mjs、check-v2-14-completion.mjs。

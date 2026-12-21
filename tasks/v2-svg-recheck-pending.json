@@ -449,7 +449,7 @@
       "section": "R018"
     },
     {
-      "file": "ui/16-日付カレンダー-1440.svg",
+      "file": "ui/finish/16-日付カレンダー-1440.svg",
       "svgDelta": "加入日の直下に「日付カレンダー」の枠、2028年4月の前後移動と日付一覧を本文内へ展開。",
       "currentObservation": "date入力右端をクリックして取得。現行はネイティブdateで、本文内にこの専用枠は生成しない。OS／ブラウザのポップアップが撮影画像に写らないため、その外観は未確認。",
       "status": "additional-verification-required",
@@ -473,7 +473,7 @@
       "section": "R015"
     },
     {
-      "file": "ui/16-日付カレンダー-480.svg",
+      "file": "ui/finish/16-日付カレンダー-480.svg",
       "svgDelta": "加入日の直下に「日付カレンダー」の枠、2028年4月の前後移動と日付一覧を本文内へ展開。",
       "currentObservation": "date入力右端をクリックして取得。現行はネイティブdateで、本文内にこの専用枠は生成しない。OS／ブラウザのポップアップが撮影画像に写らないため、その外観は未確認。",
       "status": "additional-verification-required",
@@ -497,7 +497,7 @@
       "section": "R016"
     },
     {
-      "file": "ui/16-旧予定・月カレンダー展開-1440.svg",
+      "file": "ui/finish/16-旧予定・月カレンダー展開-1440.svg",
       "svgDelta": "旧予定１件・初回のみ。初回2030/06直下に年選択と12か月ボタンの月カレンダーを本文内に展開。",
       "currentObservation": "旧予定１件・初回2030/06・２回目なしで再取得。Monthはtype=monthとshowPickerを使うブラウザ標準選択で、SVGの本文内の枠・年入力・12か月ボタンは生成しない。ポップアップ自体の外観は取得画像に写らず未確認。",
       "status": "additional-verification-required",
