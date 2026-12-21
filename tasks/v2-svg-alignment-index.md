@@ -47,7 +47,7 @@
 | 19 | [月次の資産・収支一覧](v2-svg-align-19-monthly_new.md) | /v2/monthly | 38 |
 | 20 | [BS 貸借対照表](v2-svg-align-20-bs_new.md) | /v2/bs | 14 |
 | 21 | [PL 損益計算書](v2-svg-align-21-pl_new.md) | /v2/pl | 12 |
-| 22 | [CF キャッシュフロー計算書](v2-svg-align-22-cf.md) | /v2/cf | 12 |
+| 22 | [CF キャッシュフロー計算書](v2-svg-align-22-cf_new.md) | /v2/cf | 12 |
 | 23 | [家賃収入と支出の明細](v2-svg-align-23-income-details.md) | /v2/income-details | 6 |
 | 24 | [計算前提・シナリオ設定](v2-svg-align-24-scenario-settings.md) | /v2/scenario-settings | 46 |
 | 25 | [NISAとの比較](v2-svg-align-25-nisa.md) | /v2/nisa | 6 |

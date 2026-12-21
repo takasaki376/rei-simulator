@@ -26,7 +26,7 @@
 |19|38|10|[通常版](old/v2-svg-recheck-19-baseline.md)・[SVG別](old/v2-svg-recheck-19-states.md)|
 |20|14|1|[通常版](old/v2-svg-recheck-20-baseline.md)・[SVG別](old/v2-svg-recheck-20-states.md)|
 |21|12|1|[通常版](old/v2-svg-recheck-21-baseline.md)・[SVG別](old/v2-svg-recheck-21-states.md)|
-|22|12|1|[通常版](v2-svg-recheck-22-baseline.md)・[SVG別](v2-svg-recheck-22-states.md)|
+|22|12|1|[通常版](old/v2-svg-recheck-22-baseline.md)・[SVG別](old/v2-svg-recheck-22-states.md)|
 |23|6|0|[通常版](v2-svg-recheck-23-baseline.md)・[SVG別](v2-svg-recheck-23-states.md)|
 |24|46|4|[通常版](v2-svg-recheck-24-baseline.md)・[SVG別](v2-svg-recheck-24-states.md)|
 |25|6|0|[通常版](v2-svg-recheck-25-baseline.md)・[SVG別](v2-svg-recheck-25-states.md)|
@@ -96,7 +96,7 @@
 - [19 R028 19-計算エラー-480.svg](old/v2-svg-recheck-19-states.md)：今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。
 - [20 R008 20-算定不可-1440.svg](old/v2-svg-recheck-20-states.md)：今回fixtureは正常のままで算定不可は未再現。現行にも値なしの表示分岐はあるが、表示中の状態ラベルは通常の保有年のままになるため、SVGの専用状態名とは異なる。
 - [21 R006 21-算定不可-1440.svg](old/v2-svg-recheck-21-states.md)：今回は正常データで未再現。現行は結果なしならタイトル・タブ・エラーで早期returnし、４表の金額だけを算定不可にする構成ではない。
-- [22 R006 22-算定不可-1440.svg](v2-svg-recheck-22-states.md)：今回は正常データで未再現。現行は結果なしならタイトル・ナビ・エラーだけで早期returnし、５表の金額だけを算定不可にする実装ではない。
+- [22 R006 22-算定不可-1440.svg](old/v2-svg-recheck-22-states.md)：今回は正常データで未再現。現行は結果なしならタイトル・ナビ・エラーだけで早期returnし、５表の金額だけを算定不可にする実装ではない。
 - [24 R011 24-売却年月の年・月カレンダー展開-1440.svg](v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
 - [24 R012 24-売却年月の年・月カレンダー展開-480.svg](v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
 - [24 R029 24-編集中の３予測の候補を展開-1440.svg](v2-svg-recheck-24-states.md)：native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。
