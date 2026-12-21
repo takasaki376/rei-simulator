@@ -100,3 +100,8 @@ SVGの章別・状態別比較を行い、反映確認済み24件を ui/finish �
 仕様書：doc/current-screen-specification.md、docs/requirements-and-specification.md、doc/calculation-specification.md、doc/data-specification.md。保存型変更がないため辞書の再生成は不要。check-current-docs.mjsは対象外の既存リンク切れで失敗（画面13・Figma履歴等）。check-screen-list.mjsも既存Figmaリンク切れ、check-svg-recheck-records.mjsも画面13の既存coverage不一致（34対0）で失敗。今回の画面17の移動先・相対リンクはcheck-v2-17-completion.mjsで検証成功、check-v2-file-layout.mjsも成功。
 
 本書のみ tasks/finish へ移動し、画面17の台帳・一覧・参照を同期して終了。他の画面タスクには着手していない。移動台帳：docs/svg-finish-moves-17-2026-12-21.json。
+
+
+## 2026-12-22 保存先の追加整理
+
+2026-12-22：利用者指定により、ui直下に残っていた画面17のSVG16件もui/finishへ移動。既存の同名原本は保持し、受領日付き名称で衝突を回避した。文書・台帳・検証スクリプトの参照先を同期。保存場所の整理であり、除外10件・同一状態未再現6件を新たに実装済み・検証済みとするものではない。アプリ・計算・保存仕様の変更はない。検証入口：scripts/check-v2-17-completion.mjs、check-current-docs.mjs、check-screen-list.mjs。 移動台帳：docs/svg-finish-moves-17-2026-12-22.json。上の12月21日の「未移動・ui直下に残した」は当時の実施記録で、現在の保存先は全件ui/finish。

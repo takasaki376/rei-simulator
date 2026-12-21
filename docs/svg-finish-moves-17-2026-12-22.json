@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-22",
+  "reason": "Explicit user request to relocate all remaining screen 17 SVGs. Storage organization only; excluded/unverified implementation status is unchanged.",
+  "moves": [
+    {
+      "from": "ui/17-1440.svg",
+      "to": "ui/finish/17-1440.svg",
+      "sha256": "f1598364a894bdbecc17b792c6d1d15840547300b1267f3e3bb3278665c6721c"
+    },
+    {
+      "from": "ui/17-480.svg",
+      "to": "ui/finish/17-480.svg",
+      "sha256": "94e439d17b16dcf0ba05b4785364b32f35e27a8539e9d3260841270a687b5359"
+    },
+    {
+      "from": "ui/17-入力不足・基準金利の登録待ち-1440.svg",
+      "to": "ui/finish/17-入力不足・基準金利の登録待ち-received-2026-12-22-1440.svg",
+      "sha256": "f27f33da337fc477385d64f9bedc11cb0a24e0388a82998dafda72e9f775c5c1",
+      "preservedOriginal": "ui/finish/17-入力不足・基準金利の登録待ち-1440.svg",
+      "preservedOriginalSha256": "221d1d3be587fbd7add3e4e5b60fff3ab15ca095202961af8f575e8fd8cf0248"
+    },
+    {
+      "from": "ui/17-入力不足・基準金利の登録待ち-480.svg",
+      "to": "ui/finish/17-入力不足・基準金利の登録待ち-received-2026-12-22-480.svg",
+      "sha256": "06526dfb86c6c0fa2111296286a6ce566ab48e68c98a37baf4d7f906e3b63c36",
+      "preservedOriginal": "ui/finish/17-入力不足・基準金利の登録待ち-480.svg",
+      "preservedOriginalSha256": "0687ecd4ad2fae1c233cdcb98e966846e368bb34041891c16c70510a855c3c1e"
+    },
+    {
+      "from": "ui/17-月単位・年月カレンダー展開-1440.svg",
+      "to": "ui/finish/17-月単位・年月カレンダー展開-received-2026-12-22-1440.svg",
+      "sha256": "5915d4c0398decfa354210812b9d16ac87d33e7b3326e59340b174e1fae8ab76",
+      "preservedOriginal": "ui/finish/17-月単位・年月カレンダー展開-1440.svg",
+      "preservedOriginalSha256": "1332dcaa5b21a685ae162ff9044ddf5f78a1f2410dec55afd6b2b73d40509818"
+    },
+    {
+      "from": "ui/17-月単位・年月カレンダー展開-480.svg",
+      "to": "ui/finish/17-月単位・年月カレンダー展開-received-2026-12-22-480.svg",
+      "sha256": "938e29b0716f7ca6fec6cd708886bcb757c786eaf18bbb41458bc5c885e0bc7f",
+      "preservedOriginal": "ui/finish/17-月単位・年月カレンダー展開-480.svg",
+      "preservedOriginalSha256": "cce5eb915d2261024c21019cc43b60b5a38ebf8e0b4ec33dd4a335e0eb0cb758"
+    },
+    {
+      "from": "ui/17-算定済み0円・５系列0-1440.svg",
+      "to": "ui/finish/17-算定済み0円・５系列0-received-2026-12-22-1440.svg",
+      "sha256": "57b40f8c56582615c72f4d413d385d53a4483bce3a6d544865895f8e3f1e81a4",
+      "preservedOriginal": "ui/finish/17-算定済み0円・５系列0-1440.svg",
+      "preservedOriginalSha256": "4b9eac0798a435ac7b88aeec9e713787720a7cb5b71001ac63b60d2fc895cb98"
+    },
+    {
+      "from": "ui/17-算定済み0円・５系列0-480.svg",
+      "to": "ui/finish/17-算定済み0円・５系列0-received-2026-12-22-480.svg",
+      "sha256": "a4e4d94e1a0a6e978eebff2989d6e2c07baa169f9209d51f44cf3a7a029e5f54",
+      "preservedOriginal": "ui/finish/17-算定済み0円・５系列0-480.svg",
+      "preservedOriginalSha256": "fd60e70deb3d3925d5d97faef07f09fb621ea56d1e094af39af6d444542a0cfc"
+    },
+    {
+      "from": "ui/17-結果更新中-1440.svg",
+      "to": "ui/finish/17-結果更新中-received-2026-12-22-1440.svg",
+      "sha256": "21401660876225dd2fda64e9583d0937dc3ea6511c294a4b94f1e5ea5d557282",
+      "preservedOriginal": "ui/finish/17-結果更新中-1440.svg",
+      "preservedOriginalSha256": "9df9048e3eba8e32aac8af8b2fda1dc0458de58a1dd378ec66325d451bf52dcd"
+    },
+    {
+      "from": "ui/17-結果更新中-480.svg",
+      "to": "ui/finish/17-結果更新中-received-2026-12-22-480.svg",
+      "sha256": "0997aa3bd31b274e20bd84b5ea84520c97f83a129d46c853d40e4fc3b97e185e",
+      "preservedOriginal": "ui/finish/17-結果更新中-480.svg",
+      "preservedOriginalSha256": "b785b89e8988db49ba35aba89a018d30213979bd43eb53fe43e2b08baa4ce6b7"
+    },
+    {
+      "from": "ui/17-結果未算出-1440.svg",
+      "to": "ui/finish/17-結果未算出-received-2026-12-22-1440.svg",
+      "sha256": "a03ee155185879aa0f60780b23bedfbfdde7066b9f183482987753e8405c58ff",
+      "preservedOriginal": "ui/finish/17-結果未算出-1440.svg",
+      "preservedOriginalSha256": "e37d32c8ced6c050a2505a484e758147325e0e0c123bf5ca024f74b61b254fa7"
+    },
+    {
+      "from": "ui/17-結果未算出-480.svg",
+      "to": "ui/finish/17-結果未算出-received-2026-12-22-480.svg",
+      "sha256": "9692cc36043fff621ee9b4c76f0d1259da715e5a595623a97d0f3c7afb433f8e",
+      "preservedOriginal": "ui/finish/17-結果未算出-480.svg",
+      "preservedOriginalSha256": "58c3599ead840eb5c624bef226ac30186147d8c3b14f0f8d963fb892821f80a2"
+    },
+    {
+      "from": "ui/17-表示終点の年を選択・展開-1440.svg",
+      "to": "ui/finish/17-表示終点の年を選択・展開-received-2026-12-22-1440.svg",
+      "sha256": "f59c3244b4cbca18b23d0183aff75283deac2d89bfc62a4c53ad1dc96afc1c99",
+      "preservedOriginal": "ui/finish/17-表示終点の年を選択・展開-1440.svg",
+      "preservedOriginalSha256": "b997dd3b4dc115bbe03a60dd4c8e49245ccba18563ee590f322e08ab3ca55033"
+    },
+    {
+      "from": "ui/17-表示終点の年を選択・展開-480.svg",
+      "to": "ui/finish/17-表示終点の年を選択・展開-received-2026-12-22-480.svg",
+      "sha256": "a95aea247d0e5a513df3ad14dabb4dcaa71aab042d720bf3d8036f27da1def8d",
+      "preservedOriginal": "ui/finish/17-表示終点の年を選択・展開-480.svg",
+      "preservedOriginalSha256": "33d7bf0004872994c933045d66754a96ecbdf11d636a17da24e9e14b1d91c916"
+    },
+    {
+      "from": "ui/17-計算結果の取得エラー-1440.svg",
+      "to": "ui/finish/17-計算結果の取得エラー-received-2026-12-22-1440.svg",
+      "sha256": "42c0114efe1add2bc2283480a6d00cda72bc41af262c41629f95b7bf48f2a8c6",
+      "preservedOriginal": "ui/finish/17-計算結果の取得エラー-1440.svg",
+      "preservedOriginalSha256": "8f486a2adfa13918149e516bda8e1508b9f42ea8823fd008de673763d2baeefd"
+    },
+    {
+      "from": "ui/17-計算結果の取得エラー-480.svg",
+      "to": "ui/finish/17-計算結果の取得エラー-received-2026-12-22-480.svg",
+      "sha256": "724844c445e7421d632becb5507c85ed7d64cf8c26e728664cc14b3f95f6dfb9",
+      "preservedOriginal": "ui/finish/17-計算結果の取得エラー-480.svg",
+      "preservedOriginalSha256": "69976aba4a465f9efee8a38731630b2dc19ec2bf04f1f94fc9e2d44ad21b9af1"
+    }
+  ]
+}

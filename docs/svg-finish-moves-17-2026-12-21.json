@@ -146,67 +146,67 @@
   ],
   "retained": [
     {
-      "file": "ui/17-1440.svg",
+      "file": "ui/finish/17-1440.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-480.svg",
+      "file": "ui/finish/17-480.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-入力不足・基準金利の登録待ち-1440.svg",
+      "file": "ui/finish/17-入力不足・基準金利の登録待ち-received-2026-12-22-1440.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     },
     {
-      "file": "ui/17-入力不足・基準金利の登録待ち-480.svg",
+      "file": "ui/finish/17-入力不足・基準金利の登録待ち-received-2026-12-22-480.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     },
     {
-      "file": "ui/17-月単位・年月カレンダー展開-1440.svg",
+      "file": "ui/finish/17-月単位・年月カレンダー展開-received-2026-12-22-1440.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-月単位・年月カレンダー展開-480.svg",
+      "file": "ui/finish/17-月単位・年月カレンダー展開-received-2026-12-22-480.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-算定済み0円・５系列0-1440.svg",
+      "file": "ui/finish/17-算定済み0円・５系列0-received-2026-12-22-1440.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     },
     {
-      "file": "ui/17-算定済み0円・５系列0-480.svg",
+      "file": "ui/finish/17-算定済み0円・５系列0-received-2026-12-22-480.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     },
     {
-      "file": "ui/17-結果更新中-1440.svg",
+      "file": "ui/finish/17-結果更新中-received-2026-12-22-1440.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-結果更新中-480.svg",
+      "file": "ui/finish/17-結果更新中-received-2026-12-22-480.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-結果未算出-1440.svg",
+      "file": "ui/finish/17-結果未算出-received-2026-12-22-1440.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-結果未算出-480.svg",
+      "file": "ui/finish/17-結果未算出-received-2026-12-22-480.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-表示終点の年を選択・展開-1440.svg",
+      "file": "ui/finish/17-表示終点の年を選択・展開-received-2026-12-22-1440.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-表示終点の年を選択・展開-480.svg",
+      "file": "ui/finish/17-表示終点の年を選択・展開-received-2026-12-22-480.svg",
       "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
     },
     {
-      "file": "ui/17-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/17-計算結果の取得エラー-received-2026-12-22-1440.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     },
     {
-      "file": "ui/17-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/17-計算結果の取得エラー-received-2026-12-22-480.svg",
       "reason": "Same normal-mode state not reproduced; not verified for movement."
     }
   ]

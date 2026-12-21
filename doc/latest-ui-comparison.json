@@ -149,7 +149,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/17-1440.svg",
+      "file": "ui/finish/17-1440.svg",
       "screen": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -158,7 +158,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/17-480.svg",
+      "file": "ui/finish/17-480.svg",
       "screen": "17",
       "route": "/v2/timeline",
       "width": 480,
