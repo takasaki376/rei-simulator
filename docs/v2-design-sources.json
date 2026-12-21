@@ -5888,5 +5888,13 @@
     "review": "doc/latest-ui-receipt.md",
     "svgCount": 675,
     "implementation": "Screen 01 monthly available metric only; all other received frames not certified."
+  },
+  "retiredScreens": {
+    "13": {
+      "date": "2026-12-21",
+      "route": "/v2/financing",
+      "redirect": "/v2/finance-conditions",
+      "reason": "専用画面廃止。旧SVGと過去の確認証跡は履歴として保持。新SVGの反映認定ではない。"
+    }
   }
 }

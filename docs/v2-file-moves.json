@@ -200,11 +200,17 @@
     },
     {
       "from": "src/v2/FinancingPage.tsx",
-      "to": "src/v2/screens/13-financing/FinancingPage.tsx"
+      "to": "src/v2/screens/13-financing/FinancingPage.tsx",
+      "retired": true,
+      "retiredOn": "2026-12-21",
+      "replacement": "src/app/v2/financing/page.tsx"
     },
     {
       "from": "src/v2/data/Finance13DataPage.tsx",
-      "to": "src/v2/screens/13-financing/Finance13DataPage.tsx"
+      "to": "src/v2/screens/13-financing/Finance13DataPage.tsx",
+      "retired": true,
+      "retiredOn": "2026-12-21",
+      "replacement": "src/app/v2/financing/page.tsx"
     },
     {
       "from": "src/v2/AssessmentPage.tsx",

@@ -1,6 +1,6 @@
 # 画面一覧
 
-更新：2026-12-05。現行のv2全44経路と旧画面の入口を記載。番号はデザイン上の番号で、連番ではない。05〜11・38等を欠番だけで未実装と判断しない。
+更新：2026-12-21。現行のv2全44経路と旧画面の入口を記載。番号はデザイン上の番号で、連番ではない。05〜11・38等を欠番だけで未実装と判断しない。
 
 ## 読み方・SVGの優先順位
 
@@ -13,12 +13,12 @@
 
 | 番号 | 画面名／URLパス | 最新SVG（finish内の主原本） | さらに新しい受領SVG | 機能の概要 | データの範囲・注意 |
 |---|---|---|---|---|---|
-| 01 | **物件の結果**<br>[/v2](<../src/app/v2/page.tsx>) | [【1440】01 物件の結果.svg](<../ui/finish/【1440】01 物件の結果.svg>) | [1440px](<../ui/01-通常-1440.svg>) ／ [480px](<../ui/01-通常-480.svg>) | 月額収支・利回り・税参考・売却損益・統合グラフを表示。 | 物件／選択予測。接続状況・既知の差分は現行仕様と残課題を参照。 |
+| 01 | **物件の結果**<br>[/v2](<../src/app/v2/page.tsx>) | [【1440】01 物件の結果.svg](<../ui/finish/【1440】01 物件の結果.svg>) | [1440px](<../ui/finish/01-通常-1440.svg>) ／ [480px](<../ui/finish/01-通常-480.svg>) | 月額収支・利回り・税参考・売却損益・統合グラフを表示。 | 物件／選択予測。接続状況・既知の差分は現行仕様と残課題を参照。 |
 | 02 | **物件の条件を入力**<br>[/v2/conditions](<../src/app/v2/conditions/page.tsx>) | [02-物件の条件を入力-通常・区分マンション-1440.svg](<../ui/finish/02-物件の条件を入力-通常・区分マンション-1440.svg>)<br>[480px](<../ui/finish/02-物件の条件を入力-通常・区分マンション-480.svg>) | [1440px](<../ui/finish/02-通常-1440.svg>) ／ [480px](<../ui/finish/02-通常-480.svg>) | 価格・家賃・月額費用・建築情報・地域・駅・更新料等を表示し自動保存。 | 物件。接続状況・既知の差分は現行仕様と残課題を参照。 |
 | 03 | **物件の比較**<br>[/v2/compare](<../src/app/v2/compare/page.tsx>) | [03-全選択-1440.svg](<../ui/finish/03-全選択-1440.svg>)<br>[480px](<../ui/finish/03-全選択-480.svg>) | 今回の追加なし | 複数物件の一覧比較、条件検索、一括選択、表内スクロール。 | 全物件／比較選択。接続状況・既知の差分は現行仕様と残課題を参照。 |
 | 04 | **複数物件の購入計画**<br>[/v2/purchase-plan](<../src/app/v2/purchase-plan/page.tsx>) | [04-通常・１件目展開-1440.svg](<../ui/finish/04-通常・１件目展開-1440.svg>)<br>[480px](<../ui/finish/04-通常・１件目展開-480.svg>) | [1440px](<../ui/finish/04-通常-1440.svg>) ／ [480px](<../ui/finish/04-通常-480.svg>) | 購入・売却・初期自己負担・資金充当を設定し、合算CFを確認。 | 購入計画。接続状況・既知の差分は現行仕様と残課題を参照。 |
 | 12 | **参考売却価格の詳細**<br>[/v2/sale-reference](<../src/app/v2/sale-reference/page.tsx>) | [12-手入力・加減算を閉じる-1440.svg](<../ui/finish/12-手入力・加減算を閉じる-1440.svg>)<br>[480px](<../ui/finish/12-手入力・加減算を閉じる-480.svg>) | 今回の追加なし | 地域モデルの条件・推論結果・参考上下限と根拠を表示。割合への反映操作。 | 物件／地域モデル。接続状況・既知の差分は現行仕様と残課題を参照。 |
-| 13 | **融資・運用の詳細設定**<br>[/v2/financing](<../src/app/v2/financing/page.tsx>) | [13-会社設定あり・自動設定-1440.svg](<../ui/finish/13-会社設定あり・自動設定-1440.svg>)<br>[480px](<../ui/finish/13-会社設定あり・自動設定-480.svg>) | [1440px](<../ui/13-通常-1440.svg>) ／ [480px](<../ui/13-通常-480.svg>) | 委託先共通の融資・運用条件と会社情報を確認・編集。 | 管理委託先共通。返済期間方式の接続はD01を参照。 |
+| 13 | **廃止：融資・運用の詳細設定**<br>[/v2/financing](<../src/app/v2/financing/page.tsx>) | [13-会社設定あり・自動設定-1440.svg](<../ui/finish/13-会社設定あり・自動設定-1440.svg>)<br>[480px](<../ui/finish/13-会社設定あり・自動設定-480.svg>) | [1440px](<../ui/13-通常-1440.svg>) ／ [480px](<../ui/13-通常-480.svg>) | 旧URLは画面15へリダイレクト。専用画面・メンテ計画カードは廃止。 | 画面15を参照。専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。 |
 | 14 | **物件評価・長期資金計画**<br>[/v2/assessment](<../src/app/v2/assessment/page.tsx>) | [14-物件評価・書類-通常-1440.svg](<../ui/finish/14-物件評価・書類-通常-1440.svg>) | [1440px](<../ui/14-通常-1440.svg>) ／ [480px](<../ui/14-通常-480.svg>) | 評価、確認状態、書類、設備・入居条件、長期資金計画を表示・編集。 | 物件／共通評価基準。実ファイル保管は未実装。 |
 | 15 | **管理委託先共通の融資・運用条件**<br>[/v2/finance-conditions](<../src/app/v2/finance-conditions/page.tsx>) | [15-会社設定あり・自動設定-1440.svg](<../ui/finish/15-会社設定あり・自動設定-1440.svg>)<br>[480px](<../ui/finish/15-会社設定あり・自動設定-480.svg>) | [1440px](<../ui/15-通常-1440.svg>) ／ [480px](<../ui/15-通常-480.svg>) | 頭金・金利・返済年数・空室率・借入組込・会社を設定。 | 管理委託先共通。会社共通値を物件へコピーしない。方式選択等の保留あり。 |
 | 16 | **メンテ計画**<br>[/v2/maintenance](<../src/app/v2/maintenance/page.tsx>) | [16-旧メンテ予定-予定なし-1440.svg](<../ui/finish/16-旧メンテ予定-予定なし-1440.svg>) | [1440px](<../ui/16-通常-1440.svg>) ／ [480px](<../ui/16-通常-480.svg>) | 対象台数、故障予定、旧メンテ予定と物件の保証加入を設定。 | 物件／共通メンテ対象。保証内容は会社32、加入と加入日は物件。 |
@@ -69,7 +69,7 @@
 | 03 | `/v2/compare` | [src/v2/common/comparison/PropertySearchDataPage.tsx](../src/v2/common/comparison/PropertySearchDataPage.tsx)：`PropertySearchDataPage` | [src/v2/screens/03-property-comparison/ComparePage.tsx](../src/v2/screens/03-property-comparison/ComparePage.tsx) |
 | 04 | `/v2/purchase-plan` | [src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx](../src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx)：`PurchasePlan04Page` | [src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx](../src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx) |
 | 12 | `/v2/sale-reference` | [src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage` | [src/v2/screens/12-sale-reference/SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx) |
-| 13 | `/v2/financing` | [src/v2/screens/13-financing/Finance13DataPage.tsx](../src/v2/screens/13-financing/Finance13DataPage.tsx)：`Finance13DataPage` | [src/v2/screens/13-financing/FinancingPage.tsx](../src/v2/screens/13-financing/FinancingPage.tsx) |
+| 13 | `/v2/financing` | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) |
 | 14 | `/v2/assessment` | [src/v2/screens/14-assessment/AssessmentDataPage.tsx](../src/v2/screens/14-assessment/AssessmentDataPage.tsx)：`AssessmentDataPage` | [src/v2/screens/14-assessment/AssessmentPage.tsx](../src/v2/screens/14-assessment/AssessmentPage.tsx) |
 | 15 | `/v2/finance-conditions` | [src/v2/common/forms/SharedDataPages.tsx](../src/v2/common/forms/SharedDataPages.tsx)：`FinanceDataPage` | [src/v2/common/finance/FinanceConditionsDesign.tsx](../src/v2/common/finance/FinanceConditionsDesign.tsx) |
 | 16 | `/v2/maintenance` | [src/v2/common/maintenance/MaintenanceDataPage.tsx](../src/v2/common/maintenance/MaintenanceDataPage.tsx)：`MaintenanceDataPage` | [src/v2/screens/16-maintenance/MaintenancePage.tsx](../src/v2/screens/16-maintenance/MaintenancePage.tsx) |

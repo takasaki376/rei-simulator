@@ -26,7 +26,7 @@
 | A03 | 添付書類の実ファイル・ファイル名、追加・差し替え | `/v2/document-preview` | 旧は書類の確認状態と資料参照の自由文。書類ファイルを保持・参照するモデルはない。ファイル本体／参照先、物件・書類種別との関係を決める必要がある。現在のPDF名・紙面は架空サンプル。 |
 | A04 | 書類ごとの確認日 | `/v2/document-preview` | 修正版14は評価全体の確認日１件に戻した。書類プレビューに残る個別確認日は、評価全体の checkedOn と別項目になるため採用・受渡しを整理する。 |
 | A05 | 書類ごとの確認メモ | `/v2/document-preview` | 修正版14には個別書類メモ欄はない。書類プレビューの確認メモは残る。旧の全体資料根拠を全書類へコピーせず、独立値を採用するか整理する。 |
-| A06（削除反映済み） | 毎月確保する内部積立の固定額、開始時点の積立残高 | `/v2/maintenance`、`/v2/financing` | ユーザー指示により手入力２項目は不要。既存の故障・修繕予定からの必要積立額・残高計算を使う。[Figma削除依頼](old/figma-remove-fixed-maintenance-reserve-prompt.md)を作成。修正版13・16を反映し、現行React UIから削除済み。自動算出結果の表示枠を残し、未接続値は「—」とする。物件評価の長期資金計画の期首残高・積立収入は対象外。 |
+| A06（削除反映済み） | 毎月確保する内部積立の固定額、開始時点の積立残高 | `/v2/maintenance`、`/v2/finance-conditions` | ユーザー指示により手入力２項目は不要。既存の故障・修繕予定からの必要積立額・残高計算を使う。[Figma削除依頼](old/figma-remove-fixed-maintenance-reserve-prompt.md)を作成。修正版13・16を反映し、現行React UIから削除済み。自動算出結果の表示枠を残し、未接続値は「—」とする。物件評価の長期資金計画の期首残高・積立収入は対象外。 |
 | A07（解消済み） | 修正前の物件別メンテ単価上書き | `/v2/settings/maintenance-master`、`/v2/maintenance` | 修正版34・16で単価・初回築年・周期は全物件共通マスターへ集約し、物件画面は読み取り専用の参照へ変更。個別単価の新規保存は不要。 |
 | A08（解消済み） | 修正前の保証終了年月・設備別メモ | `/v2/maintenance` | 修正版16で保証終了日と設備メモの独立例を除去。旧の加入・料金・対象別全額／上限補償の入力へ対応。新たな保証終了日を保存する要件は追加しない。 |
 | A09（解消） | 次回更新予定の年月 | `/v2/renewal-costs` | 修正版30で読取専用の派生表示へ変更。手動更新起点は追加しない。実計算は未接続。 |
@@ -34,7 +34,7 @@
 | A11 | 購入プランの更新日時 | `/v2/purchase-plan/plans` | 旧の名前付きプランはID・名称・計画内容を保持するが更新日時はない。通常画面40の更新日欄は「未記録」。比較用プレビューだけ固定例を表示する。日時記録の実装と、どの変更で更新するかの決定は後工程。 |
 | A12 | 計画の変更履歴：日時、対象・範囲、変更前後、影響 | `/v2/purchase-plan/history` | 旧に変更イベントの履歴・版管理モデルはない。2026-11-28利用者指定により、履歴の記録と画面46への表示を後続の新機能としてまとめて対応する。現在はUIのみを原本に合わせ、実データ履歴なしを表示する。変更前後の値と参照物件・共通条件の版の保持範囲は後続対応で決める。計算された繰上返済の実行明細とは別物。 |
 | A13（解消済み） | 修正前：物件・予測ごとの費用インフレ個別値／共通参照切替 | `/v2/settings`、`/v2/scenario-settings` | 修正版24・33で全物件・両予測・全購入プラン共通の期間別設定へ変更。個別上書きの説明と年率１欄を削除した。当時の修正では個別保存値を追加していない。現在の費用改定は全物件・両予測共通のまま。予測別の費用上書き保存は実装していない。標準の変動不適用はD06として保留。 |
-| A14（30の入力差分解消） | 費用の未設定と０円 | `/v2/renewal-costs`、`/v2/financing`、`/v2/income-details` | 修正版30・32の会社費用は０円も登録値として扱い、新しい確認済みフラグを追加しない。他画面の未設定表示と実データ接続は別途確認する。 |
+| A14（30の入力差分解消） | 費用の未設定と０円 | `/v2/renewal-costs`、`/v2/finance-conditions`、`/v2/income-details` | 修正版30・32の会社費用は０円も登録値として扱い、新しい確認済みフラグを追加しない。他画面の未設定表示と実データ接続は別途確認する。 |
 | A15（新規項目・本書で管理） | 購入住戸の所在階 | `/v2/conditions` | **旧画面・旧保存型にない新規項目**。総戸数・建物の地上階数とは独立した数値欄を実装済み。今後の採用・保存先・実データ接続は本書のA15で管理する。groundFloorsへ流用しない。複合入力の分割対応は完了扱いとし、保存・接続が実装済みという意味ではない。 |
 | A16（接続完了：2026-12-01） | 建物割合の指定方法（自動算出／手入力） | `/v2/conditions`、`/v2/depreciation` | 任意buildingAllocationMode（auto/manual）を保存。未登録とautoは旧の税額→土地→手入力の優先順位、manualは手入力割合を優先。切替後も税額・土地情報と元の手入力割合を保存する。既存データに方式を強制保存しない。 |
 
@@ -53,17 +53,17 @@
 | B07 | 売却参考価格の反映前比較、確認ダイアログ、反映後状態、取り消し | `/v2/sale-reference`、`/v2/sale-reference/confirm`、`/v2/sale-applied` | 旧にもモデル価格の手動反映はある。新規なのは価格・手取り・総損益の変更前後を確認して確定し、元値へ取り消す流れ。現在は固定サンプルと一時状態だけで遷移する。 |
 | B08 | 特定の変更履歴時点を別プランとして複製 | `/v2/purchase-plan/history` | 現在のプランの複製は旧にもある。過去の状態からの複製は新規で、A12の履歴と状態スナップショットが必要。通常画面46では履歴データがないため操作を無効にする。A12の記録・表示機能と合わせて後続対応し、現在のプランの複製で過去時点の複製を代用しない。 |
 | B09 | Excel・PDFの統合出力設定と紙面プレビュー | `/v2/export` | 旧もExcelコピー・PDF出力はある。新規オプションは出力シナリオ・期間の選択、見出し／単位の指定、PDFのサマリー・前提・税務入力値・NISA比較の個別選択、画面内の紙面プレビュー。後工程の正本は下のB09詳細表。旧のPDF設定は主に物件範囲と年次／月次明細。実出力方式を新規機能として二重に作る意味ではない。 |
-| B10 | 「下書きを保存」という操作 | `/v2/financing` | 旧は自動保存で、物件に下書き／確定の保存段階はない。新画面では通知のみ。未入力例の独立画面で、通常メニューからは到達しないため、採用・接続先を決めてから保存モデルを検討する。 |
+| B10 | 「下書きを保存」という操作 | `/v2/finance-conditions` | 旧は自動保存で、物件に下書き／確定の保存段階はない。旧13の独立画面は廃止し15へ転送する。下書き保存モデルは追加しない。 |
 | B11 | 控除の未分類住民税額を未確認のまま保持し、合計を「確認待ち」にする状態 | `/v2/settings?state=legacy` | 控除項目そのものは旧にもある。新規なのは、旧型の数値必須に対する未確定状態と、欄別エラー・全体件数・保存無効・修正復帰のUI。旧の値が実際に欠ける場合の扱いを決める必要がある。現在はデザイン用の画面内状態で動く。 |
 
-根拠：新側 [ComparePage.tsx](../src/v2/screens/03-property-comparison/ComparePage.tsx)、[CompareDetailPages.tsx](../src/v2/common/comparison/CompareDetailPages.tsx)、[SaleConfirmation.tsx](../src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx)、[SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx)、[CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx)、[FinancingPage.tsx](../src/v2/screens/13-financing/FinancingPage.tsx)、[CommonSettingsPage.tsx](../src/v2/screens/33-common-settings/CommonSettingsPage.tsx)。旧側 [PropertyList.tsx](../src/PropertyList.tsx)、[Simulator.tsx](../src/Simulator.tsx)、[ManagementCompanyEditor.tsx](../src/ManagementCompanyEditor.tsx)、[MansionExitReference.tsx](../src/MansionExitReference.tsx)、[PdfExportDialog.tsx](../src/PdfExportDialog.tsx)、[reportData.ts](../src/reportData.ts)、[DeductionEditor.tsx](../src/DeductionEditor.tsx)。
+根拠：新側 [ComparePage.tsx](../src/v2/screens/03-property-comparison/ComparePage.tsx)、[CompareDetailPages.tsx](../src/v2/common/comparison/CompareDetailPages.tsx)、[SaleConfirmation.tsx](../src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx)、[SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx)、[CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx)、[旧13の転送入口](../src/app/v2/financing/page.tsx)、[CommonSettingsPage.tsx](../src/v2/screens/33-common-settings/CommonSettingsPage.tsx)。旧側 [PropertyList.tsx](../src/PropertyList.tsx)、[Simulator.tsx](../src/Simulator.tsx)、[ManagementCompanyEditor.tsx](../src/ManagementCompanyEditor.tsx)、[MansionExitReference.tsx](../src/MansionExitReference.tsx)、[PdfExportDialog.tsx](../src/PdfExportDialog.tsx)、[reportData.ts](../src/reportData.ts)、[DeductionEditor.tsx](../src/DeductionEditor.tsx)。
 
 ## 3. 新しい表示・派生値・画面構成（新しい入力値とは限らない）
 
 | ID | 新表示・構成 | 新画面 | データ接続の考え方 |
 |---|---|---|---|
 | C01 | 条件入力を「物件情報→委託先・融資→メンテ」の３ステップに分割、入力途中の要約 | `/v2/conditions`、`/v2/finance-conditions`、`/v2/maintenance` | 新しい画面構成。価格・家賃・返済・利回りなどの要約値は旧計算済み値を再利用できる。ステップの存在だけを新しい物件データにしない。 |
-| C02 | 未入力の必要項目数・次に入力する場所 | `/v2/financing` | 旧にも入力エラー等の案内はあるが、「あと４つ」の未入力チェックリストが新規。既存の入力・検証ルールから導出する想定。現在の件数は固定例。 |
+| C02 | 未入力の必要項目数・次に入力する場所 | `/v2/finance-conditions` | 旧にも入力エラー等の案内はあるが、「あと４つ」の未入力チェックリストが新規。既存の入力・検証ルールから導出する想定。現在の件数は固定例。 |
 | C03 | 書類・状態の一覧と確認件数サマリー | `/v2/assessment`、`/v2/compare/financing` | 修正版14は旧７書類の確認状態へ対応。書類別の日付・メモの表は同画面から削除済み。比較の概要表示と書類プレビューの新規入力は別に接続を確認する。 |
 | C04 | 年額と月額平均・実際の支払予定を同じ詳細画面で切替、設定元・現金／税務区分の列 | `/v2/income-details`、`/v2/operating-basis` | 旧にも月次・年次明細と費目はある。新規なのは平均表示と設定元等を合わせた説明表。既存計算値・費目定義から作る。実支払を平均値で上書きしない。 |
 | C05 | 複数物件比較の目的別タブ、判断サマリーカード、赤字物件の注意表示 | `/v2/compare`、`/v2/compare/cashflow`、`/v2/compare/financing` | 旧の同じ指標を目的別に分けるUI。毎月の持ち出し注意は既存CFから導出可能。カードの「主な懸念」「少ない自己資金で安定」等の評価文は固定例で、保存文章にするか生成ルールにするか未定。 |

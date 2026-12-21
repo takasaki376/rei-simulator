@@ -11,7 +11,7 @@
 - 存在しない内部リンク先：0件。
 - /v2から通常操作で到達できない画面：1件（/v2/document-preview）。
 
-[全遷移CSV](../v2-navigation-links.csv)／[生の調査JSON](../v2-navigation-evidence.json)。CSVには全リンクの遷移元・遷移先・ラベル・種別・queryを残しています。
+[全遷移CSV](v2-navigation-links-2026-11-26.csv)／[生の調査JSON](v2-navigation-evidence-2026-11-26.json)。CSVには全リンクの遷移元・遷移先・ラベル・種別・queryを残しています。
 
 ## 要対応・要確認
 

@@ -14,7 +14,6 @@ import { Bs20Page } from "../../screens/20-bs/Bs20Page";
 import { Monthly19Page } from "../../screens/19-monthly/Monthly19Page";
 import { Annual18Page } from "../../screens/18-annual/Annual18Page";
 import { History46DataPage } from "../../screens/46-history/History46DataPage";
-import { Finance13DataPage } from "../../screens/13-financing/Finance13DataPage";
 import { CompareCashflow35DataPage } from "../../screens/35-cashflow-comparison/CompareCashflow35DataPage";
 import { Export47Page } from "../../screens/47-export/Export47Page";
 import { SaleBasis28Page } from "../../screens/28-sale-basis/SaleBasis28Page";
@@ -90,7 +89,6 @@ export function DataPages({
       page = <Depreciation29DataPage />;
     else if (path === "/v2/renewal-costs")
       page = <PropertyDataPage part="renewal" />;
-    else if (path === "/v2/financing") page = <Finance13DataPage />;
     else if (path === "/v2/finance-conditions") page = <FinanceDataPage />;
     else if (path === "/v2/companies") page = <Companies31DataPage />;
     else if (path === "/v2/companies/edit") page = <Company32DataPage />;

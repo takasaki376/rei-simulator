@@ -1,5 +1,9 @@
 # 開発再開時の入口
 
+2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。
+
+2026-12-21：画面13を廃止し15へ統一。旧URLは307転送、財務画面は15へ、メンテ画面の重複リンクは削除。13専用カードは移植しない。計算・保存型の変更なし。[完了記録](../tasks/finish/v2-svg-align-13-financing_new.md)。
+
 2026-12-20 タスク依頼運用：利用者はtasksのファイルを1件ずつCodexへ指定する。指定タスクの実装・仕様更新・検証完了後、反映済み対象SVGをui/finishへ、今回依頼されたタスクMarkdownをtasks/finishへ移動し、相対リンク・一覧・台帳・スクリプト参照を同期して停止する。未依頼タスクや共用資料を一括完了にしない。未完了側のMarkdown94件へ手順を明記し、既存の移動手順31件も同期。文書運用だけの変更で、画面・計算・保存・出力の変更はない。検証入口：scripts/update-task-completion-instructions.mjs。
 
 2026-12-20 SVG整理：利用者がtasks/finish内を完了済みと指定したため、画面02の75件・04の58件をui/finishへ移動した。同名旧原本は保持。[移動状況](../docs/svg-finish-status.md)と[移動台帳](../docs/svg-finish-moves-2026-12-20.json)を優先し、以下の過去の「移動なし」は当時の記録として読む。新たな全状態目視一致の認定ではない。

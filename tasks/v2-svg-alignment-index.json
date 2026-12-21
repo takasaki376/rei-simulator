@@ -176,7 +176,7 @@
       "number": "13",
       "title": "融資・運用の詳細設定",
       "route": "/v2/financing",
-      "file": "tasks/v2-svg-align-13-financing_new.md",
+      "file": "tasks/finish/v2-svg-align-13-financing_new.md",
       "svgFiles": [
         "ui/13-1440.svg",
         "ui/13-480.svg",
@@ -213,7 +213,9 @@
         "ui/13-通常-1440.svg",
         "ui/13-通常-480.svg"
       ],
-      "svgCount": 34
+      "svgCount": 34,
+      "status": "completed-retired",
+      "note": "画面13廃止、旧URLは画面15へ転送。SVG反映認定なし。"
     },
     {
       "number": "14",

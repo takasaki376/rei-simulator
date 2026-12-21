@@ -1,8 +1,10 @@
 # 現在の計算仕様
 
-最終更新：2026-12-20（画面04の表示対象年・計算待機の接続）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
+最終更新：2026-12-21（画面13の廃止に伴う編集入口の統一）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
 
 ## 処理の入口・計算単位
+
+画面13の独立編集は廃止し、旧 `/v2/financing` は画面15 `/v2/finance-conditions` へ転送する。頭金・金利・返済年数・空室率・銀行・借入組込の会社共通／未設定時共通の保存先、旧データ互換、計算式・丸め・月次／年次・Excel/PDFの参照値は変更しない。スキーマ変更・データ移行は不要。実装：next.config.ts、src/v2/common/forms/SharedDataPages.tsx。検証：scripts/check-v2-financing-redirect.mjs（会社金利の保存・再読込・閲覧時データ保持）。
 
 - 単体：[calculateV2PropertyResults](../src/v2PropertyResults.ts) → `withSharedFinance` → `calculate`（通常月目安）／`projectCashFlow`（保有継続・売却反映）→ 財務・表示アダプタ。
 - 購入計画：[calculateV2PurchaseResults](../src/v2PurchaseResults.ts) → [multiInvestment](../src/multiInvestment.ts)。通常計画・繰上返済なし・１件目参考を区別。個別物件の結果の単純合算で税額を求めない。

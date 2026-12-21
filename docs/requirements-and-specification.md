@@ -1,10 +1,16 @@
 # 不動産投資シミュレーター：現行要件・仕様
 
+2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。
+
+更新：2026-12-21。現行BS20専用画面には元々融資リンクがなく新設しない。画面13は廃止し、融資・運用条件の編集先を画面15 `/v2/finance-conditions` に統一する。旧 `/v2/financing` はHTTP 307で15へ転送し、比較用クエリも保持する。財務共通実装の「融資条件・自己負担を確認」は15へ変更し、メンテ画面の13への重複戻りリンクは削除する。13専用のメンテ計画カードは移植しない。画面16の機能・保存データ、15の既存入力・共有範囲・計算・Excel/PDF出力は変更しない。返済期間の自動／手動と上限、物件別費用編集、レイアウト差分は画面15のタスクで扱う。
+
+実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
+
 最終更新：2026-12-20（タスク完了運用）。tasks配下の未完了側Markdown94件へ、1件ずつ依頼・完了後に反映済みSVGをui/finishへ移動・依頼されたタスク文書をtasks/finishへ移動する手順を明記した。未反映・未確認や保留を完了扱いにせず、同名旧原本は保持する。移動時には文書内相対リンク・一覧・JSON台帳・検証／生成スクリプト参照も更新する。指定の1件を完了して停止し、未依頼タスク・共用参照資料をまとめて移動しない。既存の完了手順31件も同じ運用へ同期。確認・更新入口：scripts/update-task-completion-instructions.mjs。アプリ動作・画面・計算・保存・出力の変更がないため、画面／計算／データ仕様の新しい動作や保存辞書の変更は作らない。検証は全対象の追記・既存本文とチェックの保持・文書参照を対象とし、アプリの全テスト／ビルドは実行不要。
 
 最終更新：2026-12-20。利用者のtasks/finish完了指定に基づき、画面02の75件・04の58件の反映対象SVGをui/finishへ整理した。同名旧原本は上書きせず保持。参照とハッシュの[移動台帳](svg-finish-moves-2026-12-20.json)、[移動状況](svg-finish-status.md)を更新。過去の移動なし・目視未確認は当時の検証記録として保持する。今回の全状態一致を意味しない。実装確認先はPropertyDataPage.tsx・PurchasePlan04Page.tsxと完了タスクの実施記録。移動検証はscripts/archive-completed-task-svgs.mjs、文書検証はscripts/check-current-docs.mjs。アプリ動作・計算・保存・出力は変更していないため、計算仕様・保存辞書とアプリビルドの更新は不要。
 
-2026-12-20：tasks直下の画面別タスク32件を確認し、画面01の共通V2Shell実装で解消済みの27画面のD01と、画面17・18のB01（計29項目）を「[x] 対応完了：ID」に更新。対応不要の除外指定とは区別する。画面13はstandaloneでメニュー非表示のため完了へ更新していない。３区分の３＋２カード化等は現行実装で未完了のため維持。ソース・既存実施記録の照合であり、全SVGの再目視・ブラウザ再実行・アプリ変更は行っていない。 詳細は [タスク一覧](../tasks/v2-svg-alignment-index.md)。アプリの利用動作・計算・保存・出力仕様を変更する作業ではないため、計算仕様・保存辞書は更新しない。確認先：src/v2/common/layout/V2Shell.tsx、src/v2/common/styles/v2.css、src/v2/common/data/DataPages.tsx、tasks/finish/v2-svg-align-01-v2.md。文書検証：scripts/check-current-docs.mjs。
+2026-12-20：tasks直下の画面別タスク32件を確認し、画面01の共通V2Shell実装で解消済みの27画面のD01と、画面17・18のB01（計29項目）を「[x] 対応完了：ID」に更新。対応不要の除外指定とは区別する。当時の画面13はstandaloneでメニュー非表示のため完了へ更新していなかった（2026-12-21に廃止）。３区分の３＋２カード化等は現行実装で未完了のため維持。ソース・既存実施記録の照合であり、全SVGの再目視・ブラウザ再実行・アプリ変更は行っていない。 詳細は [タスク一覧](../tasks/v2-svg-alignment-index.md)。アプリの利用動作・計算・保存・出力仕様を変更する作業ではないため、計算仕様・保存辞書は更新しない。確認先：src/v2/common/layout/V2Shell.tsx、src/v2/common/styles/v2.css、src/v2/common/data/DataPages.tsx、tasks/finish/v2-svg-align-01-v2.md。文書検証：scripts/check-current-docs.mjs。
 
 今回の検証：tmp/check-svg-completion-review.mjsは成功（27画面D01＋17・18のB01、根拠リンク、共通シェル・CSS・経路、未完了状態の維持）。node scripts/check-current-docs.mjsは既存リンク切れにより失敗。主な検出先はdoc/README.md・現行要件から旧位置のfigma-post-2026-11-29-ui文書、残課題から移動前の画面02タスク、doc/old内の相対参照。今回追加した完了根拠リンクは個別検証済み。ブラウザ再検証・ビルドは文書の進捗同期のみのため実行していない。
 
@@ -636,7 +642,7 @@ SVGの画像を画面全体として貼り付けず、文字・フォーム・�
 
 ### 追加デザイン10画面（2026-11-26）
 
-追加提供された14〜22・25のSVGをsrc/v2/common/route-entries/DetailPages.tsxへReact部品として再構成した。物件評価・書類タブを有効にし、条件入力の02はfinance-conditions、03はmaintenanceへ遷移する。従来の13の単独画面financingも比較用に維持する。結果画面から運用・売却、年次・月次、BS・PL・CF、NISA比較へリンクする。各詳細の共通タブで相互移動できる。BS・PL・CFは後述の修正版でStatementPages.tsxへ置き換え、財務画面末尾のリンクで相互移動する。
+追加提供された14〜22・25のSVGをsrc/v2/common/route-entries/DetailPages.tsxへReact部品として再構成した。物件評価・書類タブを有効にし、条件入力の02はfinance-conditions、03はmaintenanceへ遷移する。画面13の独立表示は廃止し、旧financing経路は15へ転送する。結果画面から運用・売却、年次・月次、BS・PL・CF、NISA比較へリンクする。各詳細の共通タブで相互移動できる。BS・PL・CFは後述の修正版でStatementPages.tsxへ置き換え、財務画面末尾のリンクで相互移動する。
 
 書類の評価選択、融資・設備・内部積立のフォーム、年・シナリオの選択はデザイン確認用の一時入力であり、集計は再計算しない。メンテ設備の編集操作で編集欄へ移動する。グラフは固定サンプルを描画し、年別棒グラフのホバー／フォーカスで注目年を切り替える。負の売却損益はゼロ線の下へ表示する。保存して次へ進むボタンは画面遷移のみで、保存しない。出力ボタンは未接続の通知を表示する。年次・月次・財務表は狭い幅で表内スクロールし、主要カード・入力は１列へ切り替える。
 
@@ -991,7 +997,7 @@ Figmaへの残りの依頼文30件を画面別にdoc/figma-番号-screen-prompt.
 
 15系29 SVGをui/finishへ移動し、主原本を15-会社設定あり・自動設定-1440.svgへ更新。旧原本と状態は管理台帳の履歴に保持する。比較用/v2/finance-conditions?preview=designまたはstate指定ではFinanceConditionsDesign.tsxを表示する。会社あり／未設定、共有対象の件数・名称と開閉、自動保存の各状態、返済期間の年入力と自動／手動／償却未判定を表現する。未設定時は共通融資条件と物件別管理委託費・税理士費用を分け、概算／実額、０／未登録／未算出を区別する。会社ありでは料金は参照表示に切り替える。算定参考物件と共有範囲、算出結果の読み取り専用表示を分離する。480px・360pxではフォームと左右カードを１列にする。
 
-通常モードは既存FinanceDataPageの保存処理を維持し、共通物件タブと入力ステップを復元する。D01の自動設定・方式保存、D03の物件別費用編集接続、算出結果の接続は保留を継続する。デモの保存表示や費用のサンプルを実データへ保存しない。旧画面および独立画面13のデザインは変更しない。
+通常モードは既存FinanceDataPageの保存処理を維持し、共通物件タブと入力ステップを復元する。D01の自動設定・方式保存、D03の物件別費用編集接続、算出結果の接続は保留を継続する。デモの保存表示や費用のサンプルを実データへ保存しない。旧画面のデザインは変更しない。独立画面13は2026-12-21に廃止した。
 
 検証：npm run build成功。scripts/check-v2-15-revision.mjsで29 SVGの状態・ハッシュ、1440/480/360px、０と未登録、共有範囲・方式・保存状態、比較用の保存非更新を確認。scripts/check-v2-connected-inputs.mjsで既存データ編集・再読込と共有範囲の回帰確認が成功。1440px・360pxのReact画像も目視確認済み。結果はUI反映進捗に記録し、保存・計算課題の完了へ置換しない。
 
@@ -1149,9 +1155,10 @@ PdfExportDialogは任意のinitialAnnualDetailsとonAnnualDetailsChangeを受け
 #### 画面37の一覧撤去（2026-11-28）
 通常/v2/compare/settingsには登録物件一覧を表示しない。原本の戻るリンク・見出し・検索条件・表示列選択・スクロール説明・標準へ戻す／適用を残す。不要な比較ナビと物件操作リンクも撤去。登録物件そのものは削除・更新しない。検索・列設定のブラウザー内保存と03での適用は維持する。実装PropertySearchDataPage.tsx。検証check-v2-financial-results.mjs、check-v2-13-normal.mjs（37のtableなし・設定適用・データ非変更）。
 
-#### 画面13の通常レイアウト復元（2026-11-28）
-通常/v2/financingは15の簡易入力を共用せずFinance13DataPageを表示する。原本の「融資・運用の詳細設定」見出し・選択物件／保存状態カード・入力ステップ・左右２列の共有融資条件と管理委託先設定・03メンテ計画カード・戻る／次へを復元する。金利・頭金・年数・空室率・銀行名・借入組込と管理委託先変更は従来の共有範囲と自動保存を維持。物件別参考結果は共通calculateV2PropertyResultsを参照する。予定返済年数は既存保存UIと同じ1〜50年の整数を維持し、デザイン例の最長40年へ保存条件を縮めない。
-D01（初期値方式・自動算出）とD03（未委託の物件別費用方式・編集）は未接続のため登録値参照と無効UI・理由を表示し、架空の値で補わない。通常/比較用を分け、今回15の通常画面を変更しない。メンテ計画の算出値や実際の返済期間の詳細接続は別工程。検証npm run build、scripts/check-v2-13-normal.mjs（1440/480px・カード配置・金利自動保存）、scripts/check-v2-connected-inputs.mjs（既存の物件／共有条件・保存の回帰確認）。
+#### 画面13の廃止と15への統一（2026-12-21）
+画面13は廃止し、融資・運用条件の編集先を画面15 `/v2/finance-conditions` に統一する。旧 `/v2/financing` はHTTP 307で15へ転送し、比較用クエリも保持する。BS・PL・CFの「融資条件・自己負担を確認」は15へ変更し、メンテ画面の13への重複戻りリンクは削除する。13専用のメンテ計画カードは移植しない。画面16の機能・保存データ、15の既存入力・共有範囲・計算・Excel/PDF出力は変更しない。返済期間の自動／手動と上限、物件別費用編集、レイアウト差分は画面15のタスクで扱う。
+13専用の通常／比較用実装とDataPagesの振り分け、V2Shellのstandalone指定を削除した。15の返済年数入力は既存の1〜50年の整数を維持し、保存型と旧データの移行は不要。13のN01〜N08・F01は実施せず、F02/F03は15側の依頼で扱う。
+実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
 
 #### 画面14の表示・更新と画面43の原本復元（2026-11-28）
 画面14はAssessmentDataPageの既存レイアウト・入力欄を変更せず、assessPropertyのscore/coverageを既存読取欄に表示する。確認変更時は即時更新し、未採点は「未評価」、０点とは区別する。資金計画は同処理のfunding（共通fundingForecast）から確認状態・最少残高・最初の不足・期間外工事件数を既存サマリー欄へ表示。残高・年間積立収入未登録は未計算であり、０円とは区別。独立の評価・資金計画はCFへ追加しない。基本情報、確認・根拠、書類、災害権利リスク、設備有無、予算確認、工事予定、資金計画、メモは物件IDごとの既存保存を使う。未編集・別物件・０円・工事IDを維持し、再読込で復元する。年次資金表や新規ダイアログの追加は行わない。
@@ -1312,7 +1319,7 @@ monthly19Data.tsはmonthlyBreakdownとmonthlyAssetSummaryの既存計算値を�
 
 利用者指定により、条件入力02・物件評価書類14・管理委託先共通融資15・メンテ16のヘッダ寸法と上下タブの間隔を01に合わせる。PropertyInputTabsで上段３タブと下段３ステップを１つの固定ブロックにまとめ、上段の下margin 16px、ブロックの上下margin 24pxとする。下段は白背景、padding 18px、文字13px・行高1.65、gap 28px（800px以下24px）、角丸・影なし。下段のリンクは物件情報・費用、委託先・融資、メンテ計画、土地・建物評価・減価償却の４件。画面29へのリンク追加は後述の依頼に従い共通Stepsへ反映する。14にも同じ共通リンクを表示するが、評価画面なので下段の選択状態は付けない。02/15/16は対応するステップを選択状態とし、上段は条件を入力、14は物件評価・書類を選択状態とする。
 
-通常・比較用とも同じ構成。02・15の比較用でヘッダとタブの間にあった保存状態カードは、情報と操作を保持してタブ直下へ移す。15と共有する詳細画面13には適用しない。狭幅の長いタイトル・説明は自然に折り返して高さを増やし、見切れや固定高さによる重なりを避ける。下段は折り返さず必要な場合だけ横スクロール。画面01との差は内容による折り返しと操作ボタンの有無であり、デスクトップの標準内容では上段・下段の開始位置と下段高が一致する。
+通常・比較用とも同じ構成。02・15の比較用でヘッダとタブの間にあった保存状態カードは、情報と操作を保持してタブ直下へ移す。旧詳細画面13は廃止し、15への転送のみを残す。狭幅の長いタイトル・説明は自然に折り返して高さを増やし、見切れや固定高さによる重なりを避ける。下段は折り返さず必要な場合だけ横スクロール。画面01との差は内容による折り返しと操作ボタンの有無であり、デスクトップの標準内容では上段・下段の開始位置と下段高が一致する。
 
 保存項目・計算・出力・入力操作は変更しない。実装は src/v2/common/navigation/PropertyInputTabs.tsx、指定画面の呼出し、V2Shell.tsx、v2.css。検証：npm run build、scripts/check-v2-input-tab-alignment.mjs（1440pxの01との位置・高さ一致、480pxの自然な折り返しとタイトル位置、通常／比較用、共通リンク・選択状態・固定・保存非変更）。
 

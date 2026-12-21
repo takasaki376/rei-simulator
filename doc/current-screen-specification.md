@@ -1,5 +1,11 @@
 # 現在の画面仕様・最新SVGとの差分
 
+2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。
+
+更新：2026-12-21。現行BS20専用画面には元々融資リンクがなく新設しない。画面13は廃止し、融資・運用条件の編集先を画面15 `/v2/finance-conditions` に統一する。旧 `/v2/financing` はHTTP 307で15へ転送し、比較用クエリも保持する。財務共通実装の「融資条件・自己負担を確認」は15へ変更し、メンテ画面の13への重複戻りリンクは削除する。13専用のメンテ計画カードは移植しない。画面16の機能・保存データ、15の既存入力・共有範囲・計算・Excel/PDF出力は変更しない。返済期間の自動／手動と上限、物件別費用編集、レイアウト差分は画面15のタスクで扱う。
+
+実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
+
 2026-12-20 SVG整理：利用者によるtasks/finishの完了指定に基づき、実装・実施記録のある画面02の75件と04の58件をui/finishへ移動。同名旧SVGは保持し、最新受領分への参照を移動先へ更新した。[移動台帳](../docs/svg-finish-moves-2026-12-20.json)。本書の過去の「移動なし」は当時の検証範囲を示す。今回アプリ動作・計算・保存・出力は変更せず、全状態の目視確認を新たに実施したものでもない。実装入口はPropertyDataPage.tsxとPurchasePlan04Page.tsx。検証先はscripts/archive-completed-task-svgs.mjsとscripts/check-current-docs.mjs。
 
 最終更新：2026-12-20（画面04の入力・結果・保存状態のSVG反映）。
@@ -22,7 +28,7 @@
 
 ## 以前の進捗同期・比較記録
 
-2026-12-20：tasks直下の画面別タスク32件を確認し、画面01の共通V2Shell実装で解消済みの27画面のD01と、画面17・18のB01（計29項目）を「[x] 対応完了：ID」に更新。対応不要の除外指定とは区別する。画面13はstandaloneでメニュー非表示のため完了へ更新していない。画面04の３区分３＋２カードは上記の実装へ更新。他画面の未完了項目は維持。ソース・既存実施記録の照合であり、全SVGの再目視・ブラウザ再実行・アプリ変更は行っていない。 詳細は [タスク一覧](../tasks/v2-svg-alignment-index.md)。アプリの利用動作・計算・保存・出力仕様を変更する作業ではないため、計算仕様・保存辞書は更新しない。確認先：src/v2/common/layout/V2Shell.tsx、src/v2/common/styles/v2.css、src/v2/common/data/DataPages.tsx、tasks/finish/v2-svg-align-01-v2.md。文書検証：scripts/check-current-docs.mjs。
+2026-12-20：tasks直下の画面別タスク32件を確認し、画面01の共通V2Shell実装で解消済みの27画面のD01と、画面17・18のB01（計29項目）を「[x] 対応完了：ID」に更新。対応不要の除外指定とは区別する。当時の画面13はstandaloneでメニュー非表示のため完了へ更新していなかった（2026-12-21に廃止）。画面04の３区分３＋２カードは上記の実装へ更新。他画面の未完了項目は維持。ソース・既存実施記録の照合であり、全SVGの再目視・ブラウザ再実行・アプリ変更は行っていない。 詳細は [タスク一覧](../tasks/v2-svg-alignment-index.md)。アプリの利用動作・計算・保存・出力仕様を変更する作業ではないため、計算仕様・保存辞書は更新しない。確認先：src/v2/common/layout/V2Shell.tsx、src/v2/common/styles/v2.css、src/v2/common/data/DataPages.tsx、tasks/finish/v2-svg-align-01-v2.md。文書検証：scripts/check-current-docs.mjs。
 
 今回の検証：tmp/check-svg-completion-review.mjsは成功（27画面D01＋17・18のB01、根拠リンク、共通シェル・CSS・経路、未完了状態の維持）。node scripts/check-current-docs.mjsは既存リンク切れにより失敗。主な検出先はdoc/README.md・現行要件から旧位置のfigma-post-2026-11-29-ui文書、残課題から移動前の画面02タスク、doc/old内の相対参照。今回追加した完了根拠リンクは個別検証済み。ブラウザ再検証・ビルドは文書の進捗同期のみのため実行していない。
 
@@ -92,7 +98,7 @@
 | 01 `/v2` | 結果カードを土台にNET利回り、上下タブ、物件操作。緑のカードは新版のコンパクトな３段階に反映済み。本文の３段階カード／表は新版と配置差が残る。年間CF／家賃／支出の線と累計CF／各年末売却累計の正負の棒を統合 |
 | 02 `/v2/conditions` | 価格・家賃の下に管理費／修繕積立金／その他費用３欄。路線・駅は絞込選択と手入力候補追加、徒歩は数値。戸数・地上階・所在階を分離（所在階は読取専用の未接続表示、保存は未実装）。土地情報・建物消費税・更新料・各リスク切替。取得・賃貸開始は年月日、購入確定日があれば優先 |
 | 12 `/v2/sale-reference` | 原本の条件・参考値・根拠に既存モデル推論を接続。購入時築年は建築年月から算出。評価起点年は需給系列の基準年で建築年とは別 |
-| 13・15 `/v2/financing`、`finance-conditions` | 委託先共通条件を明示。返済期間入力は年整数、結果は年・月。物件個別へ共有条件を転記しない。方式等の保留は残課題表参照 |
+| 15 `/v2/finance-conditions`（旧13はここへ転送） | 委託先共通条件を明示。返済期間入力は年整数、結果は年・月。物件個別へ共有条件を転記しない。方式等の保留は残課題表参照 |
 | 14 `/v2/assessment` | 採点、確認状態、設備、書類、長期資金計画の保存・計算を接続。旧①での設備・入居条件の配置変更と、v2の評価専用画面のカード配置は区別する。実ファイル保管は未実装 |
 | 16 `/v2/maintenance` | 共通対象の台数・故障予定・旧予定互換入力。物件は保証加入と加入日だけ。提供有無・料金・補償内容は会社32。管理組合の将来費用計画は購入条件へ移動 |
 | 17〜19 `/v2/timeline`、`annual`、`monthly` | 共通月次／年次、期間・表示列・詳細への入口、上下タブ。18/19に３区分の列。年グラフは開始年〜指定年、ラベル５年刻み |

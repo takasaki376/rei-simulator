@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const manifest=JSON.parse(fs.readFileSync('docs/v2-design-sources.json','utf8'));
 const receipt=fs.existsSync('doc/latest-ui-receipt.json')?JSON.parse(fs.readFileSync('doc/latest-ui-receipt.json','utf8')):null;
 const receivedFor=route=>{
- const files=receipt?.files.filter(f=>f.route===route)??[];
+ const files=(receipt?.files.filter(f=>f.route===route)??[]).map(f=>{const archived=f.file.replace(/^ui\//,'ui/finish/');return !fs.existsSync(f.file)&&fs.existsSync(archived)?{...f,file:archived}:f;});
  const normal=files.filter(f=>/通常-(1440|480)\.svg$/.test(f.file));
  return normal.length?normal.map(f=>({...f,variant:'screen'})):(manifest.latestComparison?.files??[]).filter(f=>f.route===route);
 };
@@ -16,7 +16,7 @@ const descriptions={
  '03':['物件の比較','複数物件の一覧比較、条件検索、一括選択、表内スクロール。','全物件／比較選択'],
  '04':['複数物件の購入計画','購入・売却・初期自己負担・資金充当を設定し、合算CFを確認。','購入計画'],
  '12':['参考売却価格の詳細','地域モデルの条件・推論結果・参考上下限と根拠を表示。割合への反映操作。','物件／地域モデル'],
- '13':['融資・運用の詳細設定','委託先共通の融資・運用条件と会社情報を確認・編集。','管理委託先共通'],
+ '13':['廃止：融資・運用の詳細設定','旧URLは画面15へリダイレクト。専用画面・メンテ計画カードは廃止。','画面15を参照'],
  '14':['物件評価・長期資金計画','評価、確認状態、書類、設備・入居条件、長期資金計画を表示・編集。','物件／共通評価基準'],
  '15':['管理委託先共通の融資・運用条件','頭金・金利・返済年数・空室率・借入組込・会社を設定。','管理委託先共通'],
  '16':['メンテ計画','対象台数、故障予定、旧メンテ予定と物件の保証加入を設定。','物件／共通メンテ対象'],
@@ -56,7 +56,7 @@ const descriptions={
  '51':['参考価格の反映後','反映後結果のデザイン。通常モードは汎用保存情報表示で専用画面未接続。','物件'],
 };
 const notes={
- '13':'返済期間方式の接続はD01を参照。', '14':'実ファイル保管は未実装。',
+ '13':'専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。', '14':'実ファイル保管は未実装。',
  '15':'会社共通値を物件へコピーしない。方式選択等の保留あり。',
  '16':'保証内容は会社32、加入と加入日は物件。',
  '21':'通常モードの明細配置はSVG展開配置と完全一致ではない。',
@@ -91,7 +91,7 @@ rows.push({number:'48（新設）',title:'購入時の条件',route:'/v2/purchas
 rows.sort((a,b)=>parseInt(a.number)-parseInt(b.number)||a.route.localeCompare(b.route));
 const actual=fs.readdirSync('src/app/v2',{recursive:true}).filter(f=>path.basename(f)==='page.tsx').map(f=>'/v2'+('/'+f.replaceAll('\\','/')).replace(/\/page\.tsx$/,'')).sort();
 assert.deepEqual(rows.map(r=>r.route).sort(),actual,'Every v2 route must have one inventory row');
-let md=`# 画面一覧\n\n更新：2026-12-05。現行のv2全44経路と旧画面の入口を記載。番号はデザイン上の番号で、連番ではない。05〜11・38等を欠番だけで未実装と判断しない。\n\n## 読み方・SVGの優先順位\n\n- **最新SVG（finish）**は[原本台帳](v2-design-sources.json)で現在の主原本として登録された\`ui/finish/\`内のファイル。更新日時やファイル名の辞書順で主状態を選ばない。通常状態と入力エラー等の別状態を区別する。\n- 追加受領後は675 SVGが\`ui/\`直下にある。反映済み原本と完全同一の45の２ファイルはfinishへ移動済み。対応する画面には**さらに新しい受領SVG**を併記した。これらの見た目がfinishより新しい。移動の判定は[SVG移動状況](svg-finish-status.md)を参照。01の緑の月額カードのみ部分反映済み。その他を一括適用したものではない。詳細は[最新比較](../doc/latest-ui-comparison.md)。\n- 新設48購入条件のSVGはui直下に受領済み。finishへの全体反映完了を確認するまで、主原本欄と受領欄を区別する。旧48ヘルプとはURLで識別する。\n- URL欄のリンクはNext.jsのソース入口。ブラウザでは表示されたパスを現在の開発サーバーのURLへ付ける。通常モードと\`?preview=design\`／\`state\`による比較用表示は別。主SVGがあることは、同じ配置・機能での実装完了を意味しない。\n\n## 画面番号・パス・SVG・機能\n\n| 番号 | 画面名／URLパス | 最新SVG（finish内の主原本） | さらに新しい受領SVG | 機能の概要 | データの範囲・注意 |\n|---|---|---|---|---|---|\n`;
+let md=`# 画面一覧\n\n更新：2026-12-21。現行のv2全44経路と旧画面の入口を記載。番号はデザイン上の番号で、連番ではない。05〜11・38等を欠番だけで未実装と判断しない。\n\n## 読み方・SVGの優先順位\n\n- **最新SVG（finish）**は[原本台帳](v2-design-sources.json)で現在の主原本として登録された\`ui/finish/\`内のファイル。更新日時やファイル名の辞書順で主状態を選ばない。通常状態と入力エラー等の別状態を区別する。\n- 追加受領後は675 SVGが\`ui/\`直下にある。反映済み原本と完全同一の45の２ファイルはfinishへ移動済み。対応する画面には**さらに新しい受領SVG**を併記した。これらの見た目がfinishより新しい。移動の判定は[SVG移動状況](svg-finish-status.md)を参照。01の緑の月額カードのみ部分反映済み。その他を一括適用したものではない。詳細は[最新比較](../doc/latest-ui-comparison.md)。\n- 新設48購入条件のSVGはui直下に受領済み。finishへの全体反映完了を確認するまで、主原本欄と受領欄を区別する。旧48ヘルプとはURLで識別する。\n- URL欄のリンクはNext.jsのソース入口。ブラウザでは表示されたパスを現在の開発サーバーのURLへ付ける。通常モードと\`?preview=design\`／\`state\`による比較用表示は別。主SVGがあることは、同じ配置・機能での実装完了を意味しない。\n\n## 画面番号・パス・SVG・機能\n\n| 番号 | 画面名／URLパス | 最新SVG（finish内の主原本） | さらに新しい受領SVG | 機能の概要 | データの範囲・注意 |\n|---|---|---|---|---|---|\n`;
 for(const r of rows){const latest=r.newer.filter(f=>f.variant==='screen').map(f=>link(f.file,`${f.width}px`)).join(' ／ ');md+=`| ${r.number} | **${r.title}**<br>${link(`src/app${r.route}/page.tsx`,r.route)} | ${r.svg?link(r.svg)+(r.mobile?'<br>'+link(r.mobile,'480px'):''):'finish未移動（受領SVGを参照）'} | ${latest||'今回の追加なし'} | ${r.summary} | ${r.scope}。${r.note} |\n`;}
 md+='\n## 実装を編集するときの入口\n\n[DataPages](../src/v2/common/data/DataPages.tsx)が通常モードの接続を選ぶ。App Routerのpageがnull／再exportでも未実装とは限らない。以下は[画面とファイル対応表](../doc/v2-file-organization.md)と照合した実装入口。通常表示を直す際に比較用レイアウトだけを変更しない。\n\n| 番号 | パス | 通常表示の主実装 | 比較用表示 |\n|---|---|---|---|\n';
 for(const r of rows){assert.ok(r.normal,r.route+' implementation');md+=`| ${r.number} | \`${r.route}\` | ${r.normal} | ${r.preview} |\n`;}
@@ -102,5 +102,5 @@ md+='\n物件切替・削除ダイアログは独立URL／画面番号を持た�
 md+='## 旧画面と共通改修の注意\n\n| 番号 | URLパス | SVG | 機能の概要・入口 |\n|---|---|---|---|\n| 旧画面（番号なし） | [/](../src/app/page.tsx) | v2のSVGは適用しない | 従来の物件入力・試算・比較・購入計画等。[Simulator](../src/Simulator.tsx)を起点に確認。v2と同じ保存・共通計算を使うため、独立した数値再計算を加えない |\n\n';
 md+='- 上段・下段タブ、物件操作、ヘッダは共通実装を先に確認する。結果の[ResultTabs](../src/v2/common/navigation/ResultTabs.tsx)、入力の[Steps](../src/v2/common/ui/components.tsx)、計画の[PurchasePlanTabs](../src/v2/common/navigation/PurchasePlanTabs.tsx)、[PropertyActions](../src/v2/common/navigation/PropertyActions.tsx)。共有リンクの変更は既存利用画面へ反映し、未指定画面への新設とは分ける。\n- [現行画面仕様](../doc/current-screen-specification.md)、[計算仕様](../doc/calculation-specification.md)、[データ仕様](../doc/data-specification.md)、[残課題](../doc/v2-input-connection-priorities.md)を確認する。タブ・物件操作は最新Figmaにもあり、購入条件・収支３区分等は後続React仕様。SVGとの差だけを理由に削除しない。\n- この一覧の再生成：`node scripts/write-screen-list.mjs`。主原本・経路・機能変更時に本スクリプトの説明と台帳／画面対応表を更新して再生成する。`node scripts/check-screen-list.mjs`で経路網羅・リンク・台帳との対応を検証する。\n- 今回の追加受領と01の月額カード部分反映の検証範囲は[現行画面仕様](../doc/current-screen-specification.md)を参照。画面一覧は全状態の実装完了を保証しない。\n';
 fs.writeFileSync('docs/screen-list.md',md);
-fs.writeFileSync('docs/screen-list.json',JSON.stringify({updated:'2026-12-05',source:'docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2',screens:rows},null,2)+'\n');
+fs.writeFileSync('docs/screen-list.json',JSON.stringify({updated:'2026-12-21',source:'docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2',screens:rows},null,2)+'\n');
 console.log(`Wrote ${rows.length} v2 routes and the legacy entry to docs/screen-list.md.`);

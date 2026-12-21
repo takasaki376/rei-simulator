@@ -793,5 +793,13 @@
       "source": "<Select label=\"管理委託費の指定方法\" options={['回収家賃の割合','固定金額']}/>",
       "context": ""
     }
-  ]
+  ],
+  "retiredScreens": {
+    "13": {
+      "date": "2026-12-21",
+      "route": "/v2/financing",
+      "redirect": "/v2/finance-conditions",
+      "reason": "専用画面廃止。旧SVGと過去の確認証跡は履歴として保持。新SVGの反映認定ではない。"
+    }
+  }
 }

@@ -1,5 +1,9 @@
 # 既存の遷移取得記録
 
+2026-12-21：最新の比較用リンク証跡は [v2-navigation-evidence.json](v2-navigation-evidence.json) と [CSV](v2-navigation-links.csv)。`node scripts/audit-v2-navigation.mjs` で現行44経路を1440px・`?preview=design`で再取得し、719件の内部アンカー／転送リンク、存在しない遷移先0件を確認した。旧13は本文リンクのないHTTP 307転送として15へ接続する。PL/CFの融資リンクは15へ変更、16の13への戻りリンクは削除済み。現行BS20には元々そのリンクがなく新設しない。
+
+到達性は今回取得したアンカーと転送だけのグラフであり、onClickによる物件操作・画面遷移は未集計。`unreachable`の5経路には廃止済み13と、ボタン等の入口を持つ経路を含み、リンク切れや未実装の認定ではない。通常画面・480px・自動保存の確認は `scripts/check-v2-financing-redirect.mjs` と [13の完了記録](../tasks/finish/v2-svg-align-13-financing_new.md)を参照。2026-11-26の旧JSON／CSVはdoc/oldへ保存し、以下の過去の通常／比較用照合とは区別する。
+
 2026-12-05注記：以下は記載された取得日の証拠であり、今回の全画面再走査ではありません。現行の共通タブ・購入条件追加・ルートの読み方は[画面仕様](current-screen-specification.md)と[実装対応表](v2-file-organization.md)を優先します。
 
 # 通常画面のリンクとSVG導線の再確認

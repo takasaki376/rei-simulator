@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "source": "docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2",
   "screens": [
     {
@@ -11,7 +11,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/01-通常-1440.svg",
+          "file": "ui/finish/01-通常-1440.svg",
           "number": "01",
           "route": "/v2",
           "width": 1440,
@@ -22,7 +22,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/01-通常-480.svg",
+          "file": "ui/finish/01-通常-480.svg",
           "number": "01",
           "route": "/v2",
           "width": 480,
@@ -294,7 +294,7 @@
     },
     {
       "number": "13",
-      "title": "融資・運用の詳細設定",
+      "title": "廃止：融資・運用の詳細設定",
       "route": "/v2/financing",
       "svg": "ui/finish/13-会社設定あり・自動設定-1440.svg",
       "mobile": "ui/finish/13-会社設定あり・自動設定-480.svg",
@@ -355,11 +355,11 @@
           "variant": "screen"
         }
       ],
-      "summary": "委託先共通の融資・運用条件と会社情報を確認・編集。",
-      "scope": "管理委託先共通",
-      "note": "返済期間方式の接続はD01を参照。",
-      "normal": "[src/v2/screens/13-financing/Finance13DataPage.tsx](../src/v2/screens/13-financing/Finance13DataPage.tsx)：`Finance13DataPage`",
-      "preview": "[src/v2/screens/13-financing/FinancingPage.tsx](../src/v2/screens/13-financing/FinancingPage.tsx)"
+      "summary": "旧URLは画面15へリダイレクト。専用画面・メンテ計画カードは廃止。",
+      "scope": "画面15を参照",
+      "note": "専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。",
+      "normal": "[src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx)",
+      "preview": "[src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx)"
     },
     {
       "number": "14",

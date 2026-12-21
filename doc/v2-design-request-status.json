@@ -34,7 +34,7 @@
         "node scripts/check-v2-13-revision.mjs",
         "node scripts/check-v2-15-revision.mjs",
         "node scripts/check-v2-connected-inputs.mjs",
-        "node scripts/check-v2-13-normal.mjs"
+        "node scripts/check-v2-financing-redirect.mjs"
       ],
       "layoutAudit": {
         "date": "2026-11-27",
@@ -786,7 +786,7 @@
       "verification": [
         "npm run build",
         "node scripts/check-v2-financial-results.mjs",
-        "node scripts/check-v2-13-normal.mjs",
+        "node scripts/check-v2-financing-redirect.mjs",
         "node scripts/check-v2-connected-inputs.mjs"
       ],
       "layoutAudit": {
@@ -1250,5 +1250,13 @@
       "scripts/check-v2-two-tier-result-tabs.mjs",
       "scripts/audit-v2-navigation-current.mjs (43 URLs, normal/design, HTTP 200)"
     ]
+  },
+  "retiredScreens": {
+    "13": {
+      "date": "2026-12-21",
+      "route": "/v2/financing",
+      "redirect": "/v2/finance-conditions",
+      "reason": "専用画面廃止。旧SVGと過去の確認証跡は履歴として保持。新SVGの反映認定ではない。"
+    }
   }
 }

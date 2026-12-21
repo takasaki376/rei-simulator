@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-let code=fs.readFileSync('scripts/audit-13-live-states.mjs','utf8').replaceAll('audit13','audit14').replaceAll('[data-finance13]','.v2-assessment-page').replaceAll('/v2/financing','/v2/assessment');
+let code=fs.readFileSync('scripts/old/finance13/audit-13-live-states.mjs','utf8').replaceAll('audit13','audit14').replaceAll('[data-finance13]','.v2-assessment-page').replaceAll('/v2/financing','/v2/assessment');
 const start=code.indexOf('function fixture(name)'),end=code.indexOf('let b=await');
 code=code.slice(0,start)+"const a=await mods.load('propertyAssessment');\nfunction fixture(name){return fixture14(name,c,p,m,a);}\n"+code.slice(end);
 code="import {fixture14} from './lib/audit-assessment-fixtures.mjs';\n"+code;

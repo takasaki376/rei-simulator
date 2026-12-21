@@ -1,13 +1,13 @@
 # v2 画面とファイルの対応表
 
-更新：2026-12-20（04専用実装の所在を追記）。既存画面の配置と、新設した画面48（購入時の条件）の入口を記載します。旧パスからの対応は [移動台帳](../docs/v2-file-moves.json) を参照してください。
+更新：2026-12-21。画面13は廃止し、旧URL入口は画面15へのリダイレクトのみです。既存画面の配置と、新設した画面48（購入時の条件）の入口を記載します。旧パスからの対応は [移動台帳](../docs/v2-file-moves.json) を参照してください。
 
 ## 分類
 
 - `src/v2/screens/画面番号-用途/`：その画面に専用の通常表示・比較用表示・レイアウト。
 - `src/v2/common/`：共通UI、ナビゲーション、データ接続、複数画面を扱う既存モジュール。
 - １ファイルに複数画面がある既存モジュールは処理を分割せず共通側へ置きます。番号に対応するフォルダがない画面は、下表の共通ファイルを参照してください。
-- `src/app/v2/`：Next.jsのURL入口。ここはURL維持のため変更しません。
+- `src/app/v2/`：Next.jsのURL入口。旧URLは必要に応じて現行画面へのリダイレクトを保持します。
 
 ## 画面別の入口と実装
 
@@ -20,7 +20,7 @@
 | 03 | [/v2/compare](../src/app/v2/compare/page.tsx) | [src/v2/common/comparison/PropertySearchDataPage.tsx](../src/v2/common/comparison/PropertySearchDataPage.tsx)：`PropertySearchDataPage` | [src/v2/screens/03-property-comparison/ComparePage.tsx](../src/v2/screens/03-property-comparison/ComparePage.tsx) |
 | 04 | [/v2/purchase-plan](../src/app/v2/purchase-plan/page.tsx) | [src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx](../src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx)：`PurchasePlan04Page` | [src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx](../src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx) |
 | 12 | [/v2/sale-reference](../src/app/v2/sale-reference/page.tsx) | [src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage` | [src/v2/screens/12-sale-reference/SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx) |
-| 13 | [/v2/financing](../src/app/v2/financing/page.tsx) | [src/v2/screens/13-financing/Finance13DataPage.tsx](../src/v2/screens/13-financing/Finance13DataPage.tsx)：`Finance13DataPage` | [src/v2/screens/13-financing/FinancingPage.tsx](../src/v2/screens/13-financing/FinancingPage.tsx) |
+| 13 | [/v2/financing](../src/app/v2/financing/page.tsx) | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) |
 | 14 | [/v2/assessment](../src/app/v2/assessment/page.tsx) | [src/v2/screens/14-assessment/AssessmentDataPage.tsx](../src/v2/screens/14-assessment/AssessmentDataPage.tsx)：`AssessmentDataPage` | [src/v2/screens/14-assessment/AssessmentPage.tsx](../src/v2/screens/14-assessment/AssessmentPage.tsx) |
 | 15 | [/v2/finance-conditions](../src/app/v2/finance-conditions/page.tsx) | [src/v2/common/forms/SharedDataPages.tsx](../src/v2/common/forms/SharedDataPages.tsx)：`FinanceDataPage` | [src/v2/common/finance/FinanceConditionsDesign.tsx](../src/v2/common/finance/FinanceConditionsDesign.tsx) |
 | 16 | [/v2/maintenance](../src/app/v2/maintenance/page.tsx) | [src/v2/common/maintenance/MaintenanceDataPage.tsx](../src/v2/common/maintenance/MaintenanceDataPage.tsx)：`MaintenanceDataPage` | [src/v2/screens/16-maintenance/MaintenancePage.tsx](../src/v2/screens/16-maintenance/MaintenancePage.tsx) |
@@ -69,7 +69,7 @@
 | common/data | 保存コンテキスト、通常表示の切替、複数画面の仮表示 |
 | common/layout・styles | v2全体の枠と共通CSS |
 | common/forms | 複数の設定画面で共用する入力とデータ編集 |
-| common/finance・financial | 13/15の融資UI、21/22/25等の財務表示 |
+| common/finance・financial | 15の融資UI、21/22/25等の財務表示 |
 | common/maintenance | 16/34等で共用するメンテ入力・サンプル |
 | common/comparison | 03/35～38等の比較・検索 |
 | common/purchase-plan | 39～46等の購入計画の共通部分 |

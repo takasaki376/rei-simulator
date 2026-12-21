@@ -1,6 +1,14 @@
-# 13 融資・運用の詳細設定：SVGレイアウト反映タスク（棚卸し済み）
+# 13 融資・運用の詳細設定：廃止・画面15への統一（完了）
 
 棚卸し：2026-12-21。元のタスクファイル（`v2-svg-align-13-financing.md`、`v2-svg-recheck-13-baseline.md`、`v2-svg-recheck-13-states.md`）は `tasks/old/` へ移動した。本書が今後の正本であり、生成スクリプトで上書きしない。
+
+## 実施結果（2026-12-21）
+
+画面13は廃止し、融資・運用条件の編集先を画面15 `/v2/finance-conditions` に統一する。旧 `/v2/financing` はHTTP 307で15へ転送し、比較用クエリも保持する。BS・PL・CFの「融資条件・自己負担を確認」は15へ変更し、メンテ画面の13への重複戻りリンクは削除する。13専用のメンテ計画カードは移植しない。画面16の機能・保存データ、15の既存入力・共有範囲・計算・Excel/PDF出力は変更しない。返済期間の自動／手動と上限、物件別費用編集、レイアウト差分は画面15のタスクで扱う。
+
+実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
+
+N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタスク](../v2-svg-align-15-finance-conditions_new.md)へ引継ぎ済み。以下の棚卸しは旧13の比較履歴で、未完了の実装要求ではない。対象SVG34件はui直下に保持し、ui/finishへの移動・目視一致認定は行わない。
 
 ## 本人の決定（2026-12-21）
 
@@ -21,7 +29,7 @@
 ## 対象
 
 - URLパス：`/v2/financing`（通常モードで検証する。`?preview=design` は実データ接続の確認に代用しない）
-- 実装入口：[src/v2/screens/13-financing/Finance13DataPage.tsx](../src/v2/screens/13-financing/Finance13DataPage.tsx)（比較用表示は同フォルダの `FinancingPage.tsx`）
+- 実装入口：旧 `src/v2/screens/13-financing/Finance13DataPage.tsx`（廃止済み。現行は [旧URLの転送入口](../../src/app/v2/financing/page.tsx)）（比較用表示は同フォルダの `FinancingPage.tsx`）
 - 対象SVG：`ui/13-*.svg` 34件（通常1440／480ほか状態別32件）
 - 保存・共有の範囲：管理委託先共通。共有範囲を依頼なく変更しない。
 - 制約：計算式・丸め・保存キーは、F項目の判断で決まった範囲以外は変えない。数値・物件名・件数のサンプル差は修正理由にしない。SVGにない現行機能を削除しない。
@@ -98,8 +106,23 @@
 - 入力不足で価格・家賃も未入力の同時状態（N08）と、管理委託先selectの候補表示（除外済み）は追加検証が残る記録だった。
 - 実画面の目視確認は2026-12-06の再照合記録に基づく。2026-12-21の棚卸しではブラウザでの再撮影はしていない。
 
-## 完了条件
+## 完了条件（承認された廃止方針に更新）
 
-1. N01〜N08と、判断が出たF項目を実装し、1440／480の通常モードで表示と既存操作（タブ遷移、開閉、保存状態、入力エラー）を確認する。
-2. F02／F03を接続する場合は、保存型・旧データ互換・計算への影響を `doc/current-screen-specification.md`、`doc/calculation-specification.md`、`doc/data-specification.md`、`docs/requirements-and-specification.md` へ記載する。
-3. 完了後、反映済みと確認した対象SVGを `ui/finish/` へ、本書を `tasks/finish/` へ移動し、相対リンクと一覧を更新する。未確認・未判断の項目がある場合は完了扱いにせず理由を残す。
+- [x] 13専用実装と振り分け・standalone指定を削除し、旧URLは15へ転送する。
+- [x] 財務画面の融資リンクを15へ変更し、メンテ画面の13への重複リンクを削除する（通常／比較用）。
+- [x] 13固有カードは移植せず、15の入力・保存・共有範囲、16のメンテ機能を維持する。
+- [x] 現行仕様・画面一覧・台帳と専用スクリプトの参照を更新する。
+- [x] ビルド・導線・表示幅・自動保存・文書参照を検証し、結果を記録する（既存の文書参照エラーは下記）。
+
+## 検証結果
+
+- npm run build：成功（型チェックを含む）。
+- node scripts/check-v2-financing-redirect.mjs：成功。旧URLの通常／比較用クエリのHTTP 307転送、1440/480pxでPL/CFの融資リンクの実遷移、BSに旧リンクがないこと、メンテの重複リンク削除と15への既存リンク、15の横はみ出しなし・金利の会社共通自動保存・再読込・編集対象外の保存値保持、画面37の表なしを確認。現行BS20専用画面は通常／比較用とも元々融資リンクがないため新設しない。
+- 15の1440/480pxスクリーンショットを目視確認。保存先：tmp/financing-redirect/。13のSVGとの一致を認定する検証ではない。
+- node scripts/check-v2-file-layout.mjs：成功（83件の移動履歴・1452相対import・44経路行）。削除された２実装の移動履歴はretiredとして保存し、転送入口を検証。
+- node scripts/check-current-docs.mjs と node scripts/check-screen-list.mjs：既存のFigma依頼文の移動に伴う参照切れで失敗。差分検証で新規参照切れ0件を確認。既存30件はHEADの文書でも同じ参照先が存在しないことを確認。証跡：tmp/financing-redirect/document-reference-check.json。今回対象外の資料のリンクは修正していない。
+- 計算式・保存型・Excel/PDF処理は変更していないため、計算の全単体試験・PDF生成検証は実施していない。
+
+## 導線証跡の再取得（2026-12-21）
+
+2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。 通常／比較用1440/480pxの転送・保存検証は前節の結果。今回の追加検証は比較用44経路のリンク収集とJSON／CSV・履歴参照の整合確認。
