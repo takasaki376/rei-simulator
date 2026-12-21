@@ -28,23 +28,23 @@
 |21|12|1|[通常版](old/v2-svg-recheck-21-baseline.md)・[SVG別](old/v2-svg-recheck-21-states.md)|
 |22|12|1|[通常版](old/v2-svg-recheck-22-baseline.md)・[SVG別](old/v2-svg-recheck-22-states.md)|
 |23|6|0|[通常版](old/v2-svg-recheck-23-baseline.md)・[SVG別](old/v2-svg-recheck-23-states.md)|
-|24|46|4|[通常版](v2-svg-recheck-24-baseline.md)・[SVG別](v2-svg-recheck-24-states.md)|
-|25|6|0|[通常版](v2-svg-recheck-25-baseline.md)・[SVG別](v2-svg-recheck-25-states.md)|
-|26|6|0|[通常版](v2-svg-recheck-26-baseline.md)・[SVG別](v2-svg-recheck-26-states.md)|
+|24|46|4|[通常版](old/v2-svg-recheck-24-baseline.md)・[SVG別](old/v2-svg-recheck-24-states.md)|
+|25|6|0|[通常版](old/v2-svg-recheck-25-baseline.md)・[SVG別](old/v2-svg-recheck-25-states.md)|
+|26|6|0|[通常版](old/v2-svg-recheck-26-baseline.md)・[SVG別](old/v2-svg-recheck-26-states.md)|
 |27|2|0|[通常版](old/v2-svg-recheck-27-baseline.md)・[SVG別](old/v2-svg-recheck-27-states.md)|
-|28|36|18|[通常版](v2-svg-recheck-28-baseline.md)・[SVG別](v2-svg-recheck-28-states.md)|
-|29|27|2|[通常版](v2-svg-recheck-29-baseline.md)・[SVG別](v2-svg-recheck-29-states.md)|
-|30|2|0|[通常版](v2-svg-recheck-30-baseline.md)・[SVG別](v2-svg-recheck-30-states.md)|
-|32|13|0|[通常版](v2-svg-recheck-32-baseline.md)・[SVG別](v2-svg-recheck-32-states.md)|
-|33|16|3|[通常版](v2-svg-recheck-33-baseline.md)・[SVG別](v2-svg-recheck-33-states.md)|
-|40|4|4|[通常版](v2-svg-recheck-40-baseline.md)・[SVG別](v2-svg-recheck-40-states.md)|
-|41|1|0|[通常版](v2-svg-recheck-41-baseline.md)・[SVG別](v2-svg-recheck-41-states.md)|
-|42|4|0|[通常版](v2-svg-recheck-42-baseline.md)・[SVG別](v2-svg-recheck-42-states.md)|
-|43|4|0|[通常版](v2-svg-recheck-43-baseline.md)・[SVG別](v2-svg-recheck-43-states.md)|
-|44|11|3|[通常版](v2-svg-recheck-44-baseline.md)・[SVG別](v2-svg-recheck-44-states.md)|
-|45|38|12|[通常版](v2-svg-recheck-45-baseline.md)・[SVG別](v2-svg-recheck-45-states.md)|
-|46|1|0|[通常版](v2-svg-recheck-46-baseline.md)・[SVG別](v2-svg-recheck-46-states.md)|
-|47|1|1|[通常版](v2-svg-recheck-47-baseline.md)・[SVG別](v2-svg-recheck-47-states.md)|
+|28|36|18|[通常版](old/v2-svg-recheck-28-baseline.md)・[SVG別](old/v2-svg-recheck-28-states.md)|
+|29|27|2|[通常版](old/v2-svg-recheck-29-baseline.md)・[SVG別](old/v2-svg-recheck-29-states.md)|
+|30|2|0|[通常版](old/v2-svg-recheck-30-baseline.md)・[SVG別](old/v2-svg-recheck-30-states.md)|
+|32|13|0|[通常版](old/v2-svg-recheck-32-baseline.md)・[SVG別](old/v2-svg-recheck-32-states.md)|
+|33|16|3|[通常版](old/v2-svg-recheck-33-baseline.md)・[SVG別](old/v2-svg-recheck-33-states.md)|
+|40|4|4|[通常版](old/v2-svg-recheck-40-baseline.md)・[SVG別](old/v2-svg-recheck-40-states.md)|
+|41|1|0|[通常版](old/v2-svg-recheck-41-baseline.md)・[SVG別](old/v2-svg-recheck-41-states.md)|
+|42|4|0|[通常版](old/v2-svg-recheck-42-baseline.md)・[SVG別](old/v2-svg-recheck-42-states.md)|
+|43|4|0|[通常版](old/v2-svg-recheck-43-baseline.md)・[SVG別](old/v2-svg-recheck-43-states.md)|
+|44|11|3|[通常版](old/v2-svg-recheck-44-baseline.md)・[SVG別](old/v2-svg-recheck-44-states.md)|
+|45|38|12|[通常版](old/v2-svg-recheck-45-baseline.md)・[SVG別](old/v2-svg-recheck-45-states.md)|
+|46|1|0|[通常版](old/v2-svg-recheck-46-baseline.md)・[SVG別](old/v2-svg-recheck-46-states.md)|
+|47|1|1|[通常版](old/v2-svg-recheck-47-baseline.md)・[SVG別](old/v2-svg-recheck-47-states.md)|
 
 ## 再開対象（画面番号・SVG順）
 
@@ -97,50 +97,50 @@
 - [20 R008 20-算定不可-1440.svg](old/v2-svg-recheck-20-states.md)：今回fixtureは正常のままで算定不可は未再現。現行にも値なしの表示分岐はあるが、表示中の状態ラベルは通常の保有年のままになるため、SVGの専用状態名とは異なる。
 - [21 R006 21-算定不可-1440.svg](old/v2-svg-recheck-21-states.md)：今回は正常データで未再現。現行は結果なしならタイトル・タブ・エラーで早期returnし、４表の金額だけを算定不可にする構成ではない。
 - [22 R006 22-算定不可-1440.svg](old/v2-svg-recheck-22-states.md)：今回は正常データで未再現。現行は結果なしならタイトル・ナビ・エラーだけで早期returnし、５表の金額だけを算定不可にする実装ではない。
-- [24 R011 24-売却年月の年・月カレンダー展開-1440.svg](v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
-- [24 R012 24-売却年月の年・月カレンダー展開-480.svg](v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
-- [24 R029 24-編集中の３予測の候補を展開-1440.svg](v2-svg-recheck-24-states.md)：native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。
-- [24 R030 24-編集中の３予測の候補を展開-480.svg](v2-svg-recheck-24-states.md)：native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。
-- [28 R009 28-入力不足・残債と償却明細の参照待ち-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R010 28-入力不足・残債と償却明細の参照待ち-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R013 28-売却条件未登録-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R014 28-売却条件未登録-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R015 28-売却根拠未算出-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R016 28-売却根拠未算出-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R017 28-売却結果が試算対象外-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R018 28-売却結果が試算対象外-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R019 28-売却結果更新中-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R020 28-売却結果更新中-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R021 28-登録売却年月の入力エラー-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R022 28-登録売却年月の入力エラー-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R023 28-総損益・月次収支0円・比率0パーセント-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。
-- [28 R024 28-総損益・月次収支0円・比率0パーセント-480.svg](v2-svg-recheck-28-states.md)：今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。
-- [28 R025 28-計算結果の取得エラー-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R026 28-計算結果の取得エラー-480.svg](v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
-- [28 R033 28-金額0円・分母0で比率対象外-1440.svg](v2-svg-recheck-28-states.md)：今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。
-- [28 R034 28-金額0円・分母0で比率対象外-480.svg](v2-svg-recheck-28-states.md)：今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。
-- [29 R017 29-日付カレンダー-1440.svg](v2-svg-recheck-29-states.md)：native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。
-- [29 R018 29-日付カレンダー-480.svg](v2-svg-recheck-29-states.md)：native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。
-- [33 R003 33-削除確認-1440.svg](v2-svg-recheck-33-states.md)：削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。
-- [33 R004 33-削除確認-480.svg](v2-svg-recheck-33-states.md)：削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。
-- [33 R012 33-関連状態-480-SLp1U.svg](v2-svg-recheck-33-states.md)：副業経費−1万円（SVGの−10000円相当）・社会保険料所得税−1円・生命保険料所得税abcを入力し目視。各欄は赤枠、負数は共通範囲エラー、abcは「数値を入力してください。」を表示する。SVGの上部エラー帯・副業所得—の欄・控除合計停止・保存disabledは現行にない。期間の重複と終了年逆転を同時入力する部分は未再現のため、このSVG全体の追加確認を残す。
-- [40 R001 40-1440.svg](v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
-- [40 R002 40-480.svg](v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
-- [40 R003 40-参照先-1440.svg](v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
-- [40 R004 40-参照先-480.svg](v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
-- [44 R006 44-算定不可-1440.svg](v2-svg-recheck-44-states.md)：2031年を選択した正常計算の取得。未取得・算定不可は未再現。ソースは結果なしでヘッダーと警告だけ返し、表の枠と算定不可セルを残す構造ではない。
-- [44 R008 44-通常-1440.svg](v2-svg-recheck-44-states.md)：2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。
-- [44 R009 44-通常-480.svg](v2-svg-recheck-44-states.md)：2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。
-- [45 R005 45-入力不足・購入年月の参照待ち-1440.svg](v2-svg-recheck-45-states.md)：購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。
-- [45 R006 45-入力不足・購入年月の参照待ち-480.svg](v2-svg-recheck-45-states.md)：購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。
-- [45 R009 45-出力・コピーの選択肢展開-1440.svg](v2-svg-recheck-45-states.md)：メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。
-- [45 R010 45-出力・コピーの選択肢展開-480.svg](v2-svg-recheck-45-states.md)：メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。
-- [45 R017 45-計算結果の取得エラー-1440.svg](v2-svg-recheck-45-states.md)：正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。
-- [45 R018 45-計算結果の取得エラー-480.svg](v2-svg-recheck-45-states.md)：正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。
-- [45 R019 45-費目別内訳更新中-1440.svg](v2-svg-recheck-45-states.md)：正常値で取得。更新中を停止して同じ表示にする再現は未完了。
-- [45 R020 45-費目別内訳更新中-480.svg](v2-svg-recheck-45-states.md)：正常値で取得。更新中を停止して同じ表示にする再現は未完了。
-- [45 R021 45-費目別内訳未算出-1440.svg](v2-svg-recheck-45-states.md)：正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。
-- [45 R022 45-費目別内訳未算出-480.svg](v2-svg-recheck-45-states.md)：正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。
-- [45 R031 45-集計年の選択肢展開-1440.svg](v2-svg-recheck-45-states.md)：native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。
-- [45 R032 45-集計年の選択肢展開-480.svg](v2-svg-recheck-45-states.md)：native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。
-- [47 R001 47-参照先-1440.svg](v2-svg-recheck-47-states.md)：両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。
+- [24 R011 24-売却年月の年・月カレンダー展開-1440.svg](old/v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
+- [24 R012 24-売却年月の年・月カレンダー展開-480.svg](old/v2-svg-recheck-24-states.md)：現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。
+- [24 R029 24-編集中の３予測の候補を展開-1440.svg](old/v2-svg-recheck-24-states.md)：native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。
+- [24 R030 24-編集中の３予測の候補を展開-480.svg](old/v2-svg-recheck-24-states.md)：native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。
+- [28 R009 28-入力不足・残債と償却明細の参照待ち-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R010 28-入力不足・残債と償却明細の参照待ち-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R013 28-売却条件未登録-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R014 28-売却条件未登録-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R015 28-売却根拠未算出-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R016 28-売却根拠未算出-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R017 28-売却結果が試算対象外-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R018 28-売却結果が試算対象外-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R019 28-売却結果更新中-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R020 28-売却結果更新中-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R021 28-登録売却年月の入力エラー-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R022 28-登録売却年月の入力エラー-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R023 28-総損益・月次収支0円・比率0パーセント-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。
+- [28 R024 28-総損益・月次収支0円・比率0パーセント-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。
+- [28 R025 28-計算結果の取得エラー-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R026 28-計算結果の取得エラー-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。
+- [28 R033 28-金額0円・分母0で比率対象外-1440.svg](old/v2-svg-recheck-28-states.md)：今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。
+- [28 R034 28-金額0円・分母0で比率対象外-480.svg](old/v2-svg-recheck-28-states.md)：今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。
+- [29 R017 29-日付カレンダー-1440.svg](old/v2-svg-recheck-29-states.md)：native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。
+- [29 R018 29-日付カレンダー-480.svg](old/v2-svg-recheck-29-states.md)：native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。
+- [33 R003 33-削除確認-1440.svg](old/v2-svg-recheck-33-states.md)：削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。
+- [33 R004 33-削除確認-480.svg](old/v2-svg-recheck-33-states.md)：削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。
+- [33 R012 33-関連状態-480-SLp1U.svg](old/v2-svg-recheck-33-states.md)：副業経費−1万円（SVGの−10000円相当）・社会保険料所得税−1円・生命保険料所得税abcを入力し目視。各欄は赤枠、負数は共通範囲エラー、abcは「数値を入力してください。」を表示する。SVGの上部エラー帯・副業所得—の欄・控除合計停止・保存disabledは現行にない。期間の重複と終了年逆転を同時入力する部分は未再現のため、このSVG全体の追加確認を残す。
+- [40 R001 40-1440.svg](old/v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
+- [40 R002 40-480.svg](old/v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
+- [40 R003 40-参照先-1440.svg](old/v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
+- [40 R004 40-参照先-480.svg](old/v2-svg-recheck-40-states.md)：通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。
+- [44 R006 44-算定不可-1440.svg](old/v2-svg-recheck-44-states.md)：2031年を選択した正常計算の取得。未取得・算定不可は未再現。ソースは結果なしでヘッダーと警告だけ返し、表の枠と算定不可セルを残す構造ではない。
+- [44 R008 44-通常-1440.svg](old/v2-svg-recheck-44-states.md)：2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。
+- [44 R009 44-通常-480.svg](old/v2-svg-recheck-44-states.md)：2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。
+- [45 R005 45-入力不足・購入年月の参照待ち-1440.svg](old/v2-svg-recheck-45-states.md)：購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。
+- [45 R006 45-入力不足・購入年月の参照待ち-480.svg](old/v2-svg-recheck-45-states.md)：購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。
+- [45 R009 45-出力・コピーの選択肢展開-1440.svg](old/v2-svg-recheck-45-states.md)：メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。
+- [45 R010 45-出力・コピーの選択肢展開-480.svg](old/v2-svg-recheck-45-states.md)：メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。
+- [45 R017 45-計算結果の取得エラー-1440.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。
+- [45 R018 45-計算結果の取得エラー-480.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。
+- [45 R019 45-費目別内訳更新中-1440.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。更新中を停止して同じ表示にする再現は未完了。
+- [45 R020 45-費目別内訳更新中-480.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。更新中を停止して同じ表示にする再現は未完了。
+- [45 R021 45-費目別内訳未算出-1440.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。
+- [45 R022 45-費目別内訳未算出-480.svg](old/v2-svg-recheck-45-states.md)：正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。
+- [45 R031 45-集計年の選択肢展開-1440.svg](old/v2-svg-recheck-45-states.md)：native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。
+- [45 R032 45-集計年の選択肢展開-480.svg](old/v2-svg-recheck-45-states.md)：native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。
+- [47 R001 47-参照先-1440.svg](old/v2-svg-recheck-47-states.md)：両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。

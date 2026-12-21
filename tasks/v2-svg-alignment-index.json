@@ -176,7 +176,7 @@
       "number": "13",
       "title": "融資・運用の詳細設定",
       "route": "/v2/financing",
-      "file": "tasks/finish/v2-svg-align-13-financing_new.md",
+      "file": "tasks/v2-svg-align-13-financing_new.md",
       "svgFiles": [
         "ui/13-1440.svg",
         "ui/13-480.svg",
@@ -213,9 +213,7 @@
         "ui/13-通常-1440.svg",
         "ui/13-通常-480.svg"
       ],
-      "svgCount": 34,
-      "status": "completed-retired",
-      "note": "画面13廃止、旧URLは画面15へ転送。SVG反映認定なし。"
+      "svgCount": 34
     },
     {
       "number": "14",
@@ -552,7 +550,7 @@
       "number": "24",
       "title": "計算前提・シナリオ設定",
       "route": "/v2/scenario-settings",
-      "file": "tasks/v2-svg-align-24-scenario-settings.md",
+      "file": "tasks/v2-svg-align-24-scenario-settings_new.md",
       "svgFiles": [
         "ui/24-1440.svg",
         "ui/24-480.svg",
@@ -607,7 +605,7 @@
       "number": "25",
       "title": "NISAとの比較",
       "route": "/v2/nisa",
-      "file": "tasks/v2-svg-align-25-nisa.md",
+      "file": "tasks/v2-svg-align-25-nisa_new.md",
       "svgFiles": [
         "ui/25-1440.svg",
         "ui/25-480.svg",
@@ -622,7 +620,7 @@
       "number": "26",
       "title": "毎月CF・運営費用の根拠",
       "route": "/v2/operating-basis",
-      "file": "tasks/v2-svg-align-26-operating-basis.md",
+      "file": "tasks/v2-svg-align-26-operating-basis_new.md",
       "svgFiles": [
         "ui/26-1440.svg",
         "ui/26-480.svg",
@@ -648,7 +646,7 @@
       "number": "28",
       "title": "売却手取り・総損益の根拠",
       "route": "/v2/sale-basis",
-      "file": "tasks/v2-svg-align-28-sale-basis.md",
+      "file": "tasks/v2-svg-align-28-sale-basis_new.md",
       "svgFiles": [
         "ui/28-1440.svg",
         "ui/28-480.svg",
@@ -693,7 +691,7 @@
       "number": "29",
       "title": "土地・建物評価・減価償却",
       "route": "/v2/depreciation",
-      "file": "tasks/v2-svg-align-29-depreciation.md",
+      "file": "tasks/v2-svg-align-29-depreciation_new.md",
       "svgFiles": [
         "ui/29-1440.svg",
         "ui/29-480.svg",
@@ -729,7 +727,7 @@
       "number": "30",
       "title": "更新料・更新関連費用",
       "route": "/v2/renewal-costs",
-      "file": "tasks/v2-svg-align-30-renewal-costs.md",
+      "file": "tasks/v2-svg-align-30-renewal-costs_new.md",
       "svgFiles": [
         "ui/30-1440.svg",
         "ui/30-480.svg"
@@ -740,7 +738,7 @@
       "number": "32",
       "title": "管理会社の費用・保証条件",
       "route": "/v2/companies/edit",
-      "file": "tasks/v2-svg-align-32-edit.md",
+      "file": "tasks/v2-svg-align-32-edit_new.md",
       "svgFiles": [
         "ui/32-以前の物件別登録値-1440.svg",
         "ui/32-以前の物件別登録値-480.svg",
@@ -762,7 +760,7 @@
       "number": "33",
       "title": "共通設定",
       "route": "/v2/settings",
-      "file": "tasks/v2-svg-align-33-settings.md",
+      "file": "tasks/v2-svg-align-33-settings_new.md",
       "svgFiles": [
         "ui/33-入力エラー-1440.svg",
         "ui/33-入力エラー-480.svg",
@@ -787,7 +785,7 @@
       "number": "40",
       "title": "購入プランを管理",
       "route": "/v2/purchase-plan/plans",
-      "file": "tasks/v2-svg-align-40-plans.md",
+      "file": "tasks/v2-svg-align-40-plans_new.md",
       "svgFiles": [
         "ui/40-1440.svg",
         "ui/40-480.svg",
@@ -800,7 +798,7 @@
       "number": "41",
       "title": "購入計画の物件条件",
       "route": "/v2/purchase-plan/property",
-      "file": "tasks/v2-svg-align-41-property.md",
+      "file": "tasks/v2-svg-align-41-property_new.md",
       "svgFiles": [
         "ui/41-参照先-1440.svg"
       ],
@@ -810,7 +808,7 @@
       "number": "42",
       "title": "繰上返済・物件間の資金充当",
       "route": "/v2/purchase-plan/transfers",
-      "file": "tasks/v2-svg-align-42-transfers.md",
+      "file": "tasks/v2-svg-align-42-transfers_new.md",
       "svgFiles": [
         "ui/42-1440.svg",
         "ui/42-480.svg",
@@ -823,7 +821,7 @@
       "number": "43",
       "title": "繰上返済あり・なし比較",
       "route": "/v2/purchase-plan/repayment-comparison",
-      "file": "tasks/v2-svg-align-43-repayment-comparison.md",
+      "file": "tasks/v2-svg-align-43-repayment-comparison_new.md",
       "svgFiles": [
         "ui/43-通常-1440.svg",
         "ui/43-通常-480.svg",
@@ -836,7 +834,7 @@
       "number": "44",
       "title": "購入計画の年次・財務明細",
       "route": "/v2/purchase-plan/statements",
-      "file": "tasks/v2-svg-align-44-statements.md",
+      "file": "tasks/v2-svg-align-44-statements_new.md",
       "svgFiles": [
         "ui/44-1440.svg",
         "ui/44-480.svg",
@@ -856,7 +854,7 @@
       "number": "45",
       "title": "オーナー拠出内訳",
       "route": "/v2/purchase-plan/contributions",
-      "file": "tasks/v2-svg-align-45-contributions.md",
+      "file": "tasks/v2-svg-align-45-contributions_new.md",
       "svgFiles": [
         "ui/45-2045年末までの累計を選択-1440.svg",
         "ui/45-2045年末までの累計を選択-480.svg",
@@ -903,7 +901,7 @@
       "number": "46",
       "title": "購入計画の変更履歴",
       "route": "/v2/purchase-plan/history",
-      "file": "tasks/v2-svg-align-46-history.md",
+      "file": "tasks/v2-svg-align-46-history_new.md",
       "svgFiles": [
         "ui/46-参照先-1440.svg"
       ],
@@ -913,7 +911,7 @@
       "number": "47",
       "title": "Excelコピー・PDF出力",
       "route": "/v2/export",
-      "file": "tasks/v2-svg-align-47-export.md",
+      "file": "tasks/v2-svg-align-47-export_new.md",
       "svgFiles": [
         "ui/47-参照先-1440.svg"
       ],
@@ -923,7 +921,7 @@
       "number": "48（新設）",
       "title": "購入時の条件",
       "route": "/v2/purchase-conditions",
-      "file": "tasks/v2-svg-align-48-purchase-conditions.md",
+      "file": "tasks/v2-svg-align-48-purchase-conditions_new.md",
       "svgFiles": [
         "ui/購入時の条件（新設）-会社の保証提供なし-1440.svg",
         "ui/購入時の条件（新設）-会社の保証提供なし-480.svg",
@@ -964,7 +962,7 @@
       "number": "51",
       "title": "参考価格の反映後",
       "route": "/v2/sale-applied",
-      "file": "tasks/v2-svg-align-51-sale-applied.md",
+      "file": "tasks/v2-svg-align-51-sale-applied_new.md",
       "svgFiles": [
         "ui/51-1440.svg",
         "ui/51-480.svg"
@@ -975,7 +973,7 @@
       "number": "共通",
       "title": "物件切替・削除ダイアログ",
       "route": "/v2（物件切替アイコンから開く。独立URLなし）",
-      "file": "tasks/v2-svg-align-common-property-dialog.md",
+      "file": "tasks/v2-svg-align-common-property-dialog_new.md",
       "svgFiles": [
         "ui/dialog-0-1440.svg",
         "ui/dialog-1-1440.svg",
