@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/27-参照先-1440.svg",
+      "svgDelta": "finishの通常・２年比較の同幅版と差分行帯0。２年比較・９組の所得内訳・税額比較・還付説明という同じ描画。",
+      "currentObservation": "1440／480の通常URL全体を目視しB01〜B04へ記録。年入力から日付表示への既存変更、設定リンクの全幅／内容幅、合計の太字、税増減段落の枠内外などを区別。finishの別状態をこの取得で確認済みとしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e0f084d48ed900464917ac47847a703599fb9360cd7a0099815a156522c0c17d",
+      "liveImage": "tmp/audit27/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/27-参照先-480.svg",
+      "svgDelta": "finishの通常・２年比較の同幅版と差分行帯0。２年比較・９組の所得内訳・税額比較・還付説明という同じ描画。",
+      "currentObservation": "1440／480の通常URL全体を目視しB01〜B04へ記録。年入力から日付表示への既存変更、設定リンクの全幅／内容幅、合計の太字、税増減段落の枠内外などを区別。finishの別状態をこの取得で確認済みとしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0f13c5b3243bd00ab2a198a8f6e6d54b833946542d4993caeafaeebcaf71d9cc",
+      "liveImage": "tmp/audit27/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

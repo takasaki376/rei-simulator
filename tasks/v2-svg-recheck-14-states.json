@@ -1,0 +1,1312 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/14-1440.svg",
+      "svgDelta": "1440通常と本文は同じで、下段の購入時条件タブだけがない旧構成。",
+      "currentObservation": "現行に購入時条件タブは存在する。旧原本にないことを理由に削除しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d1103fc02e7c14e0b4d26581d0c52554b0fcd7c3cd0ad54a6c1ed27409fd2177",
+      "liveImage": "tmp/audit14/live-01.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-1列入力・書類・権利・災害リスク-480.svg",
+      "svgDelta": "書類７区分と権利・災害リスク７項目を開く。書類の発行／閲覧の候補、リスクの確認結果と複数行根拠、補足・点数対象外の説明。",
+      "currentObservation": "書類７項目とリスク７項目を開いた1440／480の全項目を目視。480は１列だが、根拠は１行inputでSVGの複数行欄とは異なる。候補名は「確認済み／未閲覧／紛失…」の短い表示で、SVGの長い候補説明・各補足・点数対象外の説明がない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b79e54400af1c99a008dfaa8282d1751e199d5d342dc958936e69108762fb373",
+      "liveImage": "tmp/audit14/live-02.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "書類・権利・災害リスク"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": true
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-1列入力・管理・会計・維持費-480.svg",
+      "svgDelta": "管理２、会計５、維持費９を開き、状態・補足・根拠を表示。あり／一部あり設備に予算確認チェック。480では各入力を縦積み。",
+      "currentObservation": "項目群はあるが、根拠は１行、項目のhintを表示しない。予算確認チェックは存在状態によらず常に表示。色付き候補とチェック条件の形は異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7eaf53d975e5fc78c06d00fc06a84941ef9cee827bc42404b4d7ca3ff994ebbf",
+      "liveImage": "tmp/audit14/live-03.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "管理・会計・維持費の確認"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": true
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-1列入力・設備・入居条件と購入判断メモ-480.svg",
+      "svgDelta": "設備入居条件26項目を水まわり９、防犯共用通信７、収納屋外駐車、入居条件等に分類。480は１列。購入判断メモは複数行。",
+      "currentObservation": "26項目の候補はあるが、現行は分類見出しなしの３列グリッド。メモも１行。分類されたレイアウトは未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "af94f168137918f357c6f355943bbf95be216546f7a61cf22664fe75c346e662",
+      "liveImage": "tmp/audit14/live-04.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "賃貸検索の設備・入居条件"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": true
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-480.svg",
+      "svgDelta": "480通常と画像の差分行がなく、同じ配置・開閉状態。",
+      "currentObservation": "同一画像という確認はSVG同士についてのみ。実画面の確認結果は480通常の項目を参照。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a4ca882bcf48b354da3d086f549580144792003a287ff958ae0a82bf36eef4a5",
+      "liveImage": "tmp/audit14/live-05.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-中古の修繕確認-1440.svg",
+      "svgDelta": "修繕５確認項目を開く。中古用の滞納報告・積立実績と過去の修繕履歴の見出し、各補足、結果と根拠。",
+      "currentObservation": "中古用の５項目見出しは存在。補足と複数行根拠・状態要約はB02〜B04と相違。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "37262d1ea5c61f84510f51c46694c3c6bb5895b808583684ea27834299806b0e",
+      "liveImage": "tmp/audit14/live-06.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-個人修繕計画から置き換え後-1440.svg",
+      "svgDelta": "所有者負担分、個人修繕計画の取込元案内と置換ボタン、取込後の工事２件。残高・積立収入は未入力。",
+      "currentObservation": "所有者負担分・残高と収入未入力・工事２件・確認OFFで再取得し、工事から未計算案内まで目視。現行に取込元の案内・置換ボタン・置換完了帯がない。２工事は独立した開閉枠で削除が下部にあり、SVGの右上削除付き２行カードとは異なる。取込操作そのものは現行に存在しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "33b53a736b08bf73fd0312c0d7faecbab52f90658aaf11c69a248e9f478bb61c",
+      "liveImage": "tmp/audit14/live-07.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-対象外理由未入力・数値入力エラー-1440.svg",
+      "svgDelta": "対象外なのに理由未入力の確認欄、数値エラーを同時表示。上部の赤い案内と末尾の保存不可の説明。",
+      "currentObservation": "赤字決算の確認を対象外・根拠空欄にし、基準年1899・期間61・期首残高1000000000001・工事年2301・月13・工事額1000000000001の６欄を通常入力で再現。６欄の赤枠と同じ「範囲・数値を確認してください。」を取得・目視。SVGの欄ごとの許容範囲を示す文・対象外理由の専用注意・上部と長期計画末尾の赤い状態枠はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "972841d752a4e3ab1113da2d3f6acb7bc3befeb48438b5869ac221ebfbe5fc59",
+      "liveImage": "tmp/audit14/live-08.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力",
+            "管理・会計・維持費の確認"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": false
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": true
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": false
+            }
+          ]
+        },
+        {
+          "kind": "type",
+          "label": "基準年",
+          "value": "1899",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "計画期間",
+          "value": "61",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "期首残高・初期基金",
+          "value": "1000000000001",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "工事予定1 実施年",
+          "value": "2301",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "工事予定1 実施月",
+          "value": "13",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "工事予定1 基準年価格（円）",
+          "value": "1000000000001",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/14-工事予定なし-1440.svg",
+      "svgDelta": "長期計画の工事０件、緑の「工事予定０件」説明、追加ボタン、残高と積立収入は明示０円。",
+      "currentObservation": "残高0・積立収入0・工事０件・確認OFFで再取得し目視。現行は追加ボタンを表示するが「工事予定０件」の緑の説明枠がない。結果は「資金計画：未確認／最少残高0円／最初の不足なし／期間外工事0件」の１行で、SVGの０円入力済みの説明帯・計算結果確認ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dfaf4376ca83d9068fd54b1c230ca0dab85ecc6652de22670ac54d4bab22aaf7",
+      "liveImage": "tmp/audit14/live-09.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-所有者負担分へ切替・置き換え可能-1440.svg",
+      "svgDelta": "所有者負担分への切替完了の緑帯、残高・積立収入・工事・確認をクリア。個人修繕計画の取込元と置換ボタン。",
+      "currentObservation": "現行はselect変更でbasisだけを更新し金額・工事を保持する。切替完了帯・取込ボタンはない。クリア動作への変更は計算・保存仕様の判断が必要。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "146e290682a7da95e5b960f2a7fcec3279b73d9359a002328375af1bd61b338c",
+      "liveImage": "tmp/audit14/live-10.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-所有者負担分・取り込み元なし-1440.svg",
+      "svgDelta": "所有者負担分、切替完了帯、取込可能な個人修繕計画が未登録の案内、置換ボタン無効、工事０件。",
+      "currentObservation": "現行に取込元未登録の案内と置換操作がない。basisは表示できるが、この固有状態全体は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "64b6b33f0b7a64f6beb93d0b62716e19336883aff6228ed96bc61bd5f467c29e",
+      "liveImage": "tmp/audit14/live-11.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-新築の確認項目-1440.svg",
+      "svgDelta": "物件の状態を新築。確認５項目のうち滞納履歴を「初期基金・入居後の積立開始額・徴収方法」、修繕履歴を「保証・施工資料・初回点検と初回修繕予定」に置換。",
+      "currentObservation": "新築を保存表示できるが、接続版は定義のnewLabelを参照せず中古向けlabelのまま。新築固有の２見出しは未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dc2ff1ab4da0d5e5466f0b124c5dd2ba844807e77597e1ef24f25b0df73c9ca0",
+      "liveImage": "tmp/audit14/live-12.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-書類7区分・リスク7項目-1440.svg",
+      "svgDelta": "書類７区分と権利・災害リスク７項目を開く。書類の発行／閲覧の候補、リスクの確認結果と複数行根拠、補足・点数対象外の説明。",
+      "currentObservation": "書類７項目とリスク７項目を開いた1440／480の全項目を目視。480は１列だが、根拠は１行inputでSVGの複数行欄とは異なる。候補名は「確認済み／未閲覧／紛失…」の短い表示で、SVGの長い候補説明・各補足・点数対象外の説明がない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ca9795cb69dcb5f5ae0aeb23031afe0a9a101c8637235ab546f0d394dd6378af",
+      "liveImage": "tmp/audit14/live-13.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "書類・権利・災害リスク"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": true
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-未確認中心の初期状態-1440.svg",
+      "svgDelta": "確認日と出典を未入力、修繕５項目が未確認。資金計画は未入力。入力を促す説明。",
+      "currentObservation": "確認日・出典・メモ・資金計画を未入力、確認項目・書類・設備を未確認にして再取得。基本情報と修繕を開いて目視。現行は確認欄に未確認を表示するが、閉じた章に未入力・未確認の状態要約を出さない。修繕の中の「長期資金計画を開く」ボタンもなく、別章の登録チェックが残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0ecb2a1ca3236a73143d66cdd37726dd4779ecbb24908964f896ea4b28d47f45",
+      "liveImage": "tmp/audit14/live-14.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-残高と積立収入が未入力-1440.svg",
+      "svgDelta": "期首残高・年間積立収入の両方を未入力。工事１件。未入力と０円の区別、計画結果の未算出案内。",
+      "currentObservation": "残高・積立収入未入力、工事１件、確認OFFで再取得し目視。未計算は文章で表示されるが、SVGの黄色い「未入力のため資金計画は未計算」枠と入力を促す詳細説明・無効な計算結果確認ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "134006b206c8ec17fa1594422bb4b9aec525bed62c14f44945eb08f9ed62d85b",
+      "liveImage": "tmp/audit14/live-15.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-確認チェック未完了-1440.svg",
+      "svgDelta": "工事３件・金額入力済み、資料と計画入力の確認チェックOFF。未確認を示す状態枠。",
+      "currentObservation": "complete=falseで取得。現行は短い確認チェックと未確認の１行文章。長い説明・専用状態枠・計算結果ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "18abadaf6b6a7dcb7a4f64f9634faf28ab9df25f42e2ed1c9dcaff69c23bd7fe",
+      "liveImage": "tmp/audit14/live-16.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-管理・会計・維持費9項目-1440.svg",
+      "svgDelta": "管理２、会計５、維持費９を開き、状態・補足・根拠を表示。あり／一部あり設備に予算確認チェック。480では各入力を縦積み。",
+      "currentObservation": "項目群はあるが、根拠は１行、項目のhintを表示しない。予算確認チェックは存在状態によらず常に表示。色付き候補とチェック条件の形は異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0820f7f54c042b7111703bcadd49299b9404df589b950c9bf67e61f229f074dc",
+      "liveImage": "tmp/audit14/live-17.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "管理・会計・維持費の確認"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": true
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-維持費9項目・全設備なし-1440.svg",
+      "svgDelta": "維持費９設備の有無を全て「なし・不可」。各設備の予算確認チェックを隠し、全てなしでも有効との説明。",
+      "currentObservation": "９設備をnoにした取得。現行はnoでも予算確認チェックを描画する。全てなしの説明文もない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d4bc4f723e2b89e65dd84d89c9208088df4cc64e0a73aecb437da482a117b61b",
+      "liveImage": "tmp/audit14/live-18.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "管理・会計・維持費の確認"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": true
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-計画期間外の工事あり-1440.svg",
+      "svgDelta": "工事２件のうち１件が計画期間外。工事数・期間外件数と採点未確認の注意、確認チェック解除。",
+      "currentObservation": "期間内１件と期間外１件・確認OFFの２工事で再取得し目視。末尾の結果文に期間外工事1件は出るが、期間外の工事カード内の黄色い警告と入力保持の説明はない。末尾もSVGの黄色い状態枠ではなく１行文章で、結果確認ボタンがない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1b2f24322a78513ecaa26c18d10278841b01cbce06bf9cbe468a7ad8fca5849a",
+      "liveImage": "tmp/audit14/live-19.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-設備・入居条件26項目-1440.svg",
+      "svgDelta": "設備入居条件26項目を水まわり９、防犯共用通信７、収納屋外駐車、入居条件等に分類。480は１列。購入判断メモは複数行。",
+      "currentObservation": "26項目の候補はあるが、現行は分類見出しなしの３列グリッド。メモも１行。分類されたレイアウトは未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3a9334783ad854f7052b0df7ad417f827be4cfcf06aa0322a0c17f6805e5f354",
+      "liveImage": "tmp/audit14/live-20.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "賃貸検索の設備・入居条件"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": true
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-資金計画入力済み・工事3件-1440.svg",
+      "svgDelta": "長期計画の全入力と工事３件、確認チェックON、緑の入力済み・資料確認済み状態、計算結果確認ボタン。",
+      "currentObservation": "全入力と３工事・complete=trueを設定して取得。資金計画は修繕とは別アコーディオン。緑の状態枠・結果確認ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "59d22ffb7730eee89cdbc256332736de749398a5e1112a1414e6bf435c734cc1",
+      "liveImage": "tmp/audit14/live-21.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-通常-1440.svg",
+      "svgDelta": "1440は基本情報とメモを開く。480は基本情報と修繕・長期計画を開きメモを閉じる。",
+      "currentObservation": "通常全体の具体差はB01〜B06。480は基本情報と修繕・長期計画を開きメモを閉じて再取得し、全体を目視済み。別章の長期計画、入力補足・状態要約の欠落、末尾の保存方法の差を通常版の記録へ記載。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a402d70d417ac5537f284060224f804a207aeb27275d378af96c7dde4cdf5307",
+      "liveImage": "tmp/audit14/live-22.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-通常-480.svg",
+      "svgDelta": "1440は基本情報とメモを開く。480は基本情報と修繕・長期計画を開きメモを閉じる。",
+      "currentObservation": "通常全体の具体差はB01〜B06。480は基本情報と修繕・長期計画を開きメモを閉じて再取得し、全体を目視済み。別章の長期計画、入力補足・状態要約の欠落、末尾の保存方法の差を通常版の記録へ記載。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1e9bb384cdb6a62537f9e24553797e5a1e47aac646c64620fdbd9c973223910e",
+      "liveImage": "tmp/audit14/live-23.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "修繕積立・長期修繕計画",
+            "長期資金計画の入力"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": true
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": true
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": false
+            }
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/14-選択欄の展開-1440.svg",
+      "svgDelta": "選択中の物件カードの下に「選択欄の展開」の白いカードを追加。確認結果５候補、書類６候補、設備の有無４候補、物件状態２候補を４列で同時に並べる。通常の６アコーディオンは全て閉じる。",
+      "currentObservation": "現行に「選択欄の展開」の見本カードはない。今回の操作は基本情報の物件状態selectのみ。ブラウザ標準候補を４つ同時に開いた状態は再現不可で、SVGの見本カードを通常の入力欄と混同しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "411dc99846ad6108b416f301efecb97572c90a26cbb2f0dca31dcacc6acd1478",
+      "liveImage": "tmp/audit14/live-24.png",
+      "actions": [
+        {
+          "kind": "openSections",
+          "titles": [
+            "評価の基本情報",
+            "購入判断のメモ"
+          ],
+          "result": [
+            {
+              "title": "評価の基本情報",
+              "open": true
+            },
+            {
+              "title": "修繕積立・長期修繕計画",
+              "open": false
+            },
+            {
+              "title": "管理・会計・維持費の確認",
+              "open": false
+            },
+            {
+              "title": "書類・権利・災害リスク",
+              "open": false
+            },
+            {
+              "title": "賃貸検索の設備・入居条件",
+              "open": false
+            },
+            {
+              "title": "長期資金計画の入力",
+              "open": false
+            },
+            {
+              "title": "購入判断のメモ",
+              "open": true
+            }
+          ]
+        },
+        {
+          "kind": "select",
+          "label": "評価する物件の状態",
+          "result": {
+            "x": 249,
+            "y": 526.65625,
+            "w": 549.5,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

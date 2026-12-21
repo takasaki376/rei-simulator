@@ -1,0 +1,3643 @@
+{
+  "generatedAt": "2026-12-05",
+  "description": "Current TypeScript saved-field snapshot; logical JSON records, not SQL DDL; runtime validators remain authoritative.",
+  "storage": {
+    "portfolio": "rei-portfolio-v2",
+    "profile": "rei-profile-v1",
+    "projection": "rei-projection-v1"
+  },
+  "sources": [
+    {
+      "file": "src/purchaseTerms.ts",
+      "sha256": "4018a71325c4ef6089b480db649922b920214926be19982723b9b62cf44acbdc"
+    },
+    {
+      "file": "src/calculator.ts",
+      "sha256": "8f1941919588c377828121daab0f107ffcf12367a88548a5e619777e3fb47f56"
+    },
+    {
+      "file": "src/renewalIncome.ts",
+      "sha256": "687094bf42bb9e56a09e78b45a7094d1db933cc66e585470636762ed6877e821"
+    },
+    {
+      "file": "src/propertyAssessment.ts",
+      "sha256": "d59af343b5fbbec10c543b67935c1efa287448b7e71ac3e5e7b0c6d7f8ac6dca"
+    },
+    {
+      "file": "src/repairPlan.ts",
+      "sha256": "a1d1805b334501cfe38a8e8a10be6b7751780230bf6a17495fdbff7a9a50da4e"
+    },
+    {
+      "file": "src/repairWarranty.ts",
+      "sha256": "bc3c97274b4fb7875908547e670d3c607ee2348533e5fea052597ff5c1104ecf"
+    },
+    {
+      "file": "src/managementFeePlan.ts",
+      "sha256": "111c21a84ed844254e611b9b2f9a12d0a8f233663e636366adf563ff7517d278"
+    },
+    {
+      "file": "src/periodCosts.ts",
+      "sha256": "ddfea6b0757093205412a14fcc51bfe305325c1cc8db41b7da23e39609ddde8b"
+    },
+    {
+      "file": "src/reserveContributionPlan.ts",
+      "sha256": "76b8c4036fae75c5407a485bdd5c16722454f170335a4bf2b3453def4f1672b4"
+    },
+    {
+      "file": "src/management.ts",
+      "sha256": "34a92b4befc2764ada4ab7d8e4d7a444762322ec604884bf7812e2f3bd7a40dd"
+    },
+    {
+      "file": "src/mansionExitSettings.ts",
+      "sha256": "5a27d5c8078f37afecdb92cb77559413cf5c9784bbc60b001528742c28d993e0"
+    },
+    {
+      "file": "src/rentSchedule.ts",
+      "sha256": "372a5eb34dd978222f1c7ced23c993f8a46bd9bd087b5db3a5fd3a653ac6641f"
+    },
+    {
+      "file": "src/costInflation.ts",
+      "sha256": "558a540e5b446b0057540900715d490a167d92c1b747d9ff27c9ee96d503ab9f"
+    },
+    {
+      "file": "src/purchasePlan.ts",
+      "sha256": "370731bd197bb4f7ba50edbe93aa3aad8110806a4b8bcfe461284448d39cd2b4"
+    },
+    {
+      "file": "src/prepaymentTypes.ts",
+      "sha256": "71618d2e568ad5cb180e7af2a6861dc31008d47af1c07b7c9de8655d598da9f8"
+    },
+    {
+      "file": "src/railwayCatalog.ts",
+      "sha256": "34b55eddb545ac7a224ff92ca8a503238057ec4fcdc34c78561efbdc87b47b5a"
+    },
+    {
+      "file": "src/portfolio.ts",
+      "sha256": "922b058194319631058dcd8a1197c4a0dd635bc57859dac47ca29b0479a9af69"
+    }
+  ],
+  "fields": [
+    {
+      "path": "portfolio.properties[].facts.purchaseTerms.date",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "年月日（YYYY-MM-DD）",
+      "source": {
+        "file": "src/purchaseTerms.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.purchaseTerms.rate",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "％／年",
+      "source": {
+        "file": "src/purchaseTerms.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.purchaseTerms.initialCash",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円保存（画面は万円）",
+      "source": {
+        "file": "src/purchaseTerms.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.mansionRegion",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 33
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.mansionPurchaseAge",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 34
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.renewalTerms.mode",
+      "type": "\"months\" | \"fixed\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/renewalIncome.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.renewalTerms.amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "mode=monthsなら月数、fixedなら円",
+      "source": {
+        "file": "src/renewalIncome.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.renewalTerms.intervalMonths",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "月数",
+      "source": {
+        "file": "src/renewalIncome.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.lifecycle",
+      "type": "\"new\" | \"existing\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.checks.*.status",
+      "type": "CheckStatus",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.checks.*.note",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.documents.*",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 8
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.risks.*.status",
+      "type": "CheckStatus",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.risks.*.note",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.amenities.*",
+      "type": "Presence",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 10
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.drivers.*.presence",
+      "type": "Presence",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 11
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.drivers.*.budgeted",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 11
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.basis",
+      "type": "\"building\" | \"property\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.years",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.balance",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.annualContribution",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.increase",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.costInflation",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.complete",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.works[].id",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.works[].name",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.works[].year",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.works[].month",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.funding.works[].amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.evidence",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 13
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.checkedOn",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 13
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.notes",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 13
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.assessment.stationMinutes",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "分（０～240）",
+      "source": {
+        "file": "src/propertyAssessment.ts",
+        "line": 13
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 38
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.propertyType",
+      "type": "\"condominium\" | \"apartmentBuilding\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 39
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.unitCount",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 40
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.groundFloors",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 41
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.grossFloorArea",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "㎡",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 42
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].id",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].name",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].year",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].month",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].expense",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].savingStart",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].savingDuration",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].second.year",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 7
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].second.month",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 7
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEvents[].second.amount",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/repairPlan.ts",
+        "line": 7
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairUnits.*",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 45
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.enabled",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.startDate",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "年月日（YYYY-MM-DD）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.period",
+      "type": "\"month\" | \"year\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.coverage[].targetId",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.coverage[].mode",
+      "type": "\"full\" | \"limited\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairWarranty.coverage[].limit",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEnrollment.enabled",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.repairEnrollment.startDate",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと（対象ID参照）",
+      "unit": "年月日（YYYY-MM-DD）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 6
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementFeePlan.enabled",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/managementFeePlan.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementFeePlan.periods[].id",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/managementFeePlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementFeePlan.periods[].startMonth",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "年月（YYYY-MM、終了nullは終了未定）",
+      "source": {
+        "file": "src/managementFeePlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementFeePlan.periods[].endMonth",
+      "type": "string | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "年月（YYYY-MM、終了nullは終了未定）",
+      "source": {
+        "file": "src/managementFeePlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementFeePlan.periods[].monthlyAmount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円／月",
+      "source": {
+        "file": "src/managementFeePlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.managementIncreaseRiskEnabled",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 49
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveIncreaseRiskEnabled",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 50
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.url",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 51
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.buildingAge",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 52
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.constructionYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 53
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.constructionMonth",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 54
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.nearestStation",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 55
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.railwayLine",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 56
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.statutoryLife",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 57
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.structure",
+      "type": "\"rc\" | \"src\" | \"wood\" | \"mortar\" | \"steelHeavy\" | \"steelMedium\" | \"steelLight\" | \"other\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 58
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.acquisitionYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 59
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.acquisitionMonth",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 60
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.acquisitionDay",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 61
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.depreciationMode",
+      "type": "\"manual\" | \"auto\" | \"none\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 62
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.acquisitionTax",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "万円",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 63
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.insuranceBilling.amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/periodCosts.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.insuranceBilling.period",
+      "type": "\"month\" | \"year\" | \"multiYear\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/periodCosts.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.insuranceBilling.years",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/periodCosts.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.propertyTaxAnnual",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円／年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 65
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.otherCostDescription",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 66
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.price",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "万円",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 67
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.rent",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 68
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.area",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "㎡",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 69
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.siteArea",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "㎡",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 70
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.landShareNumerator",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "持分の分子／分母（小数可）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 71
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.landShareDenominator",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "持分の分子／分母（小数可）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 72
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.buildingConsumptionTax",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 73
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.landUnitPrice",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円／㎡",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 74
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.layout",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 75
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.buildingRatio",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 81
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.buildingAllocationMode",
+      "type": "\"manual\" | \"auto\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 82
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveContributionPlan.enabled",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/reserveContributionPlan.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveContributionPlan.periods[].id",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/reserveContributionPlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveContributionPlan.periods[].startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/reserveContributionPlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveContributionPlan.periods[].endYear",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/reserveContributionPlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveContributionPlan.periods[].monthlyAmount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/reserveContributionPlan.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.depreciation",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 84
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.closing",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "万円",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 85
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.scale",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 86
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.vacancyRiskEnabled",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 87
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.reserveDeductible",
+      "type": "boolean",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 88
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.*",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.amount",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円（periodで月額／年額）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.period",
+      "type": "\"month\" | \"year\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.coverage[].targetId",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.coverage[].mode",
+      "type": "\"full\" | \"limited\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.coverage[].limit",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１台・１故障",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].equipmentWarranty.provided",
+      "type": "boolean",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "boolean（会社の提供有無）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].renewalOwnerPercent",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 12
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.financeClosing",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.down",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "万円",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.rate",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.years",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.vacancy",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.bankName",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].finance.yearsMode",
+      "type": "\"depreciation\" | \"manual\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 14
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 15
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].managementMode",
+      "type": "\"fixed\" | \"percent\"",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 16
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].managementRate",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 17
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].managementMonthly",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／月",
+      "source": {
+        "file": "src/management.ts",
+        "line": 18
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].brokerage",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 19
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].advertising",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 20
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].photography",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 21
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].renewal",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 22
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].guarantee",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 23
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].cleaning",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 24
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].restoration",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／１回（募集・撮影・更新・契約・退去の区分はcompanyFeeFields参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 25
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].accountant",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "円／年",
+      "source": {
+        "file": "src/management.ts",
+        "line": 26
+      }
+    },
+    {
+      "path": "portfolio.managementCompanies[].memo",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "管理委託先IDごと",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 27
+      }
+    },
+    {
+      "path": "portfolio.finance.financeClosing",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.down",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "万円",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.rate",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.years",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.vacancy",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.bankName",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.finance.yearsMode",
+      "type": "\"depreciation\" | \"manual\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "portfolio.finance。会社financeがあれば会社条件優先",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/management.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "profile.birthYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "西暦年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 184
+      }
+    },
+    {
+      "path": "profile.salary",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "万円／年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 185
+      }
+    },
+    {
+      "path": "profile.sideRevenue",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "万円／年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 186
+      }
+    },
+    {
+      "path": "profile.sideCosts",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "万円／年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 187
+      }
+    },
+    {
+      "path": "profile.deductions",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "万円／年（旧合計。控除明細の円とは別）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 188
+      }
+    },
+    {
+      "path": "profile.residentDeductions",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "万円／年（旧合計。控除明細の円とは別）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 189
+      }
+    },
+    {
+      "path": "profile.withheld",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 190
+      }
+    },
+    {
+      "path": "profile.saved",
+      "type": "boolean",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "boolean（確認済み）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 191
+      }
+    },
+    {
+      "path": "profile.deductionItems.social.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.social.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.mutual.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.mutual.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.life.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.life.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.earthquake.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.earthquake.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.widow.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.widow.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.student.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.student.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.spouse.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.spouse.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.dependent.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.dependent.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.relative.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.relative.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.casualty.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.casualty.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.medical.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.medical.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.donation.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.donation.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.legacy.income",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "profile.deductionItems.legacy.resident",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-profile-v1",
+      "scope": "全物件共通",
+      "unit": "円／年（生まれ年は西暦）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 181
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.cohort",
+      "type": "\"1R・1K\" | \"全体\" | \"面積帯\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.scenario",
+      "type": "\"楽観\" | \"標準\" | \"悲観\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.marketMode",
+      "type": "\"手入力\" | \"需給感度\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.marketGrowth",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "率は小数、弾力性は倍率（UIの％との変換が必要）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.baseYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.demandElasticity",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "率は小数、弾力性は倍率（UIの％との変換が必要）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.scenarioShifts.楽観",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "率は小数、弾力性は倍率（UIの％との変換が必要）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.scenarioShifts.標準",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "率は小数、弾力性は倍率（UIの％との変換が必要）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.mansionExit.scenarioShifts.悲観",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー",
+      "unit": "率は小数、弾力性は倍率（UIの％との変換が必要）",
+      "source": {
+        "file": "src/mansionExitSettings.ts",
+        "line": 3
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.horizon",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 474
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentGrowth",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／家賃改定（２年ごと）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 475
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentGrowthMode",
+      "type": "\"amount\" | \"percent\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 476
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentGrowthAmount",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "円／月額家賃の改定幅（新UIの千円から×1000）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 477
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].endYear",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].mode",
+      "type": "\"amount\" | \"percent\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].value",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "mode=percentなら％、amountなら円（新UI千円から×1000）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].capEnabled",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rentPeriods[].capPercent",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/rentSchedule.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.managementInflation",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 479
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].endYear",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].managementEveryYears",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].managementRate",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].reserveEveryYears",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.inflationPeriods[].reserveRate",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.reserveInflation",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 481
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.nisaReturn",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／年",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 482
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.startYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 483
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.ratePeriods[].startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 467
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.ratePeriods[].endYear",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 468
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.ratePeriods[].intervalMonths",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "月数",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 469
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.ratePeriods[].step",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 470
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rateEvery",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "年（期間行のintervalMonthsは月）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 485
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.rateStep",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 486
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.salePriceRatio",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 487
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.saleCosts",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "万円",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 488
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.saleAfterMonths",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "試算開始からの月数（売却月を含む）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 489
+      }
+    },
+    {
+      "path": "portfolio.properties[].forecasts.{forecast}.targetGrossYield",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "物件ID×予測キー（旧はoptimistic/pessimistic）",
+      "unit": "％",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 490
+      }
+    },
+    {
+      "path": "projection.targetGrossYield",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-projection-v1",
+      "scope": "旧の共通試算条件",
+      "unit": "％",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 490
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].scope",
+      "type": "\"apartmentBuilding\" | \"all\"",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].firstAge",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "年数（周期０は初回のみ）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].interval",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.repairTargets[].unitCost",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。対象IDを維持",
+      "unit": "円（元型・入力ラベルも照合）",
+      "source": {
+        "file": "src/repairWarranty.ts",
+        "line": 4
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 33
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 33
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.forecast",
+      "type": "\"optimistic\" | \"pessimistic\"",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 32
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].propertyId",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].year",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].month",
+      "type": "number",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].initialCash",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "円（新UIが万円なら×10000／÷10000）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].downPayment",
+      "type": "number | null | undefined",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "円（新UIが万円なら×10000／÷10000）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].rateAdjustment",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].buildingAtPurchase",
+      "type": "\"new\" | \"registered\" | \"sameAge\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].saleDate.year",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.items[].saleDate.month",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/purchasePlan.ts",
+        "line": 5
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].id",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].targetPropertyId",
+      "type": "string",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].funding",
+      "type": "\"property\" | \"owner\"",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].propertySource",
+      "type": "\"sale\" | \"rent\" | \"scheduled\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].sourcePropertyId",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].year",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].month",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].amount",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "円またはnull（新UI万円との変換。nullは全額、0は0円）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].repeat",
+      "type": "boolean | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].endYear",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.purchasePlans[].plan.prepayments[].endMonth",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "購入計画IDごと。物件ID参照",
+      "unit": "月（１～12）",
+      "source": {
+        "file": "src/prepaymentTypes.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.railwayCatalog[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。路線IDと駅ID・順序を保持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/railwayCatalog.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.railwayCatalog[].name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。路線IDと駅ID・順序を保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/railwayCatalog.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.railwayCatalog[].stations[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。路線IDと駅ID・順序を保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/railwayCatalog.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.railwayCatalog[].stations[].name",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通。路線IDと駅ID・順序を保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/railwayCatalog.ts",
+        "line": 1
+      }
+    },
+    {
+      "path": "portfolio.inflation.managementInflation",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 53
+      }
+    },
+    {
+      "path": "portfolio.inflation.reserveInflation",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 53
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].startYear",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].endYear",
+      "type": "number | null",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "西暦年（nullの終了年は終了なし）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].managementEveryYears",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].managementRate",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].reserveEveryYears",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.inflation.inflationPeriods[].reserveRate",
+      "type": "number",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "％／ポイント（変動方式amountは円、元型の契約を参照）",
+      "source": {
+        "file": "src/costInflation.ts",
+        "line": 2
+      }
+    },
+    {
+      "path": "portfolio.nisaReturn",
+      "type": "number | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "全物件共通",
+      "unit": "％／年",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 52
+      }
+    },
+    {
+      "path": "portfolio.version",
+      "type": "2",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 54
+      }
+    },
+    {
+      "path": "portfolio.selectedId",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 56
+      }
+    },
+    {
+      "path": "portfolio.selectedManagementCompanyId",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 59
+      }
+    },
+    {
+      "path": "portfolio.selectedPurchasePlanId",
+      "type": "string | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 51
+      }
+    },
+    {
+      "path": "portfolio.properties[].id",
+      "type": "string",
+      "optional": false,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 39
+      }
+    },
+    {
+      "path": "portfolio.properties[].managementCompanyId",
+      "type": "string | null | undefined",
+      "optional": true,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "ID／文字列／日付（型参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 41
+      }
+    },
+    {
+      "path": "portfolio.properties[].selectedForecast",
+      "type": "\"optimistic\" | \"pessimistic\" | undefined",
+      "optional": true,
+      "nullable": false,
+      "store": "rei-portfolio-v2",
+      "scope": "ルート／物件／計画のIDを保持",
+      "unit": "元型の値／列挙値（年月・間隔・面積・台数は下記変換規則を参照）",
+      "source": {
+        "file": "src/portfolio.ts",
+        "line": 44
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.management",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.reserve",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.insurance",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.tax",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.other",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.agency",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.accountant",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.repair",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    },
+    {
+      "path": "portfolio.properties[].facts.costs.warranty",
+      "type": "number | null",
+      "optional": false,
+      "nullable": true,
+      "store": "rei-portfolio-v2",
+      "scope": "物件IDごと",
+      "unit": "円（家賃・costsは月額、償却は年額）",
+      "source": {
+        "file": "src/calculator.ts",
+        "line": 89
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+export type PlanPrepayment={id:string;targetPropertyId:string;funding:'owner'|'property';propertySource?:'sale'|'rent'|'scheduled';sourcePropertyId?:string;year:number;month:number;amount:number|null;repeat?:boolean;endYear?:number;endMonth?:number};
+export function prepaymentSummary(eventId:string,executions:PrepaymentExecution[]){
+ const logs=executions.filter(log=>log.eventId===eventId),paid=logs.filter(log=>log.amount>0),sale=logs.find(log=>log.saleBreakdown)?.saleBreakdown;
+ const total=paid.reduce((sum,log)=>sum+log.amount,0);
+ return {logs,paid,total,sale,saleAvailable:sale?Math.max(0,sale.price-sale.expenses-sale.loan-sale.tax-sale.alreadyApplied):null,minimum:paid.length?Math.min(...paid.map(log=>log.amount)):null,maximum:paid.length?Math.max(...paid.map(log=>log.amount)):null};
+}
+export function validPrepayments(value:unknown):value is PlanPrepayment[]{
+ if(!Array.isArray(value)||value.length>100)return false;
+ return new Set(value.map(p=>p?.id)).size===value.length&&value.every(p=>p&&typeof p.id==='string'&&p.id.length>0&&typeof p.targetPropertyId==='string'&&['owner','property'].includes(p.funding)&&(p.propertySource===undefined||['sale','rent','scheduled'].includes(p.propertySource))&&(p.funding!=='property'||typeof p.sourcePropertyId==='string'&&p.sourcePropertyId!==p.targetPropertyId)&&Number.isInteger(p.year)&&p.year>=1900&&p.year<=2350&&Number.isInteger(p.month)&&p.month>=1&&p.month<=12&&(p.amount===null?p.funding==='property':Number.isFinite(p.amount)&&p.amount>=0&&p.amount<=1e12)&&(p.repeat===undefined||typeof p.repeat==='boolean')&&(p.endYear===undefined||Number.isInteger(p.endYear)&&p.endYear>=p.year&&p.endYear<=2350&&Number.isInteger(p.endMonth)&&p.endMonth>=1&&p.endMonth<=12&&(p.endYear*12+p.endMonth>=p.year*12+p.month)));
+}
+export type PrepaymentExecution={targetSaleDate?:{year:number;month:number};saleBreakdown?:{price:number;expenses:number;loan:number;tax:number;alreadyApplied:number};eventId:string;year:number;month:number;targetId:string;targetName:string;sourceId:string|null;sourceName:string;funding:'owner'|'property';requested:number;available:number|null;reserved:number;amount:number;balanceBefore:number;balanceAfter:number;monthsBefore:number;monthsAfter:number;reason:string};

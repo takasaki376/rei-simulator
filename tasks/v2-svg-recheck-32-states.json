@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/32-以前の物件別登録値-1440.svg",
+      "svgDelta": "旧物件別登録値を展開、物件名と500円／月、エアコン全額・給湯器上限10万の短文。",
+      "currentObservation": "旧値detailsを展開して両幅を目視。500円／月・エアコン全額・給湯器100,000円上限を表示する。SVGは物件名と保証内容の短文だが、現行は物件／加入状態・加入日／現在の保証料／現在の補償内容の４列表。480は右列が表領域外に続く横スクロールで、SVGの全文縦積みとは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fea1bb452ac861a2198c514fe9f9e726e41928c9ec49b39e027ae466c2e36ac7",
+      "liveImage": "tmp/audit32/live-01.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.innerText.includes('旧物件別'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-以前の物件別登録値-480.svg",
+      "svgDelta": "旧物件別登録値を展開、物件名と500円／月、エアコン全額・給湯器上限10万の短文。",
+      "currentObservation": "旧値detailsを展開して両幅を目視。500円／月・エアコン全額・給湯器100,000円上限を表示する。SVGは物件名と保証内容の短文だが、現行は物件／加入状態・加入日／現在の保証料／現在の補償内容の４列表。480は右列が表領域外に続く横スクロールで、SVGの全文縦積みとは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d934d3c15643c9476d0b64152012f4997f782ce50dde166b870f169c3ed09cea",
+      "liveImage": "tmp/audit32/live-02.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.innerText.includes('旧物件別'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-会社費用の範囲外値を保持-1440.svg",
+      "svgDelta": "割合101とAD−1の２欄に赤枠、0〜100%と0以上の個別文、保存値保持の案内。",
+      "currentObservation": "割合101とAD−1を同時入力して２欄を目視。各欄は赤枠となり入力文字を保持するが、個別の0〜100％／0以上ではなく共通の「範囲・数値を確認してください。」を表示する。割合とADの間は別パネルで、SVGの保存値保持を説明する個別文もない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3506701f2a67f2414c4c5da19dda3d75d14fc59eef7acb07265546abba650c86",
+      "liveImage": "tmp/audit32/live-03.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "月額賃料に対する割合",
+          "value": "101",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "広告費（AD）",
+          "value": "-1",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/32-会社費用全項目・月額固定額-1440.svg",
+      "svgDelta": "固定方式に切替、左の固定額5500.5を編集、右の非適用割合5%をreadonlyにする。",
+      "currentObservation": "固定方式・5500.5円を設定して目視。現行は左が非適用割合5％のreadonly、右が適用固定額5500.5の編集欄のまま。SVGは左に適用固定額、右に非適用割合を置くため順序が逆。現行の小数欄に桁区切りはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ba88ec9aefc572b1b870692a8f824b6542696f81c9935d95f390bfa68ec23240",
+      "liveImage": "tmp/audit32/live-04.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-対象未登録-1440.svg",
+      "svgDelta": "設備保証提供あり・500円／月、対象設備０件、未登録説明と対象追加リンクを表示。",
+      "currentObservation": "補償対象配列を空にし500円／月を保持した両幅を目視。現行はエアコン交換・給湯器交換・外壁塗装の３チェックをすべてOFFで表示する。SVGの対象行０件と「補償対象設備は未登録です」の説明、対象設備を追加するリンクはない。既存カタログの対象チェックと任意行追加のUIを区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "31078638a59c9fb2e0cac89351feeac88250179f48e8635cd1f92abb4e776999",
+      "liveImage": "tmp/audit32/live-05.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-対象未登録-480.svg",
+      "svgDelta": "設備保証提供あり・500円／月、対象設備０件、未登録説明と対象追加リンクを表示。",
+      "currentObservation": "補償対象配列を空にし500円／月を保持した両幅を目視。現行はエアコン交換・給湯器交換・外壁塗装の３チェックをすべてOFFで表示する。SVGの対象行０件と「補償対象設備は未登録です」の説明、対象設備を追加するリンクはない。既存カタログの対象チェックと任意行追加のUIを区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dbc881db8224958bd70482a6b51e71a23560f75315935d5273ab3ea67167d0be",
+      "liveImage": "tmp/audit32/live-06.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-年額-1440.svg",
+      "svgDelta": "保証料6000円・支払単位年、２つの補償対象は保持。",
+      "currentObservation": "保証料6000・年額で両幅を目視。6000円／年と月額換算500円／月、エアコン全額・給湯器上限100000円を表示する。SVGの対象設備select／補償方式／上限の３列に対し、現行は設備別チェックの下へ方式・上限を配置し、全額補償の上限欄は表示しない。480も設備間の空白が大きい。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f6f69160b9a72dcf62481b33966dcffd65d360c3a242b105af2921abcb0a5622",
+      "liveImage": "tmp/audit32/live-07.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-年額-480.svg",
+      "svgDelta": "保証料6000円・支払単位年、２つの補償対象は保持。",
+      "currentObservation": "保証料6000・年額で両幅を目視。6000円／年と月額換算500円／月、エアコン全額・給湯器上限100000円を表示する。SVGの対象設備select／補償方式／上限の３列に対し、現行は設備別チェックの下へ方式・上限を配置し、全額補償の上限欄は表示しない。480も設備間の空白が大きい。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bbbd1402cdfb238f0b88fb2aa8dee142f38d5dac1963d05bcd76eae2d01c6075",
+      "liveImage": "tmp/audit32/live-08.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-提供なし-1440.svg",
+      "svgDelta": "提供チェックOFF。保証料500・単位月の欄を薄色disabledで残し、対象行は隠す。",
+      "currentObservation": "提供OFFの両幅を目視。現行は保証料500と単位の欄ごと隠し、「登録済みの保証料・補償内容は削除せず保持します」という短文へ置換する。SVGは500と月単位をdisabledの薄色入力として残す。旧物件別の保証値を開くdetailsは現行でも残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c8d8890f0a98ea76a57d26de39b9155f65ae596a1941b7838d9cd344f151c5ed",
+      "liveImage": "tmp/audit32/live-09.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-提供なし-480.svg",
+      "svgDelta": "提供チェックOFF。保証料500・単位月の欄を薄色disabledで残し、対象行は隠す。",
+      "currentObservation": "提供OFFの両幅を目視。現行は保証料500と単位の欄ごと隠し、「登録済みの保証料・補償内容は削除せず保持します」という短文へ置換する。SVGは500と月単位をdisabledの薄色入力として残す。旧物件別の保証値を開くdetailsは現行でも残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "68681e61735d5e7af8cc07281668194e5ecc5b3fd0dbbb574f7711b1d4c1e62f",
+      "liveImage": "tmp/audit32/live-10.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-新規受取割合0％-1440.svg",
+      "svgDelta": "更新料のオーナー受取割合0%、他の会社条件は通常を保持。",
+      "currentObservation": "0%を保存データに設定し取得。現行の0%入力と新規既定の説明は存在する。その他の配置差はB01〜B06。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "52383ce5b28cb921d3ae6e02c45f2362f0424e9bec6afcab68b52ef5eee77fbc",
+      "liveImage": "tmp/audit32/live-11.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-通常-1440.svg",
+      "svgDelta": "通常版。会社委託条件・８費目・保証対象２行・受取割合・影響表・保存前確認。",
+      "currentObservation": "通常1440／480全体をB01〜B06へ記録。保証の対象指定・入れ子・480影響表・保存操作の構成が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d9d73415c57729558d6fecc48f5f6e3e3ab0a8c52cfbc6e9a298267977ba5622",
+      "liveImage": "tmp/audit32/live-12.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/32-通常-480.svg",
+      "svgDelta": "通常版。会社委託条件・８費目・保証対象２行・受取割合・影響表・保存前確認。",
+      "currentObservation": "通常1440／480全体をB01〜B06へ記録。保証の対象指定・入れ子・480影響表・保存操作の構成が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "840c64df7972f390f206928f5d76192b7228aed1f5ab8c31050712aea3320c6f",
+      "liveImage": "tmp/audit32/live-13.png",
+      "actions": [],
+      "alerts": []
+    }
+  ]
+}

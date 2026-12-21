@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/46-参照先-1440.svg",
+      "svgDelta": "finish原本と同じ４履歴・選択充当のサンプル。罫線・ヘッダー右上と縦配置に描画差。",
+      "currentObservation": "SVG両方と通常画面の全体を目視。現在は履歴保存がないため空表示・操作disabled。履歴あり状態は再現不可で、後対応の利用者指定を維持。B01〜B02を参照。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "303cf91df3242bc6afc0b13e5b83352f55de6402f8ed5331f4cfdc900f5dc01d",
+      "liveImage": "tmp/audit46/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

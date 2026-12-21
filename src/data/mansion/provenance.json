@@ -1,0 +1,14 @@
+{
+  "modelVersion": "2026Q2-v2-be43b032",
+  "appModelSha256": "7334539100ac41dd90111529af02cc56ea31a9c25b74a29167a106670c018ba1",
+  "sourceCoverage": "2005Q3/2026Q2",
+  "dataSha256": {
+    "All_20053_20262.zip": "be43b0326877c97c515f43114d91a74dc2e18f077311bd25f31fc1e468154df7"
+  },
+  "source": "国土交通省 不動産情報ライブラリ・取引価格情報（公開CSV保存版）",
+  "sourceUrl": "https://www.reinfolib.mlit.go.jp/realEstatePrices/",
+  "snapshotUrl": "https://github.com/micoficial/soubacho/releases/tag/data-latest",
+  "demandSource": "one_room_market_database.xlsx / 2030〜2070年需要供給予測 / 29㎡以下民営借家推計",
+  "training": "2022〜2026年の拡張窓による時系列検証。参考上下限は実績/予測のP10/P90。",
+  "runtimeContents": "推論用指数・係数・近傍件数・検証倍率・物理需給比のみ。取引明細・再学習コードは含まない。"
+}

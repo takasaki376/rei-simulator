@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-05",
+  "entries": [
+    {
+      "from": "doc/figma-01-screen-prompt.md",
+      "to": "doc/old/figma-01-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "表示接続・SVGレイアウト復元完了"
+    },
+    {
+      "from": "doc/figma-02-property-conditions-prompt.md",
+      "to": "doc/old/figma-02-property-conditions-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-03-screen-prompt.md",
+      "to": "doc/old/figma-03-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-04-purchase-plan-prompt.md",
+      "to": "doc/old/figma-04-purchase-plan-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-12-screen-prompt.md",
+      "to": "doc/old/figma-12-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-13-financing-prompt.md",
+      "to": "doc/old/figma-13-financing-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-14-screen-prompt.md",
+      "to": "doc/old/figma-14-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-15-shared-finance-prompt.md",
+      "to": "doc/old/figma-15-shared-finance-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-16-screen-prompt.md",
+      "to": "doc/old/figma-16-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "データ接続完了"
+    },
+    {
+      "from": "doc/figma-17-screen-prompt.md",
+      "to": "doc/old/figma-17-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-18-screen-prompt.md",
+      "to": "doc/old/figma-18-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-19-screen-prompt.md",
+      "to": "doc/old/figma-19-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-23-screen-prompt.md",
+      "to": "doc/old/figma-23-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-24-screen-prompt.md",
+      "to": "doc/old/figma-24-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-26-screen-prompt.md",
+      "to": "doc/old/figma-26-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-27-screen-prompt.md",
+      "to": "doc/old/figma-27-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-28-screen-prompt.md",
+      "to": "doc/old/figma-28-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-29-screen-prompt.md",
+      "to": "doc/old/figma-29-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-31-screen-prompt.md",
+      "to": "doc/old/figma-31-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-32-screen-prompt.md",
+      "to": "doc/old/figma-32-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-33-screen-prompt.md",
+      "to": "doc/old/figma-33-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "データ接続完了"
+    },
+    {
+      "from": "doc/figma-34-screen-prompt.md",
+      "to": "doc/old/figma-34-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-35-screen-prompt.md",
+      "to": "doc/old/figma-35-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-36-screen-prompt.md",
+      "to": "doc/old/figma-36-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-39-screen-prompt.md",
+      "to": "doc/old/figma-39-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-40-screen-prompt.md",
+      "to": "doc/old/figma-40-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "SVG反映・既存操作接続完了"
+    },
+    {
+      "from": "doc/figma-41-screen-prompt.md",
+      "to": "doc/old/figma-41-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-42-screen-prompt.md",
+      "to": "doc/old/figma-42-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "SVG反映・既存データ接続完了"
+    },
+    {
+      "from": "doc/figma-45-screen-prompt.md",
+      "to": "doc/old/figma-45-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-46-screen-prompt.md",
+      "to": "doc/old/figma-46-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "UI反映完了・履歴機能は後続対応"
+    },
+    {
+      "from": "doc/figma-47-screen-prompt.md",
+      "to": "doc/old/figma-47-screen-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": "対応完了"
+    },
+    {
+      "from": "doc/figma-assessment-funding-prompt.md",
+      "to": "doc/old/figma-assessment-funding-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-bs-pl-cf-prompt.md",
+      "to": "doc/old/figma-bs-pl-cf-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-common-navigation-and-header-prompt.md",
+      "to": "doc/old/figma-common-navigation-and-header-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-forecast-scope-prompt.md",
+      "to": "doc/old/figma-forecast-scope-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-insurance-tax-cost-inputs-prompt.md",
+      "to": "doc/old/figma-insurance-tax-cost-inputs-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-legacy-maintenance-inputs-prompt.md",
+      "to": "doc/old/figma-legacy-maintenance-inputs-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-maintenance-warranty-inputs-prompt.md",
+      "to": "doc/old/figma-maintenance-warranty-inputs-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-period-schedule-prompt.md",
+      "to": "doc/old/figma-period-schedule-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-purchase-plan-prepayment-prompt.md",
+      "to": "doc/old/figma-purchase-plan-prepayment-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-remove-fixed-maintenance-reserve-prompt.md",
+      "to": "doc/old/figma-remove-fixed-maintenance-reserve-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/figma-units-input-structure-prompt.md",
+      "to": "doc/old/figma-units-input-structure-prompt.md",
+      "reason": "画面のReact反映・接続済み、または修正版に置き換わった過去の依頼。Figma反映完了の証明とはしない。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-12-design-review.md",
+      "to": "doc/old/v2-12-design-review.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-combined-input-fields.md",
+      "to": "doc/old/v2-combined-input-fields.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-design-presence-review.md",
+      "to": "doc/old/v2-design-presence-review.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-dropdown-comparison.md",
+      "to": "doc/old/v2-dropdown-comparison.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-export47-comparison.md",
+      "to": "doc/old/v2-export47-comparison.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-insurance-tax-cost-design.md",
+      "to": "doc/old/v2-insurance-tax-cost-design.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-item-comparison.md",
+      "to": "doc/old/v2-item-comparison.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-navigation-audit.md",
+      "to": "doc/old/v2-navigation-audit.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-react-added-ui-audit.md",
+      "to": "doc/old/v2-react-added-ui-audit.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-svg-layout-comparison.md",
+      "to": "doc/old/v2-svg-layout-comparison.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-input-connection-priorities.md",
+      "to": "doc/old/v2-input-connection-priorities.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    },
+    {
+      "from": "doc/v2-data-connection.md",
+      "to": "doc/old/v2-data-connection.md",
+      "reason": "過去の比較・接続・依頼整理。現行仕様ではなく調査時点の記録。",
+      "screenStatus": null
+    }
+  ],
+  "pending": [
+    "figma-30-screen-prompt.md",
+    "figma-48-screen-prompt.md",
+    "figma-49-screen-prompt.md",
+    "figma-n01-gross-yield-tool-prompt.md",
+    "figma-n02-loan-sale-comparison-prompt.md"
+  ]
+}

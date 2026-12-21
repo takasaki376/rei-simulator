@@ -1,0 +1,862 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/18-1440.svg",
+      "svgDelta": "通常新版の３区分サマリーがなく、表の先頭は家賃収入・運営費用・ローン返済。",
+      "currentObservation": "現行には３区分の行表示がある。初期列は現行も家賃が先頭だが空室リスクなど追加列もある。通常版との違いはB02／B05。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1b9508a3e6e9e798cd78e5544989ccd0ef1e5725bb69ab940e0b75d617381c08",
+      "liveImage": "tmp/audit18/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-480.svg",
+      "svgDelta": "通常新版の３区分サマリーがなく、表の先頭は家賃収入・運営費用・ローン返済。",
+      "currentObservation": "現行には３区分の行表示がある。初期列は現行も家賃が先頭だが空室リスクなど追加列もある。通常版との違いはB02／B05。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "91f4dfa93c289999542ffc922a3171ea69392691f63e9f9b069bfbf2108bd7a0",
+      "liveImage": "tmp/audit18/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-住民税・税累計を表示-480.svg",
+      "svgDelta": "固定の年度の右に満室時の年間家賃収入（円）・残り償却期間が見える位置。ファイル名の住民税だけを選んだ状態ではない。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に満室時の年間家賃収入・残り償却期間を表示できる。ファイル名の住民税列だけを選んだ状態ではない。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "cd6ef936c5d97c5fc3f9859746fc4b61d0fa90723430a751c7fe8d1dc1e38877",
+      "liveImage": "tmp/audit18/live-03.png",
+      "liveDetailImage": "tmp/audit18/table-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"grossRent\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"grossRent\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "grossRent",
+            "left": 3174,
+            "firstVisible": "満室時の年間家賃収入（円・空室反映前）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-償却・年齢を表示-480.svg",
+      "svgDelta": "固定年度の右に内部積立の末尾・積立後CF・累計CFが見える位置。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に内部積立を表示すると、次はSVGの積立後CFでなく「毎月の運用収支」「定期・一時的な収支」になる。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ad52baad92c1e218d2846d000a5348080733c7b4f0b3de55b06a58410d1c5ac2",
+      "liveImage": "tmp/audit18/live-04.png",
+      "liveDetailImage": "tmp/audit18/table-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"reserve\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"reserve\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "reserve",
+            "left": 1087,
+            "firstVisible": "内部積立（万円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-入力不足-1440.svg",
+      "svgDelta": "購入価格・建築年の不足案内と物件情報リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e0b17c342836fba9aca60fa6582a369a6c4487d8182b75747039772656c82892",
+      "liveImage": "tmp/audit18/live-05.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-入力不足-480.svg",
+      "svgDelta": "購入価格・建築年の不足案内と物件情報リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "59ab4dfa27c9ae3b025dd6787053c8e8fd5418a60b8d055736de0f7952d1d9b4",
+      "liveImage": "tmp/audit18/live-06.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-売却手取りを表示-480.svg",
+      "svgDelta": "固定年度の右に築年数・所得税等の増減が見える位置。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に築年数・所得税等の増減を表示できる。売却手取り列自体も後方に存在し、同じ画面幅で常時見えるわけではない。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d49e9e8349c128a8e0e55ce95f89c7b31e31eac70f4b7f420583bb15361d61d1",
+      "liveImage": "tmp/audit18/live-07.png",
+      "liveDetailImage": "tmp/audit18/table-07.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"buildingAge\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"buildingAge\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "buildingAge",
+            "left": 3626,
+            "firstVisible": "築年数（年）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-属性の未算出・対象外-480.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ce11a9b3a3d0e2992c52f5f39ed5c641a308ecb31374450a9afe4c3e05cad8f2",
+      "liveImage": "tmp/audit18/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll');if(e)e.scrollLeft=e.scrollWidth;return e?.scrollLeft})()",
+          "result": 4309
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-年次詳細を展開-1440.svg",
+      "svgDelta": "表下の2036年の年次詳細を開く。予測・年を説明し、2036のBS／PL／CFの３リンクと閉じる。",
+      "currentObservation": "2036年の年次詳細を開いて両幅を再取得。現行も表下の緑の帯に予測・年の説明とBS／PL／CFの３リンク、閉じる操作を表示する。480のリンクも縦積みであり、ここは欠落ではない。本文共通の余白と前後の追加説明は通常差B05〜B06。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fa3ca2d2b06790e22280013945c3d51a624240e3f62f009f9c6a8e64e187ec62",
+      "liveImage": "tmp/audit18/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const rows=[...document.querySelectorAll('[data-year]')],e=rows.find(e=>e.dataset.year==='2036')?.querySelector('button');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-年次詳細を展開-480.svg",
+      "svgDelta": "表下の2036年の年次詳細を開く。予測・年を説明し、2036のBS／PL／CFの３リンクと閉じる。",
+      "currentObservation": "2036年の年次詳細を開いて両幅を再取得。現行も表下の緑の帯に予測・年の説明とBS／PL／CFの３リンク、閉じる操作を表示する。480のリンクも縦積みであり、ここは欠落ではない。本文共通の余白と前後の追加説明は通常差B05〜B06。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "49d094e4d99ea72b04e94ab2c5c6068b9916f5432b209df6af1dd18492370f45",
+      "liveImage": "tmp/audit18/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const rows=[...document.querySelectorAll('[data-year]')],e=rows.find(e=>e.dataset.year==='2036')?.querySelector('button');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-所得税・住民税を表示-480.svg",
+      "svgDelta": "固定年度の右に金利範囲・満室家賃が見える位置。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に金利範囲と満室時の年間家賃収入が表示される。両列は存在するが列幅・見出しの高さは通常差B05。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "af00a362efa812ee36893d62541725bb3c9fc38cca9337e15af1d7e37fd686e3",
+      "liveImage": "tmp/audit18/live-11.png",
+      "liveDetailImage": "tmp/audit18/table-11.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"rate\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"rate\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "rate",
+            "left": 3029,
+            "firstVisible": "金利範囲（％）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-更新中-1440.svg",
+      "svgDelta": "最新結果を更新中、変更前を最新として表示しない案内。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2ac3c471988c55a186beb1093905438f8df37372d3904b1dc1130233dce62c3e",
+      "liveImage": "tmp/audit18/live-12.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-更新中-480.svg",
+      "svgDelta": "最新結果を更新中、変更前を最新として表示しない案内。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "00ceb0c3da9e068713176d90e600335a73cfa6f4291aa97c77fbcb6292355c6e",
+      "liveImage": "tmp/audit18/live-13.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-未登録-1440.svg",
+      "svgDelta": "対象物件は未登録、登録案内と空の表。年次データなしのリンク。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "d2fb38d895a3c5c7c3f76567588cd75546b742ece1678fee996e0e7381dc287b",
+      "liveImage": "tmp/audit18/live-14.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-未登録-480.svg",
+      "svgDelta": "対象物件は未登録、登録案内と空の表。年次データなしのリンク。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "05f6fba9ddc64b5d001b99cd2a2c5555ca4796e6c008ef8cd75ab8fac5773458",
+      "liveImage": "tmp/audit18/live-15.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-1440.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5a43884fb65e7950d4155055928d82145636cd09cdfdd908d61394dd2fe779a2",
+      "liveImage": "tmp/audit18/live-16.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-480.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "6c9e2d1bb2975984b7d2f414b59c1dd5e3f170d00d76dddc19ef87d8da4f04dc",
+      "liveImage": "tmp/audit18/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-満室家賃を表示-480.svg",
+      "svgDelta": "固定年度の右にローン返済の末尾・内部積立の増減・積立後CFが見える位置。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右にローン返済・内部積立が表示される。その右はSVGの積立後CFでなく毎月の運用収支・一時収支。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "15365ed9891bc7cf5e779a918d26f2674e6b879e8e3fa3ccf1230e4adef3b67b",
+      "liveImage": "tmp/audit18/live-18.png",
+      "liveDetailImage": "tmp/audit18/table-18.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"debt\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"debt\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "debt",
+            "left": 942,
+            "firstVisible": "ローン返済（万円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-税・売却・年次詳細を表示-1440.svg",
+      "svgDelta": "1440は金利・家賃満額・償却・年齢・築年・税へ、480は所得税等が最初に見える位置まで横スクロール。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。1440は金利範囲から住民税まで、480は所得税等・住民税が年度の右に見える位置で確認。追加費用列により全体の横幅がSVGより広い。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f1517ff90b50796e201e3b3f38aec833e02425de98fd2d202ab279aad668aa54",
+      "liveImage": "tmp/audit18/live-19.png",
+      "liveDetailImage": "tmp/audit18/table-19.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const rows=[...document.querySelectorAll('[data-year]')],e=rows.find(e=>e.dataset.year==='2036')?.querySelector('button');e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"rate\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"rate\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "rate",
+            "left": 3029,
+            "firstVisible": "金利範囲（％）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-税・売却・年次詳細を表示-480.svg",
+      "svgDelta": "1440は金利・家賃満額・償却・年齢・築年・税へ、480は所得税等が最初に見える位置まで横スクロール。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。1440は金利範囲から住民税まで、480は所得税等・住民税が年度の右に見える位置で確認。追加費用列により全体の横幅がSVGより広い。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0bbb0b9659dc3affdfea32f68730cd1d497fd372a4a50e289157d997d7d2d69a",
+      "liveImage": "tmp/audit18/live-20.png",
+      "liveDetailImage": "tmp/audit18/table-20.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const rows=[...document.querySelectorAll('[data-year]')],e=rows.find(e=>e.dataset.year==='2036')?.querySelector('button');e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"incomeTax\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"incomeTax\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "incomeTax",
+            "left": 3771,
+            "firstVisible": "所得税等の増減（支払年基準・円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-築年数を表示-480.svg",
+      "svgDelta": "固定年度の右に年末残債・金利範囲が見える位置。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に年末残債・金利範囲、その右に満室家賃を表示できる。築年数だけを残す操作ではない。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f87d7e65c01f9a00472cefe12dfe7999a4e388d1f731e61fb712190bcf203a44",
+      "liveImage": "tmp/audit18/live-21.png",
+      "liveDetailImage": "tmp/audit18/table-21.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"balance\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"balance\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "balance",
+            "left": 2884,
+            "firstVisible": "年末残債（万円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示列を一部非表示-1440.svg",
+      "svgDelta": "列設定を開いたまま、内部積立と残り償却期間だけOFF。残り14候補ON、表は確定収入・シミュレーションから。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列のうち内部積立・残り償却期間だけOFF、設定パネルは開いたままで両幅を再取得し目視。DOMでもOFFがその２候補だけであることを確認。候補はSVGの16に対し現行28で、確定・積立増減・空室・一時費用等が追加される。表にも残った追加列が表示される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "276ec5ba360c948643ed822afaefb7fca2953f7984dada668a315579a74589dd",
+      "liveImage": "tmp/audit18/live-22.png",
+      "liveDetailImage": "tmp/audit18/table-22.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const off=[\"内部積立\",\"残り償却期間\"];for(const e of document.querySelectorAll('.v2-annual18-columns input')){const want=!off.some(k=>e.getAttribute('aria-label')===k+'を表示');if(e.checked!==want)e.click();}return off})()",
+          "result": [
+            "内部積立",
+            "残り償却期間"
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示列を一部非表示-480.svg",
+      "svgDelta": "列設定を開いたまま、内部積立と残り償却期間だけOFF。残り14候補ON、表は確定収入・シミュレーションから。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列のうち内部積立・残り償却期間だけOFF、設定パネルは開いたままで両幅を再取得し目視。DOMでもOFFがその２候補だけであることを確認。候補はSVGの16に対し現行28で、確定・積立増減・空室・一時費用等が追加される。表にも残った追加列が表示される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bfb511854c467039469f633ddadb4227f5ceff0b96ad18ad356876dc4ed39875",
+      "liveImage": "tmp/audit18/live-23.png",
+      "liveDetailImage": "tmp/audit18/table-23.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const off=[\"内部積立\",\"残り償却期間\"];for(const e of document.querySelectorAll('.v2-annual18-columns input')){const want=!off.some(k=>e.getAttribute('aria-label')===k+'を表示');if(e.checked!==want)e.click();}return off})()",
+          "result": [
+            "内部積立",
+            "残り償却期間"
+          ]
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示列設定を展開-1440.svg",
+      "svgDelta": "表の直前に表示列のチェック群を展開。家賃・運営費・返済・積立・CF・残債・金利・家賃満額・償却・年齢・築年・税３種・売却の16候補を全ON。1440は２列、480は１列。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "設定パネルは通常画面で開く。現行候補は28項目で、初期選択は全ONではない。確定／積立増減／シミュレーション／一時費用等も候補にある。候補の削除は仕様判断が必要。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6e1c542a31a0c839261aa8bfbc84deda5c21c845509c0ad5601160dca7b5d8b8",
+      "liveImage": "tmp/audit18/live-24.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示列設定を展開-480.svg",
+      "svgDelta": "表の直前に表示列のチェック群を展開。家賃・運営費・返済・積立・CF・残債・金利・家賃満額・償却・年齢・築年・税３種・売却の16候補を全ON。1440は２列、480は１列。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "設定パネルは通常画面で開く。現行候補は28項目で、初期選択は全ONではない。確定／積立増減／シミュレーション／一時費用等も候補にある。候補の削除は仕様判断が必要。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "310285ced7c20ac06d5677fa59a0d31c8f02754e64276fb80860121f9faacee6",
+      "liveImage": "tmp/audit18/live-25.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示期間を展開-1440.svg",
+      "svgDelta": "予測・期間・列操作を1440でも縦積み。期間候補を白い枠に３行（全期間2027〜2036、2027〜2031、2032〜2036）で展開。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "期間操作でパネルを開いた。現行は開始年／終了年の２selectと全期間へ戻すボタンであり、前半／後半の３候補ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2eb9bb3f48689d29b4e9893bd1908185c0c26d053516208d5ca220a7bcca70cb",
+      "liveImage": "tmp/audit18/live-26.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"2026〜2056年⌄\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-表示期間を展開-480.svg",
+      "svgDelta": "予測・期間・列操作を1440でも縦積み。期間候補を白い枠に３行（全期間2027〜2036、2027〜2031、2032〜2036）で展開。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "期間操作でパネルを開いた。現行は開始年／終了年の２selectと全期間へ戻すボタンであり、前半／後半の３候補ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "74c16f76135ff0391e76ae879a1c1929d8b9c4223a4992d3ca789e4f278a7556",
+      "liveImage": "tmp/audit18/live-27.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"2026〜2056年⌄\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-計算エラー-1440.svg",
+      "svgDelta": "赤い計算結果取得失敗の案内と条件確認リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "cd85b5884d7049670d12594f063e0dc50ebdeeb508ecf29deebf27925ebce23d",
+      "liveImage": "tmp/audit18/live-28.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-計算エラー-480.svg",
+      "svgDelta": "赤い計算結果取得失敗の案内と条件確認リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e3e9e9f1819b6500987a7a2f62b81f792570dfb8c10540597e583250faa0d5ee",
+      "liveImage": "tmp/audit18/live-29.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-追加列・属性を表示-1440.svg",
+      "svgDelta": "固定年度の右に運営費用・ローン返済・内部積立が見える位置まで横スクロール。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に運営費用・ローン返済・内部積立を表示できる。その先に毎月の運用収支・一時収支・購入時自己負担などSVGにない列が挟まる。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9ae9fdaa7229319c50093f8906bfa8864aab6b43f953a229da662841224c8f45",
+      "liveImage": "tmp/audit18/live-30.png",
+      "liveDetailImage": "tmp/audit18/table-30.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"operating\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"operating\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "operating",
+            "left": 797,
+            "firstVisible": "運営費用（万円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-追加列・属性を表示-480.svg",
+      "svgDelta": "固定年度の右に運営費用・ローン返済・内部積立が見える位置まで横スクロール。通常の確定／シミュレーション先頭表示とは異なる。スクロールで隠れた列を削除された列と断定しない。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "全列を有効にし、SVGで実際に見える先頭列へ横スクロールして再取得。表を画面内に表示した画像を個別に目視。年度の右に運営費用・ローン返済・内部積立を表示できる。その先に毎月の運用収支・一時収支・購入時自己負担などSVGにない列が挟まる。列の有無と、スクロールで一時的に隠れた状態を区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7829252352a826fdc4293b92c519de51d8866c8b996ee99a3fe9b26f8eabd98c",
+      "liveImage": "tmp/audit18/live-31.png",
+      "liveDetailImage": "tmp/audit18/table-31.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll'),h=e?.querySelector('thead [data-column=\"operating\"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:\"operating\",left:e?.scrollLeft,firstVisible:h?.textContent}})()",
+          "result": {
+            "key": "operating",
+            "left": 797,
+            "firstVisible": "運営費用（万円）"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-通常-1440.svg",
+      "svgDelta": "通常版。３区分５カード、初期表は確定収入・シミュレーション・通常収支・一時収支、480の５つの末尾リンクは縦積み。",
+      "currentObservation": "通常1440／480を全体目視しB01〜B06に記録。現行のサマリーは５行、初期列は家賃から、末尾リンクは480でも横に折り返す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2e6a8b1d5c8ec014616b11495178a7349ba9cec557c43de89f0d9ab3a2e4402e",
+      "liveImage": "tmp/audit18/live-32.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-通常-480.svg",
+      "svgDelta": "通常版。３区分５カード、初期表は確定収入・シミュレーション・通常収支・一時収支、480の５つの末尾リンクは縦積み。",
+      "currentObservation": "通常1440／480を全体目視しB01〜B06に記録。現行のサマリーは５行、初期列は家賃から、末尾リンクは480でも横に折り返す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d984ab30b9bc1b26546926512cecd8598d1d319ec34194ba8bfe40a795c3c6a6",
+      "liveImage": "tmp/audit18/live-33.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-３区分内訳展開-1440.svg",
+      "svgDelta": "３区分サマリーと同じカード内で11行の費目別内訳を展開。金額区分／項目／金額、480は表だけ横スクロール。",
+      "currentObservation": "３区分detailsを開き両幅を再取得・目視。現行はサマリーと別枠の３列表。480では金額列が右へ切れ、MoneyClassificationPanelと共通CSSにも表用の横スクロール枠がない。SVGのサマリー内・表だけ横スクロールとは異なる。行数や費目は実データ依存のため11行固定にしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8f284b5cb6cadc85286d8a02c8f5e880dee7815636d98aa316edff12ae3eec6e",
+      "liveImage": "tmp/audit18/live-34.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/18-３区分内訳展開-480.svg",
+      "svgDelta": "３区分サマリーと同じカード内で11行の費目別内訳を展開。金額区分／項目／金額、480は表だけ横スクロール。",
+      "currentObservation": "３区分detailsを開き両幅を再取得・目視。現行はサマリーと別枠の３列表。480では金額列が右へ切れ、MoneyClassificationPanelと共通CSSにも表用の横スクロール枠がない。SVGのサマリー内・表だけ横スクロールとは異なる。行数や費目は実データ依存のため11行固定にしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3025520a2eb6bbc004173286165efd9c18641b23f281ca5b626615d8621b4b60",
+      "liveImage": "tmp/audit18/live-35.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,874 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/45-2045年末までの累計を選択-1440.svg",
+      "svgDelta": "集計年2045。オーナー1750万・他物件875万・合計2625万へ変更し、円と凡例・年月見出しも更新。",
+      "currentObservation": "2045年へ切り替えた両幅全体を目視。ナビの指定年、集計select、３枚の累計カードの説明、円グラフ見出しと横の累計説明が2045年末へ更新される。現行のオーナー1,630.44万円・他物件655.73万円・合計2,286.17万円は分離データの計算結果でありSVGの1,750万等へ値合わせしない。現行は正額10費目だけで、SVGの16費目固定とは件数・円の比率が異なる。凡例の大きい行間は通常版B02の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "61f21f27daaabb6efc8cb43851d539a48b08e419896c68ebe1c7f02e961386d4",
+      "liveImage": "tmp/audit45/live-01.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2045';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-2045年末までの累計を選択-480.svg",
+      "svgDelta": "集計年2045。オーナー1750万・他物件875万・合計2625万へ変更し、円と凡例・年月見出しも更新。",
+      "currentObservation": "2045年へ切り替えた両幅全体を目視。ナビの指定年、集計select、３枚の累計カードの説明、円グラフ見出しと横の累計説明が2045年末へ更新される。現行のオーナー1,630.44万円・他物件655.73万円・合計2,286.17万円は分離データの計算結果でありSVGの1,750万等へ値合わせしない。現行は正額10費目だけで、SVGの16費目固定とは件数・円の比率が異なる。凡例の大きい行間は通常版B02の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "32d53094c37ff069be428fe1d93adba0fcd094b84ea5a1109011717d302f0875",
+      "liveImage": "tmp/audit45/live-02.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2045';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-ローン利息のホバー・タップ内訳-1440.svg",
+      "svgDelta": "ローン利息150万・9.4%の選択帯、利息行の選択枠。1440マウスオーバー中／480タップ中。",
+      "currentObservation": "家賃を低くした分離データで再試行し、利息の正額と選択操作trueを取得。両幅の選択帯と凡例の枠を目視。SVGの全幅緑帯に対し現行は1440でドーナツ右側だけの灰色帯。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "70aec54760e6a8c09853af9e7d182f8923b327e2da248634375f58dfc951f52d",
+      "liveImage": "tmp/audit45/live-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-category=loanInterest]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "ローン利息累計拠出額：1,076万円／割合：23.5％対象：2040年末まで／オーナー拠出のみ選択を閉じる ×",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-ローン利息のホバー・タップ内訳-480.svg",
+      "svgDelta": "ローン利息150万・9.4%の選択帯、利息行の選択枠。1440マウスオーバー中／480タップ中。",
+      "currentObservation": "家賃を低くした分離データで再試行し、利息の正額と選択操作trueを取得。両幅の選択帯と凡例の枠を目視。SVGの全幅緑帯に対し現行は1440でドーナツ右側だけの灰色帯。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d234739a6aa202916f4c39044acacd657fb6938ec9296aff7129c843d9e53bb2",
+      "liveImage": "tmp/audit45/live-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-category=loanInterest]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "ローン利息累計拠出額：1,076万円／割合：23.5％対象：2040年末まで／オーナー拠出のみ選択を閉じる ×",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+      "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
+      "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "7a3d937828c844e1485227fdbf87dacedf29e4edfa6ebcfa87e7f0edc2dab6a7",
+      "liveImage": "tmp/audit45/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+      "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
+      "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5d8d7c8b83f82d1b5ed20343ea296d93d578ec54664144e74817b38359a60fa6",
+      "liveImage": "tmp/audit45/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-全明細と集計対象の説明を展開-1440.svg",
+      "svgDelta": "資金源ドーナツ、購入３行と合計、充当２行、集計対象の詳説を同時展開。480は購入・充当を行カード化。",
+      "currentObservation": "４つの開く操作が成功し両幅全体を目視。資金源図はある。480の購入と充当は行カードでなく横スクロール表。集計説明は緑帯内に白枠を追加。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "190e5410b77b2a6adf1ee86341690c9a447fb92f19a5be95ce3a3d59040fe909",
+      "liveImage": "tmp/audit45/live-07.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"購入時の自己負担\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"物件からの\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"集計対象の説明\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-全明細と集計対象の説明を展開-480.svg",
+      "svgDelta": "資金源ドーナツ、購入３行と合計、充当２行、集計対象の詳説を同時展開。480は購入・充当を行カード化。",
+      "currentObservation": "４つの開く操作が成功し両幅全体を目視。資金源図はある。480の購入と充当は行カードでなく横スクロール表。集計説明は緑帯内に白枠を追加。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d00c1c12506ca6f41e54f8f3d4269094b55db68ad189bc9d07a6fc13e1892e8b",
+      "liveImage": "tmp/audit45/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"購入時の自己負担\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"物件からの\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"集計対象の説明\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-出力・コピーの選択肢展開-1440.svg",
+      "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
+      "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e6208cabfeee7e0d2e8073093d0ba2f69773661177ef04dd07710dc1de9f460f",
+      "liveImage": "tmp/audit45/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='出力・コピー');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-出力・コピーの選択肢展開-480.svg",
+      "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
+      "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "535ae8e9fcdeceb901b4ebda4874d10a737fc618932262fd069a12eaf3d76ace",
+      "liveImage": "tmp/audit45/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='出力・コピー');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-指定年までの集計対象なし-1440.svg",
+      "svgDelta": "2026年までに対象物件・明細なし。対象外を算定済み0円と区別する案内。",
+      "currentObservation": "全物件の購入を2027年以降にして2026年を指定し、両幅目視。現行は対象なしを専用表示せず「算定済み：0円」と表示する。SVGの対象なし／算定済み0の区別は通常モードにない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1524d8f47c4d553c0604acb747cd402488ad7d70eb1abc2c90d46601fef564e8",
+      "liveImage": "tmp/audit45/live-11.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2026';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-指定年までの集計対象なし-480.svg",
+      "svgDelta": "2026年までに対象物件・明細なし。対象外を算定済み0円と区別する案内。",
+      "currentObservation": "全物件の購入を2027年以降にして2026年を指定し、両幅目視。現行は対象なしを専用表示せず「算定済み：0円」と表示する。SVGの対象なし／算定済み0の区別は通常モードにない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1bff009eeb4aa219b0e63eb18d09e4ec82e2d4871bb4578fd5bb7c87f050e453",
+      "liveImage": "tmp/audit45/live-12.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2026';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-物件からの資金充当明細を展開-1440.svg",
+      "svgDelta": "充当明細だけ展開。実行月・方向・金額・種類の４列、未設定の参考例１行、480は行カード。",
+      "currentObservation": "充当だけ開いた両幅を目視。現行は実行済み正額行だけで、480も横スクロール表。資金源と購入は閉状態。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d9f6ec76e8a963e3c6b188e8366ad127e9b03b3ea6bd9ad2af04959bd975c168",
+      "liveImage": "tmp/audit45/live-13.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"物件からの\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-物件からの資金充当明細を展開-480.svg",
+      "svgDelta": "充当明細だけ展開。実行月・方向・金額・種類の４列、未設定の参考例１行、480は行カード。",
+      "currentObservation": "充当だけ開いた両幅を目視。現行は実行済み正額行だけで、480も横スクロール表。資金源と購入は閉状態。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "65d4ea062385e661136f67e483c023a67ca21db7bdf463fdf92e9e3275d48ae9",
+      "liveImage": "tmp/audit45/live-14.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"物件からの\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-算定済み0円・拠出なし-1440.svg",
+      "svgDelta": "累計0円、ドーナツなし、合計0円、資金源も0で展開し図を出さない。",
+      "currentObservation": "初期拠出0・家賃で全運営費を賄える分離条件とし、累計３項目0・ドーナツなしを両幅目視。資金源も展開して0の案内を確認。SVGの「合計0円」太字はなく、中央の「この年までのオーナー拠出はありません。算定済み：0円」。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "81e82ddce6a4373fb4fe1a3f97ee00d48086c3f2a4001438ed7929f70f04ee4c",
+      "liveImage": "tmp/audit45/live-15.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-算定済み0円・拠出なし-480.svg",
+      "svgDelta": "累計0円、ドーナツなし、合計0円、資金源も0で展開し図を出さない。",
+      "currentObservation": "初期拠出0・家賃で全運営費を賄える分離条件とし、累計３項目0・ドーナツなしを両幅目視。資金源も展開して0の案内を確認。SVGの「合計0円」太字はなく、中央の「この年までのオーナー拠出はありません。算定済み：0円」。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b8efc19b52ea7fd1fd7ad1473727bfd634d8f4b86a0e614da14d89d00420eba8",
+      "liveImage": "tmp/audit45/live-16.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-計算結果の取得エラー-1440.svg",
+      "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
+      "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "85a8c4384e9ab34170f81bf0c5994b3e0c22c08563a30aaa910279d72a775e8a",
+      "liveImage": "tmp/audit45/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-計算結果の取得エラー-480.svg",
+      "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
+      "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2e7c47efab7f6902bf5b55bed111371ed1ee3a073484cb29b70d5ea3bb1607b1",
+      "liveImage": "tmp/audit45/live-18.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-費目別内訳更新中-1440.svg",
+      "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
+      "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "dd86c2d4b96d0526178677423114fac7574accfdaff45cf1200c3122cce54162",
+      "liveImage": "tmp/audit45/live-19.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-費目別内訳更新中-480.svg",
+      "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
+      "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ac78d14f2f56d3fea72d24b23cb9262a93af8b0583e125ef20f6a350950e10c6",
+      "liveImage": "tmp/audit45/live-20.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-費目別内訳未算出-1440.svg",
+      "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
+      "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "28496bc11ccb667e501430b56869ab5d907146581fb5e878c5b1a1e9c2435659",
+      "liveImage": "tmp/audit45/live-21.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-費目別内訳未算出-480.svg",
+      "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
+      "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "8b91a217f8c5dc797c9428ecc4f430b6ecd075372ab770f5c8a4062f4e4849b7",
+      "liveImage": "tmp/audit45/live-22.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-資金源別の構成を展開-1440.svg",
+      "svgDelta": "資金源だけ展開。オーナー66.7%／他物件33.3%のドーナツ、凡例と横帯。",
+      "currentObservation": "資金源だけ開いた両幅を目視。図・凡例・横帯があり、購入と充当は閉じたまま。共通の余白・状態マークはB03の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fabcc9329c197c2779539fc10489dd70c44b1a8fbee5331d92df35adda3c2221",
+      "liveImage": "tmp/audit45/live-23.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-資金源別の構成を展開-480.svg",
+      "svgDelta": "資金源だけ展開。オーナー66.7%／他物件33.3%のドーナツ、凡例と横帯。",
+      "currentObservation": "資金源だけ開いた両幅を目視。図・凡例・横帯があり、購入と充当は閉じたまま。共通の余白・状態マークはB03の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0e3c08b711d9346fb7709c1acced5966469dd1b767b463519349e3674094a349",
+      "liveImage": "tmp/audit45/live-24.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"資金源別\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-購入時の自己負担明細を展開-1440.svg",
+      "svgDelta": "購入明細だけ展開。３購入と合計の４列表、480は各行をカードへ変換。",
+      "currentObservation": "購入だけ開いた両幅を目視。1440の４列表と合計は存在、480はカードでなく横スクロール表。他の２明細は閉状態。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fbb057a724fd996d2e093f949fbc2675066c3e664e4916ddff89d7fc9bb18244",
+      "liveImage": "tmp/audit45/live-25.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"購入時の自己負担\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-購入時の自己負担明細を展開-480.svg",
+      "svgDelta": "購入明細だけ展開。３購入と合計の４列表、480は各行をカードへ変換。",
+      "currentObservation": "購入だけ開いた両幅を目視。1440の４列表と合計は存在、480はカードでなく横スクロール表。他の２明細は閉状態。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "097d4609c935bebaf20872c755503077c51fad85c6d0fef6c8fe5c1b0f718665",
+      "liveImage": "tmp/audit45/live-26.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"購入時の自己負担\"));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-通常-1440.svg",
+      "svgDelta": "2040年。その年の３区分５カードと、2040年までの累計３カード・ドーナツ・16費目凡例、３つの閉じた明細。",
+      "currentObservation": "通常両幅全体を目視。３区分の期間・配置、凡例の行高、閉状態文言、説明枠の差をB01〜B03へ記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bb4e562ad809958727b7633d8874500b047587893f8f32ac08e7f35d64dfcf44",
+      "liveImage": "tmp/audit45/live-27.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-通常-480.svg",
+      "svgDelta": "2040年。その年の３区分５カードと、2040年までの累計３カード・ドーナツ・16費目凡例、３つの閉じた明細。",
+      "currentObservation": "通常両幅全体を目視。３区分の期間・配置、凡例の行高、閉状態文言、説明枠の差をB01〜B03へ記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "baad793e0c530dc7e73ba3ab664a75af386d3b7357b3e9f86f71cd848e5f83b8",
+      "liveImage": "tmp/audit45/live-28.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年の入力エラー-1440.svg",
+      "svgDelta": "集計年2040.5を保持し整数エラー、金額—、専用の集計年エラー案内。",
+      "currentObservation": "通常モードの集計selectとソースを確認。選択肢は計算済み年の整数のみで、自由入力や2040.5の候補がなく、SVGの小数を保持する赤枠入力は操作できない。小数エラー専用の案内はpreview分岐だけで、通常モードにはない。これは入力UIの表現範囲の差であり正常値の画面を小数エラーとして扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e0e0e52d2af454039677728f635ef94fdf7a43611c36d3fde7a39d3ef2d781eb",
+      "liveImage": "tmp/audit45/live-29.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年の入力エラー-480.svg",
+      "svgDelta": "集計年2040.5を保持し整数エラー、金額—、専用の集計年エラー案内。",
+      "currentObservation": "通常モードの集計selectとソースを確認。選択肢は計算済み年の整数のみで、自由入力や2040.5の候補がなく、SVGの小数を保持する赤枠入力は操作できない。小数エラー専用の案内はpreview分岐だけで、通常モードにはない。これは入力UIの表現範囲の差であり正常値の画面を小数エラーとして扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "76547371943692de7256405eefd1c64d5b339eb7f1ab06fc7766e2a24c502746",
+      "liveImage": "tmp/audit45/live-30.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年の選択肢展開-1440.svg",
+      "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
+      "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a091c5bc8eea239657b3d94db64ce31595e2cf2d70f6b8ea82d2ac4b8d867b4a",
+      "liveImage": "tmp/audit45/live-31.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "select",
+          "label": "集計する年",
+          "result": {
+            "x": 247,
+            "y": 470.40625,
+            "w": 1123,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年の選択肢展開-480.svg",
+      "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
+      "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e6dd4e678fd36d2500a10d879041a37e65076cd4dd1138e5cf25ad3f1e0413cd",
+      "liveImage": "tmp/audit45/live-32.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "select",
+          "label": "集計する年",
+          "result": {
+            "x": 35,
+            "y": 525.71875,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年未登録-1440.svg",
+      "svgDelta": "年未登録、金額—、年を選ぶ案内。0年・0円にしない。",
+      "currentObservation": "通常モードの集計selectとソースを確認。計算結果があれば末年へフォールバックし、未登録という空の選択肢はない。SVGの年未登録の案内はpreview分岐だけ。結果がない場合の空selectとは別条件であり、通常結果を保持した年未登録状態のUIは実装されていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f9b114a108a61a6b871b3b31cdfe9d489333d7ab653f6d7b02da4ecfebb4ae12",
+      "liveImage": "tmp/audit45/live-33.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-集計年未登録-480.svg",
+      "svgDelta": "年未登録、金額—、年を選ぶ案内。0年・0円にしない。",
+      "currentObservation": "通常モードの集計selectとソースを確認。計算結果があれば末年へフォールバックし、未登録という空の選択肢はない。SVGの年未登録の案内はpreview分岐だけ。結果がない場合の空selectとは別条件であり、通常結果を保持した年未登録状態のUIは実装されていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8a6f0f26edf7282e164825ee14e8d7c861bc93429cbbc5df072fc332ae31dd3c",
+      "liveImage": "tmp/audit45/live-34.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-頭金のホバー・タップ内訳-1440.svg",
+      "svgDelta": "頭金400万・25%の選択帯と頭金行の緑枠。",
+      "currentObservation": "頭金フォーカス操作成功、両幅の表示を目視。現行は1440で合計右側の灰色帯、SVGはグラフ下全幅の緑帯。閉じるは現行内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b2f01c38e7ea2ff2768966957295df4434a382aec1de36e226c70c43b6be735d",
+      "liveImage": "tmp/audit45/live-35.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-category=initialDown]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "頭金累計拠出額：900万円／割合：55.3％対象：2040年末まで／オーナー拠出のみ選択を閉じる ×",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-頭金のホバー・タップ内訳-480.svg",
+      "svgDelta": "頭金400万・25%の選択帯と頭金行の緑枠。",
+      "currentObservation": "頭金フォーカス操作成功、両幅の表示を目視。現行は1440で合計右側の灰色帯、SVGはグラフ下全幅の緑帯。閉じるは現行内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b8ab0cb9ee4e1138c760f6a9fe8cfcf35c92b218d706c86c430615d0abeaf5e0",
+      "liveImage": "tmp/audit45/live-36.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-category=initialDown]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "頭金累計拠出額：900万円／割合：55.3％対象：2040年末まで／オーナー拠出のみ選択を閉じる ×",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-３区分内訳展開-1440.svg",
+      "svgDelta": "その年の３区分サマリーに金額区分・項目・金額の11行表を追加。",
+      "currentObservation": "対象detailsはなく開く操作false。両幅のSVG固有表と通常画面・ソースを照合し、現行は指定年までの購入計画CF累計５行のみであることを確認。SVGのその年の５カードと11行の年額費目表は通常モードに存在しない。累計と単年の対象期間の差を通常B01とともに記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9c4a60727e82c2a4d16659cf559c179cd756da5106372ab6f865028e01b91a72",
+      "liveImage": "tmp/audit45/live-37.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"区分\"));if(e)e.open=true;return !!e})()",
+          "result": false
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/45-３区分内訳展開-480.svg",
+      "svgDelta": "その年の３区分サマリーに金額区分・項目・金額の11行表を追加。",
+      "currentObservation": "対象detailsはなく開く操作false。両幅のSVG固有表と通常画面・ソースを照合し、現行は指定年までの購入計画CF累計５行のみであることを確認。SVGのその年の５カードと11行の年額費目表は通常モードに存在しない。累計と単年の対象期間の差を通常B01とともに記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "51603606ce4d0cecbad9bba943e14a50e268f07b1add9af7acb3ebd5142cffe7",
+      "liveImage": "tmp/audit45/live-38.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes(\"区分\"));if(e)e.open=true;return !!e})()",
+          "result": false
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

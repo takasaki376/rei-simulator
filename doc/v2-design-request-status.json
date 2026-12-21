@@ -1,0 +1,1254 @@
+{
+  "scope": "2026-11-27に整理した画面別修正一式。過去の部分修正の完了とは区別する。",
+  "screens": {
+    "12": {
+      "status": "対応完了",
+      "prompt": "old/figma-12-screen-prompt.md",
+      "promptStatus": "修正版反映・確認済み",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "モデル入力の簡略配置。参考情報帯・価格結果の横列が未復元。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "既存モデル推論を表示接続済み。計算変更なし・売却条件への反映は今回対象外。",
+      "review": "old/v2-12-design-review.md",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-12-revision.mjs",
+        "node scripts/check-v2-connected-inputs.mjs",
+        "npm run build",
+        "scripts/check-v2-model-assessment.mjs",
+        "scripts/check-v2-43-44-results.mjs"
+      ]
+    },
+    "13": {
+      "status": "対応完了",
+      "prompt": "old/figma-13-financing-prompt.md",
+      "updatedAt": "2026-11-28",
+      "note": "修正版32 SVGをアーカイブし比較用Reactへ反映・確認済み。下書き保存削除。通常保存とD01・D03の保留を維持。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-13-revision.mjs",
+        "node scripts/check-v2-15-revision.mjs",
+        "node scripts/check-v2-connected-inputs.mjs",
+        "node scripts/check-v2-13-normal.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用の見出し・設定参照欄・２列配置が未復元。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "normalLayout": "Finance13DataPageで通常画面の専用レイアウトも復元。D01/D03は保留。",
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      }
+    },
+    "14": {
+      "status": "対応完了",
+      "prompt": "old/figma-14-screen-prompt.md",
+      "promptStatus": "追加依頼不要（既存データ接続完了）",
+      "updatedAt": "2026-12-02",
+      "headerLayout": "指定SVGに合わせ復元済み。上部の共通物件選択・再読込を撤去。",
+      "note": "既存項目の表示・更新・自動保存・再読込、評価点・確認率・資金計画サマリーは接続済み。年次表等の追加UIと49の書類別データは別課題。旧ステータスの更新漏れを訂正。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-02-14-headers.mjs",
+        "node scripts/check-v2-connected-inputs.mjs",
+        "npm run build",
+        "scripts/check-v2-model-assessment.mjs",
+        "scripts/check-v2-43-44-results.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": false,
+        "bodyNote": "既存評価点・確認率・資金計画サマリーは接続済み。資金年次表・別ダイアログの追加は別機能として管理。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "inputTabAlignment": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のヘッダ寸法・上下タブ間隔へ統一。下段３リンクを表示し追加リンクなし。比較用の保存カードをタブ下へ移動。",
+        "verification": "check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "dataConnection": {
+        "status": "done",
+        "verifiedAt": "2026-12-02",
+        "evidence": [
+          "src/v2/screens/14-assessment/AssessmentDataPage.tsx",
+          "scripts/check-v2-model-assessment.mjs"
+        ],
+        "verification": "既存ブラウザ検証を再実行。全入力領域の編集・0円保持・別物件分離・再読込・1440/480pxを確認。"
+      }
+    },
+    "15": {
+      "status": "対応完了",
+      "prompt": "old/figma-15-shared-finance-prompt.md",
+      "updatedAt": "2026-11-27",
+      "note": "修正版29 SVGをアーカイブし、比較用Reactへ反映・確認済み。通常モードは既存保存接続を維持しタブと入力ステップを復元。D01・D03の編集保存・自動算出は別管理。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-15-revision.mjs",
+        "node scripts/check-v2-connected-inputs.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "共通欄の撤去と、SVG固有の設定選択・保存操作の復元は別。後者と２列配置が残る。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "inputTabAlignment": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のヘッダ寸法・上下タブ間隔へ統一。下段３リンクを表示し追加リンクなし。比較用の保存カードをタブ下へ移動。",
+        "verification": "check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      }
+    },
+    "16": {
+      "status": "データ接続完了",
+      "prompt": "old/figma-16-screen-prompt.md",
+      "promptStatus": "データ接続の追加依頼不要（配置照合は別管理）",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "指定SVGに合わせ見出し・補足・結果ボタン・物件３タブ・条件３ステップ・注意欄を復元。条件/融資/結果へ戻れる。本文の台数参照・保証・結果側列等の配置復元は残る。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "headerLayout": "2026-11-27 指定SVGの上部と戻る導線を復元済み",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-16-navigation.mjs"
+      ],
+      "inputTabAlignment": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のヘッダ寸法・上下タブ間隔へ統一。下段３リンクを表示し追加リンクなし。比較用の保存カードをタブ下へ移動。",
+        "verification": "check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "note": "既存入力の表示・更新・保存と、故障予定・保証額・自己負担・内部積立・手残りの計算結果表示は接続済み。以前の原本配置の確認課題は別管理。",
+      "dataConnection": {
+        "status": "done",
+        "verifiedAt": "2026-12-02",
+        "evidence": [
+          "src/v2/common/maintenance/MaintenanceDataPage.tsx",
+          "src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx",
+          "scripts/check-v2-16-data.mjs"
+        ],
+        "verification": "既存ブラウザ検証を再実行。旧登録値・２回目同額・共通単価周期・故障総額／補償／負担・内部積立・保存再読込・未知キー保持・1440/480pxが成功。"
+      }
+    },
+    "17": {
+      "status": "対応完了",
+      "prompt": "old/figma-17-screen-prompt.md",
+      "promptStatus": "使用済みのプロンプト",
+      "updatedAt": "2026-11-28",
+      "note": "原本配置を維持し５系列・内訳・損益分岐を実表示。月次合計と年次結果の整合を確認。",
+      "displayConnection": "年次/月次の共通計算データ供給を接続済み",
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs（391 passed）",
+        "node scripts/check-v2-17-data.mjs",
+        "node scripts/check-v2-17-revision.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "既存５系列配置に年/月の実データ供給を接続済み。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "18": {
+      "status": "対応完了",
+      "prompt": "old/figma-18-screen-prompt.md",
+      "promptStatus": "修正版反映・確認済み",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常画面は保存データの簡略・待機表示。SVGの専用明細・結果レイアウトは未接続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "31 SVGを反映。既存16列と共通結果、期間・表示列・年次詳細を接続。標準予測と原本にない旧専用列は保留。",
+      "verification": [
+        "scripts/check-v2-18-data.mjs",
+        "src/annual18Data.test.ts"
+      ],
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "19": {
+      "status": "対応完了",
+      "prompt": "old/figma-19-screen-prompt.md",
+      "promptStatus": "修正版反映・確認済み",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "topGenericToolbar": "なし",
+        "removed": true,
+        "bodyNote": "原本のグループ別月次表、列設定、期間設定、該当年詳細を通常画面へ反映済み。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "34 SVGを反映。29列を共通月次計算へ接続。年・期間・列・グループ移動と該当年詳細、２幅、保存非変更を検証。標準は既存保留。",
+      "verification": [
+        "scripts/check-v2-19-data.mjs",
+        "src/monthly19Data.test.ts",
+        "405 unit tests"
+      ],
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "20": {
+      "status": "原本レイアウト復元・表示接続完了",
+      "prompt": null,
+      "updatedAt": "2026-11-28",
+      "displayConnection": "共通計算へ接続済み",
+      "note": "Bs20Pageで原本の状態帯・３サマリー・左右BS・メンテ３列明細を復元。実年へ切替・既存値と階層付きコピーを維持。",
+      "verification": [
+        "scripts/check-v2-20-data.mjs",
+        "scripts/check-v2-financial-results.mjs",
+        "scripts/check-v2-18-data.mjs",
+        "403 unit tests"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "原本の状態帯・左右BS・３サマリー・３列の積立明細へ復元。対象年選択とコピーを維持。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "21": {
+      "status": "表示接続対応完了",
+      "prompt": null,
+      "updatedAt": "2026-11-27",
+      "displayConnection": "共通計算へ接続済み",
+      "note": "年次BS/PL/CF・税の支払年、またはNISA利益/投資元本/待機現金を共通計算から表示。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-financial-results.mjs",
+        "node scripts/run-unit-tests.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "実計算は接続済み。SVGの状態帯・結果カード・表の順序と配置差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "22": {
+      "status": "表示接続対応完了",
+      "prompt": null,
+      "updatedAt": "2026-11-27",
+      "displayConnection": "共通計算へ接続済み",
+      "note": "年次BS/PL/CF・税の支払年、またはNISA利益/投資元本/待機現金を共通計算から表示。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-financial-results.mjs",
+        "node scripts/run-unit-tests.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "実計算は接続済み。SVGの状態帯・結果カード・表の順序と配置差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "23": {
+      "status": "対応完了",
+      "prompt": "old/figma-23-screen-prompt.md",
+      "promptStatus": "修正版反映・確認済み",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "bodyNote": "指定1440原本の切替・サマリー・カード・表・コピー位置と列幅を再照合して修正。通常データ行数と共通コピーを維持。",
+        "evidence": [
+          "src/v2/screens/23-income-details/Income23Page.tsx",
+          "src/v2/common/styles/v2.css",
+          "scripts/check-v2-23-layout.mjs",
+          "scripts/check-v2-23-data.mjs"
+        ]
+      },
+      "note": "修正版２SVGを反映し、実データの費目行・年／３モード・全期間コピーへ接続。コピー前プレビューなし。既存TSVとの完全一致、２幅、保存非変更を検証。",
+      "verification": [
+        "scripts/check-v2-23-data.mjs",
+        "src/income23Data.test.ts",
+        "407 unit tests"
+      ],
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "24": {
+      "status": "対応完了",
+      "prompt": "old/figma-24-screen-prompt.md",
+      "promptStatus": "依頼文作成済み",
+      "updatedAt": "2026-11-27",
+      "displayConnection": "既存予測の入力保存を維持。D02の売却年月・費用編集を接続。D06・適用結果詳細は別課題。",
+      "note": "48 SVGをReact反映。自動保存・参照元・年/月カレンダー・予測別売却条件・家賃/金利の独立期間・共通参照・３列比較枠。旧版同名４点をrevisionsへ保持。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-24-revision.mjs",
+        "node scripts/check-v2-connected-inputs.mjs",
+        "node scripts/run-unit-tests.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "見出し後の専用再読込欄はSVG内にあるため維持。標準等の保留は継続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      }
+    },
+    "25": {
+      "status": "表示接続対応完了",
+      "prompt": null,
+      "updatedAt": "2026-11-27",
+      "displayConnection": "共通計算へ接続済み",
+      "note": "SVGの初期配置へ復元。共通計算・保存を維持。グラフは閉じた詳細に保持。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-financial-results.mjs",
+        "node scripts/run-unit-tests.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "今回復元：戻るリンク→見出し→３サマリー→比較条件→比較表。既存の年次グラフは閉じた詳細へ。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "resultTabs": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "利用者指定で共通８タブ（家賃・支出明細含む）を表示し、23と相互切替。年・予測と保存非変更を検証。",
+        "evidence": [
+          "src/v2/common/navigation/ResultTabs.tsx",
+          "scripts/check-v2-result-tabs.mjs"
+        ]
+      },
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "26": {
+      "status": "対応完了",
+      "prompt": "old/figma-26-screen-prompt.md",
+      "promptStatus": "原本復元・既存結果表示済み（追加依頼不要）",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "topGenericToolbar": "なし",
+        "bodyNote": "SVG原本のサマリー・根拠２表へ復元。実データの費目行を追加。"
+      },
+      "note": "OperatingBasis26DataPageでSVGの３サマリー・２表を復元。画面01と同じ共通計算スナップショットを表示。全８費目を列挙し計算変更なし。",
+      "verification": "npm run build; scripts/check-v2-26-data.mjs (1440/480px, common values, no writes, invalid forecast)",
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "27": {
+      "status": "対応完了",
+      "prompt": "old/figma-27-screen-prompt.md",
+      "promptStatus": "依頼文作成済み",
+      "updatedAt": "2026-11-28",
+      "displayConnection": "取得初年度・翌年の税効果詳細を共通計算へ接続済み",
+      "note": "SVGの既存配置・開閉を維持して実データ表示。土地利息調整、償却なし/あり、不動産なし/あり、３税目・還付を共通結果から表示。",
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs（389 passed）",
+        "node scripts/check-v2-27-data.mjs",
+        "node scripts/check-v2-27-revision.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用配置を維持し初年度・翌年の詳細を接続済み。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "acquisitionDate": {
+        "status": "done",
+        "updatedAt": "2026-12-02",
+        "note": "取得・賃貸開始日を年月日で入力／表示。年のみ1月1日、年＋月は月初。",
+        "verification": [
+          "acquisitionDate.test.ts",
+          "check-acquisition-date.mjs"
+        ]
+      }
+    },
+    "28": {
+      "status": "対応完了",
+      "prompt": "old/figma-28-screen-prompt.md",
+      "promptStatus": "デザイン維持・既存結果接続済み（追加依頼不要）",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "修正後SVGの専用レイアウトへ反映済み。詳細結果のデータ接続は後工程。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "共通売却スナップショットから全明細・ROI/CCR・参考値を表示。上下タブを追加し共通定義に28リンクを追加。",
+      "verification": "npm run build; check-v2-28-data.mjs; check-v2-28-revision.mjs; check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs",
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      }
+    },
+    "29": {
+      "status": "対応完了",
+      "prompt": "old/figma-29-screen-prompt.md",
+      "promptStatus": "原本照合後に判断（旧依頼文をそのまま使わない）",
+      "updatedAt": "2026-12-01",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "保存入力は接続済み。自動計算モード・結果欄・ヘッダーの専用配置が残る。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "savingFix": {
+        "status": "対応完了",
+        "date": "2026-11-29",
+        "cause": "旧画面の同時自動保存による全領域ロック。敷地面積の更新先は既存facts.siteArea。",
+        "fix": "別項目の変更は安全に３方向比較で統合、同じ項目の競合は保護。旧画面へ外部保存を反映し古い値の再保存を防止。",
+        "verification": [
+          "npm run build",
+          "413 unit tests",
+          "scripts/check-v2-data-store.mjs",
+          "scripts/check-v2-29-saving.mjs"
+        ]
+      },
+      "dataConnection": {
+        "status": "done",
+        "verification": [
+          "npm run build",
+          "423 unit tests",
+          "check-v2-29-connected.mjs",
+          "check-v2-29-saving.mjs",
+          "check-v2-29-tabs.mjs"
+        ],
+        "note": "SVG３カードを維持し既存保存と共通按分・償却計算を接続。D08を解消。"
+      },
+      "acquisitionDate": {
+        "status": "done",
+        "updatedAt": "2026-12-02",
+        "note": "取得・賃貸開始日を年月日で入力／表示。年のみ1月1日、年＋月は月初。",
+        "verification": [
+          "acquisitionDate.test.ts",
+          "check-acquisition-date.mjs"
+        ]
+      }
+    },
+    "30": {
+      "status": "依頼文作成済み",
+      "prompt": "figma-30-screen-prompt.md",
+      "promptStatus": "原本照合後に判断（旧依頼文をそのまま使わない）",
+      "updatedAt": "2026-11-27",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "更新料入力は接続済み。共通費用参照と専用条件の配置が残る。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "duplicateLink": {
+        "date": "2026-11-28",
+        "status": "対応完了",
+        "note": "02と同じrenewalTermsの入力と確認したため02の通常／比較用から30リンクを削除。30のURLとデータは保持。"
+      }
+    },
+    "31": {
+      "status": "対応完了",
+      "prompt": "old/figma-31-screen-prompt.md",
+      "promptStatus": "原本復元・データ接続済み（追加依頼不要）",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "topGenericToolbar": "なし",
+        "bodyNote": "SVG原本の一覧・登録フォームへ復元",
+        "report": "old/v2-react-added-ui-audit.md"
+      },
+      "note": "SVGの管理会社一覧・検索・登録フォームを復元。既存委託条件・利用物件を表示し会社ID付き編集へ遷移。登録は明示ボタンで保存し既存物件を変更しない。",
+      "verification": "npm run build; scripts/check-v2-31-data.mjs (1440/480, search, register, reload, saved data preservation)"
+    },
+    "32": {
+      "status": "対応完了",
+      "prompt": "old/figma-32-screen-prompt.md",
+      "promptStatus": "指定SVG反映・既存入力接続済み（追加依頼不要）",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-28",
+        "topGenericToolbar": "なし",
+        "bodyNote": "会社条件の開閉・費目別パネル・影響表・保存確認を指定SVGへ復元。自動保存の文言のみ実動作に合わせる。"
+      },
+      "note": "Company32Frameで会社費用全項目・割合方式SVGを通常／比較用へ適用。自動保存を維持し会社条件・対象物件・既存CF比較を表示。",
+      "verification": "npm run build; scripts/check-v2-32-data.mjs (1440/480, autosave, inactive values retained)"
+    },
+    "33": {
+      "status": "データ接続完了",
+      "prompt": "old/figma-33-screen-prompt.md",
+      "promptStatus": "データ接続の追加依頼不要（配置照合は別管理）",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "共有範囲の注意・設定群の配置が未復元。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "プロフィール・税別控除・共通費用改定・NISA利回り・路線駅マスターの表示更新保存は接続済み。標準予測D06と原本配置確認は別管理。",
+      "dataConnection": {
+        "status": "done",
+        "verifiedAt": "2026-12-02",
+        "evidence": [
+          "src/v2/common/forms/SharedDataPages.tsx",
+          "src/v2/screens/33-common-settings/RailwaySettings.tsx",
+          "scripts/check-v2-33-data.mjs",
+          "scripts/check-v2-railways.mjs"
+        ],
+        "verification": "実データ形式の専用ブラウザ検証を追加・実行。収入税額・共通／税別控除・費用期間・NISAの保存再読込、両予測への共通設定供給、物件／融資保持、1440/480pxを確認。既存の路線駅ブラウザ検証も再実行して成功。"
+      }
+    },
+    "34": {
+      "status": "対応完了",
+      "prompt": "old/figma-34-screen-prompt.md",
+      "promptStatus": "SVG復元済み（追加依頼不要）",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-12-02",
+        "source": "ui/finish/34 共通メンテ対象マスター · 1440.svg",
+        "status": "done",
+        "evidence": [
+          "src/v2/screens/34-maintenance-master/MaintenanceMasterFrame.tsx",
+          "src/v2/screens/34-maintenance-master/MaintenanceMaster34DataPage.tsx",
+          "scripts/check-v2-34-design-data.mjs"
+        ],
+        "note": "SVGを画像化して通常／比較用スクリーンショットを確認。通常のキャンセルは共通設定へ戻るへ変更し自動保存を維持。"
+      },
+      "note": "SVGの６列テーブルに通常表示を統一。既存の自動保存・追加削除・単価小数・0年周期・IDと物件台数／保証の参照を維持。",
+      "verification": [
+        "npm run build",
+        "scripts/check-v2-34-design-data.mjs"
+      ]
+    },
+    "35": {
+      "status": "対応完了",
+      "prompt": "old/figma-35-screen-prompt.md",
+      "promptStatus": "追加依頼不要（原本へ復元済み）",
+      "updatedAt": "2026-12-01",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用の収支・売却比較列が未復元。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "通常モードの汎用一覧を撤去し、原本の２表・注意欄・ナビゲーションを復元。共通計算の実データを表示。一括購入計画追加は未接続で無効表示。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-35-layout.mjs"
+      ],
+      "designRestoration": {
+        "status": "done",
+        "source": "ui/finish/【1440】35 物件比較 収支・売却.svg",
+        "verification": "npm run build; check-v2-35-36-design.mjs (normal/preview, 1440/480); rendered reference and page screenshots visually inspected",
+        "note": "SVGの２表・見出し・比較ナビ・下部操作へ統一。本文は登録値または既存共通計算結果。"
+      }
+    },
+    "36": {
+      "status": "対応完了",
+      "prompt": "old/figma-36-screen-prompt.md",
+      "promptStatus": "原本照合後に判断（旧依頼文をそのまま使わない）",
+      "updatedAt": "2026-12-01",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用の融資・評価比較列が未復元。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "designRestoration": {
+        "status": "done",
+        "source": "ui/finish/【1440】36 物件比較 融資・評価.svg",
+        "verification": "npm run build; check-v2-35-36-design.mjs (normal/preview, 1440/480); rendered reference and page screenshots visually inspected",
+        "note": "SVGの２表・見出し・比較ナビ・下部操作へ統一。本文は登録値または既存共通計算結果。"
+      }
+    },
+    "37": {
+      "status": "対応完了",
+      "prompt": null,
+      "updatedAt": "2026-11-28",
+      "displayConnection": "検索・表示列と金融比較の実表示。独立評価列は別課題",
+      "note": "原本にない一覧を削除。保存物件は変更せず検索・表示列の適用を維持。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-financial-results.mjs",
+        "node scripts/check-v2-13-normal.mjs",
+        "node scripts/check-v2-connected-inputs.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "検索・列設定は接続済み。分類配置・余分なリンク列・プレビュー一覧に差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "39": {
+      "status": "対応完了",
+      "prompt": "old/figma-39-screen-prompt.md",
+      "promptStatus": "既存SVG反映済み・追加依頼不要",
+      "updatedAt": "2026-12-02",
+      "note": "通常URLを簡略一覧からSVGの複製・削除２パネルへ復元。選択中の物件情報を使い、名称・書類確認メモの複製、名前一致と確認チェックによる削除、全購入計画の削除保護を接続。",
+      "layoutAudit": {
+        "date": "2026-12-02",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常／比較用で同じ２パネルのFrameを使用。原本と1440/480px表示を照合。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs",
+        "node scripts/check-v2-39-design-data.mjs",
+        "node scripts/check-v2-property-actions.mjs"
+      ]
+    },
+    "40": {
+      "status": "SVG反映・既存操作接続完了",
+      "prompt": "old/figma-40-screen-prompt.md",
+      "promptStatus": "既存SVG反映済み・追加依頼不要",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-12-02",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常／比較用で共通Frame。５列表・新規／複製フォームを復元。1440/480pxで確認。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "purchasePlanTabs": {
+        "status": "対応完了",
+        "date": "2026-11-29",
+        "scope": "上段04/40を共用。下段は04だけ42/44/45の３リンク。40の下段なし、02は変更なし。",
+        "verification": [
+          "npm run build",
+          "scripts/check-v2-purchase-plan-tabs.mjs"
+        ]
+      },
+      "note": "保存プラン５列表・新規作成／複製フォーム・注意書きを原本に合わせた。04に揃えたヘッダ余白と04/40タブを維持。既存の作成・複製・選択・削除・名称編集を接続。更新日時A11の記録は後工程で、通常表示は未記録。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-40-design-data.mjs",
+        "node scripts/check-v2-purchase-plan-tabs.mjs"
+      ]
+    },
+    "41": {
+      "status": "対応完了",
+      "prompt": "old/figma-41-screen-prompt.md",
+      "promptStatus": "既存SVG反映済み・追加依頼不要",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-12-02",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常／比較用で同じFrameの２カード・注意書き・下部３操作を使用。1440/480px照合。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "専用の１物件条件画面へ復元。購入／売却年月・築年数・金利優遇・初期自己負担・建物想定、注意書きと下部３操作を原本配置へ反映。04からpropertyIdで対象を指定し、既存計算・自動保存・登録値参照を維持。",
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs（435 passed）",
+        "node scripts/check-v2-41-design-data.mjs",
+        "node scripts/check-v2-purchase-plan-tabs.mjs"
+      ]
+    },
+    "42": {
+      "status": "SVG反映・既存データ接続完了",
+      "prompt": "old/figma-42-screen-prompt.md",
+      "promptStatus": "既存SVG反映済み（旧方式の追加編集はD11）",
+      "updatedAt": "2026-12-02",
+      "layoutAudit": {
+        "date": "2026-12-02",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常／比較用で同じPrepaymentCardを使用し、原資別入力・方向・結果枠を復元。1440/480px確認。返済方式は現行の返済額軽減型を維持。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "原資別カード・振替方向・売却内訳・家賃充当集計・下部操作を通常表示へ反映。既存計算値・追加削除・有効値の自動保存と不正ドラフト保持を接続。旧scheduledは読取表示と保持まで。日時・上限額の編集は引き続きD11。",
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs（437 passed）",
+        "node scripts/check-v2-42-design-data.mjs",
+        "node scripts/check-prepayment-amount-preview.mjs",
+        "node scripts/check-v2-prepayment-design.mjs"
+      ]
+    },
+    "43": {
+      "status": "原本レイアウト復元・データ表示完了",
+      "prompt": null,
+      "displayConnection": "共通購入計画計算に接続済み",
+      "updatedAt": "2026-11-28",
+      "note": "共通購入計画のあり／なし結果を原本のサマリー・残債棒・比較表へ表示。年切替は参照のみ。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-43-44-results.mjs",
+        "npm run build",
+        "scripts/check-v2-model-assessment.mjs",
+        "scripts/check-v2-43-44-results.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "実計算は接続済み。追加の計画入力・他のグラフ等がありSVGの専用配置との差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "44": {
+      "status": "原本レイアウト復元・表示接続完了",
+      "prompt": null,
+      "displayConnection": "共通購入計画計算に接続済み",
+      "updatedAt": "2026-11-28",
+      "note": "全物件合計の選択以下を原本構成へ復元。上部ナビ・年区分・０円切替は利用者指定で維持。計算変更なし。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-44-layout.mjs",
+        "node scripts/check-v2-43-44-results.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "実計算は接続済み。状態帯・サマリー・年次開閉明細との差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "45": {
+      "status": "対応完了",
+      "prompt": "old/figma-45-screen-prompt.md",
+      "promptStatus": "依頼文作成済み",
+      "updatedAt": "2026-11-28",
+      "displayConnection": "共通計算の費目別累計・実行明細へ接続済み",
+      "note": "36 SVG（18状態×1440/480）を反映。年末累計・費目別ドーナツ・金額割合一覧・ホバー/タップ・資金源/購入自己負担/物件間充当/説明開閉。通常画面は04と同じ計算結果、比較プレビューは架空サンプル。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-45-revision.mjs",
+        "node scripts/check-v2-43-44-results.mjs",
+        "node scripts/check-v2-45-accordions.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用配置あり。表示年・実データとサンプルの差はレイアウト不具合と扱わない。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "accordionAudit": "４つの展開状態を原本へ復元済み。資金源ドーナツ・明細表・合計・方向／種類・補足重複を確認。計算変更なし。"
+    },
+    "46": {
+      "status": "UI反映完了・履歴機能は後続対応",
+      "prompt": "old/figma-46-screen-prompt.md",
+      "promptStatus": "将来機能の参考（現在の追加依頼不要）",
+      "updatedAt": "2026-11-28",
+      "note": "原本の枠を通常画面へ復元し空状態を表示。実履歴・日時・変更前後は存在しないため作らない。A12/B08と合わせて記録・表示を後続対応。",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常画面は保存データの簡略・待機表示。SVGの専用明細・結果レイアウトは未接続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-46-empty.mjs"
+      ]
+    },
+    "47": {
+      "status": "対応完了",
+      "prompt": "old/figma-47-screen-prompt.md",
+      "promptStatus": "対応完了（旧機能移植）",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "原本の左設定・右用紙へ復元。旧出力を接続。追加出力機能は後工程。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "displayConnection": "選択物件の実サマリープレビュー・旧PDF設定/印刷・年次月次/計画明細コピーを接続",
+      "note": "対応完了。画面47の対象・先頭３章・各年BS/PL/CFを直接PDF処理へ渡す。旧設定ダイアログなし。税務入力/NISAの個別切替はB09の後工程。",
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs（394 passed）",
+        "node scripts/check-v2-47.mjs",
+        "EXPORT47_ANNUAL_DETAILS=0 EXPORT47_SECTION_FILTER=1 node scripts/check-v2-47.mjs"
+      ]
+    },
+    "48": {
+      "status": "依頼文作成済み",
+      "prompt": "figma-48-screen-prompt.md",
+      "promptStatus": "原本照合後に判断（旧依頼文をそのまま使わない）",
+      "updatedAt": "2026-11-27",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用の説明画面あり。今回の見出し前の共通欄を撤去。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "49": {
+      "status": "仕様確認待ち",
+      "prompt": "figma-49-screen-prompt.md",
+      "promptStatus": "仕様確認後に使用",
+      "updatedAt": "2026-11-27",
+      "note": "仕様確認が先。条件付きのUI修正依頼文を作成済みで、Figma依頼済み・実装済みではない。",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常画面は保存データの簡略・待機表示。SVGの専用明細・結果レイアウトは未接続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "50": {
+      "status": "UI修正不要（原本維持）",
+      "prompt": null,
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常画面はモデル入力。参考価格反映の確認画面が未接続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "51": {
+      "status": "UI修正不要（原本維持）",
+      "prompt": null,
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "通常画面は保存データの簡略・待機表示。SVGの専用明細・結果レイアウトは未接続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      }
+    },
+    "01": {
+      "status": "表示接続・SVGレイアウト復元完了",
+      "prompt": "old/figma-01-screen-prompt.md",
+      "promptStatus": "追加依頼不要（原本の復元・接続）",
+      "updatedAt": "2026-11-28",
+      "displayConnection": "対応完了（標準予測・地域モデル・出力は別課題）",
+      "note": "指定SVG【1440】01 物件の結果に沿い、緑サマリー/横利回り/２列収支税/チャート横要約/売却３列を復元。接続済み計算を維持。操作ツールバーは末尾へ移動。標準・地域モデル等の未接続は元の位置で明示。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-integrated01.mjs",
+        "node scripts/check-v2-01-results.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": false,
+        "bodyNote": "前回復元済み。今回の共通欄撤去対象外。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "chart": "旧画面共通の５系列統合グラフへ変更。３折れ線・２棒、０基準、ホバー/タップ内訳。",
+      "propertyTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "上段３タブ＋共通下段11タブ。画面28の設置とリンク追加を全利用画面へ反映。",
+        "verification": "check-v2-two-tier-result-tabs.mjs; check-v2-result-tabs.mjs"
+      },
+      "headerSpacing": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のタイトル・説明の文字サイズ／余白に統一。対象11画面だけ適用。",
+        "verification": "check-v2-result-header-spacing.mjs; npm run build"
+      }
+    },
+    "02": {
+      "status": "対応完了",
+      "prompt": "old/figma-02-property-conditions-prompt.md",
+      "updatedAt": "2026-11-27",
+      "note": "修正版59 SVGをアーカイブし、比較用Reactへデザイン反映・確認済み。通常モードの保存接続は維持。D04・D07・D08の編集保存・算出は別管理。 02/14の上部見出し・補足・結果導線・先頭カードを指定SVGへ合わせた。保存操作は閉じた末尾欄へ移動。保留課題は継続。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-02-revision.mjs",
+        "node scripts/check-v2-connected-inputs.mjs",
+        "node scripts/check-v2-02-14-headers.mjs"
+      ],
+      "headerLayout": "指定SVGに合わせ復元済み。上部の共通物件選択・再読込を撤去。",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": false,
+        "bodyNote": "指定された「その他構造の法定耐用年数」状態を上部の基準とする。入力の保留課題は継続。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "navigation": "2026-11-28 指定SVGの29・30へのリンクを復元。常時表示・実遷移確認済み。",
+      "inputTabAlignment": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "basis": "画面01のヘッダ寸法・上下タブ間隔へ統一。下段３リンクを表示し追加リンクなし。比較用の保存カードをタブ下へ移動。",
+        "verification": "check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "inputTabs": {
+        "status": "対応完了",
+        "date": "2026-11-28",
+        "scope": "共通Stepsへ29リンクを追加し全利用画面へ反映。29にも02と同じ下段を表示し４番目を選択状態。",
+        "verification": "check-v2-29-tabs.mjs; check-v2-input-tab-alignment.mjs; npm run build"
+      },
+      "reserveContributionPlan": {
+        "status": "done",
+        "updatedAt": "2026-12-01",
+        "note": "旧①・新02に初期折りたたみの同一編集欄。既存月額と％上昇率を維持。",
+        "verification": [
+          "reserveContributionPlan.test.ts",
+          "check-reserve-contribution-plan.mjs"
+        ]
+      },
+      "acquisitionDate": {
+        "status": "done",
+        "updatedAt": "2026-12-02",
+        "note": "取得・賃貸開始日を年月日で入力／表示。年のみ1月1日、年＋月は月初。",
+        "verification": [
+          "acquisitionDate.test.ts",
+          "check-acquisition-date.mjs"
+        ]
+      }
+    },
+    "03": {
+      "status": "対応完了",
+      "prompt": "old/figma-03-screen-prompt.md",
+      "promptStatus": "修正版反映・確認済み",
+      "updatedAt": "2026-11-28",
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": true,
+        "bodyNote": "専用比較表・コンパクトな検索欄と通常画面の簡略一覧に差分。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "note": "18 SVGを原本管理へ登録しui/finishへ移動。検索条件・一括選択ON/OFF・一部選択・非表示選択保持・表内スクロールを通常/比較用Reactへ反映。金融計算は既存を維持。購入計画一括追加は別課題で未接続。",
+      "verification": [
+        "npm run build",
+        "node scripts/check-v2-03-revision.mjs",
+        "node scripts/check-v2-03-layout.mjs",
+        "node scripts/check-v2-financial-results.mjs"
+      ]
+    },
+    "04": {
+      "status": "対応完了",
+      "prompt": "old/figma-04-purchase-plan-prompt.md",
+      "updatedAt": "2026-11-27",
+      "note": "52 SVGを反映し、通常モードの実データ結果表示を接続。楽観・悲観のCF比較・支出累計・残債・費目別内訳・年指定・ツールチップを検証済み。標準D06は理由を表示し未対応を継続。",
+      "displayConnection": {
+        "status": "対応完了（標準D06は保留）",
+        "source": "src/v2PurchaseResults.ts",
+        "components": [
+          "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx",
+          "src/v2/screens/04-purchase-plan/PurchasePlanResults.tsx"
+        ]
+      },
+      "verification": [
+        "npm run build",
+        "node scripts/run-unit-tests.mjs: 384 passed",
+        "node scripts/check-v2-04-results.mjs",
+        "node scripts/check-v2-04-design.mjs",
+        "node scripts/check-v2-connected-inputs.mjs"
+      ],
+      "layoutAudit": {
+        "date": "2026-11-27",
+        "topGenericToolbar": "なし（全43画面で確認）",
+        "removed": false,
+        "bodyNote": "専用のプラン選択・再読込欄はSVG内にあるため維持。",
+        "report": "old/v2-svg-layout-comparison.md"
+      },
+      "purchasePlanTabs": {
+        "status": "対応完了",
+        "date": "2026-11-29",
+        "scope": "上段04/40を共用。下段は04だけ42/44/45の３リンク。40の下段なし、02は変更なし。",
+        "verification": [
+          "npm run build",
+          "scripts/check-v2-purchase-plan-tabs.mjs"
+        ]
+      }
+    }
+  },
+  "navigationAudit": {
+    "date": "2026-11-28",
+    "report": "v2-navigation-current.md",
+    "pages": 43,
+    "missingInternalTargets": 0
+  },
+  "designPresenceReview": {
+    "date": "2026-11-28",
+    "report": "old/v2-design-presence-review.md",
+    "correctedRows": 51,
+    "savedUiConnectionGaps": 5
+  },
+  "sharedPropertyActions": {
+    "status": "対応完了",
+    "date": "2026-11-29",
+    "scope": "PropertyTabsを使う全画面。物件切替ダイアログ・計画参照保護付き削除・新規登録。比較用は保存しない。",
+    "files": [
+      "src/v2/common/navigation/PropertyActions.tsx",
+      "src/v2/common/ui/components.tsx",
+      "src/v2/common/data/DataContext.tsx",
+      "src/propertyActions.ts"
+    ],
+    "verification": [
+      "npm run build",
+      "418 unit tests",
+      "scripts/check-v2-property-actions.mjs",
+      "scripts/check-v2-two-tier-result-tabs.mjs",
+      "scripts/check-v2-input-tab-alignment.mjs",
+      "scripts/check-v2-29-saving.mjs"
+    ]
+  },
+  "sharedPropertyResultBack": {
+    "status": "対応完了",
+    "date": "2026-11-29",
+    "screens": [
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "label": "← 選択中の物件名の結果に戻る",
+    "component": "src/v2/common/navigation/PropertyResultBack.tsx",
+    "verification": [
+      "npm run build",
+      "scripts/check-v2-property-result-back.mjs",
+      "scripts/check-v2-result-header-spacing.mjs"
+    ]
+  },
+  "fileOrganization": {
+    "status": "対応完了",
+    "date": "2026-11-29",
+    "scope": "83ファイルをscreens/commonへ移動。URL・処理本体・デザインは維持。",
+    "index": "v2-file-organization.md",
+    "manifest": "../docs/v2-file-moves.json",
+    "verification": [
+      "npm run build",
+      "418 unit tests",
+      "scripts/check-v2-file-layout.mjs",
+      "scripts/check-v2-field-review.mjs",
+      "scripts/check-v2-property-actions.mjs",
+      "scripts/check-v2-29-saving.mjs",
+      "scripts/check-v2-property-result-back.mjs",
+      "scripts/check-v2-two-tier-result-tabs.mjs",
+      "scripts/audit-v2-navigation-current.mjs (43 URLs, normal/design, HTTP 200)"
+    ]
+  }
+}

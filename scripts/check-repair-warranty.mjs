@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {startBrowserCheck} from './lib/browser-check.mjs';
+const {port,cdp,evaluate,wait,close}=await startBrowserCheck();
+try{
+ await cdp('Page.enable');await cdp('Page.navigate',{url:`http://127.0.0.1:${port}`});
+ await wait(`!!localStorage.getItem('rei-portfolio-v2')`,'storage');
+ const fixture=await evaluate(`(()=>{const p=JSON.parse(localStorage.getItem('rei-portfolio-v2'));const e=p.properties[0];e.facts={...e.facts,propertyType:'condominium',constructionYear:2019,constructionMonth:1,repairUnits:{aircon:1,exterior:1},repairWarranty:{enabled:false,amount:12000,period:'year',coverage:[{targetId:'aircon',mode:'limited',limit:100000}]}};p.managementCompanies=[{id:'warranty',name:'保証会社',managementMode:'percent',managementRate:5.5,managementMonthly:0,brokerage:0,advertising:0,photography:0,renewal:0,guarantee:0,cleaning:0,restoration:0,accountant:0,memo:'',equipmentWarranty:{provided:true,amount:12000,period:'year',coverage:[{targetId:'aircon',mode:'limited',limit:100000}]}}];e.managementCompanyId='warranty';const s={...JSON.parse(localStorage.getItem('rei-projection-v1')),startYear:2026,horizon:10,saleAfterMonths:120};e.projection=s;e.forecasts={optimistic:s,pessimistic:s};return p;})()`);
+ await cdp('Page.addScriptToEvaluateOnNewDocument',{source:`window.__repairFixture=true;localStorage.setItem('rei-portfolio-v2',${JSON.stringify(JSON.stringify(fixture))});`});
+ await cdp('Page.reload');await wait(`window.__repairFixture&&!!document.querySelector('#view-tab-finance')`,'fixture');
+ await evaluate(`document.querySelector('#view-tab-finance').click()`);
+ await wait(`!!document.querySelector('.repair-warranty-editor')`,'editor');
+ assert.ok(await evaluate(`document.querySelector('.repair-warranty-editor tbody').innerText.includes('2029年1月')`));
+ assert.ok(await evaluate(`document.querySelector('.repair-warranty-editor tbody').innerText.includes('150,000円')`));
+ assert.equal(await evaluate(`Array.from(document.querySelectorAll('.repair-warranty-editor label')).some(l=>l.textContent==='外壁塗装の台数・箇所数')`),false);
+ await evaluate(`(()=>{const input=Array.from(document.querySelectorAll('.repair-warranty-editor label')).find(l=>l.textContent.includes('エアコン交換の台数')).querySelector('input');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,'2');input.dispatchEvent(new Event('input',{bubbles:true}));})()`);
+ await wait(`document.querySelector('.repair-warranty-editor tbody').textContent.includes('300,000円')`,'quantity edit');
+ await evaluate(`(()=>{const input=Array.from(document.querySelectorAll('.repair-warranty-editor label')).find(l=>l.textContent.includes('エアコン交換の台数')).querySelector('input');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,'1');input.dispatchEvent(new Event('input',{bubbles:true}));})()`);
+ await wait(`document.querySelector('.repair-warranty-editor tbody').textContent.includes('150,000円')`,'quantity reset');
+ await evaluate(`document.querySelector('#view-tab-results').click()`);
+ const computed=()=>wait(`document.querySelector('#view-panel-results .deferred-calculation')?.dataset.calculationState==='computed'`,'calculated');await computed();
+ const selectWarranty=async value=>{await evaluate(`(()=>{const el=document.querySelector('.breakdown-card [aria-label="設備故障の保証への加入"]');el.value=${JSON.stringify(value)};el.dispatchEvent(new Event('change',{bubbles:true}));})()`);await computed();};
+ const chooseJanuary=async()=>{await evaluate(`(()=>{const el=document.querySelector('[aria-label="家賃収入と支出の表示期間"]');el.value='2029';el.dispatchEvent(new Event('change',{bubbles:true}));})()`);await wait(`document.querySelector('[aria-label="家賃収入と支出の表示期間"]').value==='2029'`,'year');};
+ const repairExpense=()=>evaluate(`Array.from(document.querySelectorAll('.monthly-chart-breakdown > span')).find(s=>s.textContent.includes('メンテ費')).querySelector('strong').textContent`);
+ await chooseJanuary();assert.equal(await repairExpense(),'150,000 円');
+ await selectWarranty('insured');await wait(`JSON.parse(localStorage.getItem('rei-portfolio-v2')).properties[0].facts.repairEnrollment?.enabled===true`,'insured persisted');await chooseJanuary();assert.equal(await repairExpense(),'50,000 円');
+ assert.ok(await evaluate(`Array.from(document.querySelectorAll('.monthly-chart-breakdown > span')).find(s=>s.textContent.includes('設備故障の保証料')).textContent.includes('12,000')`));
+ await evaluate(`Array.from(document.querySelectorAll('.annual-statements tbody tr')).find(r=>r.textContent.includes('2029年')).querySelector('button').click()`);
+ await wait(`!!document.querySelector('.year-statement-dialog[open]')`,'statement');
+ const pl=await evaluate(`document.querySelector('.statement-pl').innerText`);assert.ok(pl.includes('メンテ費')&&pl.includes('50,000')&&pl.includes('設備故障の保証料'));
+ await evaluate(`document.querySelector('.year-statement-dialog .statement-close').click()`);
+ await selectWarranty('self');await chooseJanuary();assert.equal(await repairExpense(),'150,000 円');
+ await wait(`JSON.parse(localStorage.getItem('rei-portfolio-v2')).properties[0].facts.repairWarranty.enabled===false`,'persisted');
+ await cdp('Page.reload');await wait(`window.__repairFixture&&!!document.querySelector('#view-tab-results')`,'reload');
+ console.log('Repair warranty browser checks passed: age-based schedule, condominium scope, cash-flow join switch, 150k/50k costs, annual premium, PL and saved setting.');
+}finally{close();}

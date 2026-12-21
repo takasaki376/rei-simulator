@@ -1,0 +1,815 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/17-1440.svg",
+      "svgDelta": "通常新版の冒頭にある収支３区分サマリー一式がない旧版。その他の主カードは同じ順番。",
+      "currentObservation": "現行に３区分のサマリーと内訳は存在するが、カードでなく行表示。B02を参照。旧版にないことを理由に削除しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f1598364a894bdbecc17b792c6d1d15840547300b1267f3e3bb3278665c6721c",
+      "liveImage": "tmp/audit17/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-480.svg",
+      "svgDelta": "通常新版の冒頭にある収支３区分サマリー一式がない旧版。その他の主カードは同じ順番。",
+      "currentObservation": "現行に３区分のサマリーと内訳は存在するが、カードでなく行表示。B02を参照。旧版にないことを理由に削除しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "94e439d17b16dcf0ba05b4785364b32f35e27a8539e9d3260841270a687b5359",
+      "liveImage": "tmp/audit17/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-入力エラー・終点が開始年より前-1440.svg",
+      "svgDelta": "終点2025を赤枠にし直下に「開始年2026年以降」を表示。グラフと比較欄は表示期間の注意、３指標は—。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点2025への変更と「表示終点は開始年以降を指定してください。」を通常DOMで確認。現行はエラーをグラフ内の共通注意へ出し、終点欄に赤枠・直下エラーを付けない。比較欄には月次一覧ボタンが残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "214aad7f58f3a1d7a1108cadea9dd43286bb1c1b855cb51bfff78a21a8beda89",
+      "liveImage": "tmp/audit17/live-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2025\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "表示終点は開始年以降を指定してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-入力エラー・終点が開始年より前-480.svg",
+      "svgDelta": "終点2025を赤枠にし直下に「開始年2026年以降」を表示。グラフと比較欄は表示期間の注意、３指標は—。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点2025への変更と「表示終点は開始年以降を指定してください。」を通常DOMで確認。現行はエラーをグラフ内の共通注意へ出し、終点欄に赤枠・直下エラーを付けない。比較欄には月次一覧ボタンが残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "31fff10f66d242e3a6d405827fdefe2525a9db8f6e100854d11bda5dab8aa770",
+      "liveImage": "tmp/audit17/live-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2025\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "表示終点は開始年以降を指定してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-入力不足・基準金利の登録待ち-1440.svg",
+      "svgDelta": "３区分と３指標を未算出にし、統合グラフ内を「入力不足のため表示できません」、基準金利不足と委託先融資へのリンクに変更。比較表も空。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "金利を除く保存データで再試行し、実際の到達先を両幅で取得・目視。読み込みが「登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。」で停止し、画面17の本文は表示されない。SVGの金利不足専用カード・３指標・空グラフの状態とは異なる。この不正な保存データによる停止と、通常入力時の不足表示を混同しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f27f33da337fc477385d64f9bedc11cb0a24e0388a82998dafda72e9f775c5c1",
+      "liveImage": "tmp/audit17/live-05.png",
+      "actions": [],
+      "alerts": [
+        "登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。"
+      ]
+    },
+    {
+      "file": "ui/17-入力不足・基準金利の登録待ち-480.svg",
+      "svgDelta": "３区分と３指標を未算出にし、統合グラフ内を「入力不足のため表示できません」、基準金利不足と委託先融資へのリンクに変更。比較表も空。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "金利を除く保存データで再試行し、実際の到達先を両幅で取得・目視。読み込みが「登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。」で停止し、画面17の本文は表示されない。SVGの金利不足専用カード・３指標・空グラフの状態とは異なる。この不正な保存データによる停止と、通常入力時の不足表示を混同しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "06526dfb86c6c0fa2111296286a6ce566ab48e68c98a37baf4d7f906e3b63c36",
+      "liveImage": "tmp/audit17/live-06.png",
+      "actions": [],
+      "alerts": [
+        "登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。"
+      ]
+    },
+    {
+      "file": "ui/17-出力・コピーの選択肢展開-1440.svg",
+      "svgDelta": "出力コピーの２ボタンを対象物件・期間カードの後、３指標カードの前に縦積みで追加。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "出力コピーをクリックし２リンクを表示。現行はヘッダー直下・上下タブの前へ別カードを追加するため場所が異なる。ボタンも1440では横並び。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2faf032cc9b9e3fd2ecf6f8843bb0c8b7056c31d197ee06f50d89d8f8db242c2",
+      "liveImage": "tmp/audit17/live-07.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"出力・コピー\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-出力・コピーの選択肢展開-480.svg",
+      "svgDelta": "出力コピーの２ボタンを対象物件・期間カードの後、３指標カードの前に縦積みで追加。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "出力コピーをクリックし２リンクを表示。現行はヘッダー直下・上下タブの前へ別カードを追加するため場所が異なる。ボタンも1440では横並び。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e35b33d194369445bc66530ba3bdc3a0c3539b695b5b341a6d33871cea10af7d",
+      "liveImage": "tmp/audit17/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"出力・コピー\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-年2036の内訳をホバー・タップ-1440.svg",
+      "svgDelta": "2036年／楽観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "110703c4e078b7efb8a590596d0a1e178faaca8193a0457469a570169a5fb4c5",
+      "liveImage": "tmp/audit17/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-年2036の内訳をホバー・タップ-480.svg",
+      "svgDelta": "2036年／楽観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c87e1c312aa7d31e9672135f87a584a0085f43ee642b559a29dacea58a9fe6ec",
+      "liveImage": "tmp/audit17/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-年単位の終点2036・開始年から表示-1440.svg",
+      "svgDelta": "終点2036に変更しグラフを2026〜2036へ短縮、2036の選択線と６値の内訳・閉じるボタンも同時表示。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点2036と2036年のフォーカスを同時に再取得し両幅を目視。2026〜2036のグラフと６値は表示される。選択はブラウザの黒いフォーカス枠でSVGの縦点線ではなく、内訳の閉じるボタンもない。480ではフォーカスに伴いグラフが右へスクロールする。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7f930bc9c169881e8edccde46757417d104daf9ac823a3415d0a544f555e9020",
+      "liveImage": "tmp/audit17/live-11.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2036\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-年単位の終点2036・開始年から表示-480.svg",
+      "svgDelta": "終点2036に変更しグラフを2026〜2036へ短縮、2036の選択線と６値の内訳・閉じるボタンも同時表示。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点2036と2036年のフォーカスを同時に再取得し両幅を目視。2026〜2036のグラフと６値は表示される。選択はブラウザの黒いフォーカス枠でSVGの縦点線ではなく、内訳の閉じるボタンもない。480ではフォーカスに伴いグラフが右へスクロールする。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fa7a7d581784724af8b80c2b9cb7a43fee9d88891ee609ccc383ed4527d8890a",
+      "liveImage": "tmp/audit17/live-12.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2036\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-悲観へ切替・年の内訳-1440.svg",
+      "svgDelta": "2036年／悲観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "72a724b6531425911d9058fec9f26ecf9bd6f46bfd61a72b282d60eb21d720a1",
+      "liveImage": "tmp/audit17/live-13.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"悲観\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-悲観へ切替・年の内訳-480.svg",
+      "svgDelta": "2036年／悲観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8c2b65954d6dd86098e0be736c004ca8be74377cea5c93ccda1040a3f298e32c",
+      "liveImage": "tmp/audit17/live-14.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"悲観\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF-901,015円年間賃貸収入0円年間支出901,015円累計CF3,875,003円その年に売却した場合の累計4,345,107円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位の内訳をホバー・タップ-1440.svg",
+      "svgDelta": "2026年6月／楽観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8b0b9bc33fdecbb5d7d42a3ce333f59c647b91a1decda31c6e94626f172eab06",
+      "liveImage": "tmp/audit17/live-15.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2026-06\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2026-06月CF-5,624円月間賃貸収入100,000円月間支出105,624円累計CF-4,483,744円その月に売却した場合の累計-1,559,288円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位の内訳をホバー・タップ-480.svg",
+      "svgDelta": "2026年6月／楽観の選択線と内訳帯。６値（CF・家賃・支出・累計・売却累計・参考価格）、税抜き・読取専用の説明、内訳を閉じるボタン。480は各ラベルと値を縦積み。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "年2036／月2026-06をフォーカスし、楽観・悲観を含む各両幅の６値を目視。480はラベルと金額の縦積み。現行は黒いフォーカス枠でSVGの縦点線ではなく、内訳に予測名・ホバー中／タップ中・閉じるボタン・売却累計と参考価格の区別の説明がない。数値は万円でなく円表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b7db289b627dd9cf2173041d87911d4932b44d255476a022bd9902bbbe26408e",
+      "liveImage": "tmp/audit17/live-16.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2026-06\"]');if(e){e.focus();e.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));}return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2026-06月CF-5,624円月間賃貸収入100,000円月間支出105,624円累計CF-4,483,744円その月に売却した場合の累計-1,559,288円参考売却価格24,000,000円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-1440.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。期間入力の直下に年2027のselectと12か月のボタン、日を入力しない説明を展開。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "月単位に切替え終了年月のカレンダーをクリックして両幅を再取得。Fieldはtype=monthとshowPickerによるブラウザ標準選択で、SVGの本文内の年select＋12か月ボタンと説明枠は生成しない。ブラウザのポップアップの外観は画像に写らず未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5915d4c0398decfa354210812b9d16ac87d33e7b3326e59340b174e1fae8ab76",
+      "liveImage": "tmp/audit17/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "calendarField",
+          "label": "表示終了年月",
+          "result": {
+            "x": 1298,
+            "y": 550.2109375
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-480.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。期間入力の直下に年2027のselectと12か月のボタン、日を入力しない説明を展開。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "月単位に切替え終了年月のカレンダーをクリックして両幅を再取得。Fieldはtype=monthとshowPickerによるブラウザ標準選択で、SVGの本文内の年select＋12か月ボタンと説明枠は生成しない。ブラウザのポップアップの外観は画像に写らず未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "938e29b0716f7ca6fec6cd708886bcb757c786eaf18bbb41458bc5c885e0bc7f",
+      "liveImage": "tmp/audit17/live-18.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "calendarField",
+          "label": "表示終了年月",
+          "result": {
+            "x": 358,
+            "y": 549.953125
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位・表示期間を指定-1440.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。凡例・左軸を月額に変更、２年間の各月、比較表の代わりに月次一覧への全幅リンクと説明。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "開始2026/01・終了2027/12にそろえて両幅を再取得・目視。月CF・月賃貸収入・月支出と24か月の棒は表示される。480では最小幅880pxのグラフを横スクロールするため、SVGの期間全体を枠内へ収めた表示とは異なる。比較欄もSVGの説明付き全幅ボタンではなく内容幅の月次一覧ボタン。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "233f334c4d526da6011618acfed4eb7cedadbcf4b45c05e6b4c2853c00d84442",
+      "liveImage": "tmp/audit17/live-19.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示開始年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2026-01\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終了年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2027-12\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月単位・表示期間を指定-480.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。凡例・左軸を月額に変更、２年間の各月、比較表の代わりに月次一覧への全幅リンクと説明。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "開始2026/01・終了2027/12にそろえて両幅を再取得・目視。月CF・月賃貸収入・月支出と24か月の棒は表示される。480では最小幅880pxのグラフを横スクロールするため、SVGの期間全体を枠内へ収めた表示とは異なる。比較欄もSVGの説明付き全幅ボタンではなく内容幅の月次一覧ボタン。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ab08200d1d5bf0819fba8c7874343d496c3aa13574732433377435f720f3dd7f",
+      "liveImage": "tmp/audit17/live-20.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示開始年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2026-01\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終了年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2027-12\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月指定期間が試算対象外-1440.svg",
+      "svgDelta": "月単位を選び開始2060/01・終了2060/12。対象外の３指標と、グラフ／比較欄の期間確認案内。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "開始2060/01・終了2060/12で両幅を再取得・目視。３指標は—、グラフ内に「指定年月は試算対象外です。表示期間を確認してください。」と２つの条件確認ボタンが出る。比較欄はSVGの対象外説明ではなく月次一覧ボタンが残り、入力欄直下の赤枠・個別説明もない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c426dfb1f5f57b1347060647afd25ad7a67f1746e6119a3bb3aa202968860a7b",
+      "liveImage": "tmp/audit17/live-21.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示開始年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2060-01\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終了年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2060-12\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "指定年月は試算対象外です。表示期間を確認してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-月指定期間が試算対象外-480.svg",
+      "svgDelta": "月単位を選び開始2060/01・終了2060/12。対象外の３指標と、グラフ／比較欄の期間確認案内。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "開始2060/01・終了2060/12で両幅を再取得・目視。３指標は—、グラフ内に「指定年月は試算対象外です。表示期間を確認してください。」と２つの条件確認ボタンが出る。比較欄はSVGの対象外説明ではなく月次一覧ボタンが残り、入力欄直下の赤枠・個別説明もない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3a9d3c7bcd7e41042e8ac7b4f8d1eb557d77c9cd5ae7e7c668eb1abc9109d0f1",
+      "liveImage": "tmp/audit17/live-22.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示開始年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2060-01\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終了年月\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"2060-12\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "指定年月は試算対象外です。表示期間を確認してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-算定済み0円・５系列0-1440.svg",
+      "svgDelta": "５系列を全て0基準へ重ねる。算定済0円の説明、2036年選択の点線、６値0円の内訳。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "購入価格は有効な2400万円を保ち、融資頭金を全額、確定初期負担0、家賃・費用・売価割合0で再取得。両幅で５系列が０基準に重なり、2036年の内訳６値と３指標が0円になることを目視。SVGの算定済み０円の専用説明と選択年縦点線はなく、黒いフォーカス枠を表示する。SVGは０以外の軸目盛りを残すが現行は全目盛り0。480は全期間が枠内に収まらず横スクロール。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "57b40f8c56582615c72f4d413d385d53a4483bce3a6d544865895f8e3f1e81a4",
+      "liveImage": "tmp/audit17/live-23.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF0円年間賃貸収入0円年間支出0円累計CF0円その年に売却した場合の累計0円参考売却価格0円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-算定済み0円・５系列0-480.svg",
+      "svgDelta": "５系列を全て0基準へ重ねる。算定済0円の説明、2036年選択の点線、６値0円の内訳。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "購入価格は有効な2400万円を保ち、融資頭金を全額、確定初期負担0、家賃・費用・売価割合0で再取得。両幅で５系列が０基準に重なり、2036年の内訳６値と３指標が0円になることを目視。SVGの算定済み０円の専用説明と選択年縦点線はなく、黒いフォーカス枠を表示する。SVGは０以外の軸目盛りを残すが現行は全目盛り0。480は全期間が枠内に収まらず横スクロール。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a4e4d94e1a0a6e978eebff2989d6e2c07baa169f9209d51f44cf3a7a029e5f54",
+      "liveImage": "tmp/audit17/live-24.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[data-period=\"2036\"]');e?.focus();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "2036年CF0円年間賃貸収入0円年間支出0円累計CF0円その年に売却した場合の累計0円参考売却価格0円",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-結果更新中-1440.svg",
+      "svgDelta": "グラフと比較欄を「結果を更新しています」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常経路はstate空文字・同期useMemoで計算し、結果更新中／未算出の専用文を出す分岐はpreview側だけにある。SVGにある専用状態枠と比較欄のプレースホルダーは通常経路から表示されない。正常画像を更新中の再現画像とは扱わず、ソースで確認した未接続の状態UIとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "21401660876225dd2fda64e9583d0937dc3ea6511c294a4b94f1e5ea5d557282",
+      "liveImage": "tmp/audit17/live-25.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-結果更新中-480.svg",
+      "svgDelta": "グラフと比較欄を「結果を更新しています」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常経路はstate空文字・同期useMemoで計算し、結果更新中／未算出の専用文を出す分岐はpreview側だけにある。SVGにある専用状態枠と比較欄のプレースホルダーは通常経路から表示されない。正常画像を更新中の再現画像とは扱わず、ソースで確認した未接続の状態UIとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0997aa3bd31b274e20bd84b5ea84520c97f83a129d46c853d40e4fc3b97e185e",
+      "liveImage": "tmp/audit17/live-26.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-結果未算出-1440.svg",
+      "svgDelta": "グラフと比較欄を「— 未算出」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常経路はstate空文字・同期useMemoで計算し、結果更新中／未算出の専用文を出す分岐はpreview側だけにある。SVGにある専用状態枠と比較欄のプレースホルダーは通常経路から表示されない。正常画像を更新中の再現画像とは扱わず、ソースで確認した未接続の状態UIとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a03ee155185879aa0f60780b23bedfbfdde7066b9f183482987753e8405c58ff",
+      "liveImage": "tmp/audit17/live-27.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-結果未算出-480.svg",
+      "svgDelta": "グラフと比較欄を「— 未算出」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常経路はstate空文字・同期useMemoで計算し、結果更新中／未算出の専用文を出す分岐はpreview側だけにある。SVGにある専用状態枠と比較欄のプレースホルダーは通常経路から表示されない。正常画像を更新中の再現画像とは扱わず、ソースで確認した未接続の状態UIとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9692cc36043fff621ee9b4c76f0d1259da715e5a595623a97d0f3c7afb433f8e",
+      "liveImage": "tmp/audit17/live-28.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-表示期間未登録-1440.svg",
+      "svgDelta": "終点を未登録にし、グラフと比較欄で期間指定を促し、３指標を—。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点空欄の両幅を目視。３指標は—、グラフは入力を促す黄色い案内へ置換されるが、３区分は計算値を表示したまま。比較欄はSVGの未登録案内に置換せず月次一覧ボタンが残る。グラフのタイトルは「2026〜年」と終点なしでも表示される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "545340bf5953dff2b280960aca4255ffc35fa1efbd8aa19d5c612a24a13aae11",
+      "liveImage": "tmp/audit17/live-29.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "表示終点の年を選択してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-表示期間未登録-480.svg",
+      "svgDelta": "終点を未登録にし、グラフと比較欄で期間指定を促し、３指標を—。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "終点空欄の両幅を目視。３指標は—、グラフは入力を促す黄色い案内へ置換されるが、３区分は計算値を表示したまま。比較欄はSVGの未登録案内に置換せず月次一覧ボタンが残る。グラフのタイトルは「2026〜年」と終点なしでも表示される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "318a59c2a2c150fb4261bfb71fb13b71b79561b150a4d737356b8c5c2ce0bc85",
+      "liveImage": "tmp/audit17/live-30.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"表示終点の年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(e.tagName==='SELECT'?HTMLSelectElement.prototype:HTMLInputElement.prototype,'value').set.call(e,\"\");e.dispatchEvent(new Event('change',{bubbles:true}));e.dispatchEvent(new Event('input',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "表示終点の年を選択してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-1440.svg",
+      "svgDelta": "終点の下に2031／2036／2041／2046／2051／2056の６候補、2056に背景とチェック。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "ネイティブselectを開く操作を実施。現行候補は未登録・開始前年・開始年から各年までで６候補限定ではない。標準ポップアップの外観は撮影で未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f59c3244b4cbca18b23d0183aff75283deac2d89bfc62a4c53ad1dc96afc1c99",
+      "liveImage": "tmp/audit17/live-31.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "表示終点の年",
+          "result": {
+            "x": 818.5,
+            "y": 527.015625,
+            "w": 551.5,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-480.svg",
+      "svgDelta": "終点の下に2031／2036／2041／2046／2051／2056の６候補、2056に背景とチェック。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "ネイティブselectを開く操作を実施。現行候補は未登録・開始前年・開始年から各年までで６候補限定ではない。標準ポップアップの外観は撮影で未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a95aea247d0e5a513df3ad14dabb4dcaa71aab042d720bf3d8036f27da1def8d",
+      "liveImage": "tmp/audit17/live-32.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "表示終点の年",
+          "result": {
+            "x": 35,
+            "y": 526.15625,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-1440.svg",
+      "svgDelta": "グラフと比較欄を「結果を取得できませんでした」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "正常計算の画像しか取得しておらず、取得失敗条件は未再現。通常経路もsnapshot.errorを案内に渡すため、エラー表示自体がないとは断定しない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "42c0114efe1add2bc2283480a6d00cda72bc41af262c41629f95b7bf48f2a8c6",
+      "liveImage": "tmp/audit17/live-33.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-480.svg",
+      "svgDelta": "グラフと比較欄を「結果を取得できませんでした」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "正常計算の画像しか取得しておらず、取得失敗条件は未再現。通常経路もsnapshot.errorを案内に渡すため、エラー表示自体がないとは断定しない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "724844c445e7421d632becb5507c85ed7d64cf8c26e728664cc14b3f95f6dfb9",
+      "liveImage": "tmp/audit17/live-34.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-通常-1440.svg",
+      "svgDelta": "通常版。1440では比較６列表、480では各年の比較カード５件。３区分は３＋２のカード群。",
+      "currentObservation": "1440／480全体をB01〜B06に記録。比較候補の表・カードが通常実装では欠落し、480グラフは全期間の枠内表示でなく横スクロール。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "da6b14e5e2d8abf2a08dedfbb2553771e44d0ab37e70fed94268b6e390a2cc71",
+      "liveImage": "tmp/audit17/live-35.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-通常-480.svg",
+      "svgDelta": "通常版。1440では比較６列表、480では各年の比較カード５件。３区分は３＋２のカード群。",
+      "currentObservation": "1440／480全体をB01〜B06に記録。比較候補の表・カードが通常実装では欠落し、480グラフは全期間の枠内表示でなく横スクロール。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6c8fc831c796182dc0ccd110e4e8b9e016397e2c226b83b0f2dbc5fd59d90f2a",
+      "liveImage": "tmp/audit17/live-36.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-３区分内訳展開-1440.svg",
+      "svgDelta": "３区分サマリー内で費目別内訳を展開。金額区分／項目／金額の３列表、11行、横スクロール。",
+      "currentObservation": "通常モードで３区分detailsを開き両幅を目視。３列表はあるがサマリーとは別枠。480では金額列の右側が切れ、detailsにscrollLeftを設定しても0のまま（内容501px／枠431px）。CSSにも横スクロール指定がなく、SVGの表内横スクロールと異なる。費目数は保存データに依存するので11行固定にはしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "03b217ff65f55c2e8f7238e40f91abffdb0e600b0231917a6b05b863ea3b81c3",
+      "liveImage": "tmp/audit17/live-37.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-３区分内訳展開-480.svg",
+      "svgDelta": "３区分サマリー内で費目別内訳を展開。金額区分／項目／金額の３列表、11行、横スクロール。",
+      "currentObservation": "通常モードで３区分detailsを開き両幅を目視。３列表はあるがサマリーとは別枠。480では金額列の右側が切れ、detailsにscrollLeftを設定しても0のまま（内容501px／枠431px）。CSSにも横スクロール指定がなく、SVGの表内横スクロールと異なる。費目数は保存データに依存するので11行固定にはしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3235dc8fddc8eaf0359b72d80b30058e70aaa4a70302454c71d1e02985a0ebe2",
+      "liveImage": "tmp/audit17/live-38.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes('３区分'));if(!e)return false;e.scrollLeft=e.scrollWidth;return {left:e.scrollLeft,width:e.scrollWidth,client:e.clientWidth}})()",
+          "result": {
+            "left": 0,
+            "width": 501,
+            "client": 431
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-５系列の見方と計算前提を展開-1440.svg",
+      "svgDelta": "計算前提を展開し、年CF・年間家賃支出・累計CF・その年の売却累計・参考価格の５説明。その下に計算前提と参考売却価格詳細の２リンク。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常detailsを展開して取得。現行は３段落の要約だけで、５つの独立説明と２リンクはない。展開中の見出し文も付かない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a41e487d1768dc7d0a97ecb9e447cdb49d0e240e9a41d5bff9bbf0ee11bc48be",
+      "liveImage": "tmp/audit17/live-39.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes('５系列'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/17-５系列の見方と計算前提を展開-480.svg",
+      "svgDelta": "計算前提を展開し、年CF・年間家賃支出・累計CF・その年の売却累計・参考価格の５説明。その下に計算前提と参考売却価格詳細の２リンク。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "通常detailsを展開して取得。現行は３段落の要約だけで、５つの独立説明と２リンクはない。展開中の見出し文も付かない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "962fc0adea3d972f385838c7e3548a755ec3d73aff167a04c0aa89bbc5c88a9e",
+      "liveImage": "tmp/audit17/live-40.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes('５系列'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

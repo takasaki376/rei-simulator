@@ -1,0 +1,1406 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/finish/02-1440.svg",
+      "svgDelta": "通常版の路線・駅selectが単独の最寄り駅入力になり、上部のその他費用・上昇リスク・購入条件リンクがない旧構成。",
+      "currentObservation": "現行は路線・駅selectと３費用を表示。通常版から項目を減らした旧構成には一致しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d3d0aa4331e6ccc2224d6c8d7e98fbfb919c59a3a750d91b723c9f785568bff0",
+      "liveImage": "tmp/audit02/live-01.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-480.svg",
+      "svgDelta": "通常版の路線・駅selectが単独の最寄り駅入力になり、上部のその他費用・上昇リスク・購入条件リンクがない旧構成。",
+      "currentObservation": "現行は路線・駅selectと３費用を表示。通常版から項目を減らした旧構成には一致しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9165e9dba2224a9503f60a25f97bc7d0d5ceecb29fd8de50d8002a644206de3b",
+      "liveImage": "tmp/audit02/live-02.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-new-1440.svg",
+      "svgDelta": "物件名・価格・家賃・管理費・修繕積立金・購入費用が未入力。通常版から路線・駅・上昇リスクがない旧構成。",
+      "currentObservation": "新規登録操作を試行。旧構成を復活させる指示ではない。新規入力欄の値は個別の取得記録を参照。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9ac386c262dce92d56fa6b76cf9e2982bc6248cd3c2aee3f3837806c48f5f3ff",
+      "liveImage": "tmp/audit02/live-03.png",
+      "actions": [
+        {
+          "kind": "new",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-new-480.svg",
+      "svgDelta": "物件名・価格・家賃・管理費・修繕積立金・購入費用が未入力。通常版から路線・駅・上昇リスクがない旧構成。",
+      "currentObservation": "新規登録操作を試行。旧構成を復活させる指示ではない。新規入力欄の値は個別の取得記録を参照。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "15a6316d7af969f9264689ed575c89cc47837fa7123c4c3d69e3e8c24212ad9f",
+      "liveImage": "tmp/audit02/live-04.png",
+      "actions": [
+        {
+          "kind": "new",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-その他構造の法定耐用年数-1440-received-2026-12-20.svg",
+      "svgDelta": "構造を「その他」にし、直下に「法定耐用年数（その他の構造用）」の年数入力と1〜200年の説明を追加。",
+      "currentObservation": "その他構造の法定耐用年数入力は存在する。所在階・規模選択の差はB04のまま。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6ea4bb0c34e59c8b5fd3da9fdc5eaf6112e4cd2e15798b31af1156715b450d49",
+      "liveImage": "tmp/audit02/live-05.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-その他構造の耐用年数-480.svg",
+      "svgDelta": "構造を「その他」にし、直下に「法定耐用年数（その他の構造用）」の年数入力と1〜200年の説明を追加。",
+      "currentObservation": "その他構造の法定耐用年数入力は存在する。所在階・規模選択の差はB04のまま。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c16c71ae9e60840108a1f16300919702796021d5deb016f3ba7c0412ab8cd5df",
+      "liveImage": "tmp/audit02/live-06.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-一棟アパート-1440.svg",
+      "svgDelta": "一棟アパートのラジオを選択、総戸数の見出しを「戸数（一棟全体）」に変更し所在階を非表示。",
+      "currentObservation": "物件種別はselect。戸数・地上階数を表示するが、ラジオの選択表現とは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fe0490dfa972fbe35b604a18389587ca7c8411bf7d41d29f874520d8dce3f3ad",
+      "liveImage": "tmp/audit02/live-07.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-一棟アパート-480.svg",
+      "svgDelta": "一棟アパートのラジオを選択、総戸数の見出しを「戸数（一棟全体）」に変更し所在階を非表示。",
+      "currentObservation": "物件種別はselect。戸数・地上階数を表示するが、ラジオの選択表現とは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dfa16c6ef2b359977ca129d8ba4bbf60d9d6249004291cfa5bdf402644ec237d",
+      "liveImage": "tmp/audit02/live-08.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-任意欄・選択欄・建築年月が未登録-1440.svg",
+      "svgDelta": "地域・徒歩・間取り・建築年月・構造・戸数・所在階・地上階数・土地情報を未登録とし、築年と比較区分を未判定表示。",
+      "currentObservation": "未登録fixtureを取得。所在階欄がなく、規模判定は未接続案内。全ての未登録箇所の見た目を一致とは判定しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4728e88b626fdbe4fadeadbb5cb31b8202291cb31bfcdff74cbed83708249916",
+      "liveImage": "tmp/audit02/live-09.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-任意欄・選択欄・建築年月が未登録-480.svg",
+      "svgDelta": "地域・徒歩・間取り・建築年月・構造・戸数・所在階・地上階数・土地情報を未登録とし、築年と比較区分を未判定表示。",
+      "currentObservation": "未登録fixtureを取得。所在階欄がなく、規模判定は未接続案内。全ての未登録箇所の見た目を一致とは判定しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d60f12ebb4ecc5d488e8ab129713f0757d9ab026318c6b46b29d79de75c09060",
+      "liveImage": "tmp/audit02/live-10.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-保険・税金・その他の手入力0円-1440.svg",
+      "svgDelta": "保険は月額0円で対象年数を隠す。税年額・その他費用は0、費用内容は空欄。",
+      "currentObservation": "0円は入力表示できる。ただし保険の年数欄が残り、月額換算・概算へ戻す操作がない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "90212bec02cb3a0a24b5a7954032a14742c4b9fa5742d3845fcc9c8026e8b62b",
+      "liveImage": "tmp/audit02/live-11.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-保険・税金・その他の概算参照-1440.svg",
+      "svgDelta": "保険・税・その他費用の指定を解除し「概算値参照」、保険に緑の説明帯、「手入力する」ボタンを表示。",
+      "currentObservation": "保険は「保険料を指定する」チェック。SVGの説明帯と各手入力ボタンの構成ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "699592ae3e83f087610e3799801de7aaa5b3ab86c9caad6b2a20b9fcb065ae16",
+      "liveImage": "tmp/audit02/live-12.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-保険対象年数の入力エラー-480.svg",
+      "svgDelta": "保険対象年数を2.5、赤枠と「対象年数は整数で入力してください。」、月額換算を—。",
+      "currentObservation": "入力エラーは再現できるが、現行は汎用の「範囲・数値を確認してください。」または「入力してください。」。SVG固有の文言と月額換算欄は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f751ec8872ace71b505f79bc7971c59648b7c873cf086cb6704e853ca47c61eb",
+      "liveImage": "tmp/audit02/live-13.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "保険料の対象年数",
+          "value": "2.5",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-保険対象年数小数エラー-1440-received-2026-12-20.svg",
+      "svgDelta": "保険対象年数を2.5、赤枠と「対象年数は整数で入力してください。」、月額換算を—。",
+      "currentObservation": "入力エラーは再現できるが、現行は汎用の「範囲・数値を確認してください。」または「入力してください。」。SVG固有の文言と月額換算欄は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "82fd4c3badb7f49639a78bd2d7bb7421cc4e21ee8af1991bfd383024b959fb5f",
+      "liveImage": "tmp/audit02/live-14.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "保険料の対象年数",
+          "value": "1.5",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-保険対象年数未入力-1440-received-2026-12-20.svg",
+      "svgDelta": "保険対象年数を空欄、赤枠と「対象年数を入力してください。」、月額換算を—。",
+      "currentObservation": "入力エラーは再現できるが、現行は汎用の「範囲・数値を確認してください。」または「入力してください。」。SVG固有の文言と月額換算欄は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4e7babb8e267a7e94db81f37b73dcdf22c425111763506009ad36206737ff13e",
+      "liveImage": "tmp/audit02/live-15.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "保険料の対象年数",
+          "value": "",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-保険対象年数範囲外-1440-received-2026-12-20.svg",
+      "svgDelta": "保険対象年数を101、赤枠と「1〜100年の範囲で入力してください。」、月額換算を—。",
+      "currentObservation": "入力エラーは再現できるが、現行は汎用の「範囲・数値を確認してください。」または「入力してください。」。SVG固有の文言と月額換算欄は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "cf733e2d7966e3f42f562cc45167b408bf00cee9f022f9a7998a9203956d9fd4",
+      "liveImage": "tmp/audit02/live-16.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "保険料の対象年数",
+          "value": "101",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-保険年額・手入力-1440-received-2026-12-20.svg",
+      "svgDelta": "保険単位を年額に変更し、対象年数を非表示。月額換算の参照欄は残す。",
+      "currentObservation": "単位selectと金額は存在するが、対象年数が残る。月額換算参照欄はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "52201da897153c3afb1c73b2e2850f034a3591e72001a0db9096a0889fe34f2d",
+      "liveImage": "tmp/audit02/live-17.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-保険月額・手入力-1440-received-2026-12-20.svg",
+      "svgDelta": "保険単位を月額に変更し、対象年数を非表示。月額換算の参照欄は残す。",
+      "currentObservation": "単位selectと金額は存在するが、対象年数が残る。月額換算参照欄はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "84e885e0665710ac538d78e1bc0ec78aacfd0e1373e4f0452655bad74dddd80e",
+      "liveImage": "tmp/audit02/live-18.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-入力エラー・入力内容を確認-1440.svg",
+      "svgDelta": "徒歩8.5、その他構造の耐用年数201、戸数0、所在階201、地上階201を赤枠と個別エラーで表示。上部は「入力内容を確認してください」。",
+      "currentObservation": "徒歩8.5、その他構造の耐用年数201、戸数0、地上階201の４項目を通常入力操作で再試行。所在階の入力がなく５項目同時の再現は不可。汎用エラー文が３件表示され、SVGの個別文・上部状態欄とは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bd7fa42b4c9c46b9e58fe82cceeaccb8c51f9ad8ebd77ff488ce593c57a4ce58",
+      "liveImage": "tmp/audit02/live-19.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "駅から徒歩 任意",
+          "value": "8.5",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "法定耐用年数（その他の構造用）",
+          "value": "201",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "総戸数（マンション全体）任意",
+          "value": "0",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "建物の地上階数 任意",
+          "value": "201",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-入力エラー・入力内容を確認-480.svg",
+      "svgDelta": "徒歩8.5、その他構造の耐用年数201、戸数0、所在階201、地上階201を赤枠と個別エラーで表示。上部は「入力内容を確認してください」。",
+      "currentObservation": "徒歩8.5、その他構造の耐用年数201、戸数0、地上階201の４項目を通常入力操作で再試行。所在階の入力がなく５項目同時の再現は不可。汎用エラー文が３件表示され、SVGの個別文・上部状態欄とは異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4466b18cdd230b608814fb8e26c9320cb1a2587f25d6dfca5ad733d60c5acb43",
+      "liveImage": "tmp/audit02/live-20.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "駅から徒歩 任意",
+          "value": "8.5",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "法定耐用年数（その他の構造用）",
+          "value": "201",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "総戸数（マンション全体）任意",
+          "value": "0",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "建物の地上階数 任意",
+          "value": "201",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-共有持分が1を超える-1440.svg",
+      "svgDelta": "土地の共有持分101/100を組全体の赤枠で囲み「共有持分は1以下になるように入力してください。」。",
+      "currentObservation": "101/100の両幅を再取得・目視。共有持分の２入力と共有枠に赤枠はなく、建物割合のパネルより後に離れたオレンジNoteで「共有持分は1以下になるように入力してください。」を表示する。SVGは共有枠全体を赤で囲み枠内末尾に赤い文を置く。現行の持分換算面積404㎡に対しSVGは—だが、今回計算値を消す修正は行わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1b7917ae42c35bc2309a842fb51c228b6babd038d951aab14b674a133bd65cd2",
+      "liveImage": "tmp/audit02/live-21.png",
+      "actions": [],
+      "alerts": [
+        "共有持分は1以下になるように入力してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-共有持分が1を超える-480.svg",
+      "svgDelta": "土地の共有持分101/100を組全体の赤枠で囲み「共有持分は1以下になるように入力してください。」。",
+      "currentObservation": "101/100の両幅を再取得・目視。共有持分の２入力と共有枠に赤枠はなく、建物割合のパネルより後に離れたオレンジNoteで「共有持分は1以下になるように入力してください。」を表示する。SVGは共有枠全体を赤で囲み枠内末尾に赤い文を置く。現行の持分換算面積404㎡に対しSVGは—だが、今回計算値を消す修正は行わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4c38b112569b471bd641580c3188e51e94cfff47adb5aad27d95edfe3520e9b7",
+      "liveImage": "tmp/audit02/live-22.png",
+      "actions": [],
+      "alerts": [
+        "共有持分は1以下になるように入力してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-共有持分と金額の小数入力-1440.svg",
+      "svgDelta": "持分3.5/100.5、土地単価800000.25、消費税50000.5。算出元の帯は「消費税額から自動計算」。",
+      "currentObservation": "持分3.5/100.5、土地単価800000.25、消費税50000.5を同時設定して再取得。現行の土地カードは独立しておりB05の差が残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3aa388e90bac2eda3fc65d0d845b0c30673a70c0d9642d3ef63106e0262ac6d6",
+      "liveImage": "tmp/audit02/live-23.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-共有持分の分子0-1440.svg",
+      "svgDelta": "共有持分の分子を0にし、対象欄の赤枠と「分子は0より大きい数値を入力してください。」。",
+      "currentObservation": "0の不正入力は再現。現行の文言は「範囲・数値を確認してください。」であり、SVGの個別説明と異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d9ea4274bda6a8edfa702030a5540b7e869c5e2aa91a361551616c12c53d70af",
+      "liveImage": "tmp/audit02/live-24.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "共有持分（分子）",
+          "value": "0",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-共有持分の分母0-1440.svg",
+      "svgDelta": "共有持分の分母を0にし、対象欄の赤枠と「分母は0より大きい数値を入力してください。」。",
+      "currentObservation": "0の不正入力は再現。現行の文言は「範囲・数値を確認してください。」であり、SVGの個別説明と異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "83a6a6d2decaa265256430c7c64e4e3402884102b7fe8877e01d07551b8b670a",
+      "liveImage": "tmp/audit02/live-25.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "共有持分（分母）",
+          "value": "0",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-共有持分の分母0-480.svg",
+      "svgDelta": "共有持分の分母を0にし、対象欄の赤枠と「分母は0より大きい数値を入力してください。」。",
+      "currentObservation": "0の不正入力は再現。現行の文言は「範囲・数値を確認してください。」であり、SVGの個別説明と異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "fb9d6f1d65a26f1e2ed08ba6b6f3d4bc0972e376338013034406e9188363bd3d",
+      "liveImage": "tmp/audit02/live-26.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "共有持分（分母）",
+          "value": "0",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-土地の平均単価0円-1440.svg",
+      "svgDelta": "土地単価0円と消費税0円の両方を明示し「消費税額から自動計算」の帯。",
+      "currentObservation": "土地単価0円と消費税0円を同時設定して再取得。明示的な0円を入力表示できる。独立カードと参照欄の配置差はB05。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7a77ce09cb34a07b6ecbc8c4132868fb3bdc10b85792522f3bb4b5451f619cb6",
+      "liveImage": "tmp/audit02/live-27.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物割合を手入力-1440.svg",
+      "svgDelta": "建物割合の方式を手入力、割合欄を編集可能にし62.5％を表示。算出元の帯も「手入力」。",
+      "currentObservation": "手入力方式と割合の編集は存在する。今回fixtureは43％であり、サンプル数値差自体は配置差ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6652b9479fa86c3cb8d0f8c986f906e5c665a64effdcdb53a291911eddd3eaba",
+      "liveImage": "tmp/audit02/live-28.png",
+      "actions": [
+        {
+          "kind": "manualRail",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物消費税額0円-1440.svg",
+      "svgDelta": "建物消費税額0円を未登録と区別し、「消費税額から自動計算」の帯。",
+      "currentObservation": "0円の消費税を設定した通常画面を取得。土地カードが独立しているB05の差は残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "89c3a531bdf133e36fbba794121b9ffdc3a1295fd958ccb425a7352e7ebec4ec",
+      "liveImage": "tmp/audit02/live-29.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物規模・必要情報未入力で未判定-1440.svg",
+      "svgDelta": "地上階数・延床面積を未登録、「判定された比較区分」は必要情報不足で未判定。",
+      "currentObservation": "現行は自動判定そのものが未接続。未入力の理由付き未判定表示に一致しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "74ed19281d7b2b5f864a04dafe030b14e7f103669cc195d98cb4b23e72c9dc03",
+      "liveImage": "tmp/audit02/live-30.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物規模・必要情報未入力で未判定-480.svg",
+      "svgDelta": "地上階数・延床面積を未登録、「判定された比較区分」は必要情報不足で未判定。",
+      "currentObservation": "現行は自動判定そのものが未接続。未入力の理由付き未判定表示に一致しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "eaa837971d58e11f40192a45b4f641a63f57fb6929537dd9c2754c46ac30474b",
+      "liveImage": "tmp/audit02/live-31.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物規模・比較区分を指定-1440.svg",
+      "svgDelta": "「比較区分を指定」を選び、指定する比較区分selectを表示。自動判定の３参照欄を隠す。",
+      "currentObservation": "通常接続版には自動／手動ラジオと手動selectがないことをDOMで確認。固有操作は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7eab719409ad0ccb1652efe009a98420355894fc8a5be05d0b9a9b4e98d0130b",
+      "liveImage": "tmp/audit02/live-32.png",
+      "actions": [
+        {
+          "kind": "missing",
+          "label": "比較区分の指定方法／手動区分select",
+          "result": {
+            "manualSelect": false,
+            "fieldsets": [
+              "土地の共有持分"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建物規模・比較区分を指定-480.svg",
+      "svgDelta": "「比較区分を指定」を選び、指定する比較区分selectを表示。自動判定の３参照欄を隠す。",
+      "currentObservation": "通常接続版には自動／手動ラジオと手動selectがないことをDOMで確認。固有操作は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "844c009bdb60fb7ee380431c2718a165bc90f7fc132146ce73f3b417dcdd48be",
+      "liveImage": "tmp/audit02/live-33.png",
+      "actions": [
+        {
+          "kind": "missing",
+          "label": "比較区分の指定方法／手動区分select",
+          "result": {
+            "manualSelect": false,
+            "fieldsets": [
+              "土地の共有持分"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建築年2008・月未登録-1440.svg",
+      "svgDelta": "建築年月欄に2008年・月未登録、独立した「月未登録」の表示、築年参照18年。",
+      "currentObservation": "現行は月未登録時に別の年のみ入力欄を設ける。年月欄に統合したSVGの配置ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e450a6f2a891100a1951934d05d3ffcc247754440ce4de0214ce3978c94ba647",
+      "liveImage": "tmp/audit02/live-34.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建築年2008・月未登録-480.svg",
+      "svgDelta": "建築年月欄に2008年・月未登録、独立した「月未登録」の表示、築年参照18年。",
+      "currentObservation": "現行は月未登録時に別の年のみ入力欄を設ける。年月欄に統合したSVGの配置ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7f7b34a925895c573d3dc6f67a9b6b248a06a3f4d629ebee45718e89112f3da9",
+      "liveImage": "tmp/audit02/live-35.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建築年月カレンダー展開-1440.svg",
+      "svgDelta": "建築年月の直下に年selectと12か月の３列ボタンを展開し、日にち不要の説明。",
+      "currentObservation": "現行はネイティブmonth入力。クリックは試行したが撮影に標準ポップアップが写らないため、その展開形状を確認済みにしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "db55a78409517348ac578a75c95d05e1214237167a4e3594d3f4e5d41e5212bb",
+      "liveImage": "tmp/audit02/live-36.png",
+      "actions": [
+        {
+          "kind": "calendar",
+          "label": "建築年月をカレンダーで選択",
+          "result": {
+            "x": 590.921875,
+            "y": 550.046875
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-建築年月カレンダー展開-480.svg",
+      "svgDelta": "建築年月の直下に年selectと12か月の３列ボタンを展開し、日にち不要の説明。",
+      "currentObservation": "現行はネイティブmonth入力。クリックは試行したが撮影に標準ポップアップが写らないため、その展開形状を確認済みにしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "70b670d5e9d321b7d1545ce5e347d95ca2c0c7283afd792ecebf2f94d8130c8b",
+      "liveImage": "tmp/audit02/live-37.png",
+      "actions": [
+        {
+          "kind": "calendar",
+          "label": "建築年月をカレンダーで選択",
+          "result": {
+            "x": 398,
+            "y": 549.578125
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-手入力-1440.svg",
+      "svgDelta": "路線・駅とも「一覧にないため手入力」。select下に路線名と駅名の２つのテキスト入力を追加。",
+      "currentObservation": "路線・駅とも「一覧にないため手入力」、地域線・新しい駅を設定した両幅を目視。現行ラベルは「路線名を入力」「駅名を入力」でSVGの「路線名（手入力）」「駅名（手入力）」とは異なる。1440は入力の下に大きい余白、480は路線入力→大きな余白→駅select・入力→大きな余白→共通補足となる。「路線・駅の候補を共通設定で編集」リンクはなく、共通設定で編集できるという文章のみ。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0df3b4a5db3fa2282effdd7d43ecb613d9d2c33399fbee0305dd645b5ceb5811",
+      "liveImage": "tmp/audit02/live-38.png",
+      "actions": [
+        {
+          "kind": "manualRail",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-手入力-480.svg",
+      "svgDelta": "路線・駅とも「一覧にないため手入力」。select下に路線名と駅名の２つのテキスト入力を追加。",
+      "currentObservation": "路線・駅とも「一覧にないため手入力」、地域線・新しい駅を設定した両幅を目視。現行ラベルは「路線名を入力」「駅名を入力」でSVGの「路線名（手入力）」「駅名（手入力）」とは異なる。1440は入力の下に大きい余白、480は路線入力→大きな余白→駅select・入力→大きな余白→共通補足となる。「路線・駅の候補を共通設定で編集」リンクはなく、共通設定で編集できるという文章のみ。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6505bf358fa4a6ba1257a421fba1605dd9fce0fe9901fa98dae2170a26c53a10",
+      "liveImage": "tmp/audit02/live-39.png",
+      "actions": [
+        {
+          "kind": "manualRail",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-新しい物件の登録-1440.svg",
+      "svgDelta": "新規物件名、入力待ち保存状態、価格・家賃・管理費・修繕積立金・諸費用が未入力、右側の結果が未算出。",
+      "currentObservation": "新規登録操作を試行。上部の入力待ちパネルは現行にない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "034a88cfbffb2726c36eafaee29ccc3a3dbde71f8e588ff888963383eafe89bb",
+      "liveImage": "tmp/audit02/live-40.png",
+      "actions": [
+        {
+          "kind": "new",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-新しい物件の登録-480.svg",
+      "svgDelta": "新規物件名、入力待ち保存状態、価格・家賃・管理費・修繕積立金・諸費用が未入力、右側の結果が未算出。",
+      "currentObservation": "新規登録操作を試行。上部の入力待ちパネルは現行にない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "198413ff25e8b7808a48a95466bcb4247f78270f6ebc79b1b2da8da143441e90",
+      "liveImage": "tmp/audit02/live-41.png",
+      "actions": [
+        {
+          "kind": "new",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-旧駅名保持-1440.svg",
+      "svgDelta": "路線未登録、駅selectに「旧登録駅：新横浜」、推測置換しない旨の説明。",
+      "currentObservation": "旧駅名保持fixtureを取得。路線を推測せず保持する経路がある。SVGの接頭辞・説明の一致は別途確認。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5fc2134c27af2d37523da25b7247551196bb9aaeb5683ac42c06e1ba29cac479",
+      "liveImage": "tmp/audit02/live-42.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-旧駅名保持-480.svg",
+      "svgDelta": "路線未登録、駅selectに「旧登録駅：新横浜」、推測置換しない旨の説明。",
+      "currentObservation": "旧駅名保持fixtureを取得。路線を推測せず保持する経路がある。SVGの接頭辞・説明の一致は別途確認。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "19c404c491a653ca63b2e17c9b4e62d390b610d1ec027568fa136b61c0703055",
+      "liveImage": "tmp/audit02/live-43.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-未登録-1440.svg",
+      "svgDelta": "土地の持分分子・分母と土地単価が未登録、消費税も未登録。",
+      "currentObservation": "SVGの固有箇所を再確認し、敷地400㎡・延床2400㎡を残して持分分子分母・土地単価・消費税の４欄だけ未登録にして再取得・目視。現行は登録済み手入力割合60％を参照し、土地960万円・建物1440万円を表示する。SVGは土地価格から自動計算の帯と割合・評価額—。入力不足時に既存手入力値へ戻る処理は現行仕様なので、—へ強制する変更と配置合わせを分ける。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "acd0bf7da30b3033386e5775595d6316fa40b0d8cc85c05547827581ce0cd104",
+      "liveImage": "tmp/audit02/live-44.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造8区分・選択肢展開-1440.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。選択RCにチェックと緑背景。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a1346ebe4e416f0de35c255de4b341364147de922806e2a28920f12f7189521c",
+      "liveImage": "tmp/audit02/live-45.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.859375,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造8区分・選択肢展開-480.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。選択RCにチェックと緑背景。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ddbad839f4beecf1064b7c2c689677ccfcf23912f78e6d10512c233479145117",
+      "liveImage": "tmp/audit02/live-46.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.46875,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造その他・耐用年数入力-1440.svg",
+      "svgDelta": "構造を「その他」にし、直下に「法定耐用年数（その他の構造用）」の年数入力と1〜200年の説明を追加。",
+      "currentObservation": "その他構造の法定耐用年数入力は存在する。所在階・規模選択の差はB04のまま。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6ea4bb0c34e59c8b5fd3da9fdc5eaf6112e4cd2e15798b31af1156715b450d49",
+      "liveImage": "tmp/audit02/live-47.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造その他・耐用年数入力-480.svg",
+      "svgDelta": "構造を「その他」にし、直下に「法定耐用年数（その他の構造用）」の年数入力と1〜200年の説明を追加。",
+      "currentObservation": "その他構造の法定耐用年数入力は存在する。所在階・規模選択の差はB04のまま。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c16c71ae9e60840108a1f16300919702796021d5deb016f3ba7c0412ab8cd5df",
+      "liveImage": "tmp/audit02/live-48.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造未登録・選択肢展開-1440.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。さらに地域・年月・間取り・戸数・階数が未登録。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "bb343415bda6177e73144c78f19f3794838927e809a869e266ac62b5bd3fa81d",
+      "liveImage": "tmp/audit02/live-49.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.859375,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-構造未登録・選択肢展開-480.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。さらに地域・年月・間取り・戸数・階数が未登録。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "cadc83bc716ee2f12799f715c250251a3c92f372a6d6528b72170c7a34f18b27",
+      "liveImage": "tmp/audit02/live-50.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.46875,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-比較区分5区分・選択肢展開-1440.svg",
+      "svgDelta": "「比較区分を指定」を選び、20階未満の延床４帯と20階以上の５候補を本文内に展開。",
+      "currentObservation": "通常接続版には自動／手動ラジオと手動selectがないことをDOMで確認。固有操作は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3276f9bbe6a0c1d762687cb95ab748e54257472a9e42bd88057bd951119fc24d",
+      "liveImage": "tmp/audit02/live-51.png",
+      "actions": [
+        {
+          "kind": "missing",
+          "label": "比較区分の指定方法／手動区分select",
+          "result": {
+            "manualSelect": false,
+            "fieldsets": [
+              "土地の共有持分"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-比較区分5区分・選択肢展開-480.svg",
+      "svgDelta": "「比較区分を指定」を選び、20階未満の延床４帯と20階以上の５候補を本文内に展開。",
+      "currentObservation": "通常接続版には自動／手動ラジオと手動selectがないことをDOMで確認。固有操作は未反映。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3d78e5cf09bd432aa239b787fe1883b94669d33d024b319737fd0120a6db0ac7",
+      "liveImage": "tmp/audit02/live-52.png",
+      "actions": [
+        {
+          "kind": "missing",
+          "label": "比較区分の指定方法／手動区分select",
+          "result": {
+            "manualSelect": false,
+            "fieldsets": [
+              "土地の共有持分"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-登録済み保険料の範囲外値を保持-1440.svg",
+      "svgDelta": "保険料1000000001.25を保持し「登録済みの範囲外値」の見出し、赤枠と保持理由。",
+      "currentObservation": "保険料1000000001.25で再取得。専用の保持理由・範囲外見出しの表示がなく、取得エラー文も空。SVGの赤枠＋保持理由への一致とは判定しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3cd28dba1ddd85210e669e2cb5939ffa6183fcc791581d4e29e41a10e8ee986c",
+      "liveImage": "tmp/audit02/live-53.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-登録済み範囲外値を保持-1440-received-2026-12-20.svg",
+      "svgDelta": "土地単価に非常に大きい登録値を残し、赤枠と読込時に削除・0円置換しない旨を表示。",
+      "currentObservation": "土地単価を非常に大きい保存値にした再試行では、汎用範囲エラーと土地価格が販売価格を超える説明を取得。SVGにある読込時の保持理由を個別に表示する文章はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "79d31c60663b468a73c2cb3925544769bab370bb9ab4b0fd4521e10f90eb713e",
+      "liveImage": "tmp/audit02/live-54.png",
+      "actions": [],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "土地価格の概算が販売価格を超えています。面積・共有持分・土地単価を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-自動保存・保存できませんでした-1440.svg",
+      "svgDelta": "上部保存欄を赤背景にし、失敗文・入力保持説明・再読込ボタン。",
+      "currentObservation": "保存失敗は通常モードで再現。現行の末尾操作とエラー表示であり、上部の赤いパネルではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "83e33940ee91f870ad8375087f2277632cd482e5573fd0231fc83a777101cb76",
+      "liveImage": "tmp/audit02/live-55.png",
+      "actions": [
+        {
+          "kind": "saveFailure",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/finish/02-自動保存・保存できませんでした-480.svg",
+      "svgDelta": "上部保存欄を赤背景にし、失敗文・入力保持説明・再読込ボタン。",
+      "currentObservation": "保存失敗は通常モードで再現。現行の末尾操作とエラー表示であり、上部の赤いパネルではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b7419eafd29ab9aa65c8d991dd0bf16f14622a233b0b0f5f84421c3d559d31b0",
+      "liveImage": "tmp/audit02/live-56.png",
+      "actions": [
+        {
+          "kind": "saveFailure",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/finish/02-自動保存・保存中-1440.svg",
+      "svgDelta": "上部保存欄の状態を回転マークと「保存中」。",
+      "currentObservation": "末尾に「変更を自動保存中」を取得。位置・表示形態が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5410448469ac86841b7fffec7c095319721773fa3b3835654ac82758c0e746eb",
+      "liveImage": "tmp/audit02/live-57.png",
+      "actions": [
+        {
+          "kind": "saving",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-自動保存・保存中-480.svg",
+      "svgDelta": "上部保存欄の状態を回転マークと「保存中」。",
+      "currentObservation": "末尾に「変更を自動保存中」を取得。位置・表示形態が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8e9ae961458bb6d35d9d5dce2527dca58cc481009756bb48964467f1f35546a1",
+      "liveImage": "tmp/audit02/live-58.png",
+      "actions": [
+        {
+          "kind": "saving",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-自動保存・別の画面で変更-1440.svg",
+      "svgDelta": "上部保存欄を黄背景にし「別の画面で変更されています」、保存済データの競合説明。",
+      "currentObservation": "月額家賃100100の編集後、別データ100200を保存し650ms待って競合を発生させ、両幅の注意文を目視。現行はページ末尾に保存パス付きの長い注意文と「変更を自動保存中」が同時に残る。SVGの上部黄背景パネル・短い競合見出し・すぐ見える再読込ボタンではない。競合通知の存在と保存状態の表示矛盾を分けて記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4d64697ad614d1765b7dfbaacce615720b880e509d71d08f102a33003b40f193",
+      "liveImage": "tmp/audit02/live-59.png",
+      "actions": [
+        {
+          "kind": "conflict",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].facts.rent）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].facts.rent）。入力内容を保持しています。変更を控えてから再読み込みしてください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-自動保存・別の画面で変更-480.svg",
+      "svgDelta": "上部保存欄を黄背景にし「別の画面で変更されています」、保存済データの競合説明。",
+      "currentObservation": "月額家賃100100の編集後、別データ100200を保存し650ms待って競合を発生させ、両幅の注意文を目視。現行はページ末尾に保存パス付きの長い注意文と「変更を自動保存中」が同時に残る。SVGの上部黄背景パネル・短い競合見出し・すぐ見える再読込ボタンではない。競合通知の存在と保存状態の表示矛盾を分けて記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f0e5f73844880beff21a87560d09302462b72dfad1133ff732f177997e58a10a",
+      "liveImage": "tmp/audit02/live-60.png",
+      "actions": [
+        {
+          "kind": "conflict",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].facts.rent）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].facts.rent）。入力内容を保持しています。変更を控えてから再読み込みしてください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-購入地域20区分・選択肢展開-1440.svg",
+      "svgDelta": "購入地域の20分析区分を本文内リストで展開し、選択行を緑背景とチェック。",
+      "currentObservation": "地域候補はselectに存在。ネイティブ候補の外観を撮影できず、SVGのリスト配置とは一致扱いにしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ca5203912ac718d718217cb8e22f9da9853e86edab1a56788806e36ead402029",
+      "liveImage": "tmp/audit02/live-61.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "購入地域",
+          "result": {
+            "options": [
+              "未登録",
+              "東京23区内",
+              "東京23区外",
+              "横浜市",
+              "川崎市",
+              "さいたま市",
+              "川口市",
+              "和光市",
+              "朝霞市",
+              "市川市",
+              "浦安市",
+              "松戸市",
+              "流山市",
+              "船橋市",
+              "千葉5市合算",
+              "大阪市",
+              "名古屋市",
+              "神戸市",
+              "京都市",
+              "仙台市",
+              "福岡市"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 527.109375,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-購入地域20区分・選択肢展開-480.svg",
+      "svgDelta": "購入地域の20分析区分を本文内リストで展開し、選択行を緑背景とチェック。",
+      "currentObservation": "地域候補はselectに存在。ネイティブ候補の外観を撮影できず、SVGのリスト配置とは一致扱いにしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "92387c1a09df643ab12e8cfc60bb5d0d621132202762c013bcd6c8140f1df115",
+      "liveImage": "tmp/audit02/live-62.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "購入地域",
+          "result": {
+            "options": [
+              "未登録",
+              "東京23区内",
+              "東京23区外",
+              "横浜市",
+              "川崎市",
+              "さいたま市",
+              "川口市",
+              "和光市",
+              "朝霞市",
+              "市川市",
+              "浦安市",
+              "松戸市",
+              "流山市",
+              "船橋市",
+              "千葉5市合算",
+              "大阪市",
+              "名古屋市",
+              "神戸市",
+              "京都市",
+              "仙台市",
+              "福岡市"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 525.84375,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-路線展開-1440.svg",
+      "svgDelta": "路線selectに未登録・JR中央線・東京メトロ東西線・一覧にないため手入力を展開。",
+      "currentObservation": "候補は保存カタログに依存する。今回カタログの別路線はJR総武線。サンプルの名称差と外観差を分け、展開の外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ff7ddfdfca7ef119ae37efe68483988085830fd472e36c6f5a6060636a2f87e9",
+      "liveImage": "tmp/audit02/live-63.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "路線 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "JR中央線",
+              "JR総武線",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 247,
+              "y": 526.546875,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-路線展開-480.svg",
+      "svgDelta": "路線selectに未登録・JR中央線・東京メトロ東西線・一覧にないため手入力を展開。",
+      "currentObservation": "候補は保存カタログに依存する。今回カタログの別路線はJR総武線。サンプルの名称差と外観差を分け、展開の外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "c46762a85c2cce12b1d814f6189e3afd538c76029d8eeec4396d5420209a0d97",
+      "liveImage": "tmp/audit02/live-64.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "路線 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "JR中央線",
+              "JR総武線",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 525.9375,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-路線未選択-1440.svg",
+      "svgDelta": "路線・駅が未登録。駅の下に「路線を選択すると、その路線の駅を表示します。」。",
+      "currentObservation": "路線・駅を未登録にした両幅を目視。駅select下に「路線を選ぶと、その路線の駅を表示します。旧登録の駅名はそのまま保持します。」を表示する。SVGの短い路線選択案内より長い。駅selectはdisabledでなく未登録／手入力を選べる構造。補足と徒歩欄の間隔が大きく、共通設定へ移る緑のリンクもない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ab538fce92d93aa9471c40680748e82785e46c7a17d5ffcb7eab5a45e4851227",
+      "liveImage": "tmp/audit02/live-65.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-路線未選択-480.svg",
+      "svgDelta": "路線・駅が未登録。駅の下に「路線を選択すると、その路線の駅を表示します。」。",
+      "currentObservation": "路線・駅を未登録にした両幅を目視。駅select下に「路線を選ぶと、その路線の駅を表示します。旧登録の駅名はそのまま保持します。」を表示する。SVGの短い路線選択案内より長い。駅selectはdisabledでなく未登録／手入力を選べる構造。補足と徒歩欄の間隔が大きく、共通設定へ移る緑のリンクもない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7c468bc77a08a36e2eabf7c6e15725b486c6f60ef39d515ba1ae1b846317b0e6",
+      "liveImage": "tmp/audit02/live-66.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-通常-1440.svg",
+      "svgDelta": "通常版。480は縦１列、右側の試算・案内は本文の後へ移る。",
+      "currentObservation": "全体比較は別紙B01〜B09。480でも本文は１列、試算欄は後方。保存欄・所在階・アコーディオン等の差が残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d7438063422e32ac510c8f4ed1a2c4f6fce9cb8cbc263d2d85241ec1fb574bd5",
+      "liveImage": "tmp/audit02/live-67.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-通常-480.svg",
+      "svgDelta": "通常版。480は縦１列、右側の試算・案内は本文の後へ移る。",
+      "currentObservation": "全体比較は別紙B01〜B09。480でも本文は１列、試算欄は後方。保存欄・所在階・アコーディオン等の差が残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f0d083576ba53fd8a59282693263cfbb90d8b156fd585cb631467cff85414f8f",
+      "liveImage": "tmp/audit02/live-68.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-金額が負数-1440.svg",
+      "svgDelta": "土地単価と消費税の両方を負数にし、各欄に赤枠と「0以上の金額を入力してください。」。",
+      "currentObservation": "土地単価−800000.5と消費税−100.5を同時に入力し、両方で汎用エラーを取得。SVGの「0以上の金額を入力してください。」とは文言が違う。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7930a2a676a0a46911e4ce9bcb38c5d019b47ebe81c69814ed172feb4679562b",
+      "liveImage": "tmp/audit02/live-69.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "土地の平均単価",
+          "value": "-800000.5",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "建物の消費税額（地方消費税を含む）",
+          "value": "-100.5",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/02-間取り9区分・選択肢展開-1440.svg",
+      "svgDelta": "間取り９候補（1R〜4LDK以上）を本文内リストで展開、選択行に緑背景とチェック。",
+      "currentObservation": "候補データをDOMで取得。ネイティブselectであり、撮影に候補が写らないため外観一致とはしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e1962b6470aa0130b74449d490fae29b5cb5d6adc1ed6732b0f10692e5c5cab7",
+      "liveImage": "tmp/audit02/live-70.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "間取り 任意",
+          "result": {
+            "options": [
+              "1R",
+              "1K",
+              "1DK",
+              "1LDK",
+              "2K",
+              "2DK",
+              "2LDK",
+              "3LDK",
+              "4LDK以上"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 527.421875,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-間取り9区分・選択肢展開-480.svg",
+      "svgDelta": "間取り９候補（1R〜4LDK以上）を本文内リストで展開、選択行に緑背景とチェック。",
+      "currentObservation": "候補データをDOMで取得。ネイティブselectであり、撮影に候補が写らないため外観一致とはしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "471b71edd3ca72fb398e4b57d1c5f09a58fc9cbfbea1dea263def01f96888697",
+      "liveImage": "tmp/audit02/live-71.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "間取り 任意",
+          "result": {
+            "options": [
+              "1R",
+              "1K",
+              "1DK",
+              "1LDK",
+              "2K",
+              "2DK",
+              "2LDK",
+              "3LDK",
+              "4LDK以上"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 525.6875,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-駅から徒歩0分-1440.svg",
+      "svgDelta": "徒歩に0を表示し、未登録・エラーとしない。",
+      "currentObservation": "0を入力した通常画面を取得。上部保存欄・二重の段階タブ等は通常版との差として別途記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b5671d1a8226883654f4c699173b4723f2ba4128026e83dcaa1c2d983c9453e1",
+      "liveImage": "tmp/audit02/live-72.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-駅から徒歩0分-480.svg",
+      "svgDelta": "徒歩に0を表示し、未登録・エラーとしない。",
+      "currentObservation": "0を入力した通常画面を取得。上部保存欄・二重の段階タブ等は通常版との差として別途記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "faf549cb53cd9803d352c5d7fa85837fb07e41cfc450e23cd2650ef1023917d5",
+      "liveImage": "tmp/audit02/live-73.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-駅候補展開-1440.svg",
+      "svgDelta": "駅selectを展開し、選択路線の駅だけ・未登録・手入力を表示。JR中央線の駅だけを表示する説明を追加。",
+      "currentObservation": "選択路線に絞った候補データを取得。今回カタログは中野・新宿の２駅。標準ポップアップの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f3c135db090a3a3022b8270cbf8eedc6edddd2138d91a0d1ce0987e369add47c",
+      "liveImage": "tmp/audit02/live-74.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "駅名 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "中野駅",
+              "新宿駅",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.546875,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/02-駅候補展開-480.svg",
+      "svgDelta": "駅selectを展開し、選択路線の駅だけ・未登録・手入力を表示。JR中央線の駅だけを表示する説明を追加。",
+      "currentObservation": "選択路線に絞った候補データを取得。今回カタログは中野・新宿の２駅。標準ポップアップの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3c8ea898027a9cfed95ecff7518cce5c527059c022e24ae859a6dace5c4ceba1",
+      "liveImage": "tmp/audit02/live-75.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "駅名 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "中野駅",
+              "新宿駅",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.03125,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": []
+    }
+  ]
+}

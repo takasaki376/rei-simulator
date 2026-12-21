@@ -1,0 +1,44 @@
+import assert from 'node:assert/strict';
+import {startAuditBrowser} from './lib/audit-browser.mjs';
+import {fixture,settings,profile} from './lib/purchase04-fixture.mjs';
+const {portfolio}=fixture('通常'),b=await startAuditBrowser();
+const select=async(label,value)=>b.evaluate(`(()=>{const e=document.querySelector('select[aria-label="${label}"]');e.value=${JSON.stringify(value)};e.dispatchEvent(new Event('change',{bubbles:true}));})()`);
+const click=async(text)=>b.evaluate(`(()=>{const e=[...document.querySelectorAll('.v2-purchase04 button')].find(e=>e.textContent===${JSON.stringify(text)});if(!e)throw Error('Missing button');e.click()})()`);
+const input=async(label,value)=>{
+ await b.evaluate(`(()=>{const e=document.querySelector('input[aria-label="${label}"]');e.focus();e.select();})()`);
+ await b.cdp('Input.dispatchKeyEvent',{type:'keyDown',key:'Backspace',windowsVirtualKeyCode:8});await b.cdp('Input.dispatchKeyEvent',{type:'keyUp',key:'Backspace',windowsVirtualKeyCode:8});if(value)await b.cdp('Input.insertText',{text:value});
+};
+const saved=()=>b.wait(`document.querySelector('.v2-plan-save [role=status]').textContent==='保存済み'&&!!document.querySelector('[data-calculation=ready]')`,'saved and calculated');
+const data=()=>b.evaluate(`JSON.parse(localStorage.getItem('rei-portfolio-v2'))`);
+try{
+ await b.cdp('Page.enable');await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`window.addEventListener('beforeunload',e=>e.stopImmediatePropagation(),true);if(location.protocol==='http:'&&!sessionStorage.getItem('editing04')){localStorage.setItem('rei-portfolio-v2',${JSON.stringify(JSON.stringify(portfolio))});localStorage.setItem('rei-profile-v1',${JSON.stringify(JSON.stringify(profile))});localStorage.setItem('rei-projection-v1',${JSON.stringify(JSON.stringify(settings))});sessionStorage.setItem('editing04','1');}`});
+ const go=async()=>{await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}/v2/purchase-plan`});await b.wait(`!!document.querySelector('[data-calculation=ready]')`,'ready');};
+ await go();const original=await data();
+ await select('内訳を見る年','2030');await click('年間収支（③と同じ基準）');
+ await b.evaluate(`document.querySelector('.v2-plan-results input[type=checkbox]').click()`);
+ await b.evaluate(`document.querySelector('[aria-label="購入年月をカレンダーで選択"]').click()`);await select('購入年月の年','2027');
+ await b.evaluate(`document.querySelector('.v2-plan-months button:nth-child(6)').click()`);await saved();
+ assert.equal((await data()).purchasePlan.items[0].year,2027);assert.equal((await data()).purchasePlan.items[0].month,6);
+ assert.equal(await b.evaluate(`document.querySelector('select[aria-label="内訳を見る年"]').value`),'2030');
+ assert.match(await b.evaluate(`document.querySelector('.v2-plan-modes [aria-pressed=true]').textContent`),/年間収支/);
+ assert.equal(await b.evaluate(`document.querySelector('.v2-plan-results input[type=checkbox]').checked`),true);
+ assert.deepEqual((await data()).properties.map(e=>e.facts),original.properties.map(e=>e.facts),'plan date edits preserve registered property facts');
+ await select('初期自己負担の指定方法','manual');await input('初期自己負担','-20');
+ await b.wait(`!!document.querySelector('[data-result-status=incomplete]')`,'invalid cash');await b.evaluate('new Promise(r=>setTimeout(r,400))');
+ assert.equal((await data()).purchasePlan.items[0].initialCash,null,'invalid draft not persisted');
+ assert.equal(await b.evaluate(`document.querySelector('input[aria-label="初期自己負担"]').value`),'-20');
+ await click('初期自己負担を登録値に戻す');await saved();
+ await select('初期自己負担の指定方法','manual');await input('初期自己負担','0');await saved();
+ assert.equal((await data()).purchasePlan.items[0].initialCash,0);assert.equal((await data()).purchasePlans[0].plan.items[0].initialCash,0,'legacy and named plans synchronized');
+ await go();assert.equal(await b.evaluate(`document.querySelector('input[aria-label="初期自己負担"]').value`),'0');
+ await input('購入年月','2027/13');await b.wait(`!!document.querySelector('[data-result-status=incomplete]')`,'invalid month');
+ await click('購入時期を登録値に戻す');await saved();assert.equal(await b.evaluate(`document.querySelector('input[aria-label="購入年月"]').value`),'2026/01');
+ await input('購入年月','');await b.wait(`document.querySelector('.v2-purchase04-property summary').textContent.includes('未設定')`,'missing date summary');
+ await click('購入時期を登録値に戻す');await saved();
+ await click('売却時期を登録値に戻す');await saved();assert.equal((await data()).purchasePlan.items[0].saleDate,null);
+ await b.evaluate(`document.querySelectorAll('.v2-purchase04-property')[1].open=true;[...document.querySelectorAll('.v2-purchase04-property')[1].querySelectorAll('button')].find(e=>e.textContent==='購入時の条件を開く →').click()`);
+ await b.wait(`location.pathname==='/v2/purchase-conditions'&&!!document.querySelector('[data-purchase-conditions]')`,'purchase conditions');
+ assert.equal((await data()).selectedId,'p2','purchase terms link selects the corresponding property');
+ assert.deepEqual((await data()).properties.map(e=>e.facts),original.properties.map(e=>e.facts),'all plan edits leave registered property data unchanged');
+ console.log('PASS: calendar edits, retained result controls, invalid drafts block saving, 0/null and named/legacy persistence, reload/reset, correct property purchase-conditions link.');
+}finally{b.close();}

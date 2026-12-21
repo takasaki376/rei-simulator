@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/23-1440.svg",
+      "svgDelta": "通常新版の３区分サマリーと予測５行がなく、左指標は「空室反映後の家賃」。表は収入／外部支払等の旧分類と元金利息合算。",
+      "currentObservation": "両幅の旧版の固有部分を目視。現行には３区分の５行と別枠内訳・予測増減の行がある。旧版にないことを理由に削除しない。合算でなく元金と利息を別行で表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "84c92a3583858c13c69c9d0a23b9b259d4f1cf323917e7b7706047cf33ee09c2",
+      "liveImage": "tmp/audit23/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/23-480.svg",
+      "svgDelta": "通常新版の３区分サマリーと予測５行がなく、左指標は「空室反映後の家賃」。表は収入／外部支払等の旧分類と元金利息合算。",
+      "currentObservation": "両幅の旧版の固有部分を目視。現行には３区分の５行と別枠内訳・予測増減の行がある。旧版にないことを理由に削除しない。合算でなく元金と利息を別行で表示。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "334b235673e0eefe930e0af777d16632e68226443de66646869a6af07f979eed",
+      "liveImage": "tmp/audit23/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/23-通常-1440.svg",
+      "svgDelta": "通常版。５枚の３区分サマリーと月額・年額の５列表、下部コピー。480はフィルター４行と表内横スクロール。",
+      "currentObservation": "通常1440／480の全体をB01〜B05に記録。サマリーは５カードでなく５行。表の分類・項目・金額の文字重なりがある。SVGの満額95,000円はラベルと意味が混在し、その数値へ戻す指示ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "90dbb48d2521294abf62dde291103cdc72db73dff919a5c18750e601237f151d",
+      "liveImage": "tmp/audit23/live-03.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/23-通常-480.svg",
+      "svgDelta": "通常版。５枚の３区分サマリーと月額・年額の５列表、下部コピー。480はフィルター４行と表内横スクロール。",
+      "currentObservation": "通常1440／480の全体をB01〜B05に記録。サマリーは５カードでなく５行。表の分類・項目・金額の文字重なりがある。SVGの満額95,000円はラベルと意味が混在し、その数値へ戻す指示ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1897e74bf10b797c1f43944ba15f33d490c143409bc8d30afa728e2c194b3570",
+      "liveImage": "tmp/audit23/live-04.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/23-３区分内訳展開-1440.svg",
+      "svgDelta": "サマリー内の「年額・３区分の費目別内訳」を開き、金額区分／項目／金額の11行を表示。480ではこの表だけ横スクロール。",
+      "currentObservation": "通常モードのdetailsを開く操作が成功し、480展開部分を目視。現行は別枠、家賃・空室・費用・初期自己負担等の非0行で、11固定行とは異なる。サマリーとの同一カード化が未反映。1440展開部分も目視し、同じ別枠・データ依存行の違いを確認。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "357458c925f78d327beb0e62ed3d2bcbe04bc2425a6f45948e39f29972548cfc",
+      "liveImage": "tmp/audit23/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/23-３区分内訳展開-480.svg",
+      "svgDelta": "サマリー内の「年額・３区分の費目別内訳」を開き、金額区分／項目／金額の11行を表示。480ではこの表だけ横スクロール。",
+      "currentObservation": "通常モードのdetailsを開く操作が成功し、480展開部分を目視。現行は別枠、家賃・空室・費用・初期自己負担等の非0行で、11固定行とは異なる。サマリーとの同一カード化が未反映。1440展開部分も目視し、同じ別枠・データ依存行の違いを確認。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4acb1def8e750af8d30ade9832d2855fe9739fa5cc39d0e3b623ad71cb8a474e",
+      "liveImage": "tmp/audit23/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "workbookName": "中古マンションの築年数別価格維持率.xlsx",
+  "workbookSha256": "489b0ca8126f2b50f63fa415b132c10545ffe1c80b3318a50719ebcb21345fa8",
+  "modelVersion": "2026Q2-v2-be43b032",
+  "sourceCoverage": "2005Q3/2026Q2",
+  "verifiedCurveCount": 288,
+  "input": {
+    "region": "東京23区内",
+    "purchasePrice": 30000000.0,
+    "age": 20.0,
+    "area": 25.0,
+    "walkMinutes": 7.0,
+    "marketGrowth": 0.0,
+    "scenario": "標準",
+    "marketMode": "手入力",
+    "cohort": "1R・1K",
+    "baseYear": 2026.0
+  },
+  "rows": [
+    {
+      "years": 20.0,
+      "ageFactor": 0.6930288864191033,
+      "marketFactor": 1.0,
+      "price": 20790866.5925731,
+      "retention": 0.6930288864191033,
+      "declineAmount": 9209133.407426901,
+      "averageAnnualDecline": 0.0181671312576408,
+      "referenceLow": 16804969.823636692,
+      "referenceHigh": 26832445.906293433,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 2081.0
+    },
+    {
+      "years": 10.0,
+      "ageFactor": 0.7918343537777102,
+      "marketFactor": 1.0,
+      "price": 23755030.613331307,
+      "retention": 0.7918343537777103,
+      "declineAmount": 6244969.386668693,
+      "averageAnnualDecline": 0.023070027767648216,
+      "referenceLow": 19200862.59219235,
+      "referenceHigh": 30657960.845280517,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 5265.0
+    },
+    {
+      "years": 20.0,
+      "ageFactor": 0.6930288864191033,
+      "marketFactor": 1.0,
+      "price": 20790866.5925731,
+      "retention": 0.6930288864191033,
+      "declineAmount": 9209133.407426901,
+      "averageAnnualDecline": 0.0181671312576408,
+      "referenceLow": 16804969.823636692,
+      "referenceHigh": 26832445.906293433,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 2081.0
+    },
+    {
+      "years": 30.0,
+      "ageFactor": 0.6704262213342579,
+      "marketFactor": 1.0,
+      "price": 20112786.640027735,
+      "retention": 0.6704262213342579,
+      "declineAmount": 9887213.359972265,
+      "averageAnnualDecline": 0.013239628691036676,
+      "referenceLow": 16256887.179279368,
+      "referenceHigh": 25957323.9595577,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 375.0
+    },
+    {
+      "years": 40.0,
+      "ageFactor": 0.6556417569651037,
+      "marketFactor": 1.0,
+      "price": 19669252.708953112,
+      "retention": 0.6556417569651037,
+      "declineAmount": 10330747.291046888,
+      "averageAnnualDecline": 0.010498025545100043,
+      "referenceLow": 15898384.839115703,
+      "referenceHigh": 25384904.327111173,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 23.0
+    },
+    {
+      "years": 50.0,
+      "ageFactor": 0.64118332457341,
+      "marketFactor": 1.0,
+      "price": 19235499.737202298,
+      "retention": 0.64118332457341,
+      "declineAmount": 10764500.262797702,
+      "averageAnnualDecline": 0.008849408736838704,
+      "referenceLow": 15547788.313053196,
+      "referenceHigh": 24825107.88479475,
+      "nearbyStart": 9801.0,
+      "nearbyEnd": 0.0
+    }
+  ]
+}

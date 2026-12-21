@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const files=fs.readdirSync('tasks').filter(n=>/^v2-svg-recheck-\d+-states\.json$/.test(n)).sort();
+const records=files.flatMap(file=>{const screen=file.match(/recheck-(\d+)/)[1];return JSON.parse(fs.readFileSync('tasks/'+file,'utf8')).records.map((r,i)=>({...r,screen,section:'R'+String(i+1).padStart(3,'0')}));});
+const pending=records.filter(r=>r.status==='additional-verification-required');
+let md='# SVG再照合：追加確認の一覧\n\n更新：2026-12-06。これは確認待ちの索引で、実装修正の指示ではありません。原本の対応不要チェックは各画面タスクを優先します。\n\n'+`対象${records.length}件のうち、追加確認扱い${pending.length}件。残りは具体差を記録した状態であり、SVG一致や実装完了の件数ではありません。撮影成功だけで未確認を解消しません。\n\n`;
+md+='|画面|記録数|追加確認数|記録|\n|---|---:|---:|---|\n';
+for(const screen of [...new Set(records.map(r=>r.screen))])md+=`|${screen}|${records.filter(r=>r.screen===screen).length}|${pending.filter(r=>r.screen===screen).length}|[通常版](v2-svg-recheck-${screen}-baseline.md)・[SVG別](v2-svg-recheck-${screen}-states.md)|\n`;
+md+='\n## 再開対象（画面番号・SVG順）\n\n対応する状態の入力・開閉・取得条件を再現して確認します。現行UIに操作自体がないとソースで確認できる場合は、その具体的な欠落を記録し、サンプル状態を捏造しません。確認後は状態別JSON・Markdownと既存タスクの該当R節を同時に更新し、利用者チェックを維持します。\n\n';
+for(const r of pending)md+=`- [${r.screen} ${r.section} ${r.file.split('/').at(-1)}](v2-svg-recheck-${r.screen}-states.md)：${r.currentObservation}\n`;
+fs.writeFileSync('tasks/v2-svg-recheck-pending.md',md);
+fs.writeFileSync('tasks/v2-svg-recheck-pending.json',JSON.stringify({date:'2026-12-06',total:records.length,pending:pending.length,completed:false,records:pending},null,2)+'\n');
+console.log(`${records.length} records; ${pending.length} require additional verification; not a completion assertion.`);

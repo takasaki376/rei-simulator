@@ -1,0 +1,32 @@
+{
+  "name": "rei-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/next-server.mjs dev",
+    "build": "next build",
+    "preview": "node scripts/next-server.mjs start",
+    "test": "bun test",
+    "test:calculation-status": "npm run build && node scripts/check-calculation-status.mjs",
+    "test:pdf-export": "npm run build && node scripts/check-pdf-export.mjs",
+    "test:forecasts": "npm run build && node scripts/check-forecasts.mjs",
+    "test:multi-investment": "npm run build && node scripts/check-multi-investment.mjs",
+    "start": "node scripts/next-server.mjs start",
+    "test:node": "node scripts/run-unit-tests.mjs",
+    "test:refactor": "node scripts/check-refactor.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/bun": "latest",
+    "typescript": "~5.7.3"
+  },
+  "packageManager": "bun@1.4.4"
+}

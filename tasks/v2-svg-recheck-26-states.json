@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/26-1440.svg",
+      "svgDelta": "通常新版の３区分カード、２表の確定・内部積立説明、未確定増減５行表がない旧版。",
+      "currentObservation": "両幅の固有箇所を目視。現行に年額・月額３区分はあるが、SVGの５カード／緑説明／未確定５行表はない。旧版の欠落へ揃えない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dd0800e2db87520c53841f0dc81ec3a07991acac94cae4625229185830647b52",
+      "liveImage": "tmp/audit26/live-01.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/26-480.svg",
+      "svgDelta": "通常新版の３区分カード、２表の確定・内部積立説明、未確定増減５行表がない旧版。",
+      "currentObservation": "両幅の固有箇所を目視。現行に年額・月額３区分はあるが、SVGの５カード／緑説明／未確定５行表はない。旧版の欠落へ揃えない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2e23b8613026127d6d921e7ce90ec4d138ca8f27ab823647d5dc96b597f0b9fb",
+      "liveImage": "tmp/audit26/live-02.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/26-通常-1440.svg",
+      "svgDelta": "通常版。５カード年額サマリー、３指標、確定費用表、内部積立等４行と未確定５行表。",
+      "currentObservation": "両幅の全体をB01〜B05へ記録。年額・月額の２つの５行サマリー、増減内訳表なし。費用の予測込みの意味やFooterの未接続表記も差として区別。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0d2cba2e33b2d70d540e8c910ed8521a0233db8f299361d59b8f0ed629ccbd10",
+      "liveImage": "tmp/audit26/live-03.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/26-通常-480.svg",
+      "svgDelta": "通常版。５カード年額サマリー、３指標、確定費用表、内部積立等４行と未確定５行表。",
+      "currentObservation": "両幅の全体をB01〜B05へ記録。年額・月額の２つの５行サマリー、増減内訳表なし。費用の予測込みの意味やFooterの未接続表記も差として区別。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a0a736507722077c0ec008b8f009238623f6a2f83f94ed968db12223116a4d72",
+      "liveImage": "tmp/audit26/live-04.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/26-３区分内訳展開-1440.svg",
+      "svgDelta": "サマリー内年額11行表を開く。480はこの表だけ横スクロール。",
+      "currentObservation": "通常details展開を取得し両幅を目視。現行は別枠・データ依存行で、月額未確定５行表の代わりではない。SVGの固定11行とは行と順が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "195ea81dbca2bcfa777d77c81191b3e66ab47a59af04c42767729782de17229c",
+      "liveImage": "tmp/audit26/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/26-３区分内訳展開-480.svg",
+      "svgDelta": "サマリー内年額11行表を開く。480はこの表だけ横スクロール。",
+      "currentObservation": "通常details展開を取得し両幅を目視。現行は別枠・データ依存行で、月額未確定５行表の代わりではない。SVGの固定11行とは行と順が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5efd3e785dffc7ae692b353f9b11cda2adb454dcf38cced1e07fbbfc23fcc86e",
+      "liveImage": "tmp/audit26/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": []
+    }
+  ]
+}

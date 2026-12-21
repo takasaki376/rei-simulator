@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/43-通常-1440.svg",
+      "svgDelta": "通常版。表示年を独立selectにし、その下にナビ・５カードの３区分サマリー・３指標・残債棒・比較表。",
+      "currentObservation": "2037年に切替えて通常両幅の全体を目視。表示年のナビ統合、サマリー順序・形式、480棒と表幅の差をB01〜B04へ記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6af9077dea4bda0112aa73ebc9cb372512edf8b9fbed25e2a6f6fb23dab079db",
+      "liveImage": "tmp/audit43/live-01.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='比較する年');if(!e)return false;e.value='2037';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/43-通常-480.svg",
+      "svgDelta": "通常版。表示年を独立selectにし、その下にナビ・５カードの３区分サマリー・３指標・残債棒・比較表。",
+      "currentObservation": "2037年に切替えて通常両幅の全体を目視。表示年のナビ統合、サマリー順序・形式、480棒と表幅の差をB01〜B04へ記録。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7dccfc5379be152029901e12e4f9ed4767591d9307f525e2a70f4e8289887e9a",
+      "liveImage": "tmp/audit43/live-02.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='比較する年');if(!e)return false;e.value='2037';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/43-３区分内訳展開-1440.svg",
+      "svgDelta": "通常のサマリー内で金額区分／項目／金額（円）の11行表を展開。480は表内横スクロール。",
+      "currentObservation": "対象detailsを探す操作はfalse。現行は５行のMoneySummaryのみで独立の費目表・開閉がない。SVG両幅の展開表を目視。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "19c77d88ef9bb5d27427b53c33e34e3b866cfe6c957190aab5bab8b4f53b8f43",
+      "liveImage": "tmp/audit43/live-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='比較する年');if(!e)return false;e.value='2037';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes('区分'));if(e)e.open=true;return !!e})()",
+          "result": false
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/43-３区分内訳展開-480.svg",
+      "svgDelta": "通常のサマリー内で金額区分／項目／金額（円）の11行表を展開。480は表内横スクロール。",
+      "currentObservation": "対象detailsを探す操作はfalse。現行は５行のMoneySummaryのみで独立の費目表・開閉がない。SVG両幅の展開表を目視。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8e593969f99f8cfd08d93b46472e8d67b5c97ea8e2ab903fb602686843a6b313",
+      "liveImage": "tmp/audit43/live-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='比較する年');if(!e)return false;e.value='2037';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.querySelector('summary')?.textContent.includes('区分'));if(e)e.open=true;return !!e})()",
+          "result": false
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

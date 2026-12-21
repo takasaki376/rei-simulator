@@ -1,0 +1,1114 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/finish/04-1440.svg",
+      "svgDelta": "通常版から購入時条件へのリンク・選択年の３区分サマリー等が異なる旧構成。",
+      "currentObservation": "共通差はB01〜B08。旧ファイルの構成を通常新版より優先する指示ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "76d19797e45286d86b99607fc21e90401043495ae7e7768d3997fbabf77d2fca",
+      "liveImage": "tmp/audit04/live-01.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-2045年末を選択・内訳とツールチップ-1440-received-2026-12-20.svg",
+      "svgDelta": "内訳を見る年を2045にし、拠出・残債サマリーと円グラフをその年末へ変更。CFグラフに縦点線と２系列・差額のツールチップ。",
+      "currentObservation": "2045年を選びCFの2045年をホバーした両幅を目視。下部の値パネルは2045年・全物件279,685円・繰上返済なし−47,150円・差326,836円を表示するが、SVGのグラフ内縦点線がない。内訳select、サマリーの対象年、円見出しは2045へ更新される。円は表形式の凡例と合計行で、SVGの独立総額表示とは異なる。上部の全期間３区分と選択年３＋２カードの期間差はB05。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3283cf777db391e394f7f6ebc66f80b29090f956db341675501723685a943443",
+      "liveImage": "tmp/audit04/live-02.png",
+      "actions": [
+        {
+          "kind": "hover",
+          "year": 2045,
+          "result": true
+        },
+        {
+          "kind": "year",
+          "year": 2045,
+          "result": {
+            "value": "2045"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-2045年末を選択・内訳とツールチップ-480-received-2026-12-20.svg",
+      "svgDelta": "内訳を見る年を2045にし、拠出・残債サマリーと円グラフをその年末へ変更。CFグラフに縦点線と２系列・差額のツールチップ。",
+      "currentObservation": "2045年を選びCFの2045年をホバーした両幅を目視。下部の値パネルは2045年・全物件279,685円・繰上返済なし−47,150円・差326,836円を表示するが、SVGのグラフ内縦点線がない。内訳select、サマリーの対象年、円見出しは2045へ更新される。円は表形式の凡例と合計行で、SVGの独立総額表示とは異なる。上部の全期間３区分と選択年３＋２カードの期間差はB05。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "85b6bb52dccbc99f3e8dc1eeefc342db4206c8caea1019d712deae5e41477cd8",
+      "liveImage": "tmp/audit04/live-03.png",
+      "actions": [
+        {
+          "kind": "hover",
+          "year": 2045,
+          "result": true
+        },
+        {
+          "kind": "year",
+          "year": 2045,
+          "result": {
+            "value": "2045"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-480.svg",
+      "svgDelta": "通常版から購入時条件へのリンク・選択年の３区分サマリー等が異なる旧構成。",
+      "currentObservation": "共通差はB01〜B08。旧ファイルの構成を通常新版より優先する指示ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "efad307208f3d542f3e986ff065b181bd76ad566b4d36687e64688033da62eee",
+      "liveImage": "tmp/audit04/live-04.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-入力エラー・年月と初期自己負担-1440-received-2026-12-20.svg",
+      "svgDelta": "購入年月2027/13、初期自己負担−20万円、赤枠・月範囲と０以上の個別エラー、各登録値へ戻すボタン。",
+      "currentObservation": "初期自己負担を計画指定へ切り替え、−20万円を入力して両幅を目視。欄は赤枠で保持するが、エラー文は「範囲・数値を確認してください。」。SVGの0以上の専用文と登録値へ戻すボタンはない。購入年月はnative month入力なので、SVGの2027/13という文字を欄に保持するUIではない。13月を表示したと偽らず、入力形式の差として記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d245262a848020f6de5bb04cb9a6be5c078e31db18bf32e68da453c0c06302d2",
+      "liveImage": "tmp/audit04/live-05.png",
+      "actions": [
+        {
+          "kind": "invalidCash",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/04-入力エラー・年月と初期自己負担-480-received-2026-12-20.svg",
+      "svgDelta": "購入年月2027/13、初期自己負担−20万円、赤枠・月範囲と０以上の個別エラー、各登録値へ戻すボタン。",
+      "currentObservation": "初期自己負担を計画指定へ切り替え、−20万円を入力して両幅を目視。欄は赤枠で保持するが、エラー文は「範囲・数値を確認してください。」。SVGの0以上の専用文と登録値へ戻すボタンはない。購入年月はnative month入力なので、SVGの2027/13という文字を欄に保持するUIではない。13月を表示したと偽らず、入力形式の差として記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "16455ee4f81900f41fd6cc54d1cffcc1fb61c0547d4e93ae694827eb4722f304",
+      "liveImage": "tmp/audit04/live-06.png",
+      "actions": [
+        {
+          "kind": "invalidCash",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。"
+      ]
+    },
+    {
+      "file": "ui/finish/04-入力不足・年月未設定と築年数未判定-1440-received-2026-12-20.svg",
+      "svgDelta": "購入年月を空欄、購入・売却の築年数を未判定、結果部に不足項目を指定する案内、金額は—。",
+      "currentObservation": "建築年月を省き購入monthを空にして両幅を目視。購入入力は空、築年参照は未判定になるが、summaryの購入時期は「0年0月」と表示する。結果部は物件名付きの購入年月・初期自己負担確認の１行と—だけで、SVGの不足項目を列挙する灰色案内、—の３累計カード・３区分５カードは残さない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "cdd6ee3a78afab49400765501cc14b6f7f753a9d4545412fb499c368bffa9b8a",
+      "liveImage": "tmp/audit04/live-07.png",
+      "actions": [
+        {
+          "kind": "missingMonth",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-入力不足・年月未設定と築年数未判定-480-received-2026-12-20.svg",
+      "svgDelta": "購入年月を空欄、購入・売却の築年数を未判定、結果部に不足項目を指定する案内、金額は—。",
+      "currentObservation": "建築年月を省き購入monthを空にして両幅を目視。購入入力は空、築年参照は未判定になるが、summaryの購入時期は「0年0月」と表示する。結果部は物件名付きの購入年月・初期自己負担確認の１行と—だけで、SVGの不足項目を列挙する灰色案内、—の３累計カード・３区分５カードは残さない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "221e1f8fa2a1a43f952b778ba668e18f34e18a9456f53dbfa4d78072eaf215c8",
+      "liveImage": "tmp/audit04/live-08.png",
+      "actions": [
+        {
+          "kind": "missingMonth",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-全物件を折りたたみ-1440-received-2026-12-20.svg",
+      "svgDelta": "３物件とも本文を閉じ、物件名・購入売却年月・築年数だけを残す。",
+      "currentObservation": "480では３つのdetailsを全て閉じたことを通常DOMで確認。1440の再取得はタイムアウトし、同幅の目視確認が残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6aabb45299a585c8cc6b3dcc9c3123be1d01bcc2f270c7bf9912faec7ce6751b",
+      "liveImage": "tmp/audit04/live-09.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-全物件を折りたたみ-480-received-2026-12-20.svg",
+      "svgDelta": "３物件とも本文を閉じ、物件名・購入売却年月・築年数だけを残す。",
+      "currentObservation": "480では３つのdetailsを全て閉じたことを通常DOMで確認。1440の再取得はタイムアウトし、同幅の目視確認が残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "793c1ce032d4cb2916643719804c9402bd3fc8fe7e22dbdd5bac49b6704371b4",
+      "liveImage": "tmp/audit04/live-10.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-初期自己負担0円・登録時の築年数を維持-1440-received-2026-12-20.svg",
+      "svgDelta": "初期自己負担を計画指定の0円、登録時と同じ築年数で購入を選択。登録値へ戻すボタンを表示。",
+      "currentObservation": "計画指定0円・登録時と同じ築年数で購入の選択を両幅で目視。現行は0の編集欄と指定方法selectを表示するが、SVGの欄直下にある「初期自己負担を登録値に戻す」ボタンがない。売却年月直下の登録値へ戻すボタンもなく、売却時築年の独立readonly欄はsummaryに置き換わる。登録値への切替selectと専用ボタンの差を記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "cb1b4b9779f716c17353731fcc693c8f1c04ad0c587f6d703b86485ba895eeb4",
+      "liveImage": "tmp/audit04/live-11.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-初期自己負担0円・登録時の築年数を維持-480-received-2026-12-20.svg",
+      "svgDelta": "初期自己負担を計画指定の0円、登録時と同じ築年数で購入を選択。登録値へ戻すボタンを表示。",
+      "currentObservation": "計画指定0円・登録時と同じ築年数で購入の選択を両幅で目視。現行は0の編集欄と指定方法selectを表示するが、SVGの欄直下にある「初期自己負担を登録値に戻す」ボタンがない。売却年月直下の登録値へ戻すボタンもなく、売却時築年の独立readonly欄はsummaryに置き換わる。登録値への切替selectと専用ボタンの差を記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d92f43c48bba4a70f5f8270c09c6edaef4e6c3288d4183b151a36924581e6dbf",
+      "liveImage": "tmp/audit04/live-12.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・拡大OFF・全体表示-1440-received-2026-12-20.svg",
+      "svgDelta": "年間CFを選択、通常年拡大OFF、全体の縦軸、拡大解除ボタンと範囲外記号なし。年の点線・下部ツールチップ。",
+      "currentObservation": "拡大OFFと2035年ホバーを両幅で目視。下部に年・２系列・差額の４行パネルを表示するが、グラフ内の選択年縦点線はない。SVGはOFF時に拡大解除ボタンを隠すが、現行は内容幅の「全体表示へ戻す（拡大OFF）」を残す。480ではグラフ右端の年が枠外へ続く。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "445b8f39762a63035fd21aebab32634cf049c278228176e56bb5f6670baaba72",
+      "liveImage": "tmp/audit04/live-13.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": false,
+          "result": {
+            "checked": false
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・拡大OFF・全体表示-480-received-2026-12-20.svg",
+      "svgDelta": "年間CFを選択、通常年拡大OFF、全体の縦軸、拡大解除ボタンと範囲外記号なし。年の点線・下部ツールチップ。",
+      "currentObservation": "拡大OFFと2035年ホバーを両幅で目視。下部に年・２系列・差額の４行パネルを表示するが、グラフ内の選択年縦点線はない。SVGはOFF時に拡大解除ボタンを隠すが、現行は内容幅の「全体表示へ戻す（拡大OFF）」を残す。480ではグラフ右端の年が枠外へ続く。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9749d617552557eff904dd742856611448ff5dbb868c38777c0daa4fee6d0f2e",
+      "liveImage": "tmp/audit04/live-14.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": false,
+          "result": {
+            "checked": false
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・拡大ON・年のツールチップ-1440-received-2026-12-20.svg",
+      "svgDelta": "年間CFで拡大ON、解除ボタン、上下の範囲外記号と注記、年の点線とグラフ下の値パネル。",
+      "currentObservation": "拡大が発動するよう１物件の想定売価割合500％・繰上返済なしの分離条件を使い、拡大ONと2035年ホバーを両幅で目視。現行にも軸の折れ線記号とオレンジの縦軸省略案内があるため、これを全面欠落とは扱わない。SVGの↑↓の範囲外イベント記号ではなく左軸１か所の折れ線記号で、選択年の縦点線はない。下部に年・２系列・差額を表示し、解除は全幅でなく内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2cbbbcd03ec3586b5f632655e3b390bf1e3a1ac04042764b7cff93f7dad94798",
+      "liveImage": "tmp/audit04/live-15.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・拡大ON・年のツールチップ-480-received-2026-12-20.svg",
+      "svgDelta": "年間CFで拡大ON、解除ボタン、上下の範囲外記号と注記、年の点線とグラフ下の値パネル。",
+      "currentObservation": "拡大が発動するよう１物件の想定売価割合500％・繰上返済なしの分離条件を使い、拡大ONと2035年ホバーを両幅で目視。現行にも軸の折れ線記号とオレンジの縦軸省略案内があるため、これを全面欠落とは扱わない。SVGの↑↓の範囲外イベント記号ではなく左軸１か所の折れ線記号で、選択年の縦点線はない。下部に年・２系列・差額を表示し、解除は全幅でなく内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5a2ef12352cdcbf0511aef2ba02cfd6dd990415c26f592d6767d39087e338dde",
+      "liveImage": "tmp/audit04/live-16.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・本業の税効果ON-1440-received-2026-12-20.svg",
+      "svgDelta": "本業の税効果チェックON。通常年拡大はONのまま、対象はCFグラフのみという補足。",
+      "currentObservation": "チェックONを通常モードで操作・取得。拡大・ボタン・注記の差はB06。税チェックだけで下の拠出図へ波及する仕様変更は依頼しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e03865128cd022cc4ed05291b2f0f264f8a7404901cdfd328ba666aef043025b",
+      "liveImage": "tmp/audit04/live-17.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "本業の税効果",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間CF・本業の税効果ON-480-received-2026-12-20.svg",
+      "svgDelta": "本業の税効果チェックON。通常年拡大はONのまま、対象はCFグラフのみという補足。",
+      "currentObservation": "チェックONを通常モードで操作・取得。拡大・ボタン・注記の差はB06。税チェックだけで下の拠出図へ波及する仕様変更は依頼しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2e5b8cc8819ace9a0ffba95be94df7f55b3f527cfa0928bd54fdda0a1348a27b",
+      "liveImage": "tmp/audit04/live-18.png",
+      "actions": [
+        {
+          "kind": "checkbox",
+          "text": "本業の税効果",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間収支・拡大OFF-1440-received-2026-12-20.svg",
+      "svgDelta": "年間収支のボタンを選択、拡大をOFFにして全体の縦軸。 年の点線とグラフ下の２系列・差額表示。",
+      "currentObservation": "年間収支へ切り替え、各SVGに合わせた拡大ON／OFFと2035年ホバーを両幅で目視。選択モードは文字タブの太字、下部の年・２系列・差額パネルはあるが選択年縦点線はない。ONは売価割合500％・繰上返済なしの条件で軸省略を発動させ、左軸折れ線記号とオレンジ案内を確認。SVGの範囲外イベント↑↓とは異なる。OFFでも現行は解除ボタンを残す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "03dcbcb608415adba5ddf834b50b32109cbcf9d8804e8a17828af05f45d6d700",
+      "liveImage": "tmp/audit04/live-19.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "年間収支（③と同じ基準）",
+          "result": true
+        },
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": false,
+          "result": {
+            "checked": false
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間収支・拡大OFF-480-received-2026-12-20.svg",
+      "svgDelta": "年間収支のボタンを選択、拡大をOFFにして全体の縦軸。 年の点線とグラフ下の２系列・差額表示。",
+      "currentObservation": "年間収支へ切り替え、各SVGに合わせた拡大ON／OFFと2035年ホバーを両幅で目視。選択モードは文字タブの太字、下部の年・２系列・差額パネルはあるが選択年縦点線はない。ONは売価割合500％・繰上返済なしの条件で軸省略を発動させ、左軸折れ線記号とオレンジ案内を確認。SVGの範囲外イベント↑↓とは異なる。OFFでも現行は解除ボタンを残す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2e7a5a2e275ddaa3b843a17d7434e91e3eefc6c142373f7fa8e8f2065d2b4f93",
+      "liveImage": "tmp/audit04/live-20.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "年間収支（③と同じ基準）",
+          "result": true
+        },
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": false,
+          "result": {
+            "checked": false
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間収支・拡大ON-1440-received-2026-12-20.svg",
+      "svgDelta": "年間収支のボタンを選択、拡大をONにして通常年の縦軸、解除ボタンと範囲外記号。 年の点線とグラフ下の２系列・差額表示。",
+      "currentObservation": "年間収支へ切り替え、各SVGに合わせた拡大ON／OFFと2035年ホバーを両幅で目視。選択モードは文字タブの太字、下部の年・２系列・差額パネルはあるが選択年縦点線はない。ONは売価割合500％・繰上返済なしの条件で軸省略を発動させ、左軸折れ線記号とオレンジ案内を確認。SVGの範囲外イベント↑↓とは異なる。OFFでも現行は解除ボタンを残す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a8aa1feec102d1717b9d38fef99cae14691e5eb63801e2f0159d243b7e5d3d99",
+      "liveImage": "tmp/audit04/live-21.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "年間収支（③と同じ基準）",
+          "result": true
+        },
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-年間収支・拡大ON-480-received-2026-12-20.svg",
+      "svgDelta": "年間収支のボタンを選択、拡大をONにして通常年の縦軸、解除ボタンと範囲外記号。 年の点線とグラフ下の２系列・差額表示。",
+      "currentObservation": "年間収支へ切り替え、各SVGに合わせた拡大ON／OFFと2035年ホバーを両幅で目視。選択モードは文字タブの太字、下部の年・２系列・差額パネルはあるが選択年縦点線はない。ONは売価割合500％・繰上返済なしの条件で軸省略を発動させ、左軸折れ線記号とオレンジ案内を確認。SVGの範囲外イベント↑↓とは異なる。OFFでも現行は解除ボタンを残す。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "359c81680d741d50b1cfe1c0ad778582ddb680aa444aaec7a3f4a5fece821a68",
+      "liveImage": "tmp/audit04/live-22.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "年間収支（③と同じ基準）",
+          "result": true
+        },
+        {
+          "kind": "checkbox",
+          "text": "通常年",
+          "checked": true,
+          "result": {
+            "checked": true
+          }
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-物件・金利優遇・使用予測の選択肢展開-1440-received-2026-12-20.svg",
+      "svgDelta": "使用予測、購入物件、金利優遇の候補リストを同時展開。金利優遇は調整なし〜−1.0ポイントの11候補。",
+      "currentObservation": "今回の操作は金利優遇のselectのみ。ブラウザ標準selectは３つの候補を同時展開できず、SVGと同じ状態を再現したとは扱わない。標準予測は未接続。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2d7359922f9d42165c0172d0c2f9c8ec819e67ca69384d4cc306bf0c578b1fc7",
+      "liveImage": "tmp/audit04/live-23.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "1件目 金利優遇",
+          "result": {
+            "options": [
+              "調整なし（0ポイント）",
+              "−0.1ポイント",
+              "−0.2ポイント",
+              "−0.3ポイント",
+              "−0.4ポイント",
+              "−0.5ポイント",
+              "−0.6ポイント",
+              "−0.7ポイント",
+              "−0.8ポイント",
+              "−0.9ポイント",
+              "−1.0ポイント"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-物件・金利優遇・使用予測の選択肢展開-480-received-2026-12-20.svg",
+      "svgDelta": "使用予測、購入物件、金利優遇の候補リストを同時展開。金利優遇は調整なし〜−1.0ポイントの11候補。",
+      "currentObservation": "今回の操作は金利優遇のselectのみ。ブラウザ標準selectは３つの候補を同時展開できず、SVGと同じ状態を再現したとは扱わない。標準予測は未接続。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3d35eed4db564385d42097a8aebf344b5355e37861d57ee78e7d2760038b65ab",
+      "liveImage": "tmp/audit04/live-24.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "1件目 金利優遇",
+          "result": {
+            "options": [
+              "調整なし（0ポイント）",
+              "−0.1ポイント",
+              "−0.2ポイント",
+              "−0.3ポイント",
+              "−0.4ポイント",
+              "−0.5ポイント",
+              "−0.6ポイント",
+              "−0.7ポイント",
+              "−0.8ポイント",
+              "−0.9ポイント",
+              "−1.0ポイント"
+            ]
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-算定済み全額0円・拠出なし-1440-received-2026-12-20.svg",
+      "svgDelta": "拠出・残債の３カードと選択年３＋２カードを算定済0円。円グラフは拠出なしとして表示。",
+      "currentObservation": "共通融資の頭金を価格全額・家賃と全費用0・初期自己負担0・売価割合0・繰上返済なしで再取得し、両幅の結果を目視。拠出２カードと残債は0円、CFと支出累計は0の横線、円と凡例は非表示で「この年までのオーナー拠出はありません。」。SVGの０円３区分５カードと全額０円の説明は現行にない。現行CF軸の一部目盛りが「−0」になる点も区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ae598704dbe5b2d46689ba54ca8faf16cac392635f017796217acb84ee1cf5e6",
+      "liveImage": "tmp/audit04/live-25.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-算定済み全額0円・拠出なし-480-received-2026-12-20.svg",
+      "svgDelta": "拠出・残債の３カードと選択年３＋２カードを算定済0円。円グラフは拠出なしとして表示。",
+      "currentObservation": "共通融資の頭金を価格全額・家賃と全費用0・初期自己負担0・売価割合0・繰上返済なしで再取得し、両幅の結果を目視。拠出２カードと残債は0円、CFと支出累計は0の横線、円と凡例は非表示で「この年までのオーナー拠出はありません。」。SVGの０円３区分５カードと全額０円の説明は現行にない。現行CF軸の一部目盛りが「−0」になる点も区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bfd2a7add376db9c3890ca3990e1d24b4d20e4a2c9409492922a3f83f25832e4",
+      "liveImage": "tmp/audit04/live-26.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-累計収支・ツールチップ-1440-received-2026-12-20.svg",
+      "svgDelta": "累計収支のボタンを選択、通常年拡大チェックを隠して対象外の文言、年の点線と下部ツールチップ。",
+      "currentObservation": "累計収支と2035年ホバーを両幅で目視。拡大チェックと解除ボタンは隠れるが、SVGの「通常年の拡大：累計収支では対象外」という代替説明はない。下部の2035年・２系列・差額パネルは表示し、SVGの選択年縦点線はない。480では右端の年が枠で切れる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2c42ee9a92ff154f378ad5005bcea466fbb488255f3533b2c2c17e371e28086a",
+      "liveImage": "tmp/audit04/live-27.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "累計収支",
+          "result": true
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-累計収支・ツールチップ-480-received-2026-12-20.svg",
+      "svgDelta": "累計収支のボタンを選択、通常年拡大チェックを隠して対象外の文言、年の点線と下部ツールチップ。",
+      "currentObservation": "累計収支と2035年ホバーを両幅で目視。拡大チェックと解除ボタンは隠れるが、SVGの「通常年の拡大：累計収支では対象外」という代替説明はない。下部の2035年・２系列・差額パネルは表示し、SVGの選択年縦点線はない。480では右端の年が枠で切れる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0c85bb29b51f9c995ba292bb372cae41ded8cca73bfdad99da3079bcf205b4fa",
+      "liveImage": "tmp/audit04/live-28.png",
+      "actions": [
+        {
+          "kind": "mode",
+          "text": "累計収支",
+          "result": true
+        },
+        {
+          "kind": "hover",
+          "year": 2035,
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果なし-1440-received-2026-12-20.svg",
+      "svgDelta": "結果部に「結果はありません」と説明。３カード・３区分カードの金額は—、円グラフも結果なし。",
+      "currentObservation": "items配列０件の両幅全体を目視。１件目は補われず、購入予定は追加ボタンだけになる。結果は「購入する物件を追加してください。」と—の白カードだけ。SVGの「結果はありません」という灰色枠、—の累計３カード・３区分５カード、対象年の表示はない。既存の繰上返済設定は参照額—で残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "795e28c49d4b73acca1d5ee45f1a0fb4cbe505adf502a4267d1ace65b33e11a1",
+      "liveImage": "tmp/audit04/live-29.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果なし-480-received-2026-12-20.svg",
+      "svgDelta": "結果部に「結果はありません」と説明。３カード・３区分カードの金額は—、円グラフも結果なし。",
+      "currentObservation": "items配列０件の両幅全体を目視。１件目は補われず、購入予定は追加ボタンだけになる。結果は「購入する物件を追加してください。」と—の白カードだけ。SVGの「結果はありません」という灰色枠、—の累計３カード・３区分５カード、対象年の表示はない。既存の繰上返済設定は参照額—で残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b83efabe8ada2a96c4531c07b2dbd36ebae3029adc89e9017068b15b6413e03e",
+      "liveImage": "tmp/audit04/live-30.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果更新中-1440-received-2026-12-20.svg",
+      "svgDelta": "結果部に「結果を更新しています」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "通常経路はstateを空文字で渡し、計算は同期useMemo。結果更新中／未算出の専用文を出す条件はpreview用stateだけにあり、通常経路からは表示されない。SVGは専用の灰色状態枠と—の累計３カード・３区分５カードを残すが、通常経路にその状態UIはない。previewを通常画面の検証に代用しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b125bd0757f2f42bc04e5178b2eba0dfa5d265b87148450a4373c2ee2a4fde16",
+      "liveImage": "tmp/audit04/live-31.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-結果更新中-1440.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果更新中-480-received-2026-12-20.svg",
+      "svgDelta": "結果部に「結果を更新しています」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "通常経路はstateを空文字で渡し、計算は同期useMemo。結果更新中／未算出の専用文を出す条件はpreview用stateだけにあり、通常経路からは表示されない。SVGは専用の灰色状態枠と—の累計３カード・３区分５カードを残すが、通常経路にその状態UIはない。previewを通常画面の検証に代用しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4e0ba6c9f360342ed2db1781831423240fabd39cb484386297e2bffe785bc543",
+      "liveImage": "tmp/audit04/live-32.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-結果更新中-480.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果未算出-1440-received-2026-12-20.svg",
+      "svgDelta": "結果部に「—（結果は未算出です）」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "通常経路はstateを空文字で渡し、計算は同期useMemo。結果更新中／未算出の専用文を出す条件はpreview用stateだけにあり、通常経路からは表示されない。SVGは専用の灰色状態枠と—の累計３カード・３区分５カードを残すが、通常経路にその状態UIはない。previewを通常画面の検証に代用しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "550b926b2d0a254df7a49800200516fa0650ac5c8321c8d3463cd0a5d41f83ae",
+      "liveImage": "tmp/audit04/live-33.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-結果未算出-1440.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-結果未算出-480-received-2026-12-20.svg",
+      "svgDelta": "結果部に「—（結果は未算出です）」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "通常経路はstateを空文字で渡し、計算は同期useMemo。結果更新中／未算出の専用文を出す条件はpreview用stateだけにあり、通常経路からは表示されない。SVGは専用の灰色状態枠と—の累計３カード・３区分５カードを残すが、通常経路にその状態UIはない。previewを通常画面の検証に代用しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c80c95f18db47d4451ef47c63b6f6105a294908a727e464c446ff5fce36ffce1",
+      "liveImage": "tmp/audit04/live-34.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-結果未算出-480.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-繰上返済なし-1440-received-2026-12-20.svg",
+      "svgDelta": "充当セクションは設定なしの文と設定ボタン、比較グラフ２系列は重なり、他物件充当込み拠出はオーナー拠出と同額。",
+      "currentObservation": "繰上返済配列を空にして取得。設定なし表示はある。上下リンクの配置差はB04。グラフ２系列一致の数値検証は今回行っていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d6ddac31983b8824a359b8ae7117a99a4b54b4bedcdcc8bd5740dd9e86980aff",
+      "liveImage": "tmp/audit04/live-35.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-繰上返済なし-480-received-2026-12-20.svg",
+      "svgDelta": "充当セクションは設定なしの文と設定ボタン、比較グラフ２系列は重なり、他物件充当込み拠出はオーナー拠出と同額。",
+      "currentObservation": "繰上返済配列を空にして取得。設定なし表示はある。上下リンクの配置差はB04。グラフ２系列一致の数値検証は今回行っていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b7f049c18a04e3a3985ddc86151bc7eb1ceee070f5a560b7dbdfa663b2010d3e",
+      "liveImage": "tmp/audit04/live-36.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-繰上返済の充当額0円と理由-1440-received-2026-12-20.svg",
+      "svgDelta": "充当予定額０円の下に「返済先は充当予定月より前に売却予定です。」。オーナー／売却／完済後家賃の３概要。",
+      "currentObservation": "2035年9月に売る返済先へ、オーナー毎月資金・別物件の売却手取り・完済後家賃の３原資を設定して両幅を目視。３件とも充当合計0円。オーナーは2036年6月・売却手取りは2039年1月に「売却済み（売却月を含む）」という灰色の日付付き理由がある。完済後家賃の概要は0円だけで理由行がない。SVGは３概要すべてに「返済先は充当予定月より前に売却予定です。」という黄文字を出し、資金元と返済先の関係も右列へ分ける。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dd3025650d6e4269f798961b9b9e4eab3f641030e19572d2555c11feb7b0365c",
+      "liveImage": "tmp/audit04/live-37.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-繰上返済の充当額0円と理由-480-received-2026-12-20.svg",
+      "svgDelta": "充当予定額０円の下に「返済先は充当予定月より前に売却予定です。」。オーナー／売却／完済後家賃の３概要。",
+      "currentObservation": "2035年9月に売る返済先へ、オーナー毎月資金・別物件の売却手取り・完済後家賃の３原資を設定して両幅を目視。３件とも充当合計0円。オーナーは2036年6月・売却手取りは2039年1月に「売却済み（売却月を含む）」という灰色の日付付き理由がある。完済後家賃の概要は0円だけで理由行がない。SVGは３概要すべてに「返済先は充当予定月より前に売却予定です。」という黄文字を出し、資金元と返済先の関係も右列へ分ける。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "00ffe073530a12d7206e95a9e03c2a3a32492ec4620d305d21ce12d55ba07cda",
+      "liveImage": "tmp/audit04/live-38.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・保存できませんでした-1440-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄の状態を赤字「保存できませんでした」。再読込の下に入力値保持の説明。",
+      "currentObservation": "３物件を閉じ、保存例外を起こした両幅の保存欄を目視。現行は通常色の長文「保存できませんでした。入力内容を保持しています。audit quota」を同じ行に出す。SVGは赤い短文「保存できませんでした」と、再読込ボタン後の入力値保持の独立段落。再読込は現行で内容幅、SVGは全幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a62853054c0bd2ed1864d165b1b53692d48c0751c28cca41ceb6a0173045543a",
+      "liveImage": "tmp/audit04/live-39.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "saveFailure",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・保存できませんでした-480-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄の状態を赤字「保存できませんでした」。再読込の下に入力値保持の説明。",
+      "currentObservation": "３物件を閉じ、保存例外を起こした両幅の保存欄を目視。現行は通常色の長文「保存できませんでした。入力内容を保持しています。audit quota」を同じ行に出す。SVGは赤い短文「保存できませんでした」と、再読込ボタン後の入力値保持の独立段落。再読込は現行で内容幅、SVGは全幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f4d408c9d4b88953a418dff5727a0d793a1ef13d4531b91ced7550a4de32564a",
+      "liveImage": "tmp/audit04/live-40.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "saveFailure",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・保存中-1440-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄を「保存中」に変更し、３物件の本文は全て閉じる。",
+      "currentObservation": "３物件全閉じと保存中を同時に再取得し、両幅の保存欄を目視。状態文「保存中」はあるが、SVGの緑太字に対し現行は通常の本文文字。保存カードは白地で、再読込ボタンはSVGの全幅に対し現行は内容幅。保存中を撮影した状態と保存成功は区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0bc179e2e2b80a22db59a837982cd8b02f82a09ff576a6b36a4091cab562c7b5",
+      "liveImage": "tmp/audit04/live-41.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "saving",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・保存中-480-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄を「保存中」に変更し、３物件の本文は全て閉じる。",
+      "currentObservation": "３物件全閉じと保存中を同時に再取得し、両幅の保存欄を目視。状態文「保存中」はあるが、SVGの緑太字に対し現行は通常の本文文字。保存カードは白地で、再読込ボタンはSVGの全幅に対し現行は内容幅。保存中を撮影した状態と保存成功は区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f3b9de4405090b6348bc8372262747c221c3836b024edaddcade58e2d055932f",
+      "liveImage": "tmp/audit04/live-42.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "saving",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・別の画面で変更-1440-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄に黄文字の競合状態と「別の画面で更新された内容を確認してください。」。３物件は全て閉じる。",
+      "currentObservation": "３物件全閉じで金利優遇を編集後、同じ計画のitemsへ別の値を保存し650ms待ち、両幅の競合文を目視。現行は保存パスを含む長い通常色の文を表示する。SVGの黄文字の「別の画面で変更されています」と短い確認案内ではなく、再読込ボタンも内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8327316c9619a891a86727df44fd5a1132884ed9064716905c9bf562c1763753",
+      "liveImage": "tmp/audit04/live-43.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "conflict",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-自動保存・別の画面で変更-480-received-2026-12-20.svg",
+      "svgDelta": "上部保存欄に黄文字の競合状態と「別の画面で更新された内容を確認してください。」。３物件は全て閉じる。",
+      "currentObservation": "３物件全閉じで金利優遇を編集後、同じ計画のitemsへ別の値を保存し650ms待ち、両幅の競合文を目視。現行は保存パスを含む長い通常色の文を表示する。SVGの黄文字の「別の画面で変更されています」と短い確認案内ではなく、再読込ボタンも内容幅。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1e6fb0fb12e7a7874180faeeaa86427047c644c102860c481a95305c0eb0b119",
+      "liveImage": "tmp/audit04/live-44.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": false,
+          "result": [
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "kind": "conflict",
+          "result": true
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-計算エラー-1440-received-2026-12-20.svg",
+      "svgDelta": "結果部に「計算できませんでした」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "２物件目を１件目と同じIDにした正常保存形式で両幅を取得・目視。結果は「同じ物件を重複して選択できません。」と—の白カード。SVGの赤い専用エラー案内、—の３累計カード・３区分５カードはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "243f0ed11678e8c671eff8b99644b86bdf16c8fe930cbb498567576dab1f3a46",
+      "liveImage": "tmp/audit04/live-45.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-計算エラー-1440.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-計算エラー-480-received-2026-12-20.svg",
+      "svgDelta": "結果部に「計算できませんでした」の専用案内、金額を—にし、古い結果を表示しない。",
+      "currentObservation": "２物件目を１件目と同じIDにした正常保存形式で両幅を取得・目視。結果は「同じ物件を重複して選択できません。」と—の白カード。SVGの赤い専用エラー案内、—の３累計カード・３区分５カードはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "471f7a5ce4bc8011d280455c92307cfaa8c9494a40a125a3a6c287e16cdce606",
+      "liveImage": "tmp/audit04/live-46.png",
+      "actions": [
+        {
+          "kind": "unavailableResultState",
+          "state": "04-計算エラー-480.svg",
+          "result": {
+            "reproduced": false,
+            "reason": "通常モードはuseMemoの同期計算。該当stateパラメータを指定するのはプレビューだけのため使用しない。"
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-購入・売却の年月カレンダー展開-1440-received-2026-12-20.svg",
+      "svgDelta": "購入・売却年月の直下に年select＋12か月ボタンを両方同時展開。売却は計画指定、登録値へ戻すボタン。",
+      "currentObservation": "購入年月のカレンダー操作のみ試行。現行のネイティブmonth入力は両方の標準ポップアップを同時に開けない。本文内の年／月ボタン形式ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d946a9bc1205c7337b36ff4797351057b8a77756303b746f07b55973dbc624ea",
+      "liveImage": "tmp/audit04/live-47.png",
+      "actions": [
+        {
+          "kind": "calendar",
+          "label": "1件目 購入年月をカレンダーで選択",
+          "result": {
+            "clicked": true
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-購入・売却の年月カレンダー展開-480-received-2026-12-20.svg",
+      "svgDelta": "購入・売却年月の直下に年select＋12か月ボタンを両方同時展開。売却は計画指定、登録値へ戻すボタン。",
+      "currentObservation": "購入年月のカレンダー操作のみ試行。現行のネイティブmonth入力は両方の標準ポップアップを同時に開けない。本文内の年／月ボタン形式ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d27bac189f25f7cfc7dc23fb4fdf5979e901bfb246d100d84994c01b430bc274",
+      "liveImage": "tmp/audit04/live-48.png",
+      "actions": [
+        {
+          "kind": "calendar",
+          "label": "1件目 購入年月をカレンダーで選択",
+          "result": {
+            "clicked": true
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-購入日と金利初期負担が確定-1440.svg",
+      "svgDelta": "購入時の確定情報として購入日、初期自己負担、金利を読取専用表示。日付の変更は購入条件へのリンク。自己負担の指定方法selectを隠す。",
+      "currentObservation": "購入日2027-06-15・確定金利1.8％・自己負担440万円・登録売却2035年9月の条件で両幅を目視。現行は購入年月を無効化し、日付全文は入力下の補足に表示する。SVGの購入日readonly欄と「購入時の条件を開く」リンクではない。現行は初期自己負担の指定方法selectを残し、「初期自己負担」のreadonly欄を表示。SVGの「金利（購入時の確定値）」readonlyはなく、現行の金利優遇selectが残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4503c93293372157f150836a7775b2f470f493660845ad31c7fa16bc59050801",
+      "liveImage": "tmp/audit04/live-49.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-購入日と金利初期負担が確定-480.svg",
+      "svgDelta": "購入時の確定情報として購入日、初期自己負担、金利を読取専用表示。日付の変更は購入条件へのリンク。自己負担の指定方法selectを隠す。",
+      "currentObservation": "購入日2027-06-15・確定金利1.8％・自己負担440万円・登録売却2035年9月の条件で両幅を目視。現行は購入年月を無効化し、日付全文は入力下の補足に表示する。SVGの購入日readonly欄と「購入時の条件を開く」リンクではない。現行は初期自己負担の指定方法selectを残し、「初期自己負担」のreadonly欄を表示。SVGの「金利（購入時の確定値）」readonlyはなく、現行の金利優遇selectが残る。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "668eff5b7710b02bfd51dbffa09f0a30f028cf4ee35e66e2dcb327348524cb7e",
+      "liveImage": "tmp/audit04/live-50.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-通常-1440.svg",
+      "svgDelta": "通常版。480はカードと物件summary内の購入売却情報が縦並び、グラフモード３ボタンも縦並び。",
+      "currentObservation": "1440全体のB01〜B08に加え、480通常画面をヘッダーから末尾まで５分割して全体目視。Excel／PDFはSVGの末尾に対して現行は上部、グラフモードは枠付き３ボタンでなく文字タブ、円グラフ下は大きい総額と凡例でなく合計行付き表。CFと支出累計図は480の右端の年が表示枠で切れる。末尾５段リンクに対し現行は内容幅４ボタンの折返し。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6ac56c1cfae7adfae997ec367851c32387266c3fc2cc7e07b056b22fdafb1318",
+      "liveImage": "tmp/audit04/live-51.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-通常-480.svg",
+      "svgDelta": "通常版。480はカードと物件summary内の購入売却情報が縦並び、グラフモード３ボタンも縦並び。",
+      "currentObservation": "1440全体のB01〜B08に加え、480通常画面をヘッダーから末尾まで５分割して全体目視。Excel／PDFはSVGの末尾に対して現行は上部、グラフモードは枠付き３ボタンでなく文字タブ、円グラフ下は大きい総額と凡例でなく合計行付き表。CFと支出累計図は480の右端の年が表示枠で切れる。末尾５段リンクに対し現行は内容幅４ボタンの折返し。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ec3434006a9955db200c5dd245110c408eb9c81b2dbb5d917a42490e55e3d1fc",
+      "liveImage": "tmp/audit04/live-52.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-１件目の初期自己負担・売却年月を計画指定-1440-received-2026-12-20.svg",
+      "svgDelta": "１件目の売却年月と初期自己負担を計画指定、編集欄とそれぞれの登録値へ戻すボタン。",
+      "currentObservation": "１件目の自己負担300万円・売却年月の計画指定を両幅で目視。編集入力はあるが、SVGの売却年月直下「売却時期を登録値に戻す」と自己負担欄直下「初期自己負担を登録値に戻す」がない。現行はそれぞれ指定方法selectで登録値へ切り替える。SVGの売却時築年readonlyと末尾の購入条件リンクもない。サンプルの自己負担440万円へ値合わせする変更ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "bf8b12293d24352a988abea378794fc9aaed5c7f1204d0dd9d0d7d8814cbe588",
+      "liveImage": "tmp/audit04/live-53.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-１件目の初期自己負担・売却年月を計画指定-480-received-2026-12-20.svg",
+      "svgDelta": "１件目の売却年月と初期自己負担を計画指定、編集欄とそれぞれの登録値へ戻すボタン。",
+      "currentObservation": "１件目の自己負担300万円・売却年月の計画指定を両幅で目視。編集入力はあるが、SVGの売却年月直下「売却時期を登録値に戻す」と自己負担欄直下「初期自己負担を登録値に戻す」がない。現行はそれぞれ指定方法selectで登録値へ切り替える。SVGの売却時築年readonlyと末尾の購入条件リンクもない。サンプルの自己負担440万円へ値合わせする変更ではない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6696baeefb884c6a37f70a39cd5cc6198271c2333861cc141d00569f967064a3",
+      "liveImage": "tmp/audit04/live-54.png",
+      "actions": [],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-３区分内訳展開-1440.svg",
+      "svgDelta": "結果の選択年３＋２カードの下で「年額・３区分の費目別内訳」を開き、金額区分／項目／金額の表を表示。",
+      "currentObservation": "通常DOMにこの開閉要素がないことを確認。固有の展開UIは未反映。上部の全期間サマリーで代替したとは扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "712d594b2be4b48d91081337395425de253cf6e5c909b5cf4d2775dce3ed219a",
+      "liveImage": "tmp/audit04/live-55.png",
+      "actions": [
+        {
+          "kind": "classificationDetails",
+          "result": {
+            "found": false
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-３区分内訳展開-480.svg",
+      "svgDelta": "結果の選択年３＋２カードの下で「年額・３区分の費目別内訳」を開き、金額区分／項目／金額の表を表示。",
+      "currentObservation": "通常DOMにこの開閉要素がないことを確認。固有の展開UIは未反映。上部の全期間サマリーで代替したとは扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "766b26b234335e3ac98143fbb4cca3d7346cc0efd61043343450022842137633",
+      "liveImage": "tmp/audit04/live-56.png",
+      "actions": [
+        {
+          "kind": "classificationDetails",
+          "result": {
+            "found": false
+          }
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-３物件の条件を展開-1440-received-2026-12-20.svg",
+      "svgDelta": "３物件とも本文を開き、それぞれの購入売却・自己負担・築年・優遇金利・リンクを表示。",
+      "currentObservation": "３つのdetailsを全て開いたことを通常DOMで確認。個々の入力列・リンク配置は共通B03と相違。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d63f53a6a869ef09341d2ff1b1219bc104b3dee298f8af79412c8054eb74f092",
+      "liveImage": "tmp/audit04/live-57.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": true,
+          "result": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "file": "ui/finish/04-３物件の条件を展開-480-received-2026-12-20.svg",
+      "svgDelta": "３物件とも本文を開き、それぞれの購入売却・自己負担・築年・優遇金利・リンクを表示。",
+      "currentObservation": "３つのdetailsを全て開いたことを通常DOMで確認。個々の入力列・リンク配置は共通B03と相違。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e2dfe701d320149e1f87c9a2833266f97dcbc8a572039fd299d7a6873f42751a",
+      "liveImage": "tmp/audit04/live-58.png",
+      "actions": [
+        {
+          "kind": "accordion",
+          "open": true,
+          "result": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "alerts": []
+    }
+  ]
+}

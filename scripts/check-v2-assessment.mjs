@@ -1,0 +1,24 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {startBrowserCheck} from './lib/browser-check.mjs';
+const manifest=JSON.parse(fs.readFileSync('docs/v2-design-sources.json','utf8')),entry=manifest.screens.find(s=>s.route==='/v2/assessment');const sources=entry.source.startsWith('ui/14-')?[entry,...entry.variants]:JSON.parse(fs.readFileSync('tmp/assessment-sources.json','utf8'));const b=await startBrowserCheck();
+try{
+ await b.cdp('Page.enable');await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`localStorage.setItem('rei-portfolio-v2','assessment-sentinel');window.__assessmentErrors=[];window.addEventListener('error',e=>window.__assessmentErrors.push(e.message));`});fs.mkdirSync('tmp/v2-assessment',{recursive:true});
+ const go=async url=>{await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${url}`});const state=new URL(url,'http://a').searchParams.get('state')??'normal';await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true'&&document.querySelector('[data-assessment-state]')?.dataset.assessmentState===${JSON.stringify(state)}`,'assessment hydrated');await b.evaluate('document.fonts.ready');};
+ for(const [i,s] of sources.entries()){
+  await go(s.previewUrl??s.route);for(const width of [1440,960,480]){
+   await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert.ok(await b.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),s.source+' overflow '+width);
+   if(width===(s.source.includes('480')?480:1440)){const height=s.previewUrl?.includes('preview=')?1000:await b.evaluate('document.documentElement.scrollHeight');const shot=await b.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width,height,scale:1}});fs.writeFileSync(`tmp/v2-assessment/${i}.png`,Buffer.from(shot.data,'base64'));}
+  }
+  assert.equal(await b.evaluate(`document.querySelectorAll('[data-assessment-section=amenities] select').length`),26);assert.equal(await b.evaluate(`document.querySelectorAll('[data-assessment-section=documents] select').length`),14);assert.equal(await b.evaluate(`document.querySelectorAll('[data-assessment-section=management] select').length`),16);
+  assert.deepEqual(await b.evaluate('window.__assessmentErrors'),[]);assert.equal(await b.evaluate(`localStorage.getItem('rei-portfolio-v2')`),'assessment-sentinel');
+ }
+ await go('/v2/assessment?state=funded');await b.wait(`document.querySelector('[aria-label="資料と計画入力の確認"]').checked`,'initial complete');
+ const set=async(label,value)=>{await b.evaluate(`(()=>{const i=document.querySelector('input[aria-label=${JSON.stringify(label)}]');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(i,${JSON.stringify(value)});i.dispatchEvent(new Event('input',{bubbles:true}));})()`);};
+ await set('初年度の年間積立収入（円）','2500000');await b.wait(`!document.querySelector('[aria-label="資料と計画入力の確認"]').checked`,'edit clears complete');
+ await b.evaluate(`document.querySelector('input[name=assessment-basis][value=property]').click()`);await b.wait(`document.querySelector('[aria-label="期首残高・初期基金（円）"]').value===''&&!document.querySelector('.v2-assessment-work')`,'basis clears');
+ await b.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='②の個人修繕計画から置き換える').click()`);await b.wait(`document.querySelectorAll('.v2-assessment-work').length===2`,'import');
+ await b.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='＋ 工事予定を追加').click()`);await b.wait(`document.querySelectorAll('.v2-assessment-work').length===3`,'add work');await b.evaluate(`document.querySelector('[aria-label="工事予定3を削除"]').click()`);await b.wait(`document.querySelectorAll('.v2-assessment-work').length===2`,'delete work');
+ await go('/v2/assessment?state=error');assert.ok(await b.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='物件評価を保存').disabled`));
+ await go('/v2/assessment?state=existing');await b.evaluate(`document.querySelector('[data-assessment-section=basic]>summary').click()`);await b.evaluate(`(()=>{const s=document.querySelector('select[aria-label="評価する物件の状態"]');s.value='new';s.dispatchEvent(new Event('change',{bubbles:true}));})()`);await b.wait(`document.querySelector('[data-review-id=collection] select').value==='unknown'&&document.querySelector('[data-review-id=condition] select').value==='unknown'`,'lifecycle reset');
+ await go('/v2/assessment?state=funded&preview=funding');await b.wait(`!!document.querySelector('dialog[open]')`,'dialog');await b.cdp('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});await b.wait(`!document.querySelector('dialog[open]')`,'escape');
+ console.log(`PASS: ${sources.length} assessment variants x 3 widths; catalog counts, complete reset, scope switch, import/add/delete, validation, lifecycle reset, dialog, storage unchanged.`);
+}finally{b.close();}

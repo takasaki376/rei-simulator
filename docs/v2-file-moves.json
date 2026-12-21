@@ -1,0 +1,338 @@
+{
+  "date": "2026-11-29",
+  "purpose": "画面別/commonへのファイル移動。fromは移動元の履歴。",
+  "moves": [
+    {
+      "from": "src/v2/components.tsx",
+      "to": "src/v2/common/ui/components.tsx"
+    },
+    {
+      "from": "src/v2/PreviewParts.tsx",
+      "to": "src/v2/common/ui/PreviewParts.tsx"
+    },
+    {
+      "from": "src/v2/data/Inputs.tsx",
+      "to": "src/v2/common/ui/Inputs.tsx"
+    },
+    {
+      "from": "src/v2/PropertyActions.tsx",
+      "to": "src/v2/common/navigation/PropertyActions.tsx"
+    },
+    {
+      "from": "src/v2/PropertyInputTabs.tsx",
+      "to": "src/v2/common/navigation/PropertyInputTabs.tsx"
+    },
+    {
+      "from": "src/v2/PropertyResultBack.tsx",
+      "to": "src/v2/common/navigation/PropertyResultBack.tsx"
+    },
+    {
+      "from": "src/v2/ResultTabs.tsx",
+      "to": "src/v2/common/navigation/ResultTabs.tsx"
+    },
+    {
+      "from": "src/v2/data/SavedResultLinks.tsx",
+      "to": "src/v2/common/navigation/SavedResultLinks.tsx"
+    },
+    {
+      "from": "src/v2/V2Shell.tsx",
+      "to": "src/v2/common/layout/V2Shell.tsx"
+    },
+    {
+      "from": "src/v2/v2.css",
+      "to": "src/v2/common/styles/v2.css"
+    },
+    {
+      "from": "src/v2/data/DataContext.tsx",
+      "to": "src/v2/common/data/DataContext.tsx"
+    },
+    {
+      "from": "src/v2/data/DataPages.tsx",
+      "to": "src/v2/common/data/DataPages.tsx"
+    },
+    {
+      "from": "src/v2/data/PropertyListDataPage.tsx",
+      "to": "src/v2/common/data/PropertyListDataPage.tsx"
+    },
+    {
+      "from": "src/v2/LandAllocationEditor.tsx",
+      "to": "src/v2/common/forms/LandAllocationEditor.tsx"
+    },
+    {
+      "from": "src/v2/ScheduleEditor.tsx",
+      "to": "src/v2/common/forms/ScheduleEditor.tsx"
+    },
+    {
+      "from": "src/v2/data/PropertyDataPage.tsx",
+      "to": "src/v2/common/forms/PropertyDataPage.tsx"
+    },
+    {
+      "from": "src/v2/data/ForecastDataPage.tsx",
+      "to": "src/v2/common/forms/ForecastDataPage.tsx"
+    },
+    {
+      "from": "src/v2/data/SharedDataPages.tsx",
+      "to": "src/v2/common/forms/SharedDataPages.tsx"
+    },
+    {
+      "from": "src/v2/FinanceConditionsDesign.tsx",
+      "to": "src/v2/common/finance/FinanceConditionsDesign.tsx"
+    },
+    {
+      "from": "src/v2/StatementPages.tsx",
+      "to": "src/v2/common/financial/StatementPages.tsx"
+    },
+    {
+      "from": "src/v2/statementPreview.ts",
+      "to": "src/v2/common/financial/statementPreview.ts"
+    },
+    {
+      "from": "src/v2/data/PropertyFinancialDataPages.tsx",
+      "to": "src/v2/common/financial/PropertyFinancialDataPages.tsx"
+    },
+    {
+      "from": "src/v2/maintenancePreview.ts",
+      "to": "src/v2/common/maintenance/maintenancePreview.ts"
+    },
+    {
+      "from": "src/v2/data/MaintenanceDataPage.tsx",
+      "to": "src/v2/common/maintenance/MaintenanceDataPage.tsx"
+    },
+    {
+      "from": "src/v2/CompareDetailPages.tsx",
+      "to": "src/v2/common/comparison/CompareDetailPages.tsx"
+    },
+    {
+      "from": "src/v2/data/PropertySearchDataPage.tsx",
+      "to": "src/v2/common/comparison/PropertySearchDataPage.tsx"
+    },
+    {
+      "from": "src/v2/PlanDetailPages.tsx",
+      "to": "src/v2/common/purchase-plan/PlanDetailPages.tsx"
+    },
+    {
+      "from": "src/v2/data/PurchaseDataPage.tsx",
+      "to": "src/v2/common/purchase-plan/PurchaseDataPage.tsx"
+    },
+    {
+      "from": "src/v2/data/PlanResultsDataPages.tsx",
+      "to": "src/v2/common/purchase-plan/PlanResultsDataPages.tsx"
+    },
+    {
+      "from": "src/v2/CostDesignPages.tsx",
+      "to": "src/v2/common/preview/CostDesignPages.tsx"
+    },
+    {
+      "from": "src/v2/ResultsPage.tsx",
+      "to": "src/v2/common/preview/ResultsPage.tsx"
+    },
+    {
+      "from": "src/v2/salePreview.ts",
+      "to": "src/v2/common/preview/salePreview.ts"
+    },
+    {
+      "from": "src/v2/CalculationPages.tsx",
+      "to": "src/v2/common/route-entries/CalculationPages.tsx"
+    },
+    {
+      "from": "src/v2/DetailPages.tsx",
+      "to": "src/v2/common/route-entries/DetailPages.tsx"
+    },
+    {
+      "from": "src/v2/SettingsPages.tsx",
+      "to": "src/v2/common/route-entries/SettingsPages.tsx"
+    },
+    {
+      "from": "src/v2/CompletionPages.tsx",
+      "to": "src/v2/common/route-entries/CompletionPages.tsx"
+    },
+    {
+      "from": "src/v2/data/SimulationResults01Layout.tsx",
+      "to": "src/v2/screens/01-property-results/SimulationResults01Layout.tsx"
+    },
+    {
+      "from": "src/v2/data/SimulationResultsDataPage.tsx",
+      "to": "src/v2/screens/01-property-results/SimulationResultsDataPage.tsx"
+    },
+    {
+      "from": "src/v2/ConditionsPage.tsx",
+      "to": "src/v2/screens/02-property-conditions/ConditionsPage.tsx"
+    },
+    {
+      "from": "src/v2/PropertyConditionsDesign.tsx",
+      "to": "src/v2/screens/02-property-conditions/PropertyConditionsDesign.tsx"
+    },
+    {
+      "from": "src/v2/data/PropertyInputSummary.tsx",
+      "to": "src/v2/screens/02-property-conditions/PropertyInputSummary.tsx"
+    },
+    {
+      "from": "src/v2/ComparePage.tsx",
+      "to": "src/v2/screens/03-property-comparison/ComparePage.tsx"
+    },
+    {
+      "from": "src/v2/data/Compare03Layout.tsx",
+      "to": "src/v2/screens/03-property-comparison/Compare03Layout.tsx"
+    },
+    {
+      "from": "src/v2/PurchasePlan04Page.tsx",
+      "to": "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+    },
+    {
+      "from": "src/v2/PurchasePlanPage.tsx",
+      "to": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx"
+    },
+    {
+      "from": "src/v2/PurchasePlanResults.tsx",
+      "to": "src/v2/screens/04-purchase-plan/PurchasePlanResults.tsx"
+    },
+    {
+      "from": "src/v2/Model12Layout.tsx",
+      "to": "src/v2/screens/12-sale-reference/Model12Layout.tsx"
+    },
+    {
+      "from": "src/v2/SaleReferencePage.tsx",
+      "to": "src/v2/screens/12-sale-reference/SaleReferencePage.tsx"
+    },
+    {
+      "from": "src/v2/data/Model12DataPage.tsx",
+      "to": "src/v2/screens/12-sale-reference/Model12DataPage.tsx"
+    },
+    {
+      "from": "src/v2/FinancingPage.tsx",
+      "to": "src/v2/screens/13-financing/FinancingPage.tsx"
+    },
+    {
+      "from": "src/v2/data/Finance13DataPage.tsx",
+      "to": "src/v2/screens/13-financing/Finance13DataPage.tsx"
+    },
+    {
+      "from": "src/v2/AssessmentPage.tsx",
+      "to": "src/v2/screens/14-assessment/AssessmentPage.tsx"
+    },
+    {
+      "from": "src/v2/assessmentPreview.ts",
+      "to": "src/v2/screens/14-assessment/assessmentPreview.ts"
+    },
+    {
+      "from": "src/v2/data/AssessmentDataPage.tsx",
+      "to": "src/v2/screens/14-assessment/AssessmentDataPage.tsx"
+    },
+    {
+      "from": "src/v2/MaintenancePage.tsx",
+      "to": "src/v2/screens/16-maintenance/MaintenancePage.tsx"
+    },
+    {
+      "from": "src/v2/LegacyMaintenance.tsx",
+      "to": "src/v2/screens/16-maintenance/LegacyMaintenance.tsx"
+    },
+    {
+      "from": "src/v2/legacyMaintenancePreview.ts",
+      "to": "src/v2/screens/16-maintenance/legacyMaintenancePreview.ts"
+    },
+    {
+      "from": "src/v2/data/MaintenanceSavedSummary.tsx",
+      "to": "src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx"
+    },
+    {
+      "from": "src/v2/TimelinePage.tsx",
+      "to": "src/v2/screens/17-timeline/TimelinePage.tsx"
+    },
+    {
+      "from": "src/v2/Annual18Page.tsx",
+      "to": "src/v2/screens/18-annual/Annual18Page.tsx"
+    },
+    {
+      "from": "src/v2/Annual18Preview.tsx",
+      "to": "src/v2/screens/18-annual/Annual18Preview.tsx"
+    },
+    {
+      "from": "src/v2/Monthly19Page.tsx",
+      "to": "src/v2/screens/19-monthly/Monthly19Page.tsx"
+    },
+    {
+      "from": "src/v2/Bs20Page.tsx",
+      "to": "src/v2/screens/20-bs/Bs20Page.tsx"
+    },
+    {
+      "from": "src/v2/Income23Page.tsx",
+      "to": "src/v2/screens/23-income-details/Income23Page.tsx"
+    },
+    {
+      "from": "src/v2/Scenario24Frame.tsx",
+      "to": "src/v2/screens/24-scenario-settings/Scenario24Frame.tsx"
+    },
+    {
+      "from": "src/v2/Scenario24Preview.tsx",
+      "to": "src/v2/screens/24-scenario-settings/Scenario24Preview.tsx"
+    },
+    {
+      "from": "src/v2/ScenarioSettingsPage.tsx",
+      "to": "src/v2/screens/24-scenario-settings/ScenarioSettingsPage.tsx"
+    },
+    {
+      "from": "src/v2/data/Forecast24DataPage.tsx",
+      "to": "src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx"
+    },
+    {
+      "from": "src/v2/data/OperatingBasis26DataPage.tsx",
+      "to": "src/v2/screens/26-operating-basis/OperatingBasis26DataPage.tsx"
+    },
+    {
+      "from": "src/v2/TaxEffects27Page.tsx",
+      "to": "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+    },
+    {
+      "from": "src/v2/SaleBasis28Page.tsx",
+      "to": "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+    },
+    {
+      "from": "src/v2/data/Companies31DataPage.tsx",
+      "to": "src/v2/screens/31-companies/Companies31DataPage.tsx"
+    },
+    {
+      "from": "src/v2/Company32Frame.tsx",
+      "to": "src/v2/screens/32-company-conditions/Company32Frame.tsx"
+    },
+    {
+      "from": "src/v2/data/Company32DataPage.tsx",
+      "to": "src/v2/screens/32-company-conditions/Company32DataPage.tsx"
+    },
+    {
+      "from": "src/v2/CommonSettingsPage.tsx",
+      "to": "src/v2/screens/33-common-settings/CommonSettingsPage.tsx"
+    },
+    {
+      "from": "src/v2/MaintenanceMasterPage.tsx",
+      "to": "src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx"
+    },
+    {
+      "from": "src/v2/data/CompareCashflow35DataPage.tsx",
+      "to": "src/v2/screens/35-cashflow-comparison/CompareCashflow35DataPage.tsx"
+    },
+    {
+      "from": "src/v2/PrepaymentDesignPage.tsx",
+      "to": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx"
+    },
+    {
+      "from": "src/v2/data/PlanStatements44DataPage.tsx",
+      "to": "src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx"
+    },
+    {
+      "from": "src/v2/Contributions45Page.tsx",
+      "to": "src/v2/screens/45-contributions/Contributions45Page.tsx"
+    },
+    {
+      "from": "src/v2/data/History46DataPage.tsx",
+      "to": "src/v2/screens/46-history/History46DataPage.tsx"
+    },
+    {
+      "from": "src/v2/Export47Page.tsx",
+      "to": "src/v2/screens/47-export/Export47Page.tsx"
+    },
+    {
+      "from": "src/v2/SaleConfirmation.tsx",
+      "to": "src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx"
+    }
+  ]
+}

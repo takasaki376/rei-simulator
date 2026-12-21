@@ -1,0 +1,79 @@
+# データ構造・論理テーブル定義
+
+最終更新：2026-12-20（画面04の編集・表示状態）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
+
+## 保存単位
+
+| キー | 型・用途 | 正本 |
+|---|---|---|
+| rei-portfolio-v2 | Portfolio、登録物件・会社・共通マスター・購入計画・選択ID。version=2 | [portfolio.ts](../src/portfolio.ts) |
+| rei-profile-v1 | Profile、個人収入・所得税／住民税別控除・源泉徴収税額等 | [calculator.ts](../src/calculator.ts) |
+| rei-projection-v1 | ProjectionSettings、共通・旧条件と独立目標利回り等 | calculator.ts／[v2DataStore](../src/v2DataStore.ts) |
+| rei-property-v1 | 旧単体物件。現行Portfolioへ互換読込する元データ | normalizePortfolio |
+| rei-v2-last-backup | 保存前のraw値と日時。業務レコードや操作履歴ではない | v2DataStore |
+
+## レコード・参照関係
+
+| 論理テーブル／オブジェクト | 主キー・外部キー | 主な内容・共有範囲 |
+|---|---|---|
+| portfolio.properties[] | id、managementCompanyId→companies.id | facts、forecasts、selectedForecast。保存順は登録順、表示のソートで配列を並べ替えない |
+| properties[].facts | 所有者はproperty.id | 価格・賃料・土地建物・運営費・購入確定・加入・評価・費用計画。融資共通キーはここへ複製保存しない |
+| properties[].forecasts | property.id＋optimistic/pessimistic | 物件別の予測条件。選択予測の未登録をサンプルで補わない。standardは現行型にない |
+| portfolio.finance | キーなし・未委託時の共通fallback | 頭金・金利・年数・空室率・組込・銀行・期間方式 |
+| managementCompanies[] | id | 名称、共通料金、finance、equipmentWarranty、更新料のオーナー受取率。会社名一致で結合しない |
+| portfolio.repairTargets[] | id | 名称・適用範囲・故障時期・周期・単価。物件repairUnitsはtarget.id→台数 |
+| properties[].facts.repairEnrollment | property.id | enabled、startDateのみ。提供・料金・補償内容は会社に所属 |
+| properties[].facts.repairWarranty | property.id・旧互換 | 旧enabled/date/amount/coverage等を保持。会社条件で保存値を上書きしない。新加入設定優先 |
+| properties[].facts.purchaseTerms | property.id | date（YYYY-MM-DD）、rate（％）、initialCash（円）。登録があれば計算・計画の仮定より優先 |
+| managementFeePlan.periods[] | id（物件内） | startMonth/endMonth（YYYY-MM、end null可）、monthlyAmount円。100期間、重複不可 |
+| reserveContributionPlan.periods[] | id（物件内） | startYear/endYear（整数年、end null可）、monthlyAmount円。管理費とは独立、100期間、重複不可 |
+| purchasePlans[] | id | nameとplan。選択はselectedPurchasePlanId。旧purchasePlanは選択計画の互換写し |
+| plan.items[] | propertyId→properties.id（同一計画内一意） | 購入年月、初期自己負担円/null、金利優遇、建物仮定、売却年月/null。順序が基準物件・実行に関わる |
+| plan.prepayments[] | id（計画内）、targetPropertyId/sourcePropertyId | 原資・売却/家賃/旧scheduled・金額円/null・年月。100設定まで。資金元と先は別物件 |
+| railwayCatalog[] | line.id、stations[].id | 路線名・駅名と配列順。物件は路線／駅文字列を保持し、旧駅から路線を推測しない |
+| profile.deductionItems | 控除区分＋income/resident | 税別の円額・共通参照・旧未分類等。所得と税額を取り違えない |
+| portfolio.inflation | 全物件共通 | 管理費／修繕積立金の旧年率または期間別間隔・率。物件別予測へ複製しない |
+
+全保存パス・型・null可・任意・単位は[保存項目辞書](data-dictionary.md)、機械可読版は[data-schema.json](data-schema.json)。入力許容範囲は型だけでは表せず、`validPropertyFacts`・各`valid*`／`*Errors`を参照する。
+
+## 保存・読み込み・優先順位
+
+1. [v2DataStore](../src/v2DataStore.ts)が３キーを読み、JSON不正ならエラー。黙って初期データへ上書きしない。
+2. normalizePortfolio／normalizeProfile／normalizeProjectionで既定値・旧形式を補完。元の未知キー・非適用値をできる限り保持し、表示だけでは保存しない。
+3. [withSharedFinance](../src/portfolio.ts)で会社またはfallbackの融資・料金を実効Propertyへ解決し、購入確定日・金利・初期自己負担・建物割合・保証の優先規則を適用する。実効Propertyを丸ごとfactsへ保存しない。
+4. 有効入力は[DataContext](../src/v2/common/data/DataContext.tsx)で自動保存。入力不正の間は下書きを保ち保存を止める。別タブ変更はreconcile／mergeStoredChangesで扱い、競合時は無言で上書きしない。書込確認・失敗時復元・バックアップがある。
+5. 物件削除は全計画の購入／充当参照と最後の１件を検査する。名称変更で参照が切れないようIDを維持する。
+
+### ０・未登録・null
+
+０円は入力済み金額、undefined/nullは型ごとの未登録・継承の意味。例：物件costsのnullは既存概算、建物消費税０円は未入力と別、計画initialCash=nullは登録値参照、period.end=nullは終了未定。JSON.stringifyはundefinedを保存しない。未登録を０へ一律変換しない。
+
+画面04の年月文字列・カレンダーの開閉／年・候補一覧の開閉・結果の選択年／グラフモード／税効果／拡大は画面内状態で、保存項目へ追加しない。年月の空欄・13月などの不正入力はそのまま画面内へ保持し、DataContext.reportへ通知して保存と結果表示を止める。保存済みの有効年月を0年0月へ書き換えない。有効年月・自己負担は既存plan.items[]へ渡し、選択中のpurchasePlans[].planと旧purchasePlanを同期する。初期自己負担0円は0、登録値に戻す操作はnull、売却時期を登録値に戻す操作はsaleDate=null。登録物件のfacts・融資条件を変更しない。
+
+購入確定情報はpropertyPurchaseChoiceの既存優先規則を参照し、画面04では確定日・確定自己負担・金利を読み取り専用にする。保存済みの計画上の仮定を表示のために書き換えない。購入条件への移動時は既存selectPropertyで該当IDを選択してから遷移する。実装：[PurchasePlanInputs](../src/v2/screens/04-purchase-plan/PurchasePlanInputs.tsx)、[PurchasePlanScreen](../src/v2/screens/04-purchase-plan/PurchasePlanScreen.tsx)。検証：scripts/check-v2-04-editing.mjs。保存型・キー・旧データ補完に変更がないため辞書の再生成は不要。
+
+### 主な単位・日付
+
+- facts.price、共有down、closing、acquisitionTax、saleCosts等は万円で保存するものがある。rent・costs・税額・保証料・期間計画額・purchaseTerms.initialCash・繰上返済amountは円。
+- rate・vacancy・改定率は％。面積は㎡、土地単価は円/㎡、共有持分は分子／分母。
+- purchaseTerms.date、保証startDate、取得年月日はYYYY-MM-DD。年のみの旧取得値は１月１日。建築月未登録は保存状態を残したまま計算時１月とみなす。
+- 管理費期間は年月、修繕積立金期間は年。これらを同じスケジュールへ統合しない。
+
+## 保存しないデータ
+
+AnnualProjectionRow、月次money、moneyLines、CF台帳、税額試算、価格モデル推論、資金充当実行結果は計算済みスナップショット。３区分用の新規保存キーはない。BS/PL/CFの表示表やPDF/Excel文字列を業務データの正本にしない。
+
+現在は書類実ファイル・書類別メモ／確認日・購入計画変更履歴・更新日時等の保存テーブルは未実装。将来追加時に既存の評価全体メモやバックアップ日時を流用しない。
+
+## 保守・検証
+
+型／保存先／共有範囲変更時はこの文書、型辞書、比較JSONのtracking、互換・保存テストを更新する。辞書生成は`node scripts/write-current-data-docs.mjs`。データ接続のdoneは実施した表示・更新・再読込の証拠付きとし、UIの存在だけで完了扱いにしない。
+
+## 画面01の表示用スナップショット（2026-12-06）
+
+moneyRowsは計算時の表示用データで保存しない。localStorageキー・型・既定値・旧データ互換は変更なし。 検証：scripts/check-v2-01-money-table.mjs。
+
+
+## 画面02の入力UI更新（2026-12-08）
+
+保存型・キー・共有範囲・旧互換は変更しない。開閉・候補一覧・カレンダー表示は保存しない。費用内容のtextareaはfacts.otherCostDescriptionに改行を含めて保存。保険概算復帰はfacts.insuranceBillingとcosts.insurance、税はpropertyTaxAnnualとcosts.tax、その他はcosts.otherのみを削除する。０円指定とは別。月額／年額の保険でも既存yearsは削除せず保持する。既存Inputの数値ドラフトは不正値を保存せず、登録済み範囲外値も読込時に削除しない。所在階・規模方式など型追加が必要な未実装は[残課題](v2-input-connection-priorities.md)へ集約。実装：[ConditionEditors](../src/v2/screens/02-property-conditions/ConditionEditors.tsx)、検証：[通常モード検証](../scripts/check-v2-02-alignment.mjs)。

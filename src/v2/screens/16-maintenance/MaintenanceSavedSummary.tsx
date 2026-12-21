@@ -1,0 +1,15 @@
+'use client';
+import {repairPlan} from "../../../repairPlan";
+import {scheduledFailures} from "../../../repairWarranty";
+import {propertyForecasts,selectedForecast,selectedManagementCompany,withSharedFinance} from "../../../portfolio";
+import {calculateV2PropertyResults} from "../../../v2PropertyResults";
+import {Card,Rows,Note} from "../../common/ui/components";
+import {useProperty} from "../../common/forms/PropertyDataPage";
+const yen=(n:number)=>Math.round(n).toLocaleString('ja-JP')+' 円';
+export function MaintenanceTargetInfo(){const c=useProperty(),f=c.f,targets=(c.data!.portfolio.repairTargets??[]).filter(t=>t.scope==='all'||f.propertyType==='apartmentBuilding');return <><Rows items={[["建築年月（物件情報を参照）",f.constructionYear===undefined?'未登録':`${f.constructionYear}年${f.constructionMonth??1}月${f.constructionMonth===undefined?'（月未登録は1月扱い）':''}`]]}/>{f.constructionYear===undefined&&<Note warning>物件情報で建築年月を登録すると故障予定を算出できます。</Note>}{targets.map(t=><section key={t.id} className="v2-maintenance-panel"><h3>{t.name}</h3><Rows items={[["共通単価",yen(t.unitCost)],["初回築年・周期",`${t.firstAge}年 ／ ${t.interval===0?'初回１回のみ':t.interval+'年ごと'}`]]}/></section>)}<p className="v2-muted">単価・初回築年・周期は共通マスター参照です。未登録の台数は旧画面と同じく0台として計算します。</p></>;}
+export function MaintenanceSavedSummary({section}:{section:'failures'|'fund'}){const c=useProperty(),data=c.data!,p=data.portfolio,settings=propertyForecasts(p,c.entry,data.projection)[selectedForecast(c.entry)],property=withSharedFinance(c.f,p.finance,selectedManagementCompany(p),settings.startYear??2026,p.repairTargets),plan=repairPlan(property,settings.startYear??2026,settings.horizon,settings.saleAfterMonths),failures=scheduledFailures(property,settings.startYear??2026,settings.horizon).filter(e=>(e.year-(settings.startYear??2026))*12+e.month<=(settings.saleAfterMonths??settings.horizon*12));
+const snapshot=calculateV2PropertyResults(data,Object.values(c.invalid).some(Boolean)),r=snapshot.result;
+if(section==='failures')return <Card title="この物件の故障予定（選択中の予測）"><div className="v2-detail-table" role="region" tabIndex={0} aria-label="故障予定"><table><thead><tr>{['故障年月','対象','台数','メンテ費総額','補償額','オーナー負担'].map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{failures.map(e=><tr key={e.id}><td>{e.year}年{e.month}月</td><td>{e.name}</td><td>{e.units}</td><td>{yen(e.gross)}</td><td>{yen(e.covered)}</td><td>{yen(e.amount)}</td></tr>)}</tbody></table></div>{!failures.length&&<p>{c.f.constructionYear===undefined?'建築年月未登録のため故障予定を算出できません。':'選択した試算・売却期間内の故障予定はありません。台数0の対象は除外しています。'}</p>}</Card>;
+return <div className="v2-grid two v2-detail-gap"><Card title="内部積立の算出結果"><Rows items={[["必要積立額（計画から算出）",yen(plan.initialMonthly)+'／月'],["積立残高（試算開始時）",yen(0)]]}/><p className="v2-muted">開始残高は旧仕様の0円です。内部積立自体は外部への支出・税務上の経費に含めません。</p></Card><Card title="毎月の手残りへの影響"><Rows items={[["積立前の収支",r?yen(r.current.cf):'—'],["内部積立（計画から算出）",yen(plan.initialMonthly)],["積立後に使える金額",r?yen(r.flow.available):'—']]}/>{snapshot.error&&<p className="v2-warning">{snapshot.error}</p>}</Card></div>;
+}
+

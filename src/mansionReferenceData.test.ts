@@ -1,0 +1,8 @@
+import {test,expect} from 'bun:test';
+import {mansionReferenceData} from './mansionReferenceData';
+import {defaultProperty,defaultProjection} from './calculator';
+import {defaultMansionExit} from './mansionExitSettings';
+const property={...defaultProperty,price:3000,mansionRegion:'東京23区内',constructionYear:2006,area:25,assessment:{stationMinutes:7}},settings={...defaultProjection,startYear:2026,mansionExit:{...defaultMansionExit}};
+test('v2 model adapter keeps Excel baseline and leaves property and forecast unchanged',()=>{const before=JSON.stringify({property,settings});const r=mansionReferenceData(property,settings,240);expect(r.shown?.price&&Math.round(r.shown.price)).toBe(20790867);expect(r.shown?.nearbyStart).toBe(9801);expect(JSON.stringify({property,settings})).toBe(before);});
+test('v2 model adapter distinguishes zero holding, missing demand and excluded buildings',()=>{const zero=mansionReferenceData(property,settings,0);expect(zero.shown?.price).toBe(30000000);expect(zero.shown?.referenceLow).toBe(30000000);const missing=mansionReferenceData(property,{...settings,mansionExit:{...defaultMansionExit,marketMode:'需給感度',demandElasticity:undefined}},240);expect(missing.shown).toBe(null);expect(missing.result.status).toBe('market_assumptions_missing');expect(mansionReferenceData({...property,propertyType:'apartmentBuilding'},settings,240).shown).toBe(null);});
+test('v2 model adapter never substitutes unsupported regions and handles unknown construction year',()=>{expect(mansionReferenceData({...property,mansionRegion:'和光市'},settings,240).result.status).toBe('insufficient_data');expect(mansionReferenceData({...property,constructionYear:undefined},settings,240).shown).toBe(null);});

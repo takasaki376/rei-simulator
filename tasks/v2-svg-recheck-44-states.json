@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/44-1440.svg",
+      "svgDelta": "通常版から上部ナビ・表示年／区分・３区分サマリーを省いた旧構成。480は通常保有2031年。",
+      "currentObservation": "現行は上部ナビと表示条件を保持。通常と同じ箇所を再確認する必要はない。差分としての上部省略は確認し、既存操作を削除する指示にしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5e1690ed6960b0fb6b010452498b7e2351a9325aac22959964cc81d1d5b5eaa7",
+      "liveImage": "tmp/audit44/live-01.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2026);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-480.svg",
+      "svgDelta": "通常版から上部ナビ・表示年／区分・３区分サマリーを省いた旧構成。480は通常保有2031年。",
+      "currentObservation": "現行は上部ナビと表示条件を保持。通常と同じ箇所を再確認する必要はない。差分としての上部省略は確認し、既存操作を削除する指示にしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "842d6184e47f7a9c7ad8ae58e320396aea2eb853c1b5cf429f23324ff8343b5f",
+      "liveImage": "tmp/audit44/live-02.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-売却年-1440.svg",
+      "svgDelta": "2036売却年。売却代金2350万・費用80万・残債1640万・譲渡税60万等のCF、年末物件価値と残債0。",
+      "currentObservation": "資金充当なしの１物件・2036年でBSとCF全行を目視。BSの物件価値・残債・積立は0。CFは売却代金24,000,000円、残債返済−16,638,182円、積立戻し136,552円、年間7,485,256円を表示する。SVGは売却額23,500,000円等の別サンプルであり値合わせは行わない。基準分と予測差額を分ける行・３区分小計があるためSVGより行数が多い。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "c9b0e341e47f3474f8b1c39ad6ea5d4feb0eff813958e2e17645b4309fd45fa0",
+      "liveImage": "tmp/audit44/live-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2036);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-売却後の納税年-1440.svg",
+      "svgDelta": "2037納税年。売却後の物件価値0、所得税40万・住民税12万の支払いと不動産CF54万を分ける。",
+      "currentObservation": "資金充当なしの１物件・2037年でBSとCF全行を目視。物件価値・残債・積立残高は0、預金6,912,649円。CFには譲渡所得税−754,974円と固定資産税−21,000円、年間−775,974円を表示する。SVGの税金の対象年・支払年を示す「2036年譲渡→2037年支払い」に対し、現行の対象時点欄はすべて「2037年入出金」。所得税／住民税の増減は合計表の参考行であり、CFへ加算する変更はしない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "21e411eaf009679bfd5f8de29b667024875a838180591d89c6a7c757ee18932d",
+      "liveImage": "tmp/audit44/live-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2037);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-積立・取崩し-1440.svg",
+      "svgDelta": "2030年。メンテ積立と実費の取崩し、運営収支51.6万、年末預金・積立残高を区別。",
+      "currentObservation": "１物件・2030年のメンテ180,000円を設定してBSとCFを目視。BSは預金28,933円・積立62,069円、CFは内部積立−32,382円・メンテ不足分0・年間26,919円。SVGはCFにメンテ実費−180,000円を載せるが、現行は積立からの支払を別の参考枠へ置き、不足分だけCFへ加える。これは合意済みCFの定義差であり実費を二重控除する修正を指示しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "67524c086c86ebf4fb06a2dfd4b99cacda47bd77160879c0fe47a54d9d6bb62a",
+      "liveImage": "tmp/audit44/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2030);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-算定不可-1440.svg",
+      "svgDelta": "2031年。サマリー—、指標と各表の算定不可、未取得理由の警告。0円へ置換しない。",
+      "currentObservation": "2031年を選択した正常計算の取得。未取得・算定不可は未再現。ソースは結果なしでヘッダーと警告だけ返し、表の枠と算定不可セルを残す構造ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "eff7d872275209262a06be5034a4e38f4dde2e9d71462d7a769466ff72e35855",
+      "liveImage": "tmp/audit44/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-赤字・預金マイナス-1440.svg",
+      "svgDelta": "2029年。年間−33万・不動産CF−42万・累計−2173万、預金−50万円を赤表示。純資産は正の284万円で通常色。",
+      "currentObservation": "家賃50,000円の１物件・2029年でBSとCFを目視。預金−2,145,985円は負号付きでも通常の濃緑色で、SVGの預金負数の赤色がない。純資産2,550,939円は正であり、SVGも純資産284万円は正。純資産負数のデザイン例と誤認しない。年間CF−530,121円・累計−6,825,985円は計算条件の差として保持する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "44fc944ee39d41f3c6156a4a4454f8b8ad0999e754a68191fd6f6731eaa43d60",
+      "liveImage": "tmp/audit44/live-07.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2029);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-通常-1440.svg",
+      "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
+      "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a6003e655b7d32810fa5481947d4e52f962445797df92bb1cce7d380b89f6ae9",
+      "liveImage": "tmp/audit44/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2026);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-通常-480.svg",
+      "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
+      "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "95c834c3eb8f7357c9269a717f0063b4f7c64c073db60416d87a1e5dbfdc1df9",
+      "liveImage": "tmp/audit44/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-３区分内訳展開-1440.svg",
+      "svgDelta": "３区分サマリー内に11行の金額区分／項目／金額表を追加。",
+      "currentObservation": "SVGの両幅にある収支３区分サマリーの５カードと展開後11行表を目視し、通常画面とソースを照合。現行は合計表の先頭３行へ区分値を置き、独立５カード・費目別details自体がない。これは同じ開閉状態を作れない実装差であり、未撮影のポップアップとは区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "414911248e5a8472ce3690494418fd2338d9b9ee3e01761b485534437b036bc5",
+      "liveImage": "tmp/audit44/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2026);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/44-３区分内訳展開-480.svg",
+      "svgDelta": "３区分サマリー内に11行の金額区分／項目／金額表を追加。",
+      "currentObservation": "SVGの両幅にある収支３区分サマリーの５カードと展開後11行表を目視し、通常画面とソースを照合。現行は合計表の先頭３行へ区分値を置き、独立５カード・費目別details自体がない。これは同じ開閉状態を作れない実装差であり、未撮影のポップアップとは区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "66b667ac62311e3ed05f0eae25163767524ee06f92e37297d0fac8ad0e47acfd",
+      "liveImage": "tmp/audit44/live-11.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

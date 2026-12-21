@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/47-参照先-1440.svg",
+      "svgDelta": "finish版と同じ２列・コピー後の完了帯・PDFプレビュー。受領版のグラフは右端を切り抜き、finish版は2036終点まで表示。",
+      "currentObservation": "両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2af8180e8c30cda1c0825b4ad5ee0d8b65d5a9bf01858368812647246a87da4c",
+      "liveImage": "tmp/audit47/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

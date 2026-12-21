@@ -1,0 +1,13 @@
+import {fixture17} from './audit-timeline-fixtures.mjs';
+export function fixture19(name,c,p,m){const f=fixture17('',c,p,m);f.actions=[];const run=code=>f.actions.push({kind:'eval',code}),click=text=>run(`(()=>{const e=[...document.querySelectorAll('[data-monthly19] button')].find(e=>e.textContent.trim()===${JSON.stringify(text)});e?.click();return !!e})()`);
+ if(/表示列/.test(name))click('表示列を選択⌄');
+ if(/一部非表示/.test(name))run(`(()=>{const off=['運営費用（既存の集計参照）を表示','年内累計CFを表示'];for(const e of document.querySelectorAll('.v2-monthly19-columns input')){const want=!off.includes(e.getAttribute('aria-label'));if(e.checked!==want)e.click();}return off})()`);
+ if(/期間・年月/.test(name))click('表示期間：01月〜12月⌄');
+ if(/売却/.test(name)){f.settings.saleAfterMonths=132;f.portfolio.properties[0].projection={...f.settings};run(`(()=>{const e=document.querySelector('[aria-label="表示年"]');if(!e)return false;Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'2036');e.dispatchEvent(new Event('change',{bubbles:true}));return true})()`);}
+ const group=/運営費|保険・固定/.test(name)?'運営費・実支払 →':/内部振替|積立金残高/.test(name)?'内部振替・参考残高 →':/資産・収支/.test(name)?'収支・月末資産 →':/本業税|売却|該当年の詳細/.test(name)?'本業税・売却 →':null;if(group)click(group);
+ if(/該当年の詳細を展開/.test(name)){run(`(()=>{const e=document.querySelector('[aria-label="表示年"]');Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'2027');e.dispatchEvent(new Event('change',{bubbles:true}));return true})()`);run(`(()=>{const e=document.querySelector('[data-month="2027-12"] .v2-monthly19-link');e?.click();return !!e})()`);}
+ if(/３区分/.test(name))run(`(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()`);
+ const key=/保険・固定/.test(name)?'interest':/内部振替・参考残高/.test(name)?'buildingReserve':/積立金残高/.test(name)?'agency':/運営費の内訳/.test(name)?'insurance':/本業税・残債/.test(name)?'fundBalance':/資産・収支/.test(name)?'regular':/売却手取りを表示/.test(name)?'cashFlow':/売却月/.test(name)?'saleNet':/該当年の詳細を展開/.test(name)?'saleNet':null;
+ if(key)run(`(()=>{const e=document.querySelector('.v2-monthly19-scroll'),h=e?.querySelector('thead [data-column="${key}"]');if(e&&h)e.scrollLeft+=h.getBoundingClientRect().left-e.querySelector('thead th').getBoundingClientRect().right;return {key:${JSON.stringify(key)},left:e?.scrollLeft}})()`);
+ if(/売却手取りを表示|売却月|該当年の詳細を展開/.test(name))run(`(()=>{const e=document.querySelector('.v2-monthly19-scroll'),r=e?.querySelector('[data-month="${/売却手取り/.test(name)?'2036-05':/売却月/.test(name)?'2036-12':'2027-12'}"]');if(e&&r)e.scrollTop+=r.getBoundingClientRect().top-e.getBoundingClientRect().top-130;return {top:e?.scrollTop}})()`);
+ return f;}

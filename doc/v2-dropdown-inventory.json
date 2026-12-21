@@ -1,0 +1,797 @@
+{
+  "date": "2026-11-27",
+  "scope": "JSX select/Select/Choice definition and call sites; dynamic options require source review",
+  "rows": [
+    {
+      "file": "src/AnnualStatementsView.tsx",
+      "line": 78,
+      "tag": "select",
+      "source": "<select value={collection} onChange={e=>setCollection(e.target.value as ResidentCollection)}><option value=\"ordinary\">普通徴収：６・８・10月と翌年１月</option><option value=\"salary\">給与天引き：６月～翌年５月</option></select>",
+      "context": "<label className=\"field\"><span>CFの住民税の支払い方法（このポップアップ内の試算）</span><select value={collection} onChange={e=>setCollection(e.target.value as ResidentCollection)}><option value=\"ordinary"
+    },
+    {
+      "file": "src/BuildingDetails.tsx",
+      "line": 66,
+      "tag": "select",
+      "source": "<select value={property.structure??''} onChange={e=>{onChange('structure',e.target.value||undefined);onChange('depreciationMode',e.target.value?'auto':'manual');}}><option value=\"\">未登録</option>{buildingStructures.map(s=><option key={s.value} value={s.value}>{s.label}</option>)}</select>",
+      "context": "<label className=\"field\"><span>構造（住宅用）</span><select value={property.structure??''} onChange={e=>{onChange('structure',e.target.value||undefined);onChange('depreciationMode',e.targ"
+    },
+    {
+      "file": "src/BuildingDetails.tsx",
+      "line": 94,
+      "tag": "select",
+      "source": "<select value={property.constructionMonth??''} onChange={e=>onChange('constructionMonth',e.target.value?Number(e.target.value):undefined)}><option value=\"\">未選択</option>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>建築月</span><select value={property.constructionMonth??''} onChange={e=>onChange('constructionMonth',e.target.value?Number(e.target.value):undefined)}>"
+    },
+    {
+      "file": "src/BuildingDetails.tsx",
+      "line": 106,
+      "tag": "select",
+      "source": "<select value={info.mode} onChange={e=>onChange('depreciationMode',e.target.value as Property['depreciationMode'])}><option value=\"auto\">構造・建築年から自動計算</option><option value=\"manual\">年間額を手入力</option><option value=\"none\">償却なし・償却済み（０円）</option></select>",
+      "context": "<label className=\"field\"><span>減価償却費の計算方法</span><select value={info.mode} onChange={e=>onChange('depreciationMode',e.target.value as Property['depreciationMode'])}><option value=\"a"
+    },
+    {
+      "file": "src/CompanyFinanceEditor.tsx",
+      "line": 99,
+      "tag": "select",
+      "source": "<select value={period.auto?\"depreciation\":\"manual\"} onChange={e=>onChange({yearsMode:e.target.value as CompanyFinance[\"yearsMode\"],years:period.years})}><option value=\"depreciation\">残り償却期間から自動設定（最長40年）</option><option value=\"manual\">手動で指定（最長40年）</option></select>",
+      "context": "<label className=\"field\"><span>返済期間の初期値</span><select value={period.auto?\"depreciation\":\"manual\"} onChange={e=>onChange({yearsMode:e.target.value as CompanyFinance[\"yearsMode\"],yea"
+    },
+    {
+      "file": "src/InvestmentOutlayChart.tsx",
+      "line": 23,
+      "tag": "select",
+      "source": "<select aria-label=\"支出累計の内訳を見る年\" value={shown.calendarYear} onChange={e=>setSelected(Number(e.target.value))}>{data.map(r=><option key={r.calendarYear} value={r.calendarYear}>{r.calendarYear}年</option>)}</select>",
+      "context": "<label className=\"field\"><span>内訳を見る年</span><select aria-label=\"支出累計の内訳を見る年\" value={shown.calendarYear} onChange={e=>setSelected(Number(e.target.value))}>{data.map(r=><option key={"
+    },
+    {
+      "file": "src/LoanSaleTableView.tsx",
+      "line": 41,
+      "tag": "select",
+      "source": "<select value={net?'net':'gross'} onChange={e=>setNet(e.target.value==='net')}><option value=\"net\">売却諸費用・譲渡所得税を控除後</option><option value=\"gross\">資料と同じ：売却価格−ローン残高（費用控除前）</option></select>",
+      "context": "<label className=\"field\"><span>売却残金の表示</span><select value={net?'net':'gross'} onChange={e=>setNet(e.target.value==='net')}><option value=\"net\">売却諸費用・譲渡所得税を控除後</option><option valu"
+    },
+    {
+      "file": "src/ManagementCompanyEditor.tsx",
+      "line": 91,
+      "tag": "select",
+      "source": "<select\n            value={company.managementMode}\n            onChange={(e) =>\n              onChange({\n                managementMode: e.target\n                  .value as ManagementCompany[\"managementMode\"],\n              })\n            }\n          >\n            <option value=\"percent\">月額賃料に対する割合</option>\n            <option value=\"fixed\">月額の固定金額</option>\n          </select>",
+      "context": "<label className=\"field\">\n          <span>管理委託費の計算方法</span>\n          <select\n            value={company.managementMode}\n            onChange={(e) =>\n              onChange({\n     "
+    },
+    {
+      "file": "src/ManagementCompanyEditor.tsx",
+      "line": 216,
+      "tag": "select",
+      "source": "<select\n            value={company?.id ?? \"\"}\n            onChange={(e) =>\n              onChange((prev) =>\n                setPropertyManagementCompany(prev, e.target.value || null),\n              )\n            }\n          >\n            <option value=\"\">未選択（従来の管理委託費を使用）</option>\n            {portfolio.managementCompanies?.map((c) => (\n              <option key={c.id} value={c.id}>\n                {c.name || \"名称未設定\"}\n              </option>\n            ))}\n          </select>",
+      "context": "<label className=\"field\">\n          <span>登録済みの委託先</span>\n          <select\n            value={company?.id ?? \"\"}\n            onChange={(e) =>\n              onChange((prev) =>\n    "
+    },
+    {
+      "file": "src/MansionExitReference.tsx",
+      "line": 37,
+      "tag": "select",
+      "source": "<select aria-label=\"モデルの物件区分\" value={config.cohort} onChange={e=>update({cohort:e.target.value as MansionExitSettings['cohort']})}><option>1R・1K</option><option>全体</option><option value=\"面積帯\">面積帯（専有面積で判定）</option></select>",
+      "context": "<label className=\"field\"><span>モデルの物件区分</span><select aria-label=\"モデルの物件区分\" value={config.cohort} onChange={e=>update({cohort:e.target.value as MansionExitSettings['cohort']})}><op"
+    },
+    {
+      "file": "src/MansionExitReference.tsx",
+      "line": 38,
+      "tag": "select",
+      "source": "<select aria-label=\"価格モデルのケース\" value={config.scenario} onChange={e=>update({scenario:e.target.value as MansionExitSettings['scenario']})}>{mansionScenarios.map(s=><option key={s}>{s}</option>)}</select>",
+      "context": "<label className=\"field\"><span>価格モデルのケース</span><select aria-label=\"価格モデルのケース\" value={config.scenario} onChange={e=>update({scenario:e.target.value as MansionExitSettings['scenario'"
+    },
+    {
+      "file": "src/MansionExitReference.tsx",
+      "line": 39,
+      "tag": "select",
+      "source": "<select aria-label=\"市場計算モード\" value={config.marketMode} onChange={e=>update({marketMode:e.target.value as MansionExitSettings['marketMode']})}><option>手入力</option><option>需給感度</option></select>",
+      "context": "<label className=\"field\"><span>市場計算モード</span><select aria-label=\"市場計算モード\" value={config.marketMode} onChange={e=>update({marketMode:e.target.value as MansionExitSettings['marketMod"
+    },
+    {
+      "file": "src/MansionPropertyFields.tsx",
+      "line": 5,
+      "tag": "select",
+      "source": "<select aria-label=\"購入地域（売却価格モデル）\" value={property.mansionRegion??''} onChange={e=>onChange('mansionRegion',e.target.value||undefined)}><option value=\"\">未選択</option>{mansionRegions.map(region=><option key={region}>{region}</option>)}</select>",
+      "context": "<label className=\"field\"><span>購入地域（売却価格モデル）</span><select aria-label=\"購入地域（売却価格モデル）\" value={property.mansionRegion??''} onChange={e=>onChange('mansionRegion',e.target.value||undef"
+    },
+    {
+      "file": "src/MonthlyCashFlowChart.tsx",
+      "line": 38,
+      "tag": "select",
+      "source": "<select aria-label=\"家賃収入と支出の表示期間\" value={displayYear} onChange={e=>{setYear(e.target.value);setSelectedMonth(null);}}><option value=\"all\">全期間</option>{rows.map(row=><option key={row.calendarYear} value={row.calendarYear}>{period==='year'?`${rows[0].calendarYear}年～${row.calendarYear}年まで`:`${row.calendarYear}年（${row.year}年目）`}</option>)}</select>",
+      "context": "<label className=\"field\"><span>表示する期間</span><select aria-label=\"家賃収入と支出の表示期間\" value={displayYear} onChange={e=>{setYear(e.target.value);setSelectedMonth(null);}}><option value=\"all"
+    },
+    {
+      "file": "src/MonthlyCashFlowChart.tsx",
+      "line": 51,
+      "tag": "select",
+      "source": "<select value={shown.elapsedMonths} onChange={e=>setSelectedMonth(Number(e.target.value))}>{data.map(m=><option key={m.elapsedMonths} value={m.elapsedMonths}>{m.year}年{period==='month'?`${m.month}月`:''}{m.owned?'':'（売却後）'}</option>)}</select>",
+      "context": "<label className=\"field\"><span>内訳を見る{period==='year'?'年':'月'}</span><select value={shown.elapsedMonths} onChange={e=>setSelectedMonth(Number(e.target.value))}>{data.map(m=><option "
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 55,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の物件`} value={choice.propertyId} onChange={e=>update(index,{propertyId:e.target.value,downPayment:null,initialCash:null,saleDate:null,rateAdjustment:0})}>{!entry&&<option value={choice.propertyId}>登録から削除された物件</option>}{propertyDisplayOrder(portfolio).map(p=><option key={p.id} value={p.id} disabled={plan.items.some((c,i)=>i!==index&&c.propertyId===p.id)}>{p.facts.name||'名称未設定'}</option>)}</select>",
+      "context": "<label className=\"field\"><span>購入する物件</span><select aria-label={`${index+1}件目の物件`} value={choice.propertyId} onChange={e=>update(index,{propertyId:e.target.value,downPayment:null,i"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 58,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の購入月`} value={choice.month} onChange={e=>update(index,{month:Number(e.target.value)})}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>購入月</span><select aria-label={`${index+1}件目の購入月`} value={choice.month} onChange={e=>update(index,{month:Number(e.target.value)})}>{Array.from({length"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 63,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の購入時点の建物`} value={choice.buildingAtPurchase==='new'?'sameAge':choice.buildingAtPurchase??'registered'} onChange={e=>update(index,{buildingAtPurchase:e.target.value as PurchaseChoice['buildingAtPurchase']})}><option value=\"registered\">登録の建築年月を使う</option><option value=\"sameAge\">登録時点と同じ築年数で購入する（シミュレーション）</option></select>",
+      "context": "<label className=\"field\"><span>購入時点の建物の想定</span><select aria-label={`${index+1}件目の購入時点の建物`} value={choice.buildingAtPurchase==='new'?'sameAge':choice.buildingAtPurchase??'registere"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 65,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の金利調整`} value={choice.rateAdjustment??0} onChange={e=>update(index,{rateAdjustment:Number(e.target.value)})}><option value={0}>調整なし（０ポイント）</option>{Array.from({length:10},(_,i)=>-(i+1)/10).map(value=><option key={value} value={value}>−{Math.abs(value).toFixed(1)}ポイント</option>)}</select>",
+      "context": "<label className=\"field\"><span>金利の優遇（基準金利からの差）</span><select aria-label={`${index+1}件目の金利調整`} value={choice.rateAdjustment??0} onChange={e=>update(index,{rateAdjustment:Number(e.ta"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 66,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の売却時期の指定方法`} value={choice.saleDate?'custom':'registered'} onChange={e=>update(index,{saleDate:e.target.value==='custom'?{year:Math.floor(registeredSale/12),month:registeredSale%12+1}:null})}><option value=\"registered\">③の登録条件を使う</option><option value=\"custom\">この購入計画で指定する</option></select>",
+      "context": "<label className=\"field\"><span>売却時期</span><select aria-label={`${index+1}件目の売却時期の指定方法`} value={choice.saleDate?'custom':'registered'} onChange={e=>update(index,{saleDate:e.target.v"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 67,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の売却年`} value={choice.saleDate.year} onChange={e=>update(index,{saleDate:{...choice.saleDate!,year:Number(e.target.value)}})}>{!saleYears.includes(choice.saleDate.year)&&<option value={choice.saleDate.year} disabled>{choice.saleDate.year}年（{ageLabel(choice.saleDate.year)}・範囲外）</option>}{saleYears.map(year=>{const months=(year-buyYear)*12+saleMonth-buyMonth+1;return <option key={year} value={year} disabled={months<1||months>600}>{year}年（{ageLabel(year)}）</option>;})}</select>",
+      "context": "<label className=\"field\"><span>{index+1}件目の売却年</span><select aria-label={`${index+1}件目の売却年`} value={choice.saleDate.year} onChange={e=>update(index,{saleDate:{...choice.saleDate!,y"
+    },
+    {
+      "file": "src/MultiInvestmentView.tsx",
+      "line": 67,
+      "tag": "select",
+      "source": "<select aria-label={`${index+1}件目の売却月`} value={choice.saleDate.month} onChange={e=>update(index,{saleDate:{...choice.saleDate!,month:Number(e.target.value)}})}>{Array.from({length:12},(_,i)=><option key={i+1} value={i+1}>{i+1}月末</option>)}</select>",
+      "context": "<label className=\"field\"><span>売却月（月末）</span><select aria-label={`${index+1}件目の売却月`} value={choice.saleDate.month} onChange={e=>update(index,{saleDate:{...choice.saleDate!,month:Nu"
+    },
+    {
+      "file": "src/PdfExportDialog.tsx",
+      "line": 12,
+      "tag": "select",
+      "source": "<select value={scope} disabled={busy} onChange={e=>setScope(e.target.value as ReportOptions['scope'])}><option value=\"selected\">選択中：{propertyName||'名称未設定'}</option><option value=\"all\">登録物件すべて（{count}件）</option></select>",
+      "context": "<label className=\"field\"><span>出力する物件</span><select value={scope} disabled={busy} onChange={e=>setScope(e.target.value as ReportOptions['scope'])}><option value=\"selected\">選択中：{pro"
+    },
+    {
+      "file": "src/PeriodicExpenses.tsx",
+      "line": 107,
+      "tag": "select",
+      "source": "<select\n              value={billing.period}\n              onChange={(e) =>\n                onChange(\n                  \"insuranceBilling\",\n                  changeInsurancePeriod(\n                    billing,\n                    e.target.value as InsuranceBilling[\"period\"],\n                  ),\n                )\n              }\n            >\n              <option value=\"month\">月額</option>\n              <option value=\"year\">年額</option>\n              <option value=\"multiYear\">複数年の総額</option>\n            </select>",
+      "context": "<label className=\"field\">\n            <span>火災・地震保険の入力単位</span>\n            <select\n              value={billing.period}\n              onChange={(e) =>\n                onChange(\n  "
+    },
+    {
+      "file": "src/PeriodSwitch.tsx",
+      "line": 2,
+      "tag": "select",
+      "source": "<select aria-label={label} value={value} onChange={e=>onChange(e.target.value as 'year'|'month')}><option value=\"year\">１年単位</option><option value=\"month\">１か月単位</option></select>",
+      "context": "<label className=\"field\"><span>表示単位</span><select aria-label={label} value={value} onChange={e=>onChange(e.target.value as 'year'|'month')}><option value=\"year\">１年単位</option><optio"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 21,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の返済先`} value={e.targetPropertyId} onChange={v=>update(e.id,{targetPropertyId:v.target.value,sourcePropertyId:e.sourcePropertyId===v.target.value?properties.find(p=>p.id!==v.target.value)?.id:e.sourcePropertyId})}>{choices(e.targetPropertyId)}{properties.map(p=><option key={p.id} value={p.id}>{p.name}</option>)}</select>",
+      "context": "<label className=\"field\"><span>返済先の物件</span><select aria-label={`繰上返済${index+1}の返済先`} value={e.targetPropertyId} onChange={v=>update(e.id,{targetPropertyId:v.target.value,sourcePro"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 23,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の実行月`} value={e.month} onChange={v=>number(e,'month',v.target.value)}>{Array.from({length:12},(_,i)=><option key={i} value={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>実行月（月末）</span><select aria-label={`繰上返済${index+1}の実行月`} value={e.month} onChange={v=>number(e,'month',v.target.value)}>{Array.from({length:12},(_,i)="
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 24,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の頻度`} value={e.repeat?'monthly':'once'} onChange={v=>update(e.id,{repeat:v.target.value==='monthly',endYear:undefined,endMonth:undefined})}><option value=\"once\">指定月に１回</option><option value=\"monthly\">指定月から毎月</option></select>",
+      "context": "<label className=\"field\"><span>実行頻度</span><select aria-label={`繰上返済${index+1}の頻度`} value={e.repeat?'monthly':'once'} onChange={v=>update(e.id,{repeat:v.target.value==='monthly',end"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 26,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の原資`} value={e.funding} onChange={v=>update(e.id,{funding:v.target.value as PlanPrepayment['funding'],propertySource:'sale',repeat:false,endYear:undefined,endMonth:undefined,amount:v.target.value==='property'?null:e.amount??100_000,sourcePropertyId:properties.find(p=>p.id!==e.targetPropertyId)?.id})}><option value=\"owner\">オーナーの追加資金</option><option value=\"property\" disabled={properties.length<2}>他物件の利用可能な残高</option></select>",
+      "context": "<label className=\"field\"><span>返済する資金の原資</span><select aria-label={`繰上返済${index+1}の原資`} value={e.funding} onChange={v=>update(e.id,{funding:v.target.value as PlanPrepayment['fundin"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 27,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の資金種類`} value={e.propertySource==='rent'?'rent':'sale'} onChange={v=>update(e.id,{propertySource:v.target.value as 'sale'|'rent',amount:null,repeat:v.target.value==='rent',endYear:undefined,endMonth:undefined})}><option value=\"sale\">売却手取り（売却翌月に１回）</option><option value=\"rent\">完済後の家賃収支（完済翌月から毎月）</option></select>",
+      "context": "<label className=\"field\"><span>他物件から充当する資金</span><select aria-label={`繰上返済${index+1}の資金種類`} value={e.propertySource==='rent'?'rent':'sale'} onChange={v=>update(e.id,{propertySource"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 27,
+      "tag": "select",
+      "source": "<select aria-label={`繰上返済${index+1}の資金元`} value={e.sourcePropertyId??''} onChange={v=>update(e.id,{sourcePropertyId:v.target.value})}>{choices(e.sourcePropertyId)}{properties.filter(p=>p.id!==e.targetPropertyId).map(p=><option key={p.id} value={p.id}>{p.name}</option>)}</select>",
+      "context": "<label className=\"field\"><span>資金元の物件</span><select aria-label={`繰上返済${index+1}の資金元`} value={e.sourcePropertyId??''} onChange={v=>update(e.id,{sourcePropertyId:v.target.value})}>{c"
+    },
+    {
+      "file": "src/PlanPrepaymentEditor.tsx",
+      "line": 29,
+      "tag": "select",
+      "source": "<select value={e.endMonth??12} onChange={v=>number(e,'endMonth',v.target.value)}>{Array.from({length:12},(_,i)=><option key={i} value={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>終了月</span><select value={e.endMonth??12} onChange={v=>number(e,'endMonth',v.target.value)}>{Array.from({length:12},(_,i)=><option key={i} value={i+1}"
+    },
+    {
+      "file": "src/Projection.tsx",
+      "line": 230,
+      "tag": "select",
+      "source": "<select\n                  aria-label={`期間${index + 1} 見直し間隔`}\n                  value={period.intervalMonths}\n                  onChange={(e) =>\n                    updatePeriod(index, {\n                      intervalMonths: Number(e.target.value),\n                    })\n                  }\n                >\n                  {[\n                    [6, \"半年ごと\"],\n                    [12, \"１年ごと\"],\n                    [24, \"２年ごと\"],\n                    [36, \"３年ごと\"],\n                    [60, \"５年ごと\"],\n                  ].map(([value, label]) => (\n                    <option key={value} value={value}>\n                      {label}\n                    </option>\n                  ))}\n                </select>",
+      "context": "<label className=\"field\">\n                <span>見直し間隔</span>\n                <select\n                  aria-label={`期間${index + 1} 見直し間隔`}\n                  value={period.intervalM"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 10,
+      "tag": "select",
+      "source": "<select value={value?.status??'unknown'} onChange={e=>onChange({...value,status:e.target.value as Review['status']})}><option value=\"unknown\">未確認</option><option value=\"good\">確認済み・問題なし{scored?'（１点）':''}</option><option value=\"partial\">一部確認・要改善{scored?'（0.5点）':''}</option><option value=\"issue\">懸念あり{scored?'（０点）':''}</option><option value=\"na\">対象外（理由必須）</option></select>",
+      "context": "<label className=\"field\"><span>{label}{scored&&<small>（１点）</small>}</span>{hint&&<small>{hint}</small>}<select value={value?.status??'unknown'} onChange={e=>onChange({...value,stat"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 27,
+      "tag": "select",
+      "source": "<select value={a.lifecycle??'existing'} onChange={e=>set({lifecycle:e.target.value as 'new'|'existing',checks:{...a.checks,collection:{status:'unknown'},condition:{status:'unknown'}}})}><option value=\"existing\">中古（積立・修繕実績あり）</option><option value=\"new\">新築（積立実績なし・将来計画で確認）</option></select>",
+      "context": "<label className=\"field\"><span>評価する物件の状態</span><select value={a.lifecycle??'existing'} onChange={e=>set({lifecycle:e.target.value as 'new'|'existing',checks:{...a.checks,collection"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 31,
+      "tag": "select",
+      "source": "<select value={a.documents?.[id]??'unknown'} onChange={e=>set({documents:{...a.documents,[id]:e.target.value}})}><option value=\"unknown\">未確認</option><option value=\"verified\">発行済み・写し等を確認</option><option value=\"unseen\">発行済みと説明・未閲覧</option><option value=\"lost\">紛失・代替資料を要確認</option><option value=\"notIssued\">未発行</option><option value=\"pending\">新築等で取得予定</option></select>",
+      "context": "<label className=\"field\" key={id}><span>{label}</span><select value={a.documents?.[id]??'unknown'} onChange={e=>set({documents:{...a.documents,[id]:e.target.value}})}><option value"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 39,
+      "tag": "select",
+      "source": "<select value={f.basis} onChange={e=>{if(e.target.value!==f.basis)set({funding:{...f,basis:e.target.value as typeof f.basis,balance:undefined,annualContribution:undefined,works:[],complete:false}});}}><option value=\"building\">管理組合・建物全体</option><option value=\"property\">この物件の所有者負担分（一棟は一棟全体）</option></select>",
+      "context": "<label className=\"field\"><span>金額の対象範囲</span><select value={f.basis} onChange={e=>{if(e.target.value!==f.basis)set({funding:{...f,basis:e.target.value as typeof f.basis,balance:und"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 60,
+      "tag": "select",
+      "source": "<select value={d.presence} onChange={e=>set({drivers:{...a.drivers,[id]:{presence:e.target.value as Presence,budgeted:false}}})}>{presenceOptions}</select>",
+      "context": "<label className=\"field\"><span>{label}</span><select value={d.presence} onChange={e=>set({drivers:{...a.drivers,[id]:{presence:e.target.value as Presence,budgeted:false}}})}>{prese"
+    },
+    {
+      "file": "src/PropertyAssessmentEditor.tsx",
+      "line": 70,
+      "tag": "select",
+      "source": "<select value={a.amenities?.[id]??'unknown'} onChange={e=>onChange({...property.assessment,amenities:{...a.amenities,[id]:e.target.value as Presence}})}><option value=\"unknown\">未確認</option><option value=\"yes\">あり・可</option><option value=\"some\">一部あり・条件付き</option><option value=\"no\">なし・不可</option></select>",
+      "context": "<label key={id} className=\"field\"><span>{label}</span><select value={a.amenities?.[id]??'unknown'} onChange={e=>onChange({...property.assessment,amenities:{...a.amenities,[id]:e.ta"
+    },
+    {
+      "file": "src/PropertyToolbar.tsx",
+      "line": 21,
+      "tag": "select",
+      "source": "<select\n          value={portfolio.selectedId}\n          onChange={(e) => onSelect(e.target.value)}\n        >\n          {propertyDisplayOrder(portfolio).map((p) => (\n            <option key={p.id} value={p.id}>\n              {p.facts.name || \"名称未設定\"}\n            </option>\n          ))}\n        </select>",
+      "context": "<label className=\"field\">\n        <span>選択中の物件</span>\n        <select\n          value={portfolio.selectedId}\n          onChange={(e) => onSelect(e.target.value)}\n        >\n        "
+    },
+    {
+      "file": "src/PurchasePlanToolbar.tsx",
+      "line": 8,
+      "tag": "select",
+      "source": "<select aria-label=\"購入プランを切り替え\" value={selected.id} onChange={e=>onSelect(e.target.value)}>{plans.map(p=><option value={p.id} key={p.id}>{p.name||'名称未設定'}</option>)}</select>",
+      "context": "<label className=\"field\"><span>登録済みの購入プラン</span><select aria-label=\"購入プランを切り替え\" value={selected.id} onChange={e=>onSelect(e.target.value)}>{plans.map(p=><option value={p.id} key={p"
+    },
+    {
+      "file": "src/RenewalFields.tsx",
+      "line": 16,
+      "tag": "select",
+      "source": "<select value={terms.mode} onChange={e=>update({mode:e.target.value as RenewalTerms['mode'],amount:e.target.value==='months'?1:0})}><option value=\"months\">更新時の新家賃の月数</option><option value=\"fixed\">固定金額</option></select>",
+      "context": "<label className=\"field\"><span>更新料の指定方法</span><select value={terms.mode} onChange={e=>update({mode:e.target.value as RenewalTerms['mode'],amount:e.target.value==='months'?1:0})}><o"
+    },
+    {
+      "file": "src/RentScheduleEditor.tsx",
+      "line": 22,
+      "tag": "select",
+      "source": "<select aria-label={`家賃の期間${i+1} 指定方法`} value={p.mode} onChange={e=>update(i,{mode:e.target.value as RentPeriod['mode'],value:0})}><option value=\"percent\">割合（％）</option><option value=\"amount\">金額（千円）</option></select>",
+      "context": "<label className=\"field\"><span>２年ごとの家賃上昇の指定方法</span><select aria-label={`家賃の期間${i+1} 指定方法`} value={p.mode} onChange={e=>update(i,{mode:e.target.value as RentPeriod['mode'],value:0}"
+    },
+    {
+      "file": "src/RentScheduleEditor.tsx",
+      "line": 25,
+      "tag": "select",
+      "source": "<select aria-label={`家賃の期間${i+1} 上限設定`} value={p.capEnabled?'enabled':'none'} onChange={e=>update(i,{capEnabled:e.target.value==='enabled',capPercent:p.capPercent??100})}><option value=\"none\">上限を設けない</option><option value=\"enabled\">上限を設定する</option></select>",
+      "context": "<label className=\"field\"><span>月額家賃の上昇上限</span><select aria-label={`家賃の期間${i+1} 上限設定`} value={p.capEnabled?'enabled':'none'} onChange={e=>update(i,{capEnabled:e.target.value==='ena"
+    },
+    {
+      "file": "src/RepairPlanEditor.tsx",
+      "line": 23,
+      "tag": "select",
+      "source": "<select value={event.month} onChange={e=>change(event.id,{month:Number(e.target.value)})}>{Array.from({length:12},(_,i)=><option value={i+1} key={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>初回の実施月（月末支払い）</span><select value={event.month} onChange={e=>change(event.id,{month:Number(e.target.value)})}>{Array.from({length:12},(_,i)=><option "
+    },
+    {
+      "file": "src/RepairPlanEditor.tsx",
+      "line": 29,
+      "tag": "select",
+      "source": "<select value={event.second.month} onChange={e=>change(event.id,{second:{...event.second!,month:Number(e.target.value)}})}>{Array.from({length:12},(_,i)=><option value={i+1} key={i+1}>{i+1}月</option>)}</select>",
+      "context": "<label className=\"field\"><span>２回目の実施月（月末支払い）</span><select value={event.second.month} onChange={e=>change(event.id,{second:{...event.second!,month:Number(e.target.value)}})}>{Arra"
+    },
+    {
+      "file": "src/RepairTargetPlanEditor.tsx",
+      "line": 31,
+      "tag": "select",
+      "source": "<select aria-label={`${i+1}行目 物件種別`} value={t.scope} onChange={e=>change(t.id,{scope:e.target.value as RepairTarget['scope']})}><option value=\"all\">区分マンション・一棟アパート共通</option><option value=\"apartmentBuilding\">一棟アパートのみ</option></select>",
+      "context": ""
+    },
+    {
+      "file": "src/RepairWarrantyEditor.tsx",
+      "line": 8,
+      "tag": "select",
+      "source": "<select aria-label=\"設備故障の保証への加入\" value={w.enabled?'insured':'self'} onChange={e=>onChange({...w,enabled:e.target.value==='insured'})}><option value=\"self\">加入しない・故障時に自己負担</option><option value=\"insured\">保証に加入する</option></select>",
+      "context": "<label className=\"field\"><span>設備故障の保証</span><select aria-label=\"設備故障の保証への加入\" value={w.enabled?'insured':'self'} onChange={e=>onChange({...w,enabled:e.target.value==='insured'})}><"
+    },
+    {
+      "file": "src/RepairWarrantyEditor.tsx",
+      "line": 22,
+      "tag": "select",
+      "source": "<select value={w.period} onChange={e=>{const period=e.target.value as RepairWarranty['period'];onWarranty({...w,period,amount:period==='year'?w.amount*12:w.amount/12});}}><option value=\"month\">月額</option><option value=\"year\">年額</option></select>",
+      "context": "<label className=\"field\"><span>保証料の入力単位</span><select value={w.period} onChange={e=>{const period=e.target.value as RepairWarranty['period'];onWarranty({...w,period,amount:period=="
+    },
+    {
+      "file": "src/RepairWarrantyEditor.tsx",
+      "line": 25,
+      "tag": "select",
+      "source": "<select value={c.mode} onChange={e=>change({mode:e.target.value as 'full'|'limited'})}><option value=\"full\">全額保証</option><option value=\"limited\">一部保証（１台・１故障あたり上限）</option></select>",
+      "context": "<label className=\"field\"><span>保証内容</span><select value={c.mode} onChange={e=>change({mode:e.target.value as 'full'|'limited'})}><option value=\"full\">全額保証</option><option value=\"li"
+    },
+    {
+      "file": "src/Simulator.tsx",
+      "line": 700,
+      "tag": "select",
+      "source": "<select value={p.propertyType??'condominium'} onChange={e=>{update('propertyType',e.target.value as Property['propertyType']);if(e.target.value==='apartmentBuilding'&&p.unitCount===undefined)update('unitCount',1);}}><option value=\"condominium\">区分マンション</option><option value=\"apartmentBuilding\">一棟アパート</option></select>",
+      "context": "<label className=\"field\"><span>物件種別</span><select value={p.propertyType??'condominium'} onChange={e=>{update('propertyType',e.target.value as Property['propertyType']);if(e.target."
+    },
+    {
+      "file": "src/Simulator.tsx",
+      "line": 731,
+      "tag": "select",
+      "source": "<select\n                            value={p.layout}\n                            onChange={(e) => update(\"layout\", e.target.value)}\n                          >\n                            {[\n                              \"1R\",\n                              \"1K\",\n                              \"1DK\",\n                              \"1LDK\",\n                              \"2K\",\n                              \"2DK\",\n                              \"2LDK\",\n                              \"3LDK\",\n                              \"4LDK以上\",\n                            ].map((v) => (\n                              <option key={v}>{v}</option>\n                            ))}\n                          </select>",
+      "context": "<label className=\"field\">\n                        <span>間取り</span>\n                        <div className=\"select-wrap\">\n                          <select\n                         "
+    },
+    {
+      "file": "src/Simulator.tsx",
+      "line": 776,
+      "tag": "select",
+      "source": "<select\n                        value={reserveScale.index}\n                        disabled={reserveScale.automatic}\n                        onChange={(e) =>\n                          update(\"scale\", Number(e.target.value))\n                        }\n                      >\n                        {scales.map((s, i) => (\n                          <option key={i} value={i}>\n                            {s.label}\n                          </option>\n                        ))}\n                      </select>",
+      "context": "<label className=\"field\">\n                      <span>建物全体の規模（修繕積立金の比較用）</span>\n                      <select\n                        value={reserveScale.index}\n                   "
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 13,
+      "tag": "select",
+      "source": "<select aria-label={label} data-choice-value={value} value={value} onChange={e=>onChange(e.target.value)}>{Object.entries(items).map(([key,text])=><option key={key} value={key}>{text}</option>)}</select>",
+      "context": "<label className=\"v2-field\"><span>{displayLabel??label}</span><select aria-label={label} data-choice-value={value} value={value} onChange={e=>onChange(e.target.value)}>{Object.entr"
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 16,
+      "tag": "Choice",
+      "source": "<Choice displayLabel=\"確認結果\" label={`${label}の確認結果`} value={value.status} items={statuses} onChange={status=>onChange({...value,status:status as Review['status']})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 32,
+      "tag": "Choice",
+      "source": "<Choice label=\"デザイン確認用の状態\" value={state} items={assessmentStates} onChange={v=>load(v as AssessmentState)}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 34,
+      "tag": "Choice",
+      "source": "<Choice label=\"評価する物件の状態\" value={data.lifecycle} items={{existing:'中古（積立・修繕実績あり）',new:'新築（積立実績なし・将来計画で確認）'}} onChange={v=>edit({lifecycle:v as 'existing'|'new',checks:{...data.checks,collection:{status:'unknown',note:''},condition:{status:'unknown',note:''}}})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 44,
+      "tag": "Choice",
+      "source": "<Choice label={label} value={data.driverStates[i]} items={presences} onChange={v=>{edit({driverStates:data.driverStates.map((s,j)=>j===i?v as Presence:s)});setBudgeted(b=>({...b,[id]:false}));}}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 45,
+      "tag": "Choice",
+      "source": "<Choice key={id} label={label} value={data.documentStates[i]} items={documents} onChange={v=>edit({documentStates:data.documentStates.map((s,j)=>j===i?v:s)})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "line": 46,
+      "tag": "Choice",
+      "source": "<Choice key={id} label={text} value={data.amenityStates[i]} items={presences} onChange={v=>edit({amenityStates:data.amenityStates.map((s,k)=>i===k?v as Presence:s)})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/33-common-settings/CommonSettingsPage.tsx",
+      "line": 178,
+      "tag": "Select",
+      "source": "<Select\n          key={state}\n          label=\"デザイン確認用の状態\"\n          value={states[state]}\n          options={Object.values(states)}\n          onChange={(s) =>\n            changeState(\n              (Object.keys(states) as PreviewState[]).find(\n                (k) => states[k] === s,\n              )!,\n            )\n          }\n        />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/comparison/CompareDetailPages.tsx",
+      "line": 190,
+      "tag": "Select",
+      "source": "<Select\n            label=\"管理会社\"\n            options={[\"すべて\", \"青葉プロパティ\", \"北辰アセット\"]}\n          />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/comparison/CompareDetailPages.tsx",
+      "line": 194,
+      "tag": "Select",
+      "source": "<Select\n            label=\"物件種別\"\n            options={[\"すべて\", \"区分マンション\", \"一棟アパート\"]}\n          />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/comparison/CompareDetailPages.tsx",
+      "line": 198,
+      "tag": "Select",
+      "source": "<Select\n            label=\"月次CF\"\n            options={[\"すべて（黒字 / 赤字）\", \"黒字\", \"赤字\"]}\n          />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/CompletionPages.tsx",
+      "line": 36,
+      "tag": "Select",
+      "source": "<Select\n            label=\"出力対象\"\n            value={target}\n            options={[\"中野レジデンス\", \"段階購入・3物件プラン\"]}\n            onChange={setTarget}\n          />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/CompletionPages.tsx",
+      "line": 42,
+      "tag": "Select",
+      "source": "<Select\n            label=\"シナリオ\"\n            value={scenario}\n            options={[\"標準\", \"楽観\", \"悲観\"]}\n            onChange={setScenario}\n          />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/CompletionPages.tsx",
+      "line": 48,
+      "tag": "Select",
+      "source": "<Select label=\"出力期間\" options={[\"2027〜2036年\", \"全期間\"]} />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/CompletionPages.tsx",
+      "line": 246,
+      "tag": "Select",
+      "source": "<Select label=\"確認状況\" options={[\"確認済み\", \"未確認\", \"未入手\"]} />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/ui/components.tsx",
+      "line": 247,
+      "tag": "select",
+      "source": "<select\n        aria-label={label}\n        defaultValue={value ?? (typeof options[0] === \"string\" ? options[0] : options[0]?.value)}\n        onChange={(e) => onChange?.(e.target.value)}\n      >\n        {options.map((o) => (\n          <option key={typeof o === \"string\" ? o : o.value} value={typeof o === \"string\" ? o : o.value}>{typeof o === \"string\" ? o : o.label}</option>\n        ))}\n      </select>",
+      "context": "<label className=\"v2-field\">\n      <span>{label}</span>\n      <select\n        aria-label={label}\n        defaultValue={value ?? (typeof options[0] === \"string\" ? options[0] : optio"
+    },
+    {
+      "file": "src/v2/screens/02-property-conditions/ConditionsPage.tsx",
+      "line": 76,
+      "tag": "Select",
+      "source": "<Select\n                label=\"購入地域 必須\"\n                options={[{value:\"\",label:\"未選択\"},...mansionRegions.map(region=>({value:region,label:region}))]} value=\"東京23区内\"\n              />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/02-property-conditions/ConditionsPage.tsx",
+      "line": 83,
+      "tag": "Select",
+      "source": "<Select\n                label=\"間取り 任意\"\n                options={[\"1R\", \"1K\", \"1DK\", \"1LDK\", \"2K\", \"2DK\", \"2LDK\", \"3LDK\", \"4LDK以上\"]} value=\"1K\"\n              />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/02-property-conditions/ConditionsPage.tsx",
+      "line": 94,
+      "tag": "Select",
+      "source": "<Select\n                key={structure} label=\"構造 必須\"\n                options={[{value:\"\",label:\"未登録\"},...buildingStructures]} value={structure} onChange={setStructure}\n              />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/02-property-conditions/ConditionsPage.tsx",
+      "line": 151,
+      "tag": "Select",
+      "source": "<Select\n                label=\"更新料の指定方法\"\n                options={[\"新家賃の月数\", \"固定金額\"]}\n              />",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/preview/CostDesignPages.tsx",
+      "line": 24,
+      "tag": "Select",
+      "source": "<Select key={state+period} label=\"保険料の入力単位\" value={period} options={[{value:'month',label:'月額'},{value:'year',label:'年額'},{value:'multiYear',label:'複数年の総額'}]} onChange={changePeriod}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/preview/CostDesignPages.tsx",
+      "line": 27,
+      "tag": "Select",
+      "source": "<Select key={state+mode} label=\"償却費の指定方法\" value={mode} onChange={setMode} options={[{value:'auto',label:'構造・建築年から自動計算'},{value:'manual',label:'年間額を手入力'},{value:'none',label:'償却なし・償却済み（0円）'}]}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/preview/CostDesignPages.tsx",
+      "line": 29,
+      "tag": "Select",
+      "source": "<Select key={state+mode} label=\"指定方法\" value={mode} onChange={setMode} options={[{value:'fixed',label:'固定金額'},{value:'months',label:'新家賃の月数'}]}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/preview/CostDesignPages.tsx",
+      "line": 31,
+      "tag": "Select",
+      "source": "<Select key={state+mode} label=\"管理委託費の方式\" value={mode} onChange={setMode} options={[{value:'percent',label:'月額賃料に対する割合'},{value:'fixed',label:'固定金額'}]}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/DetailPages.tsx",
+      "line": 10,
+      "tag": "Select",
+      "source": "<Select label=\"予測シナリオ\" options={['標準シナリオ','楽観シナリオ','悲観シナリオ']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/DetailPages.tsx",
+      "line": 11,
+      "tag": "Select",
+      "source": "<Select label=\"表示年\" options={Array.from({length:10},(_,i)=>`${2027+i}年`)}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/DetailPages.tsx",
+      "line": 15,
+      "tag": "Select",
+      "source": "<Select label=\"購入諸費用の借入組込\" options={['組み込まない','組み込む']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/DetailPages.tsx",
+      "line": 15,
+      "tag": "Select",
+      "source": "<Select label=\"選択中の管理会社\" options={['青葉プロパティ','北辰不動産']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/DetailPages.tsx",
+      "line": 20,
+      "tag": "Select",
+      "source": "<Select label=\"表示期間\" options={['2027〜2036年','2027〜2031年','2032〜2036年']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/13-financing/FinancingPage.tsx",
+      "line": 4,
+      "tag": "Select",
+      "source": "<Select label=\"購入諸費用の借入組込\" options={['組み込まない','組み込む']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/13-financing/FinancingPage.tsx",
+      "line": 4,
+      "tag": "Select",
+      "source": "<Select label=\"登録済みの管理会社を選択\" options={['青葉プロパティ','北辰アセット']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/forms/LandAllocationEditor.tsx",
+      "line": 44,
+      "tag": "select",
+      "source": "<select aria-label=\"建物割合の指定方法\" value={draft.mode} onChange={e=>update('mode',e.target.value)}><option value=\"auto\">自動算出</option><option value=\"manual\">手入力</option></select>",
+      "context": "<label className=\"v2-field\"><span>建物割合の指定方法</span><select aria-label=\"建物割合の指定方法\" value={draft.mode} onChange={e=>update('mode',e.target.value)}><option value=\"auto\">自動算出</option><o"
+    },
+    {
+      "file": "src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx",
+      "line": 11,
+      "tag": "select",
+      "source": "<select aria-label={`${i+1}行目 適用する物件種別`} value={t.scope} onChange={e=>change(t.id,{scope:e.target.value as RepairTarget['scope']})}><option value=\"all\">区分マンション・一棟アパート共通</option><option value=\"apartmentBuilding\">一棟アパートのみ</option></select>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/16-maintenance/MaintenancePage.tsx",
+      "line": 17,
+      "tag": "Select",
+      "source": "<Select key={String(enabled)} label=\"設備故障の保証\" options={[{value:'self',label:'加入しない・故障時に自己負担'},{value:'insured',label:'保証に加入する'}]} value={enabled?'insured':'self'} onChange={v=>setEnabled(v==='insured')}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/16-maintenance/MaintenancePage.tsx",
+      "line": 17,
+      "tag": "Select",
+      "source": "<Select key={period} label=\"保証料の入力単位\" value={period} options={[{value:'month',label:'月額'},{value:'year',label:'年額'}]} onChange={v=>changePeriod(v as RepairWarranty['period'])}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/16-maintenance/MaintenancePage.tsx",
+      "line": 17,
+      "tag": "Select",
+      "source": "<Select key={c.mode} label={`${t.name}の補償方法`} options={[{value:'full',label:'全額保証'},{value:'limited',label:'一部保証（1台・1故障あたり上限）'}]} value={c.mode} onChange={mode=>updateCoverage(t.id,{mode:mode as Coverage['mode']})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/purchase-plan/PlanDetailPages.tsx",
+      "line": 7,
+      "tag": "Select",
+      "source": "<Select label=\"開始方法\" options={['現在のプランを複製','空のプランから作成']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/purchase-plan/PlanDetailPages.tsx",
+      "line": 9,
+      "tag": "Select",
+      "source": "<Select label=\"参照方法\" options={['物件情報の建築年月を参照','現在の登録内容と同じ築年数で購入']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 27,
+      "tag": "select",
+      "source": "<select aria-label={label} aria-invalid={error?true:undefined} value={value} onChange={e=>onChange(e.target.value)}>{options.map(o=><option key={o.value} value={o.value} disabled={disabledValues.includes(o.value)}>{o.label}</option>)}</select>",
+      "context": "<label className=\"v2-field\"><span>{label}</span><select aria-label={label} aria-invalid={error?true:undefined} value={value} onChange={e=>onChange(e.target.value)}>{options.map(o=>"
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 33,
+      "tag": "Choice",
+      "source": "<Choice label={`繰上返済${n} 返済先の物件`} value={row.target} options={choices} error={e.target} onChange={target=>onChange({target,...(target===row.source?{source:properties.find(p=>p!==target)??''}:{})})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 33,
+      "tag": "Choice",
+      "source": "<Choice label={`繰上返済${n} 返済する資金の原資`} value={row.funding} options={[{value:'owner',label:'オーナーの追加資金'},{value:'property',label:'他物件の利用可能な残高'}]} disabledValues={properties.length<2?['property']:[]} onChange={funding=>onChange({funding:funding as Draft['funding']})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 33,
+      "tag": "Choice",
+      "source": "<Choice label={`繰上返済${n} 実行頻度`} value={row.repeat?'monthly':'once'} options={[{value:'once',label:'指定月に1回'},{value:'monthly',label:'指定月から毎月'}]} onChange={v=>onChange({repeat:v==='monthly'})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 33,
+      "tag": "Choice",
+      "source": "<Choice label={`繰上返済${n} 他物件から充当する資金`} value={row.kind} options={[{value:'sale',label:'売却手取り（売却翌月に1回）'},{value:'rent',label:'完済後の家賃収支（完済翌月から毎月）'}]} onChange={kind=>onChange({kind:kind as Draft['kind']})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 33,
+      "tag": "Choice",
+      "source": "<Choice label={`繰上返済${n} 資金元の物件`} value={row.source} options={sourceChoices} error={e.source} onChange={source=>onChange({source})}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "line": 43,
+      "tag": "select",
+      "source": "<select aria-label=\"返済方式\" value=\"shorten\" onChange={()=>{}}><option value=\"shorten\">返済期間短縮型</option></select>",
+      "context": "<label className=\"v2-field\"><span>返済方式</span><select aria-label=\"返済方式\" value=\"shorten\" onChange={()=>{}}><option value=\"shorten\">返済期間短縮型</option></select></label>"
+    },
+    {
+      "file": "src/v2/common/ui/PreviewParts.tsx",
+      "line": 11,
+      "tag": "Select",
+      "source": "<Select label=\"表示年\" options={['2027年','2028年','2029年','2030年','2036年']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/ui/PreviewParts.tsx",
+      "line": 12,
+      "tag": "Select",
+      "source": "<Select label=\"表示時点\" options={['2037年末','2036年末','2042年末']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx",
+      "line": 7,
+      "tag": "select",
+      "source": "<select aria-label=\"購入プラン\" value={plan} onChange={e=>setPlan(e.target.value)}>{Array.from(new Set(['段階購入・3物件プラン',plan])).map(p=><option key={p}>{p}</option>)}</select>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx",
+      "line": 8,
+      "tag": "Select",
+      "source": "<Select label=\"使用する予測\" options={[\"楽観\",\"標準\",\"悲観\"]} value={forecast} onChange={setForecast}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx",
+      "line": 8,
+      "tag": "Select",
+      "source": "<Select label={`${name}の建物想定`} options={['登録の建築年月を使う','登録時点と同じ築年数で購入']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx",
+      "line": 8,
+      "tag": "Select",
+      "source": "<Select label={`${name}の金利優遇`} options={[{value:'0',label:'調整なし（０ポイント）'},...Array.from({length:10},(_,i)=>({value:String(-(i+1)/10),label:'−'+((i+1)/10).toFixed(1)+'ポイント'}))]}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/12-sale-reference/SaleReferencePage.tsx",
+      "line": 7,
+      "tag": "Select",
+      "source": "<Select label=\"物件区分\" options={['1R・1K','全体','面積帯']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/12-sale-reference/SaleReferencePage.tsx",
+      "line": 7,
+      "tag": "Select",
+      "source": "<Select label=\"ケース\" options={['標準','楽観','悲観']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/screens/24-scenario-settings/ScenarioSettingsPage.tsx",
+      "line": 29,
+      "tag": "select",
+      "source": "<select aria-label=\"編集中の予測\" value={scenario} onChange={e=>onSelect(e.target.value as Case)}>{cases.map(v=><option key={v}>{v}</option>)}</select>",
+      "context": "<label className=\"v2-field\"><span>編集中の予測</span><select aria-label=\"編集中の予測\" value={scenario} onChange={e=>onSelect(e.target.value as Case)}>{cases.map(v=><option key={v}>{v}</option"
+    },
+    {
+      "file": "src/v2/common/forms/ScheduleEditor.tsx",
+      "line": 48,
+      "tag": "select",
+      "source": "<select aria-label={`家賃の期間${i+1} 指定方法`} value={r.mode} onChange={e=>update(i,{mode:e.target.value as Draft['mode'],value:'0'})}><option value=\"percent\">割合（％）</option><option value=\"amount\">金額（千円）</option></select>",
+      "context": "<label className=\"v2-field\"><span>２年ごとの家賃上昇の指定方法</span><select aria-label={`家賃の期間${i+1} 指定方法`} value={r.mode} onChange={e=>update(i,{mode:e.target.value as Draft['mode'],value:'0'}"
+    },
+    {
+      "file": "src/v2/common/forms/ScheduleEditor.tsx",
+      "line": 48,
+      "tag": "select",
+      "source": "<select aria-label={`家賃の期間${i+1} 上限設定`} value={r.cap?'enabled':'none'} onChange={e=>update(i,{cap:e.target.value==='enabled'})}><option value=\"none\">上限を設けない</option><option value=\"enabled\">上限を設定する</option></select>",
+      "context": "<label className=\"v2-field\"><span>月額家賃の上昇上限</span><select aria-label={`家賃の期間${i+1} 上限設定`} value={r.cap?'enabled':'none'} onChange={e=>update(i,{cap:e.target.value==='enabled'})}><o"
+    },
+    {
+      "file": "src/v2/common/forms/ScheduleEditor.tsx",
+      "line": 48,
+      "tag": "select",
+      "source": "<select aria-label={`金利の期間${i+1} 見直し間隔`} value={r.interval} onChange={e=>update(i,{interval:e.target.value})}>{[...new Set(['6','12','24','36','60',r.interval])].map(v=><option key={v} value={v}>{intervalText(v)}</option>)}</select>",
+      "context": "<label className=\"v2-field\"><span>見直し間隔</span><select aria-label={`金利の期間${i+1} 見直し間隔`} value={r.interval} onChange={e=>update(i,{interval:e.target.value})}>{[...new Set(['6','12','"
+    },
+    {
+      "file": "src/v2/common/forms/ScheduleEditor.tsx",
+      "line": 64,
+      "tag": "Select",
+      "source": "<Select label=\"確認する対象物件\" value={property} onChange={setProperty} options={['中野レジデンス','三軒茶屋ハイツ','大宮ガーデン']}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/forms/ScheduleEditor.tsx",
+      "line": 71,
+      "tag": "Select",
+      "source": "<Select key={state} label=\"費用スケジュールの表示確認\" value={scheduleStates[state]} options={(['normal','empty','multiple','legacy','error'] as ScheduleState[]).map(k=>scheduleStates[k])} onChange={label=>setState((Object.keys(scheduleStates) as ScheduleState[]).find(k=>scheduleStates[k]===label)??'normal')}/>",
+      "context": ""
+    },
+    {
+      "file": "src/v2/common/route-entries/SettingsPages.tsx",
+      "line": 7,
+      "tag": "Select",
+      "source": "<Select label=\"管理委託費の指定方法\" options={['回収家賃の割合','固定金額']}/>",
+      "context": ""
+    }
+  ]
+}

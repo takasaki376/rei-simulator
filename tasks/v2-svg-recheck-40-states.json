@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/40-1440.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3fad706d3e41f20b60901f91bb5590c40c0221df70fe8eeaf7f8090d12685726",
+      "liveImage": "tmp/audit40/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/40-480.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ffd58dda701d2ee61dd739318c8741d95cd3f93efede0a8296f8de066220dfc6",
+      "liveImage": "tmp/audit40/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/40-参照先-1440.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3fad706d3e41f20b60901f91bb5590c40c0221df70fe8eeaf7f8090d12685726",
+      "liveImage": "tmp/audit40/live-03.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/40-参照先-480.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ffd58dda701d2ee61dd739318c8741d95cd3f93efede0a8296f8de066220dfc6",
+      "liveImage": "tmp/audit40/live-04.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

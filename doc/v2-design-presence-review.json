@@ -1,0 +1,618 @@
+{
+  "date": "2026-11-28",
+  "scope": "UI原本の存在とReact/保存/計算を分離する訂正。未確認の旧判定はFigma依頼の根拠にしない。",
+  "corrections": [
+    {
+      "key": "src/AnnualStatementsView.tsx|家賃・必要経費による税額の増減（減価償却なし）",
+      "id": "F001",
+      "status": "あり",
+      "routes": "/v2/tax-effects",
+      "place": "修正版27の税額比較・償却比較",
+      "note": "所得税/復興税/住民税と不動産なし/あり・償却なし/ありの専用欄が存在。古い簡略画面を根拠にした不足判定を撤回。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/27-通常・２年比較-1440.svg",
+        "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|effect.depreciationEffect<=0?'減価償却を計上することで減る税額':'減価償却を計上することで増える税額'",
+      "id": "F002",
+      "status": "あり",
+      "routes": "/v2/tax-effects",
+      "place": "修正版27の税額比較・償却比較",
+      "note": "所得税/復興税/住民税と不動産なし/あり・償却なし/ありの専用欄が存在。古い簡略画面を根拠にした不足判定を撤回。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/27-通常・２年比較-1440.svg",
+        "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|所得税・復興特別所得税（物件なし）",
+      "id": "F007",
+      "status": "あり",
+      "routes": "/v2/tax-effects",
+      "place": "修正版27の税額比較・償却比較",
+      "note": "所得税/復興税/住民税と不動産なし/あり・償却なし/ありの専用欄が存在。古い簡略画面を根拠にした不足判定を撤回。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/27-通常・２年比較-1440.svg",
+        "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|所得税・復興特別所得税（物件あり・減価償却を含む）",
+      "id": "F008",
+      "status": "あり",
+      "routes": "/v2/tax-effects",
+      "place": "修正版27の税額比較・償却比較",
+      "note": "所得税/復興税/住民税と不動産なし/あり・償却なし/ありの専用欄が存在。古い簡略画面を根拠にした不足判定を撤回。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/27-通常・２年比較-1440.svg",
+        "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+      ]
+    },
+    {
+      "key": "src/Simulator.tsx|減価償却による税負担軽減",
+      "id": "F493",
+      "status": "あり",
+      "routes": "/v2/tax-effects",
+      "place": "修正版27の税額比較・償却比較",
+      "note": "所得税/復興税/住民税と不動産なし/あり・償却なし/ありの専用欄が存在。古い簡略画面を根拠にした不足判定を撤回。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/27-通常・２年比較-1440.svg",
+        "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|`${row.calendarYear-1}年所得分の所得税等の精算（譲渡分を含む・追加納付−／還付＋）`",
+      "id": "F050",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の所得年と支払年別CF",
+      "note": "前年・前々年所得の精算・住民税と小計の明細枠が存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|`${row.calendarYear-1}年所得分の住民税（譲渡分を含む・今年支払う分）`",
+      "id": "F051",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の所得年と支払年別CF",
+      "note": "前年・前々年所得の精算・住民税と小計の明細枠が存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|`${row.calendarYear-2}年所得分の住民税（譲渡分を含む・今年に繰り越された分）`",
+      "id": "F052",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の所得年と支払年別CF",
+      "note": "前年・前々年所得の精算・住民税と小計の明細枠が存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|今年の住民税の支払い増減（内訳の小計・増加−／軽減＋）",
+      "id": "F053",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の所得年と支払年別CF",
+      "note": "前年・前々年所得の精算・住民税と小計の明細枠が存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|運営・売却の累計収支（メンテ計画の資金移動を除く）",
+      "id": "F041",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の累計CF",
+      "note": "初期自己負担を含む累計の枠と定義説明が存在。固定サンプルと旧の数値差をUI不一致として扱わない。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/AnnualStatementsView.tsx|初期自己負担を差し引いた累計収支",
+      "id": "F042",
+      "status": "あり",
+      "routes": "/v2/cf",
+      "place": "修正版22の累計CF",
+      "note": "初期自己負担を含む累計の枠と定義説明が存在。固定サンプルと旧の数値差をUI不一致として扱わない。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+        "src/v2/common/financial/StatementPages.tsx"
+      ]
+    },
+    {
+      "key": "src/CompanyFinanceEditor.tsx|返済期間の初期値",
+      "id": "F091",
+      "status": "あり",
+      "routes": "/v2/finance-conditions",
+      "place": "修正版15の自動/手動と未委託費用",
+      "note": "自動/手動の方式・未委託時の物件別管理委託費の編集UIは修正版に存在。通常の編集接続不足でありデザイン追加は不要。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/15-会社設定あり・自動設定-1440.svg",
+        "src/v2/common/finance/FinanceConditionsDesign.tsx"
+      ]
+    },
+    {
+      "key": "src/ManagementCompanyEditor.tsx|従来の管理委託費（選択物件）",
+      "id": "F128",
+      "status": "あり",
+      "routes": "/v2/finance-conditions",
+      "place": "修正版15の自動/手動と未委託費用",
+      "note": "自動/手動の方式・未委託時の物件別管理委託費の編集UIは修正版に存在。通常の編集接続不足でありデザイン追加は不要。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/15-会社設定あり・自動設定-1440.svg",
+        "src/v2/common/finance/FinanceConditionsDesign.tsx"
+      ]
+    },
+    {
+      "key": "src/IntegratedForecastChart.tsx|累計CF",
+      "id": "F108",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/IntegratedForecastChart.tsx|各年末売却の累計",
+      "id": "F109",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/IntegratedForecastChart.tsx|その年末の想定売却価格",
+      "id": "F110",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/IntegratedForecastChart.tsx|設定した売却代金の入金",
+      "id": "F111",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/MonthlyCashFlowChart.tsx|家賃収入と支出の表示単位",
+      "id": "F145",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/MonthlyCashFlowChart.tsx|表示する期間",
+      "id": "F146",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/MonthlyCashFlowChart.tsx|内訳を見る",
+      "id": "F148",
+      "status": "あり",
+      "routes": "/v2/timeline",
+      "place": "修正版17の５系列・表示単位・期間・内訳",
+      "note": "累計CF/各年末売却累計・年次CF/家賃/支出の統合表示と売却価格参照・年/月単位・期間・内訳のUIが存在。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/17-楽観・年単位・通常-1440.svg",
+        "src/v2/screens/17-timeline/TimelinePage.tsx"
+      ]
+    },
+    {
+      "key": "src/InvestmentOutlayChart.tsx|内訳を見る年",
+      "id": "F112",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|費目（割合の多い順）",
+      "id": "F182",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|累計拠出額",
+      "id": "F183",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|割合",
+      "id": "F184",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|オーナー拠出合計",
+      "id": "F185",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|頭金・購入諸費用・取得税・利息・運営費など費目別のオーナー拠出",
+      "id": "F528",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|指定年までの費目別累計・割合・多い順",
+      "id": "F529",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/OwnerContributionPie.tsx|家賃の元金→利息への優先充当",
+      "id": "F530",
+      "status": "あり",
+      "routes": "/v2/purchase-plan/contributions",
+      "place": "修正版45の指定年・費目別円グラフと内訳",
+      "note": "費目別円グラフ・金額・割合・多い順と家賃の元金→利息の配賦説明が存在。旧の資金源２区分だけとの判定は古い版。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/45-2040年末・費目別内訳-1440.svg",
+        "src/v2/screens/45-contributions/Contributions45Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|売却時期",
+      "id": "F158",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|本業の税効果を含める（参考）",
+      "id": "F161",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|通常年を見やすく拡大",
+      "id": "F162",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|年間CF（購入自己負担を含む）",
+      "id": "F519",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|年間収支（③と同じ基準）",
+      "id": "F520",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/MultiInvestmentView.tsx|累計収支",
+      "id": "F521",
+      "status": "あり",
+      "routes": "/v2/purchase-plan",
+      "place": "修正版04の購入売却条件・CF表示",
+      "note": "登録売却条件/計画指定、税効果切替、通常年拡大、年間CF/年間収支/累計収支のUIが存在。計算未接続という説明も現状に合わないため撤回し、接続状況は別欄を参照。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/04-通常・１件目展開-1440.svg",
+        "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx"
+      ]
+    },
+    {
+      "key": "src/Projection.tsx|売却諸費用（この物件の総額）",
+      "id": "F219",
+      "status": "あり",
+      "routes": "/v2/scenario-settings",
+      "place": "修正版24の売却諸費用",
+      "note": "売却諸費用の入力欄が存在。元の購入価格割合入力と混同しない。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/24-自動保存・通常-1440.svg",
+        "src/v2/screens/24-scenario-settings/Scenario24Frame.tsx"
+      ]
+    },
+    {
+      "key": "src/Projection.tsx|所得税／復興特別所得税／住民税",
+      "id": "F224",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|累計家賃収入（空室反映）",
+      "id": "F300",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|累計運営費",
+      "id": "F301",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|累計ローン返済（元金・利息）",
+      "id": "F302",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|売却時点で未払の固定資産税",
+      "id": "F303",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|保有中の累計収支（未払固定資産税控除後）",
+      "id": "F304",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|物件購入価格（土地・建物）",
+      "id": "F313",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|運営費（売却後に支払う未払固定資産税を含む）",
+      "id": "F315",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|売却月までのローン利息",
+      "id": "F316",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|投資総額",
+      "id": "F318",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|売却時期として選んだ月の収支（CCRの分子）",
+      "id": "F319",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|保有中の追加持ち出し",
+      "id": "F321",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|売却精算・未払固定資産税の追加持ち出し",
+      "id": "F322",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|自己投資額の合計",
+      "id": "F323",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/SaleResult.tsx|保有中の累計収支（未払固定資産税控除後・初期費用控除前）",
+      "id": "F324",
+      "status": "あり",
+      "routes": "/v2/sale-basis",
+      "place": "修正版28の売却・保有累計・ROI/CCR内訳",
+      "note": "譲渡税３税目・保有中の家賃/運営費/元金/利息・未払税・投資総額・CCR分子/追加持出し/自己投資額の専用欄が存在。元金と利息は分離表示。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/28-通常・内訳折りたたみ-1440.svg",
+        "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx"
+      ]
+    },
+    {
+      "key": "src/Simulator.tsx|建物全体の規模（修繕積立金の比較用）",
+      "id": "F336",
+      "status": "あり",
+      "routes": "/v2/conditions",
+      "place": "修正版02の建物規模の自動/指定",
+      "note": "比較区分の方式と手動区分UIは原本に存在。通常の方式保存は保留であり、Figmaへの再追加対象ではない。 UIの存在のみを訂正。通常画面の保存・計算接続の完了を意味しない。",
+      "evidence": [
+        "ui/finish/02-物件の条件を入力-通常・区分マンション-1440.svg",
+        "src/v2/screens/02-property-conditions/PropertyConditionsDesign.tsx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import {test,expect} from 'bun:test';
+import {prepaymentSummary,type PrepaymentExecution} from './prepaymentTypes';
+test('充当額は同じ設定の実行額だけを集計し、０円を月額最小に含めない',()=>{const logs=[{eventId:'a',amount:0},{eventId:'a',amount:100},{eventId:'a',amount:250},{eventId:'b',amount:999}].map(log=>({...log} as PrepaymentExecution));const result=prepaymentSummary('a',logs);expect(result.total).toBe(350);expect(result.minimum).toBe(100);expect(result.maximum).toBe(250);expect(result.logs.length).toBe(3);expect(result.paid.length).toBe(2);expect(prepaymentSummary('missing',logs).total).toBe(0);});
+test('売却手取りは税金・残債・他への充当済みを控除し、過去の持ち出しを差し引かない',()=>{const log={eventId:'sale',amount:200,saleBreakdown:{price:1000,expenses:10,loan:200,tax:50,alreadyApplied:100}} as PrepaymentExecution;expect(prepaymentSummary('sale',[log]).saleAvailable).toBe(640);expect(prepaymentSummary('sale',[{...log,saleBreakdown:{...log.saleBreakdown!,alreadyApplied:10000}}]).saleAvailable).toBe(0);});

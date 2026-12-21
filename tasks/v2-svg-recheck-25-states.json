@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/25-1440.svg",
+      "svgDelta": "通常新版の収支３区分カード・開閉内訳がない旧版。比較３指標と条件・７行表は同構成。",
+      "currentObservation": "両幅の固有箇所を目視。現行には３区分５行・別枠内訳がある。旧版にないことを理由に削除しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "74bdc810b8400371f277854bf2e6c83675423b1911e2ac3bee19fe26b0be8f23",
+      "liveImage": "tmp/audit25/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/25-480.svg",
+      "svgDelta": "通常新版の収支３区分カード・開閉内訳がない旧版。比較３指標と条件・７行表は同構成。",
+      "currentObservation": "両幅の固有箇所を目視。現行には３区分５行・別枠内訳がある。旧版にないことを理由に削除しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d706233490bdcdf85097507aa6893321d80f2bc7d00fad4ac589b38281235274",
+      "liveImage": "tmp/audit25/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/25-通常-1440.svg",
+      "svgDelta": "通常版。５枚３区分カード、最終手元資金とNISA評価額の比較。",
+      "currentObservation": "両幅の全体をB01〜B05へ記録。５行サマリー、利益ベース指標、10行表、追加グラフdetails。SVGの７行表と比較指標は異なり計算の改名だけでは不可。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "5875db26aa548e0646e34b31b02fbcac76628a62e340ad62073c3f9d8a88ba1f",
+      "liveImage": "tmp/audit25/live-03.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/25-通常-480.svg",
+      "svgDelta": "通常版。５枚３区分カード、最終手元資金とNISA評価額の比較。",
+      "currentObservation": "両幅の全体をB01〜B05へ記録。５行サマリー、利益ベース指標、10行表、追加グラフdetails。SVGの７行表と比較指標は異なり計算の改名だけでは不可。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "07cde73e7efe9074bd8bcf812665b7dcb859da5486f8b67856b69ff5e8a9068c",
+      "liveImage": "tmp/audit25/live-04.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/25-３区分内訳展開-1440.svg",
+      "svgDelta": "同じサマリーカード内で年額11行表を展開。480は表内横スクロール。",
+      "currentObservation": "通常details展開を取得、両幅の表を目視。現行は別枠で非0の年額行、購入自己負担等もあり、11固定行ではない。確定費用／リスクの列名をデータ内容を確認せず入れ替えない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9a9d0d08ee2adf3cd55447f5cc050fdc63289d90fe46e183dae4abbbbe1aeb0f",
+      "liveImage": "tmp/audit25/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/25-３区分内訳展開-480.svg",
+      "svgDelta": "同じサマリーカード内で年額11行表を展開。480は表内横スクロール。",
+      "currentObservation": "通常details展開を取得、両幅の表を目視。現行は別枠で非0の年額行、購入自己負担等もあり、11固定行ではない。確定費用／リスクの列名をデータ内容を確認せず入れ替えない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2261e2d456666f348739960f5821804145ac69f4f38f2fa7f4d8b7e69fd25ed9",
+      "liveImage": "tmp/audit25/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

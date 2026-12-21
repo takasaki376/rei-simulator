@@ -1,0 +1,29 @@
+{
+  "description": "変更前の固定入力による全数値・PDF用HTMLのSHA-256。入力条件はscripts/check-refactor.mjs参照。",
+  "fingerprints": {
+    "projection-0": "29773bec14a878eced86b81ed7fd81827e93fb3210bbadc3e31955c8b9f03d00",
+    "loan-sale-0": "8c3aa893513d0935b786769ccfd600b68d16d6bf533260e80f9317174f1b6e76",
+    "report-data-0": "ec3d46c12bac0d5d1195963b3607830fad5efe6661a6751234044ea620bf599c",
+    "report-html-0": "c243a0cf50ff9832158725efaa6322a239aa44473aeeb55afa55345c877a9363",
+    "projection-1": "bcd95c0f996c14b699355fd6fdc76d03588e31c2af7bffb1905e2dcd44ae6d36",
+    "loan-sale-1": "ed69bba03259a5e346393a67fded54fc33832307d2c0f858ec4af51636dc7766",
+    "report-data-1": "1abfd145dbced9a3e66608a05be5315e35662e2d4e7f1eac934faa4731eb2a2b",
+    "report-html-1": "e07f252413512034b88b3cd8a44733ad14c0bebad38b6c2704182e544745321c",
+    "projection-2": "9f50cce2076df4da187981cb24e104b63f9be3de8f39787c26e11ee6fab44f0b",
+    "loan-sale-2": "d52147e8afbe63b9c829a92257cd2a247922a5b9450bd003e0506d7645cf1007",
+    "projection-3": "068471f3cb05b774f856d28ef826de149ee45282ca53975a220de8b03eba3eef",
+    "loan-sale-3": "a0ecf0e4a613b30e1a9d409d557e4489af545f1a9eeb0e781bc8abfbc87a3991",
+    "projection-4": "1b0a345a8972e1d3197561f792dd7ce159034d76b5949bc41d0def848d51efbb",
+    "projection-5": "87cb4d8823b7eb722d9bcc03992859a0be12d61bc33bd383226d289d05a0f4a9",
+    "projection-6": "ac7461d9afb2a818b7aec9ebec0159d9929b340ac8e7335ac21aa430beead8ea",
+    "projection-7": "62bc55d7bf2217e43a672b26cec45eefc3ed15ae7ff7413e1c05b180ab9a6109",
+    "projection-8": "4d5a5753f0d69b9483d81d1185fb95866d13c9a92b0acd0e44de0f6b4d15c34d",
+    "projection-9": "0842dacb21deb7aefe395ecfd12ca529cf94a9d00f77789566bb1a44e55a3c57",
+    "purchase-plan-0": "4fca56bf6e37527e73d9c52dd27d05c5a5c40968c0d7ecfb86863da7e4b0f93c",
+    "purchase-plan-1": "cdc636f0877ac763157e94a18200519589eaf0a5c3562d393e06165a4516af6c",
+    "purchase-plan-2": "c3ff6254effb7668f22e19d9d73bdcac1cb04cd89cf06f122e26cdb34c65834a",
+    "purchase-plan-3": "7a0f1d619a166b118ad5052380cfb99c5591714690da3d8363f42c5af504a8bf",
+    "purchase-html": "3eedc3a433ab7d1c521fef014a716bbf4c2dea207e16a734dd3c6c7c2f61afc8",
+    "portfolio-settings": "b10cdc67ae681600ea70d63ea552e3b5250c9beda52f63b3ba72ca380e69791c"
+  }
+}

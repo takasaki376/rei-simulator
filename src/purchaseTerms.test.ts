@@ -1,0 +1,55 @@
+import {test,expect} from 'bun:test';
+import {defaultProperty,defaultProjection,defaultProfile,projectCashFlow,recoverySummary,initialCash} from './calculator';
+import {firstMonthFraction,validPurchaseTerms,propertyPurchaseChoice} from './purchaseTerms';
+import {normalizePortfolio,withSharedFinance} from './portfolio';
+import {cashFlowLedger} from './cashFlowLedger';
+import {multiInvestment} from './multiInvestment';
+import {warrantyPayment,scheduledFailures} from './repairWarranty';
+import {calculatePropertyReport} from './reportData';
+import {renderPropertyReport} from './reportHtml';
+import {monthlyBreakdownTsv} from './monthlyBreakdownTsv';
+import {monthlyAssetSummary} from './periodSummary';
+const facts={...defaultProperty,name:'購入確定',rent:100000,vacancy:5,constructionYear:2027,constructionMonth:6,costs:{management:6000,reserve:10000,agency:5000,accountant:2000,other:1000,insurance:2000,tax:1000},purchaseTerms:{date:'2027-06-16',rate:1.5,initialCash:1234567}};
+const settings={...defaultProjection,startYear:2026,horizon:2,saleAfterMonths:12,rentPeriods:[],ratePeriods:[]};
+test('confirmed purchase date anchors calendar CF and prorates only first rent/monthly costs',()=>{
+ const rows=projectCashFlow(facts,settings,defaultProfile,true),first=rows[0].months[5],before=rows[0].months.slice(0,5),cf=cashFlowLedger(facts,rows);
+ expect(rows[0].calendarYear).toBe(2027);expect(firstMonthFraction(facts)).toBe(.5);
+ expect(before.every(m=>!m.owned&&m.cashFlow===0&&m.grossRent===0&&m.operatingPayment===0)).toBe(true);
+ expect(monthlyAssetSummary(facts,rows)[0].assets).toBe(0);expect(before[0].balance).toBe(0);
+ expect(first.grossRent).toBe(50000);expect(first.vacancyLoss).toBe(2500);expect(first.operatingCosts.management).toBe(3000);expect(first.operatingCosts.reserve).toBe(5000);
+ expect(first.insurancePayment).toBe(120000);expect(first.rate).toBe(1.5);
+ expect(cf[5].acquisition).toBe(1234567);expect(cf.filter(m=>m.acquisition!==0).length).toBe(1);expect(initialCash(facts)).toBe(1234567);
+ const sale=recoverySummary(rows,settings).selected;expect(sale.calendarYear).toBe(2028);expect(sale.month).toBe(5);expect(sale.elapsedMonths).toBe(12);
+ expect(rows.reduce((n,r)=>n+r.transferTaxPayment,0)).toBe(rows.reduce((n,r)=>n+r.saleTaxExpense,0));
+});
+test('confirmed conditions survive storage, apply only to their property and override plan purchase dates/rates/cash',()=>{
+ const portfolio=normalizePortfolio(null,facts,2026,settings);portfolio.finance.yearsMode='manual';
+ const saved=normalizePortfolio(JSON.parse(JSON.stringify(portfolio))),p=withSharedFinance(saved.properties[0].facts,saved.finance,undefined,2027,saved.repairTargets);
+ expect(p.rate).toBe(1.5);expect(p.acquisitionMonth).toBe(6);expect(p.acquisitionDay).toBe(16);
+ const choice={propertyId:saved.selectedId,year:2030,month:1,initialCash:1,rateAdjustment:-1};expect(propertyPurchaseChoice(p,choice).year).toBe(2027);
+ const result=multiInvestment(saved,defaultProfile,settings,{forecast:'optimistic',items:[choice]},{respectFirstPurchaseDate:true});
+ expect(result.components[0].choice.year).toBe(2027);expect(result.components[0].choice.month).toBe(6);expect(result.components[0].initial).toBe(1234567);
+ const rows=projectCashFlow(p,settings,defaultProfile,true),ledger=cashFlowLedger(p,rows);
+ for(const r of result.rows.filter(r=>r.calendarYear<=2029))expect(r.cashFlow).toBeCloseTo(ledger.filter(m=>m.year===r.calendarYear).reduce((n,m)=>n+m.total,0),4);
+ const report=calculatePropertyReport({portfolio:saved,profile:defaultProfile,projection:settings},saved.selectedId),html=renderPropertyReport(report,{scope:'selected',annualDetails:true,monthlyDetails:true},'2026-12-03');
+ expect(html.includes('2027-06-16')).toBe(true);expect(html.includes('NaN')).toBe(false);expect(html.includes('undefined')).toBe(false);
+ expect(report.recovery.selected.calendarYear).toBe(2028);expect(report.loans.sales[0].month).toBe(6);
+ expect(monthlyBreakdownTsv(p,rows).includes('2027/06\t購入時の初期自己負担\t確定収入・支出\t-1234567')).toBe(true);
+ expect(validPurchaseTerms({date:'2027-02-29'})).toBe(false);expect(validPurchaseTerms({date:'2028-02-29',rate:0,initialCash:0})).toBe(true);
+});
+test('future warranty starts premium and coverage in the registered month, with annual anniversaries',()=>{
+ const p={...facts,constructionYear:2020,constructionMonth:1,repairTargets:[{id:'ac',name:'AC',scope:'all' as const,firstAge:5,interval:5,unitCost:100000}],repairUnits:{ac:1},repairWarranty:{enabled:true,startDate:'2030-01-10',amount:12000,period:'year' as const,coverage:[{targetId:'ac',mode:'full' as const,limit:0}]}};
+ expect(warrantyPayment(p,0,2027,6)).toBe(0);expect(warrantyPayment(p,30,2027,6)).toBe(0);expect(warrantyPayment(p,31,2027,6)).toBe(12000);expect(warrantyPayment(p,43,2027,6)).toBe(12000);
+ const failures=scheduledFailures(p,2024,12);expect(failures[0].amount).toBe(100000);expect(failures[1].amount).toBe(0);
+ const rows=projectCashFlow(p,{...settings,horizon:5,saleAfterMonths:60});expect(rows[0].warrantyPremium).toBe(0);expect(rows.find(r=>r.calendarYear===2030)!.warrantyPremium).toBe(12000);
+});
+test('rent reviews, interest reviews and cost inflation use the actual purchase month as the anniversary',()=>{
+ const s={...settings,horizon:3,saleAfterMonths:30,rentPeriods:[{startYear:2027,endYear:null,mode:'percent' as const,value:-10}],ratePeriods:[{startYear:2027,endYear:null,intervalMonths:12,step:.2}],managementInflation:10};
+ const rows=projectCashFlow(facts,s),months=rows.flatMap(r=>r.months),jan=months.find(m=>m.calendarYear===2029&&m.month===1)!,june=months.find(m=>m.calendarYear===2029&&m.month===6)!;
+ expect(jan.contractRent).toBe(100000);expect(june.contractRent).toBe(90000);
+ expect(months.find(m=>m.calendarYear===2028&&m.month===5)!.rate).toBe(1.5);expect(months.find(m=>m.calendarYear===2028&&m.month===6)!.rate).toBe(1.7);
+ expect(months.find(m=>m.calendarYear===2028&&m.month===1)!.operatingCosts.management).toBe(6000);expect(months.find(m=>m.calendarYear===2028&&m.month===6)!.operatingCosts.management).toBeCloseTo(6600);
+ const portfolio=normalizePortfolio(null,facts,2026,s);portfolio.finance.yearsMode='manual';portfolio.inflation={managementInflation:10,reserveInflation:0};
+ const property=withSharedFinance(portfolio.properties[0].facts,portfolio.finance,undefined,2027),sold=projectCashFlow(property,s,defaultProfile,true),ledger=cashFlowLedger(property,sold),multi=multiInvestment(portfolio,defaultProfile,s,{forecast:'optimistic',items:[{propertyId:portfolio.selectedId,year:2030,month:1,initialCash:null}]},{respectFirstPurchaseDate:true});
+ for(const r of multi.rows.filter(r=>r.calendarYear<=2030))expect(r.cashFlow).toBeCloseTo(ledger.filter(m=>m.year===r.calendarYear).reduce((n,m)=>n+m.total,0),4);
+});

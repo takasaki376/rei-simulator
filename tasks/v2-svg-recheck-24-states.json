@@ -1,0 +1,986 @@
+{
+  "date": "2026-12-06",
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/24-1440.svg",
+      "svgDelta": "通常新版の３区分サマリーがない旧版。480は通常480と同じ金額３千円・終了なし・上限100%を開いている。",
+      "currentObservation": "480の旧版も金額3千円・上限100％・終了なし・金利開で再取得し固有部分を目視。現行には旧版にない３区分５行と別枠detailsがある。旧版にないことを理由に削除しない。上限月額の参照欄は現行にない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "309d1b7e18b6f1c6108f592e30d1cb515b32899c6d1c3137182445102af0acc9",
+      "liveImage": "tmp/audit24/live-01.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-480.svg",
+      "svgDelta": "通常新版の３区分サマリーがない旧版。480は通常480と同じ金額３千円・終了なし・上限100%を開いている。",
+      "currentObservation": "480の旧版も金額3千円・上限100％・終了なし・金利開で再取得し固有部分を目視。現行には旧版にない３区分５行と別枠detailsがある。旧版にないことを理由に削除しない。上限月額の参照欄は現行にない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "23f160d42b6c76eaa9cf5090fdcd7e01e8fc2b91cb79a4575c3669a699cfab51",
+      "liveImage": "tmp/audit24/live-02.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-予測切替時・保存失敗の表示-1440.svg",
+      "svgDelta": "保存できませんでしたの赤字、入力保持文、切替候補は標準だが編集中は悲観のままという専用文。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で保存例外を発生させ、試算期間11年を入力したまま別予測への切替を試行。保存失敗後も悲観・11年を保持することをDOMと画像で確認。標準はdisabledのためSVGと同じ標準候補への操作は通常UIではできず、楽観への切替を使った。エラーは緑帯の太字に長い保存失敗文と例外を表示し、SVGの赤字状態・切替できない理由の独立文はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "07bb8fe76661351911fc3f3d822e4da5353526c07d48d981f103b1b5dfda0968",
+      "liveImage": "tmp/audit24/live-03.png",
+      "actions": [
+        {
+          "kind": "fail",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"編集中の予測\"]');Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'optimistic');e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "pessimistic"
+        },
+        {
+          "kind": "waitFailure"
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "変更を自動保存中",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/24-予測切替時・保存失敗の表示-480.svg",
+      "svgDelta": "保存できませんでしたの赤字、入力保持文、切替候補は標準だが編集中は悲観のままという専用文。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で保存例外を発生させ、試算期間11年を入力したまま別予測への切替を試行。保存失敗後も悲観・11年を保持することをDOMと画像で確認。標準はdisabledのためSVGと同じ標準候補への操作は通常UIではできず、楽観への切替を使った。エラーは緑帯の太字に長い保存失敗文と例外を表示し、SVGの赤字状態・切替できない理由の独立文はない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9fe870813325aed2758505a9cc44079361c3ef3f72f49d7e634214094f38f924",
+      "liveImage": "tmp/audit24/live-04.png",
+      "actions": [
+        {
+          "kind": "fail",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"編集中の予測\"]');Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'optimistic');e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "pessimistic"
+        },
+        {
+          "kind": "waitFailure"
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "変更を自動保存中",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/24-入力保存済み・結果未算出-1440.svg",
+      "svgDelta": "入力は保存済み、３区分と比較結果は—、結果未算出の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "通常実装のForecast24DataPageには結果更新中／結果未算出の状態を渡す入力がなく、Scenario24Frameはcomparison未指定で全額—の固定した比較枠と「結果の算出は別工程」の説明を表示する。３区分は別の共通計算結果を表示するため、SVGの全結果—・専用結果状態の注意へ一緒に切り替わらない。これは通常画面に対応する表示分岐がない差であり、正常の取得画像を結果更新中と判定していない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a8b3f67ce24b759141e7022f9284df90731d77cd13f04c3c7b978805bc1341b7",
+      "liveImage": "tmp/audit24/live-05.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-入力保存済み・結果未算出-480.svg",
+      "svgDelta": "入力は保存済み、３区分と比較結果は—、結果未算出の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "通常実装のForecast24DataPageには結果更新中／結果未算出の状態を渡す入力がなく、Scenario24Frameはcomparison未指定で全額—の固定した比較枠と「結果の算出は別工程」の説明を表示する。３区分は別の共通計算結果を表示するため、SVGの全結果—・専用結果状態の注意へ一緒に切り替わらない。これは通常画面に対応する表示分岐がない差であり、正常の取得画像を結果更新中と判定していない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "41480010fc2df929a82d1bf8478792908ff6fbbfbd863c037c91c7e4d25ca5e6",
+      "liveImage": "tmp/audit24/live-06.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-参照情報不足・結果未算出-1440.svg",
+      "svgDelta": "基準金利は—とし、未登録のため結果未算出・委託先融資で確認する注意。３区分と比較は—。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "基準金利欠損で両幅を再取得・目視。保存データの検証で「登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。」となり本文自体を表示しない。SVGの参照欄だけ—・３区分と比較だけ未算出の局所状態とは異なる。正常の代替値を埋めていないことも区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "e2ac26b6aed3c12f90f31cb0723a30f717249bf63463eb078aa676cf47d241bc",
+      "liveImage": "tmp/audit24/live-07.png",
+      "actions": [],
+      "alerts": [
+        "登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。"
+      ]
+    },
+    {
+      "file": "ui/24-参照情報不足・結果未算出-480.svg",
+      "svgDelta": "基準金利は—とし、未登録のため結果未算出・委託先融資で確認する注意。３区分と比較は—。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "基準金利欠損で両幅を再取得・目視。保存データの検証で「登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。」となり本文自体を表示しない。SVGの参照欄だけ—・３区分と比較だけ未算出の局所状態とは異なる。正常の代替値を埋めていないことも区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "b60c9af5067e58490ab440310b2b3c4c0435c8184941eaaa3172990057b678e8",
+      "liveImage": "tmp/audit24/live-08.png",
+      "actions": [],
+      "alerts": [
+        "登録物件の形式を確認してください。別のサンプルで上書きせず、読み込みを停止しました。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月が試算期間外-1440.svg",
+      "svgDelta": "売却年月2070/12を保持し、期間外で適用結果は既存明細から参照する橙の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で2070年12月を入力し保持した欄を目視。状態帯は「入力エラーを修正すると自動保存します」で、売却年月は試算期間内・600か月以内とする汎用警告を入力カードの外に表示する。SVGの売却欄直下の非ブロッキングな期間外注意とは位置・扱いが異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "9e733e64fcd3c74d75d3b5eb98fa45df7b6dfb7fa1cc9d440aa2e30eacc9839d",
+      "liveImage": "tmp/audit24/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('input')].find(e=>e.getAttribute('aria-label')===\"売却年月（月末）\");if(!e)return false;Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,\"2070-12\");e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "2070-12"
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月が試算期間外-480.svg",
+      "svgDelta": "売却年月2070/12を保持し、期間外で適用結果は既存明細から参照する橙の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で2070年12月を入力し保持した欄を目視。状態帯は「入力エラーを修正すると自動保存します」で、売却年月は試算期間内・600か月以内とする汎用警告を入力カードの外に表示する。SVGの売却欄直下の非ブロッキングな期間外注意とは位置・扱いが異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0763631f8b3d8dc18d2752f23cda2de08a6f74032c99b06116a026f31ab2d68d",
+      "liveImage": "tmp/audit24/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('input')].find(e=>e.getAttribute('aria-label')===\"売却年月（月末）\");if(!e)return false;Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,\"2070-12\");e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "2070-12"
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月の年・月カレンダー展開-1440.svg",
+      "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
+      "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "64298b86011e0936e20917e1b63c4aade7608509aa8f2d8e955b1cb9e79684e2",
+      "liveImage": "tmp/audit24/live-11.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "売却年月（月末）",
+          "result": {
+            "x": 726.5,
+            "y": 549.5234375
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月の年・月カレンダー展開-480.svg",
+      "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
+      "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "98578d95665b8eeed4812000791928f71054177b0a065ac6cc9b5afc154ed633",
+      "liveImage": "tmp/audit24/live-12.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "売却年月（月末）",
+          "result": {
+            "x": 358,
+            "y": 549.65625
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月・諸費用が未登録-1440.svg",
+      "svgDelta": "売却年月と諸費用の両方が未登録で、割合87.5は保持。0万円と未登録を区別。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両保存値を省いた取得画像とDOMを両幅で確認。年月欄は空欄表示だが、諸費用は読み込み時に0へ補完され0万円を表示する。SVGの両方未登録とは異なる。金額換算も現行は2100万円の参照値を保持。空欄の売却年月を計算時に最終月として扱うことと、入力欄の見た目の空欄は区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "af4770193248afee8fe8cdf890525d5683b895011b2c92bd13e7c8920bedcc06",
+      "liveImage": "tmp/audit24/live-13.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月・諸費用が未登録-480.svg",
+      "svgDelta": "売却年月と諸費用の両方が未登録で、割合87.5は保持。0万円と未登録を区別。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両保存値を省いた取得画像とDOMを両幅で確認。年月欄は空欄表示だが、諸費用は読み込み時に0へ補完され0万円を表示する。SVGの両方未登録とは異なる。金額換算も現行は2100万円の参照値を保持。空欄の売却年月を計算時に最終月として扱うことと、入力欄の見た目の空欄は区別する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "a75ce9e4b6751ce52d7728196418740f1e78a69403b955bf51702247e6784872",
+      "liveImage": "tmp/audit24/live-14.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月・諸費用の入力エラー-1440.svg",
+      "svgDelta": "2032/13と−5万円の２欄を赤枠、月1〜12・金額0以上の個別文。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "諸費用−1万円の赤枠と「範囲・数値を確認してください。」を取得し、480の欄を目視。現行年月はnative monthで13月の文字列を保持できず、SVGの2032/13と負の金額の両欄赤枠は同じ操作では表示できない。月1〜12の個別注意ではなく、年月の入力方式と金額の汎用エラーの違いとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7660ffa02695e34002d780c367456fe28ed2155014f8e6637263b42f8a388544",
+      "liveImage": "tmp/audit24/live-15.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('input')].find(e=>e.getAttribute('aria-label')===\"売却諸費用\");if(!e)return false;Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,\"-1\");e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "-1"
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "範囲・数値を確認してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却年月・諸費用の入力エラー-480.svg",
+      "svgDelta": "2032/13と−5万円の２欄を赤枠、月1〜12・金額0以上の個別文。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "諸費用−1万円の赤枠と「範囲・数値を確認してください。」を取得し、480の欄を目視。現行年月はnative monthで13月の文字列を保持できず、SVGの2032/13と負の金額の両欄赤枠は同じ操作では表示できない。月1〜12の個別注意ではなく、年月の入力方式と金額の汎用エラーの違いとして記録する。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "97ddfde486fdfa4186e5f7530cfc220af54fb15105970810eae6c773d90a6e86",
+      "liveImage": "tmp/audit24/live-16.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('input')].find(e=>e.getAttribute('aria-label')===\"売却諸費用\");if(!e)return false;Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,\"-1\");e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "-1"
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "範囲・数値を確認してください。",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却諸費用0万円-1440.svg",
+      "svgDelta": "売却年月2032/09、売却諸費用0万円をエラーにせず表示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "明示的0を保存データへ設定し撮影。未登録とは別に0を入力欄へ表示できる。説明の入力欄直下配置はB03の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2da8687d18135defe832620e8b26910025611f41af3d084a1fa57ef707a85dce",
+      "liveImage": "tmp/audit24/live-17.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-売却諸費用0万円-480.svg",
+      "svgDelta": "売却年月2032/09、売却諸費用0万円をエラーにせず表示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "明示的0を保存データへ設定し撮影。未登録とは別に0を入力欄へ表示できる。説明の入力欄直下配置はB03の差。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "ad701e8f150ff5471bbaff194de10d941ecd4f84bfdca24d73fa836e2f16a2bf",
+      "liveImage": "tmp/audit24/live-18.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-家賃・金利を折りたたみ-1440.svg",
+      "svgDelta": "1440は家賃と金利を閉じ要約を表示。480は家賃のみ閉じ、金利は開いて詳細表示（ファイル名だけと異なる）。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "1440は両方閉、480は家賃のみ閉・金利開にしてそれぞれ目視。閉じた家賃・金利にはSVGの登録期間と増減幅の要約がなく、共有範囲と物件・予測だけを残す。480の金利入力部にも期間要約・終了なしチェック・適用結果ボタンがない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "7b4b93fb228b424a9c0ba6a14ff63a0659e23b240dbfa21feae15943652a7051",
+      "liveImage": "tmp/audit24/live-19.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{document.querySelectorAll('.v2-schedule-editor').forEach(e=>e.open=false&&e.innerText.includes('金利'));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-家賃・金利を折りたたみ-480.svg",
+      "svgDelta": "1440は家賃と金利を閉じ要約を表示。480は家賃のみ閉じ、金利は開いて詳細表示（ファイル名だけと異なる）。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "1440は両方閉、480は家賃のみ閉・金利開にしてそれぞれ目視。閉じた家賃・金利にはSVGの登録期間と増減幅の要約がなく、共有範囲と物件・予測だけを残す。480の金利入力部にも期間要約・終了なしチェック・適用結果ボタンがない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0751b203843fc9c4fdf9efd01ece55a4b5d64030969ce628670174123bbfde1b",
+      "liveImage": "tmp/audit24/live-20.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{document.querySelectorAll('.v2-schedule-editor').forEach(e=>e.open=true&&e.innerText.includes('金利'));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-家賃金額指定・終了なし・上限あり-1440.svg",
+      "svgDelta": "家賃期間１を閉じ、期間２は2030年〜終了なし・金額３千円・上限100%で開く。上限の月額等を表示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "2030年開始の期間２を金額3千円・終了なし・上限100％にし、期間１を閉じて両幅を目視。上限チェックと率はあるが、SVGの期間要約・登録家賃と上限月額の参照欄はない。削除はカード右上でなく入力の後の全幅ボタン。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f2585230825aac62a669892146cabd70c070cb3ef51150a618e40f5249ca5481",
+      "liveImage": "tmp/audit24/live-21.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor details')].find(e=>e.querySelector('summary')?.textContent.includes('家賃期間 1'));if(e)e.open=false;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-家賃金額指定・終了なし・上限あり-480.svg",
+      "svgDelta": "家賃期間１を閉じ、期間２は2030年〜終了なし・金額３千円・上限100%で開く。上限の月額等を表示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "2030年開始の期間２を金額3千円・終了なし・上限100％にし、期間１を閉じて両幅を目視。上限チェックと率はあるが、SVGの期間要約・登録家賃と上限月額の参照欄はない。削除はカード右上でなく入力の後の全幅ボタン。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "edff9c12a0ea25bdefda3983a63824fadc5fac0c5a6ac13ad63cc80f31163557",
+      "liveImage": "tmp/audit24/live-22.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor details')].find(e=>e.querySelector('summary')?.textContent.includes('家賃期間 1'));if(e)e.open=false;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-期間なし-1440.svg",
+      "svgDelta": "家賃と金利の期間0件・据え置きの薄緑案内。両方開き、追加ボタンは保持。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "家賃と金利の両配列を空にして両方開き、両幅を目視。登録家賃／基準金利と追加ボタンは残るが、SVGの期間0件・据え置きの薄緑案内帯はない。「登録済みの旧単一設定を使う」「登録済みの旧金利設定を使う」が追加される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "4a7c5a987732bca73ec310c234754cddfb0953b39b72c9e2afde38ec9e6ce53b",
+      "liveImage": "tmp/audit24/live-23.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-期間なし-480.svg",
+      "svgDelta": "家賃と金利の期間0件・据え置きの薄緑案内。両方開き、追加ボタンは保持。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "家賃と金利の両配列を空にして両方開き、両幅を目視。登録家賃／基準金利と追加ボタンは残るが、SVGの期間0件・据え置きの薄緑案内帯はない。「登録済みの旧単一設定を使う」「登録済みの旧金利設定を使う」が追加される。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1faf9d1641be4709b34f1a5bd6e078425ac54506c8b518f56eb09acaedd13545",
+      "liveImage": "tmp/audit24/live-24.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-期間入力エラー-480.svg",
+      "svgDelta": "家賃期間１は終了なし、期間２と重複、期間２は2030〜2029の逆転。欄／カードの赤枠と重複相手を明示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "有効な２期間を読み込んだ後、期間１を終了なし、期間２を2030〜2029へ入力して両幅を目視。重複と年逆転の両エラーが上部のまとめ警告に表示される。各欄は数値範囲内なので赤枠にならず、SVGのカード／欄の赤枠と相手期間を明示した個別文はない。期間要約も通常差と同じく存在しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "2a6d4d1261c1363c6ae229842c16551b5c33b4bed4916c4b5aabea28c1498277",
+      "liveImage": "tmp/audit24/live-25.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "家賃期間1 終了年（空欄は終了なし）",
+          "value": "",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "家賃期間2 終了年（空欄は終了なし）",
+          "value": "2029",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))",
+          "result": 343.6
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/24-期間重複・入力エラー-1440.svg",
+      "svgDelta": "家賃期間１は終了なし、期間２と重複、期間２は2030〜2029の逆転。欄／カードの赤枠と重複相手を明示。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "有効な２期間を読み込んだ後、期間１を終了なし、期間２を2030〜2029へ入力して両幅を目視。重複と年逆転の両エラーが上部のまとめ警告に表示される。各欄は数値範囲内なので赤枠にならず、SVGのカード／欄の赤枠と相手期間を明示した個別文はない。期間要約も通常差と同じく存在しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "90ece85f5d02a387d38b698427f320c26a6c777d2297513b7fdfe0cead53738c",
+      "liveImage": "tmp/audit24/live-26.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "家賃期間1 終了年（空欄は終了なし）",
+          "value": "",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "家賃期間2 終了年（空欄は終了なし）",
+          "value": "2029",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))",
+          "result": 157
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/24-結果を更新中・入力は保存済み-1440.svg",
+      "svgDelta": "入力保存済みと結果更新中を区別し、比較結果に更新中の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "通常実装のForecast24DataPageには結果更新中／結果未算出の状態を渡す入力がなく、Scenario24Frameはcomparison未指定で全額—の固定した比較枠と「結果の算出は別工程」の説明を表示する。３区分は別の共通計算結果を表示するため、SVGの全結果—・専用結果状態の注意へ一緒に切り替わらない。これは通常画面に対応する表示分岐がない差であり、正常の取得画像を結果更新中と判定していない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "dd78030245e2cc72030e93d10cf9e62bce6d655a9f35258fbaae4fc5d91fc18a",
+      "liveImage": "tmp/audit24/live-27.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-結果を更新中・入力は保存済み-480.svg",
+      "svgDelta": "入力保存済みと結果更新中を区別し、比較結果に更新中の注意。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "通常実装のForecast24DataPageには結果更新中／結果未算出の状態を渡す入力がなく、Scenario24Frameはcomparison未指定で全額—の固定した比較枠と「結果の算出は別工程」の説明を表示する。３区分は別の共通計算結果を表示するため、SVGの全結果—・専用結果状態の注意へ一緒に切り替わらない。これは通常画面に対応する表示分岐がない差であり、正常の取得画像を結果更新中と判定していない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d1437807e07b6201c278e61e3273a5f0e63d1c951091403d1ec410525e05b008",
+      "liveImage": "tmp/audit24/live-28.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-編集中の３予測の候補を展開-1440.svg",
+      "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a8f1c145fbba1de8abdfacf2768792706ef3a9201b8235f0e50e605e22a2e67b",
+      "liveImage": "tmp/audit24/live-29.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "編集中の予測",
+          "result": {
+            "x": 1009,
+            "y": 527.328125,
+            "w": 361,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-編集中の３予測の候補を展開-480.svg",
+      "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a60822d1517097666e8647425dba3812927d07511a679e47161a78a1c90386b5",
+      "liveImage": "tmp/audit24/live-30.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "編集中の予測",
+          "result": {
+            "x": 35,
+            "y": 526.40625,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・保存できませんでした-1440.svg",
+      "svgDelta": "状態を赤字の保存できませんでした、入力保持の注意へ変更。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅でStorage.setItemの保存例外を発生させ、11年の入力を保持した画像を目視。上部の緑帯に「保存できませんでした。入力内容を保持しています。」と例外文をまとめて緑の太字で表示する。SVGの短い赤字の状態と、別段落の入力保持注意とは色・構成が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1059c8d2cb87d7d14203b326a7d8130fa9731ea68d17c2880efff06917741ec8",
+      "liveImage": "tmp/audit24/live-31.png",
+      "actions": [
+        {
+          "kind": "fail",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "waitFailure"
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "変更を自動保存中",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・保存できませんでした-480.svg",
+      "svgDelta": "状態を赤字の保存できませんでした、入力保持の注意へ変更。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅でStorage.setItemの保存例外を発生させ、11年の入力を保持した画像を目視。上部の緑帯に「保存できませんでした。入力内容を保持しています。」と例外文をまとめて緑の太字で表示する。SVGの短い赤字の状態と、別段落の入力保持注意とは色・構成が異なる。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3419fc1599fb7c3871d76a4239418c516342d028cec3409ea658ce63e008b58e",
+      "liveImage": "tmp/audit24/live-32.png",
+      "actions": [
+        {
+          "kind": "fail",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "waitFailure"
+        }
+      ],
+      "alerts": [
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "保存できませんでした。入力内容を保持しています。audit quota",
+        "変更を自動保存中",
+        "保存できませんでした。入力内容を保持しています。audit quota"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・保存中-1440.svg",
+      "svgDelta": "対象帯の保存状態を保存中へ変更し、入力は表示保持。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "試算期間11年への通常入力後、自動保存の300ms待ち時間内に両幅を再取得し「保存中」を画像とDOMで確認。対象・予測・保存状態の順はあるが、再読込ボタンはSVGの全幅ではなく内容幅。固定タブが全体キャプチャ内へ重なった部分は配置差と判断しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d11bf2ccc3d4595010b7796ee12f1b728361b84400c154cc2a8e190e125fbe0e",
+      "liveImage": "tmp/audit24/live-33.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))",
+          "result": 328.6
+        }
+      ],
+      "alerts": [
+        "保存中",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・保存中-480.svg",
+      "svgDelta": "対象帯の保存状態を保存中へ変更し、入力は表示保持。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "試算期間11年への通常入力後、自動保存の300ms待ち時間内に両幅を再取得し「保存中」を画像とDOMで確認。対象・予測・保存状態の順はあるが、再読込ボタンはSVGの全幅ではなく内容幅。固定タブが全体キャプチャ内へ重なった部分は配置差と判断しない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "002912f9081af35f033c1623086aa593327c4d20f96f79e05470cdcae67ed9a4",
+      "liveImage": "tmp/audit24/live-34.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))",
+          "result": 176.7
+        }
+      ],
+      "alerts": [
+        "保存中",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・別の画面で変更-1440.svg",
+      "svgDelta": "保存状態を別の画面で変更されていますへ変更、再読込の対象について専用注意を追加。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "同じ悲観予測の試算期間を画面内11年・保存側12年に競合させ、両幅で入力11年を保持した状態を目視。緑帯の太字で保存パスを含む長い競合文を表示し、SVGの短い状態名と再読込対象の独立した注意文には分かれない。実際の複数利用者データは使っていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "f24d64ce2e8102ff9564abc84bd561d82afa91a9f61a0e3a0e34373017671833",
+      "liveImage": "tmp/audit24/live-35.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const p=JSON.parse(localStorage.getItem('rei-portfolio-v2'));p.properties[0].forecasts.pessimistic.horizon=12;localStorage.setItem('rei-portfolio-v2',JSON.stringify(p));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>setTimeout(resolve,650))"
+        }
+      ],
+      "alerts": [
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "変更を自動保存中",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。"
+      ]
+    },
+    {
+      "file": "ui/24-自動保存・別の画面で変更-480.svg",
+      "svgDelta": "保存状態を別の画面で変更されていますへ変更、再読込の対象について専用注意を追加。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "同じ悲観予測の試算期間を画面内11年・保存側12年に競合させ、両幅で入力11年を保持した状態を目視。緑帯の太字で保存パスを含む長い競合文を表示し、SVGの短い状態名と再読込対象の独立した注意文には分かれない。実際の複数利用者データは使っていない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "d1b2ce92352903321d749e8eb68e8a905f9df866990ec4b9e2ae2aaed8162913",
+      "liveImage": "tmp/audit24/live-36.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "試算期間",
+          "value": "11",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const p=JSON.parse(localStorage.getItem('rei-portfolio-v2'));p.properties[0].forecasts.pessimistic.horizon=12;localStorage.setItem('rei-portfolio-v2',JSON.stringify(p));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "new Promise(resolve=>setTimeout(resolve,650))"
+        }
+      ],
+      "alerts": [
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。",
+        "変更を自動保存中",
+        "別画面で同じ項目が変更されました（portfolio.properties[initial-property].forecasts.pessimistic.horizon）。入力内容を保持しています。変更を控えてから再読み込みしてください。"
+      ]
+    },
+    {
+      "file": "ui/24-通常-1440.svg",
+      "svgDelta": "通常版。1440は家賃％１期間・金利閉、480は家賃金額／上限あり・金利開。幅によって入力内容も異なる。",
+      "currentObservation": "全体はB01〜B06。480を金額3千円・終了なし・上限100％・金利詳細を開いた同条件で再取得し目視。上限率の入力はあるが、SVGの登録家賃と上限月額の２つの参照欄、期間要約、終了なしチェック、適用結果ボタンはない。通常1440と480を同じ入力状態として扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3b12c00bef5f706836dda05495c24120b51cc5df2efe52495d1dde48a585ce9d",
+      "liveImage": "tmp/audit24/live-37.png",
+      "actions": [],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-通常-480.svg",
+      "svgDelta": "通常版。1440は家賃％１期間・金利閉、480は家賃金額／上限あり・金利開。幅によって入力内容も異なる。",
+      "currentObservation": "全体はB01〜B06。480を金額3千円・終了なし・上限100％・金利詳細を開いた同条件で再取得し目視。上限率の入力はあるが、SVGの登録家賃と上限月額の２つの参照欄、期間要約、終了なしチェック、適用結果ボタンはない。通常1440と480を同じ入力状態として扱わない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "3a4b9ac6b48ded718fd6b206d3cacacb846715b21f95842ffbe0cdec993d43a8",
+      "liveImage": "tmp/audit24/live-38.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-金利の期間重複-1440.svg",
+      "svgDelta": "金利期間１2026〜2031、期間２2030〜終了なし・18か月ごと−0.15。両該当欄へ相手期間の重複文。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "有効な２期間から期間１終了年を2031へ入力し、期間２は2030開始・18か月・−0.15を保持して目視。重複エラーは上部のまとめ警告で、SVGの両欄の赤枠・相手期間を明示する個別文はない。間隔は候補selectでなく数値入力。保存時の正規化で期間を失うデータを使わず、通常画面の入力で重複を作った。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0fa9628259878012ae3c8038a235512a3dec9e7fe47d44100d1b50b294d23c11",
+      "liveImage": "tmp/audit24/live-39.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "金利期間1 終了年（空欄は終了なし）",
+          "value": "2031",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力エラーを修正すると自動保存します",
+        "変更を自動保存中"
+      ]
+    },
+    {
+      "file": "ui/24-金利の登録値と複数期間-1440.svg",
+      "svgDelta": "金利２期間、１件目2026〜2029・半年＋0.1、２件目2030〜終了なし・登録値18か月−0.15。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "期間１2026〜2029・6か月＋0.1、期間２2030〜終了なし・18か月−0.15にそろえ、両幅の２カードを目視。現行は18・−0.15を数値欄に保持するが、SVGの登録値付きselect・各期間の年月と増減要約・終了なしチェック・適用結果ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "0527e1e2d4bb548b3ba4717e6bd482b3d772877dc1fc28d838e4f601ce7cb6d1",
+      "liveImage": "tmp/audit24/live-40.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-金利の登録値と複数期間-480.svg",
+      "svgDelta": "金利２期間、１件目2026〜2029・半年＋0.1、２件目2030〜終了なし・登録値18か月−0.15。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "期間１2026〜2029・6か月＋0.1、期間２2030〜終了なし・18か月−0.15にそろえ、両幅の２カードを目視。現行は18・−0.15を数値欄に保持するが、SVGの登録値付きselect・各期間の年月と増減要約・終了なしチェック・適用結果ボタンはない。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "34814e1c48752f7ffa97f9ab09e84c3648cde5641420014821c9e909eb5b23c5",
+      "liveImage": "tmp/audit24/live-41.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-金利の見直し間隔候補-1440.svg",
+      "svgDelta": "２件目の間隔候補を開く。半年／１年／２年／３年／５年と登録値18か月を別行、18か月を選択。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で２期間と18か月・−0.15を保持した欄を目視。見直し間隔はtext型の数値入力で、半年／１年／２年／３年／５年／登録値18か月の候補を開くselectが存在しない。したがってSVGの候補パネルは表示されない。数値入力の廃止は利用者レビュー後に判断。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1911f17a0f39e660280bdfe5f6318fd1483b11696e1b6afb3475af6c2d9c9219",
+      "liveImage": "tmp/audit24/live-42.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-金利の見直し間隔候補-480.svg",
+      "svgDelta": "２件目の間隔候補を開く。半年／１年／２年／３年／５年と登録値18か月を別行、18か月を選択。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "両幅で２期間と18か月・−0.15を保持した欄を目視。見直し間隔はtext型の数値入力で、半年／１年／２年／３年／５年／登録値18か月の候補を開くselectが存在しない。したがってSVGの候補パネルは表示されない。数値入力の廃止は利用者レビュー後に判断。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "74758223fb59760c96bce2dd887b6b66dee37a779282b5be20af51384b56026e",
+      "liveImage": "tmp/audit24/live-43.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-金利期間の詳細-480.svg",
+      "svgDelta": "480金利詳細は期間１2026〜2029の各入力、終了なしチェック、間隔select、適用結果ボタン。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "480で金利を開き、１期間2026〜2029・6か月・＋0.1のカード下端と追加ボタンまで目視。SVGの期間要約・終了なしチェック・見直し間隔select・適用結果ボタンはない。削除は上部でなく全入力の後の全幅ボタン。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "6c60a5c473a9ecb49c4dbde3b6f3b5b87c9243a3f572e170f2e36cc650c0ac40",
+      "liveImage": "tmp/audit24/live-44.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('.v2-schedule-editor')].find(e=>e.innerText.includes('金利'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-３区分内訳展開-1440.svg",
+      "svgDelta": "サマリー内の年額３区分表を展開し11行を表示。480は表内横スクロール。",
+      "currentObservation": "両幅で３区分detailsを開いて目視。1440はサマリーと別枠の３列表、480は比較表用CSSが全tableへ適用され、分類・項目・金額が縦積みになる。金額セルに「標準」という比較用ラベルまで付く。SVGの表だけ横スクロールする３列とは異なる。根拠はcommon/styles/v2.cssのscenario24全table・td:nth-child指定。費目数は実データ依存。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "8ea1cf92ef0641294b650d33e9193c6c33e6077be6c22368c8439cbca0f3cac6",
+      "liveImage": "tmp/audit24/live-45.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    },
+    {
+      "file": "ui/24-３区分内訳展開-480.svg",
+      "svgDelta": "サマリー内の年額３区分表を展開し11行を表示。480は表内横スクロール。",
+      "currentObservation": "両幅で３区分detailsを開いて目視。1440はサマリーと別枠の３列表、480は比較表用CSSが全tableへ適用され、分類・項目・金額が縦積みになる。金額セルに「標準」という比較用ラベルまで付く。SVGの表だけ横スクロールする３列とは異なる。根拠はcommon/styles/v2.cssのscenario24全table・td:nth-child指定。費目数は実データ依存。",
+      "status": "difference-recorded",
+      "captureStatus": "captured",
+      "svgHash": "1c0b50eb90b6240200e180cf9be85a2bb549da3fbee678f2935553caa6c75463",
+      "liveImage": "tmp/audit24/live-46.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('details')].find(e=>e.textContent.includes('３区分'));if(e)e.open=true;return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ]
+    }
+  ]
+}

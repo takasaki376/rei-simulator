@@ -1,0 +1,6 @@
+import {test,expect} from 'bun:test';
+import {rememberRailway,normalizeRailwayCatalog} from './railwayCatalog';
+import {normalizePortfolio} from './portfolio';
+test('railways are shared and stations are deduplicated within each line',()=>{let i=0;const id=()=>String(++i);let c=rememberRailway([],' A線 ',' 中央駅 ',id);c=rememberRailway(c,'A線','中央駅',id);c=rememberRailway(c,'B線','中央駅',id);expect(c.length).toBe(2);expect(c[0].stations.length).toBe(1);expect(c[1].stations[0].name).toBe('中央駅');expect(rememberRailway(c,'','孤立駅',id)).toEqual(c);});
+test('catalog roundtrip preserves explicit station order and property legacy station',()=>{const p=normalizePortfolio(null);p.properties[0].facts.nearestStation='旧駅名';p.railwayCatalog=[{id:'a',name:'A線',stations:[{id:'2',name:'終点'},{id:'1',name:'始点'}]}];const q=normalizePortfolio(JSON.parse(JSON.stringify(p)));expect(q.railwayCatalog).toEqual(p.railwayCatalog);expect(q.properties[0].facts.nearestStation).toBe('旧駅名');expect(normalizePortfolio(null).railwayCatalog??[]).toEqual([]);});
+test('invalid catalog rows do not discard valid properties',()=>{expect(normalizeRailwayCatalog([{id:'a',name:' A ',stations:[null,{id:'s',name:' 駅 '},{id:'t',name:'駅'}]},null,{id:'b',name:'A'}])).toEqual([{id:'a',name:'A',stations:[{id:'s',name:'駅'}]}]);});

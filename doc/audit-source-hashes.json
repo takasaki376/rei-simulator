@@ -1,0 +1,665 @@
+{
+  "date": "2026-11-27",
+  "files": [
+    {
+      "path": "src/AnnualStatementsView.tsx",
+      "sha256": "5948abb79e5e7371c3417622c297126b8dd9b7594324a7ec72c9c25e2d11a599"
+    },
+    {
+      "path": "src/AnnualSummaryTable.tsx",
+      "sha256": "f7d1030481b211cbdfe1e10cfac526b07a7305bc3d023d4736c07d4ca4c513b9"
+    },
+    {
+      "path": "src/BuildingAllocationFields.tsx",
+      "sha256": "e85e7facb76fd3814759ff6ddec6724b0e89e98800578ce2764219ba90b2a0bd"
+    },
+    {
+      "path": "src/BuildingDetails.tsx",
+      "sha256": "13b36b25c04c3261d94a2b942d40a9caf8550987e33b6da42c6c8a9dc6d5d74b"
+    },
+    {
+      "path": "src/CompanyFinanceEditor.tsx",
+      "sha256": "ec4720b411d94dc7f2fd90c2e6031674bcf4c25f693ccdd89cca970cd99ce889"
+    },
+    {
+      "path": "src/CostInflationEditor.tsx",
+      "sha256": "7374140c752cde643c11f35e622695e3a80d6ccb5bec1cad0f9e9a28c60d4a1b"
+    },
+    {
+      "path": "src/DeductionEditor.tsx",
+      "sha256": "845dc842d8c14bb6ada8f156e72f33809e367ed28b286c72943a5f90e8f98c0e"
+    },
+    {
+      "path": "src/GrossYieldCalculator.tsx",
+      "sha256": "f66ab55562f8ba74f68d93132bd4cc2a85039b39d24b69ebf51074976cad3010"
+    },
+    {
+      "path": "src/InflationPreviewButton.tsx",
+      "sha256": "005222e7e90525279e87039b4086992ee8febde52649d93b2dfd67847e344862"
+    },
+    {
+      "path": "src/IntegratedForecastChart.tsx",
+      "sha256": "64c42dd7d1fbe5d539e459a04e93f5a34ee93e562e15122bb2b37527e8b4773e"
+    },
+    {
+      "path": "src/InvestmentOutlayChart.tsx",
+      "sha256": "d0b52d22db041484f93c7c985363de13564de89db86d23ad3e28cff61306f144"
+    },
+    {
+      "path": "src/LoanSaleTableView.tsx",
+      "sha256": "5e43001728a1ade8acdd6911725438b2d4ba95aae19a3a1d37016dbcd54b2067"
+    },
+    {
+      "path": "src/ManagementCompanyEditor.tsx",
+      "sha256": "e1df05506b9bb66c36ac9279fd899ef59a49f54461675931c4b28e125f4af88d"
+    },
+    {
+      "path": "src/MansionExitReference.tsx",
+      "sha256": "acf71400aef00ca142ac27ad08cc339d5a84cc29453bd75cb5582d4393483cfd"
+    },
+    {
+      "path": "src/MansionPropertyFields.tsx",
+      "sha256": "1adf44e5fce45a2867dd3cb9e4fdad65a6c545ef50450f89f732e75804050c93"
+    },
+    {
+      "path": "src/MonthlyCashFlowChart.tsx",
+      "sha256": "3a65d5bef7ad56117b9b88d91de993221262330f319e63e24a2da8110267d230"
+    },
+    {
+      "path": "src/MonthlySummaryTable.tsx",
+      "sha256": "659464236d198ca7fd8e8e70417d9ff76277065455e2ac82f25688e6192e6860"
+    },
+    {
+      "path": "src/MultiInvestmentView.tsx",
+      "sha256": "aecc93af2dcd339532bde3d1b2fd8b0932658d9dc6e0d3a95a02445c6c563d30"
+    },
+    {
+      "path": "src/OwnerContributionPie.tsx",
+      "sha256": "394c9c897dff695739b1a67dc8eb347a21598d1fca41ee53e357a6e271dfb13e"
+    },
+    {
+      "path": "src/PdfExportDialog.tsx",
+      "sha256": "3e119063f4e8accd7bda878f1837c94e3f29e7c1164d82e9c69cce33ae25ad2b"
+    },
+    {
+      "path": "src/PeriodicExpenses.tsx",
+      "sha256": "b0b3a2999b87f538b3965d35f39add4c7bc22ad05bcf31da5ac8f302b60d3d04"
+    },
+    {
+      "path": "src/PeriodSwitch.tsx",
+      "sha256": "ad20f1e91839184d1fa07a026aef5da797bd2ceb5a2169cbec0818723777ce96"
+    },
+    {
+      "path": "src/PlanPrepaymentEditor.tsx",
+      "sha256": "4f092d8d46be8fbdb1b229953c9d584e865c4db5e995ec0e70c1199d202e11a2"
+    },
+    {
+      "path": "src/PrepaymentFundingAmount.tsx",
+      "sha256": "402373ee67e645f962d7b0efe921ecabab1e134cee0797ac2e09a8942eab7142"
+    },
+    {
+      "path": "src/Projection.tsx",
+      "sha256": "d93cbb7c514b930abf064c99b04b430afd0d989d5718f33c00943231a1213208"
+    },
+    {
+      "path": "src/PropertyAssessmentEditor.tsx",
+      "sha256": "d8b305eb2296fe3ea3b42fe1b017c5f8aab966188558212bf49646a3231b9f5d"
+    },
+    {
+      "path": "src/PropertyToolbar.tsx",
+      "sha256": "ed759f7435f1837bfddd0bf9f3dbdeef27b9715414370c5b300cae7c143fcaae"
+    },
+    {
+      "path": "src/PurchasePlanToolbar.tsx",
+      "sha256": "5e94df97711de99582b4ea8d09e49c86b1c96a44658b0ada78287b37a26b283b"
+    },
+    {
+      "path": "src/RenewalFields.tsx",
+      "sha256": "15923030ee36e5025e76e97151db307e71bbb828e60a67b39b0393103b501a58"
+    },
+    {
+      "path": "src/RentScheduleEditor.tsx",
+      "sha256": "bdf72dfa024bbd1beaad1c1724696e7b8d6ba9a81ce848b15cdf01af241e282d"
+    },
+    {
+      "path": "src/RepairPlanEditor.tsx",
+      "sha256": "99039ac232764b445b951def45d96e3cb7f02bba42d6da2c0ba12028e569f68b"
+    },
+    {
+      "path": "src/RepairTargetPlanEditor.tsx",
+      "sha256": "f95bad585e21e8cf1116743daeb8221e2afba10515b1fc5f527150456b702685"
+    },
+    {
+      "path": "src/RepairWarrantyEditor.tsx",
+      "sha256": "1cb1e12ae45350aa4483ab44bf609be1427109864c80fc2294577c1c4903069a"
+    },
+    {
+      "path": "src/SaleResult.tsx",
+      "sha256": "1ffe56eb31df17ec138e82899664cf0ffdc9770c3b5600ed7ac625562b8d2670"
+    },
+    {
+      "path": "src/SchedulePreviewButton.tsx",
+      "sha256": "d3135865d129f42ad6e5ca40278b7fccb110409e8d4ccbf2ad0f96d79e618142"
+    },
+    {
+      "path": "src/Simulator.tsx",
+      "sha256": "32ab5124f762da048c1cee3915f8f71da3d787f32be0745b34747891718f64c4"
+    },
+    {
+      "path": "src/calculator.ts",
+      "sha256": "f0ca2bfd0ce4540cab42baf76a05e6d88e6cf03dec7f69b6422f20f2133cfb2d"
+    },
+    {
+      "path": "src/management.ts",
+      "sha256": "34a92b4befc2764ada4ab7d8e4d7a444762322ec604884bf7812e2f3bd7a40dd"
+    },
+    {
+      "path": "src/propertyAssessment.ts",
+      "sha256": "d59af343b5fbbec10c543b67935c1efa287448b7e71ac3e5e7b0c6d7f8ac6dca"
+    },
+    {
+      "path": "src/monthlyBreakdown.ts",
+      "sha256": "b17fa213f553209aff445024308490a287ed2fe7f7656e399b8eeb9b2a3eccf9"
+    },
+    {
+      "path": "src/periodSummary.ts",
+      "sha256": "3e4528d706349a3f62e6201149ae28446130c8c64de03ba2ca85e81e018d5a02"
+    },
+    {
+      "path": "src/PropertyList.tsx",
+      "sha256": "8ccc450d3ed5063c1d4466c35f29c0d83a75d368862ee54582b523d3542091d7"
+    },
+    {
+      "path": "src/MultiInvestmentDetailsCopyButton.tsx",
+      "sha256": "e981f76fda09e15947c97cd579fff69201572404cc65a3628a07b8f06d2f5a0b"
+    },
+    {
+      "path": "src/StatementCopyButton.tsx",
+      "sha256": "60790347a4f9090af91ea0e2c21a58f4ea984e363c7b250047f88ef46c9dcb56"
+    },
+    {
+      "path": "src/purchaseTerms.ts",
+      "sha256": "4018a71325c4ef6089b480db649922b920214926be19982723b9b62cf44acbdc"
+    },
+    {
+      "path": "src/renewalIncome.ts",
+      "sha256": "687094bf42bb9e56a09e78b45a7094d1db933cc66e585470636762ed6877e821"
+    },
+    {
+      "path": "src/repairPlan.ts",
+      "sha256": "a1d1805b334501cfe38a8e8a10be6b7751780230bf6a17495fdbff7a9a50da4e"
+    },
+    {
+      "path": "src/repairWarranty.ts",
+      "sha256": "bc3c97274b4fb7875908547e670d3c607ee2348533e5fea052597ff5c1104ecf"
+    },
+    {
+      "path": "src/managementFeePlan.ts",
+      "sha256": "111c21a84ed844254e611b9b2f9a12d0a8f233663e636366adf563ff7517d278"
+    },
+    {
+      "path": "src/periodCosts.ts",
+      "sha256": "ddfea6b0757093205412a14fcc51bfe305325c1cc8db41b7da23e39609ddde8b"
+    },
+    {
+      "path": "src/reserveContributionPlan.ts",
+      "sha256": "76b8c4036fae75c5407a485bdd5c16722454f170335a4bf2b3453def4f1672b4"
+    },
+    {
+      "path": "src/mansionExitSettings.ts",
+      "sha256": "5a27d5c8078f37afecdb92cb77559413cf5c9784bbc60b001528742c28d993e0"
+    },
+    {
+      "path": "src/rentSchedule.ts",
+      "sha256": "372a5eb34dd978222f1c7ced23c993f8a46bd9bd087b5db3a5fd3a653ac6641f"
+    },
+    {
+      "path": "src/costInflation.ts",
+      "sha256": "558a540e5b446b0057540900715d490a167d92c1b747d9ff27c9ee96d503ab9f"
+    },
+    {
+      "path": "src/purchasePlan.ts",
+      "sha256": "370731bd197bb4f7ba50edbe93aa3aad8110806a4b8bcfe461284448d39cd2b4"
+    },
+    {
+      "path": "src/prepaymentTypes.ts",
+      "sha256": "71618d2e568ad5cb180e7af2a6861dc31008d47af1c07b7c9de8655d598da9f8"
+    },
+    {
+      "path": "src/railwayCatalog.ts",
+      "sha256": "34b55eddb545ac7a224ff92ca8a503238057ec4fcdc34c78561efbdc87b47b5a"
+    },
+    {
+      "path": "src/portfolio.ts",
+      "sha256": "922b058194319631058dcd8a1197c4a0dd635bc57859dac47ca29b0479a9af69"
+    },
+    {
+      "path": "scripts/audit-v2-fields.mjs",
+      "sha256": "bda5ee6cf27360b34a2c92ba3ccff426f7d1d61a5c6df78ef78f5988cd3d2a4d"
+    },
+    {
+      "path": "scripts/lib/v2-data-review.mjs",
+      "sha256": "9cc14d26ce2390633fbc40ae4ada0e7f616850bf4c96231b0c5e0e8d3e9b6088"
+    },
+    {
+      "path": "scripts/lib/write-v2-data-review.mjs",
+      "sha256": "da1cba4a8d6ea2745773be32f1d0851bd4f65b685f1bec61c9c40be41e63aaab"
+    },
+    {
+      "path": "scripts/check-v2-field-review.mjs",
+      "sha256": "b1d2d74959f3e97a7fde766f51e8544864869bea41d5b88dbd6338dc21d9458b"
+    },
+    {
+      "path": "src/v2DataStore.ts",
+      "sha256": "292d81ae4e73b02a654963316900acfc5c3489f0fb8a3de36fadd34a31b080fb"
+    },
+    {
+      "path": "scripts/check-v2-data-store.mjs",
+      "sha256": "92202de26638f36c38e901e78b1be8ec24345a3192a75ebc65544256c4fde0c5"
+    },
+    {
+      "path": "scripts/check-v2-connected-inputs.mjs",
+      "sha256": "da14a65c7857eaeedde2f1d514fd47e7b21131f9a6018defe3e86eb865b8bfe7"
+    },
+    {
+      "path": "src/v2/README.md",
+      "sha256": "e40102c49c89b0b8ac2df087a921b8d208f61682d00c9667e8d0231a51aa3123"
+    },
+    {
+      "path": "src/v2/common/comparison/CompareDetailPages.tsx",
+      "sha256": "5fc8f43a0675a63624bdf04181ce19f336cdb20bff228dafb650d8827e3fb0f0"
+    },
+    {
+      "path": "src/v2/common/comparison/ComparisonDetailFrame.tsx",
+      "sha256": "ab5968d502f96bbf90a400640b44f36dcec40d7e5a9fb31097df3b7cddc60fb9"
+    },
+    {
+      "path": "src/v2/common/comparison/PropertySearchDataPage.tsx",
+      "sha256": "21d1162465cb34b45e0a92c4f9949180153369d6478a29bc41d5004d5b2b8706"
+    },
+    {
+      "path": "src/v2/common/data/DataContext.tsx",
+      "sha256": "24fda12722fe598b1b87bf264052e28fd7af959e367790ae02705fdb60a0c4b7"
+    },
+    {
+      "path": "src/v2/common/data/DataPages.tsx",
+      "sha256": "d6593d1c89541556f415b81ae9bb5a309755e34e408e14b22b34a3bc2a7c3802"
+    },
+    {
+      "path": "src/v2/common/data/PropertyListDataPage.tsx",
+      "sha256": "b09fbdb207041cecce4276c12a67454fc41cf53023fed251e9bca61a415870d3"
+    },
+    {
+      "path": "src/v2/common/finance/FinanceConditionsDesign.tsx",
+      "sha256": "97410724d9cc6d6e2578649265327e266efa2d806ca561fcd60d2b120ffee53c"
+    },
+    {
+      "path": "src/v2/common/financial/PropertyFinancialDataPages.tsx",
+      "sha256": "38fe5b70d6f552619de3ddc8c5cd801c6689f614eda6e6d90733a6f55f2e4233"
+    },
+    {
+      "path": "src/v2/common/financial/StatementPages.tsx",
+      "sha256": "a72413b733a68ca5c5d8f0c5d79ad92f655222f2187c359fb53b40fb6d800f33"
+    },
+    {
+      "path": "src/v2/common/financial/statementPreview.ts",
+      "sha256": "5201b69fd1864fe7644d7adc69168f0c72f7ea68a0d53087515fddcd35c56b9b"
+    },
+    {
+      "path": "src/v2/common/forms/ConnectedLandAllocationEditor.tsx",
+      "sha256": "679817621060b1c3441e932a2cfff080e2feb29c4a656cc6b9a711c2d0d45e6e"
+    },
+    {
+      "path": "src/v2/common/forms/ForecastDataPage.tsx",
+      "sha256": "baedfcd8bdee83a2ed22d5f2e7737ebfb772bdb80cf9ff809a358eead7c54708"
+    },
+    {
+      "path": "src/v2/common/forms/LandAllocationEditor.tsx",
+      "sha256": "fca7f565306103c94db8db0b958f8b26359a1c58b7438a736a5fd946f8ae7565"
+    },
+    {
+      "path": "src/v2/common/forms/PropertyDataPage.tsx",
+      "sha256": "6afbd88d030692c8b09b76e194808440f742494937f6e96b8af1864e913a993d"
+    },
+    {
+      "path": "src/v2/common/forms/PropertyWarrantyEnrollmentFields.tsx",
+      "sha256": "46e6d1c00c133f372b9a42b837a673f65b10e1f01f70767f0b5a22bf132ad16a"
+    },
+    {
+      "path": "src/v2/common/forms/ScheduleEditor.tsx",
+      "sha256": "a5a461f9259555820737696e77d2bc0581beef895ddd111bfe0b878ee20b4af6"
+    },
+    {
+      "path": "src/v2/common/forms/SharedDataPages.tsx",
+      "sha256": "a4556067fb713d1b1fcda5948395bff6af3ae26885f8546d74ce005d8674e781"
+    },
+    {
+      "path": "src/v2/common/layout/V2Shell.tsx",
+      "sha256": "a983d4f26e3101ce371f020acf5ffeca6a8fb114cc52ddb0363ab134ac1c1ee4"
+    },
+    {
+      "path": "src/v2/common/maintenance/MaintenanceDataPage.tsx",
+      "sha256": "ad1381450f9b865510d1ad96e07fa7b6bae33d053b8ad22f56449c16789b2a6f"
+    },
+    {
+      "path": "src/v2/common/maintenance/maintenancePreview.ts",
+      "sha256": "2e21b258d44447d1704b41c0909eb30c558038d19b4e24a16243d27b541d8c13"
+    },
+    {
+      "path": "src/v2/common/navigation/PropertyActions.tsx",
+      "sha256": "2c5a3eb5ee51c386f9d398d4bde4b1b8e701023249be4a2d445c9806db6e611d"
+    },
+    {
+      "path": "src/v2/common/navigation/PropertyInputTabs.tsx",
+      "sha256": "41afae1d7bd265bc956b958080bb74a2d32535ffd582fcc8784555c51e8407b7"
+    },
+    {
+      "path": "src/v2/common/navigation/PropertyResultBack.tsx",
+      "sha256": "a796f9e6cc985b6a1cd144e5c58973d86b97a823c8482d26e6dbee65c87db4e9"
+    },
+    {
+      "path": "src/v2/common/navigation/PurchasePlanTabs.tsx",
+      "sha256": "e1cac82af491e862897001f67ba7f9b7f5a7341ec202fc16e4e2bfe2dd906f2e"
+    },
+    {
+      "path": "src/v2/common/navigation/ResultTabs.tsx",
+      "sha256": "58ab1ae3537f319f5398914367abb007717a8159ab4ce0d938401889987dc969"
+    },
+    {
+      "path": "src/v2/common/navigation/SavedResultLinks.tsx",
+      "sha256": "7241ef063a460ca604d83b7881019b5220913496c95932ccae0edb14ef90602f"
+    },
+    {
+      "path": "src/v2/common/preview/CostDesignPages.tsx",
+      "sha256": "c052ddb1e0428ce348fe0c611ffa5d05be3b8ae13f4f4452f4d06bf1fdb04aff"
+    },
+    {
+      "path": "src/v2/common/preview/ResultsPage.tsx",
+      "sha256": "c04bd8966af2138969486594997df5eff508c0029bce0ddd545a6aa7e3203136"
+    },
+    {
+      "path": "src/v2/common/preview/salePreview.ts",
+      "sha256": "428cc7fbc8716acb35e294f3699771d46cae8fa57e1c76f6ef0a8408a1895fd8"
+    },
+    {
+      "path": "src/v2/common/purchase-plan/PlanDetailPages.tsx",
+      "sha256": "c16670be300eceffef2c116b02d4c24d30221dd122c9deb9630d1250a0e17bd8"
+    },
+    {
+      "path": "src/v2/common/purchase-plan/PlanResultsDataPages.tsx",
+      "sha256": "b62ef8f1fb6d6953db2cc61c613be641a15f5adbc50e06c6cde9c5a0e1f0557e"
+    },
+    {
+      "path": "src/v2/common/purchase-plan/PurchaseDataPage.tsx",
+      "sha256": "dfd99be18291f877ee18dfc1e694f4c274274ec1b8a89e8fdbba6a5a6634dfa0"
+    },
+    {
+      "path": "src/v2/common/route-entries/CalculationPages.tsx",
+      "sha256": "64472a01e52dcdeb3174c6554ec6e0597ed8d8ee0599f776f93b561b80159fdd"
+    },
+    {
+      "path": "src/v2/common/route-entries/CompletionPages.tsx",
+      "sha256": "d9cd10d579cfe133c42fe9d5f2fc9a4d382e06aea08f8046f632d7d164bbecbc"
+    },
+    {
+      "path": "src/v2/common/route-entries/DetailPages.tsx",
+      "sha256": "dbd2aed198e038fec657773c82e20fc868db0b21714f75ba29a1c83c39851b04"
+    },
+    {
+      "path": "src/v2/common/route-entries/SettingsPages.tsx",
+      "sha256": "1887dcc19a1a86defb35a7b7aa136a2987411dada90e783d3767169b7d708e19"
+    },
+    {
+      "path": "src/v2/common/styles/v2.css",
+      "sha256": "e8f605224aebea08587507914f6f2569e6781cdd922ce1dcbcc443db72eb92dd"
+    },
+    {
+      "path": "src/v2/common/ui/components.tsx",
+      "sha256": "bc738fd1cbf524bff9222999eaaf6bc16141f64e2d405c3521dce3dc536f878f"
+    },
+    {
+      "path": "src/v2/common/ui/Inputs.tsx",
+      "sha256": "010897e48da7d1fa6f05ac40627e32d9d6d05db0520ec278256216442786aaf7"
+    },
+    {
+      "path": "src/v2/common/ui/PreviewParts.tsx",
+      "sha256": "6e78af7ec88cddab622996051f971987908a3af51e8b0626d64c00cb0ed48c63"
+    },
+    {
+      "path": "src/v2/screens/01-property-results/SimulationResults01Layout.tsx",
+      "sha256": "701638bbb27a0b7a363ffdfdfd7ce0fbd85da025c642ebd072ba7f8a04c0319b"
+    },
+    {
+      "path": "src/v2/screens/01-property-results/SimulationResultsDataPage.tsx",
+      "sha256": "d24f031f3510854e9937ed4097c3ca07366c709797756579b4ccea797b04e494"
+    },
+    {
+      "path": "src/v2/screens/02-property-conditions/ConditionsPage.tsx",
+      "sha256": "cc99832901d779855f63218cf4504b417b82c117ace7a8431d5a72ffa1db9469"
+    },
+    {
+      "path": "src/v2/screens/02-property-conditions/PropertyConditionsDesign.tsx",
+      "sha256": "4db68a42d103e3f452d86babe6ba58ef60d5a32f44c38a4aec1ae39c6c000e68"
+    },
+    {
+      "path": "src/v2/screens/02-property-conditions/PropertyInputSummary.tsx",
+      "sha256": "9836cf38ec0cd26efe044ab3c62c84ceebb5b7981c60354159d7645f7065769c"
+    },
+    {
+      "path": "src/v2/screens/02-property-conditions/RailwayFields.tsx",
+      "sha256": "b24c358b19ddc9fc3109d9a929ad624d65d0be85acbb662a5d4b278aff8b8085"
+    },
+    {
+      "path": "src/v2/screens/03-property-comparison/Compare03Layout.tsx",
+      "sha256": "f8d5a89d37de50e7677b02e2734e9549863ef22b9e5074c58195ea87b67e116b"
+    },
+    {
+      "path": "src/v2/screens/03-property-comparison/ComparePage.tsx",
+      "sha256": "05240600eacd9c45573d7939af2b1c11dabca01c900a434be8085c6610c4b118"
+    },
+    {
+      "path": "src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx",
+      "sha256": "9fec1083ee075bba8f4bd51d681ab8655d6efbf6fa21de42f1aab3f4d306de7d"
+    },
+    {
+      "path": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx",
+      "sha256": "7837096c48030c3a15a94faaecbc91e194571da459430f459cd5bef6043337cb"
+    },
+    {
+      "path": "src/v2/screens/04-purchase-plan/PurchasePlanResults.tsx",
+      "sha256": "fa17a5a9af8f94492fe5fc60db752fdfbdb4af545dba81d16646ebd379c377cb"
+    },
+    {
+      "path": "src/v2/screens/12-sale-reference/Model12DataPage.tsx",
+      "sha256": "03b70066b8d00061ea159a88264b47b8310d7644c885adf51dcc5d43927562cd"
+    },
+    {
+      "path": "src/v2/screens/12-sale-reference/Model12Layout.tsx",
+      "sha256": "946acea3c5dd0cde6b9dfea7fd42e0efe80cc8425ba4e00e913adefa62a6a38b"
+    },
+    {
+      "path": "src/v2/screens/12-sale-reference/SaleReferencePage.tsx",
+      "sha256": "dc7765a28bfee99050db920edeb6cd0ecc0ee5073ae4486f5ed79ef055f70d82"
+    },
+    {
+      "path": "src/v2/screens/13-financing/Finance13DataPage.tsx",
+      "sha256": "9b1aeadf1929837936e4943ce27c8f2b8be4e807573a380406016644ac8baff4"
+    },
+    {
+      "path": "src/v2/screens/13-financing/FinancingPage.tsx",
+      "sha256": "0d606fd9b271d4b5bdcf47656b8dc4954253fca3be6ec0a334fc1b3e4d7bc31f"
+    },
+    {
+      "path": "src/v2/screens/14-assessment/AssessmentDataPage.tsx",
+      "sha256": "2d814938fcfbafda9e6c53f3f3b19b2ce762ad502f24d9cae3f846b4eaf887f2"
+    },
+    {
+      "path": "src/v2/screens/14-assessment/AssessmentPage.tsx",
+      "sha256": "ceb8beb957a3b8d63d00b0e7bb1c245e4ca3c8ea4113a3921324bd174a2098a9"
+    },
+    {
+      "path": "src/v2/screens/14-assessment/assessmentPreview.ts",
+      "sha256": "6b9cd68ddcce9d2e8f3ec33c37fda246e4a45261871c79f3c0cbb17bf884268d"
+    },
+    {
+      "path": "src/v2/screens/16-maintenance/LegacyMaintenance.tsx",
+      "sha256": "598f344956aaff9fcca0858a8b172b32e66719a919386d5e55d22a6d2647d257"
+    },
+    {
+      "path": "src/v2/screens/16-maintenance/legacyMaintenancePreview.ts",
+      "sha256": "2c435be0d133e328e37369ba6157c16e351890dba191bc6e4a97942e5059b714"
+    },
+    {
+      "path": "src/v2/screens/16-maintenance/MaintenancePage.tsx",
+      "sha256": "f066d838c5b411f62057c3dbb3acacfe76cd807f1946e647a503803f37aed560"
+    },
+    {
+      "path": "src/v2/screens/16-maintenance/MaintenanceSavedSummary.tsx",
+      "sha256": "c5623a5b137e07b550f72b7b7eb63587fc7f8582b9f3964f228dd39abed727c9"
+    },
+    {
+      "path": "src/v2/screens/17-timeline/TimelinePage.tsx",
+      "sha256": "24a0d2fc37dda7bb1780b18c9d9afab82deb94eafad4ede23c14c40a0407831a"
+    },
+    {
+      "path": "src/v2/screens/18-annual/Annual18Page.tsx",
+      "sha256": "b5d8b41b52f5cd157d676e1f806c1a298b4f57227f5acfb79378efb66286e12d"
+    },
+    {
+      "path": "src/v2/screens/18-annual/Annual18Preview.tsx",
+      "sha256": "1427555f0e0b6f092ac456838d88e87d9f29c22fde036b0c63a9ffb4ef93bb00"
+    },
+    {
+      "path": "src/v2/screens/19-monthly/Monthly19Page.tsx",
+      "sha256": "6da9167373a294286ca1709367a8ddd944036621f68b7f0bc1c83eefd8e94f4b"
+    },
+    {
+      "path": "src/v2/screens/20-bs/Bs20Page.tsx",
+      "sha256": "8554a284e6a9af6552e8756912d02964c6ea2260b24bc03f9edff2619242fed2"
+    },
+    {
+      "path": "src/v2/screens/23-income-details/Income23Page.tsx",
+      "sha256": "f8320b8aceea867cfe50cdbb79e44487de43cbfed3402e96ef5aec494f0ef244"
+    },
+    {
+      "path": "src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx",
+      "sha256": "4f996f42959d6f9903c80c5422aa2909edf3fdb45099a1a23a2478425fdd07a7"
+    },
+    {
+      "path": "src/v2/screens/24-scenario-settings/Scenario24Frame.tsx",
+      "sha256": "bf1333dd132712690f6c69dce1cc0aef257043dd726ae3712866d15aef1352a2"
+    },
+    {
+      "path": "src/v2/screens/24-scenario-settings/Scenario24Preview.tsx",
+      "sha256": "db9f387b0d09b4621e591462cf7bfa15fff60d6d8d179a5e00e58d66efde7921"
+    },
+    {
+      "path": "src/v2/screens/24-scenario-settings/ScenarioSettingsPage.tsx",
+      "sha256": "bca08eacb5c25983ff2e94d41d642e1332925ec528f74dcf8e29d2ec27a5856b"
+    },
+    {
+      "path": "src/v2/screens/26-operating-basis/OperatingBasis26DataPage.tsx",
+      "sha256": "2742e4d2305c883ec6aaa85dea4c1078e485ff8f63a5b7030cfe45bd524fccf7"
+    },
+    {
+      "path": "src/v2/screens/27-tax-effects/TaxEffects27Page.tsx",
+      "sha256": "0cc5839ee110cc48386874d4891114321f01338dbb48bbfaebaf255dfd0a4e11"
+    },
+    {
+      "path": "src/v2/screens/28-sale-basis/SaleBasis28Page.tsx",
+      "sha256": "50683377b0cc28f20ce42627e70e434477cc9a580926e6fc4abde0c8f2e0f81a"
+    },
+    {
+      "path": "src/v2/screens/29-depreciation/Depreciation29DataPage.tsx",
+      "sha256": "963383968da6b417e163dc79bb95206f5e6ec4e79308d5a83e4ec3ecc0b18e2f"
+    },
+    {
+      "path": "src/v2/screens/31-companies/Companies31DataPage.tsx",
+      "sha256": "78f03b09c955c05b23fc2cbff1028e185f0d9bcf1a170e89f7b6ef3b6d1228f9"
+    },
+    {
+      "path": "src/v2/screens/32-company-conditions/Company32DataPage.tsx",
+      "sha256": "46cce5abe6330828092969152c90d91298739fecd2ab01e7f46e481b88410bbf"
+    },
+    {
+      "path": "src/v2/screens/32-company-conditions/Company32Frame.tsx",
+      "sha256": "297b56b5f4143ff34a47cea729985e6bb5ca79d883df9e0fc2ba5b9051d6bedd"
+    },
+    {
+      "path": "src/v2/screens/33-common-settings/CommonSettingsPage.tsx",
+      "sha256": "41b08e0d3ef78ade4cb22012a06293faa1562146f6fb8e8b02f3b5e4dda20426"
+    },
+    {
+      "path": "src/v2/screens/33-common-settings/RailwaySettings.tsx",
+      "sha256": "b20a388049549bb6651c2924c6e255933ee30884be30fb2bec887801b2a227e9"
+    },
+    {
+      "path": "src/v2/screens/34-maintenance-master/MaintenanceMaster34DataPage.tsx",
+      "sha256": "8c9438fe82720a07ef0f99acb4b543053d7eaf0a0c993a27258c76b13d323864"
+    },
+    {
+      "path": "src/v2/screens/34-maintenance-master/MaintenanceMasterFrame.tsx",
+      "sha256": "dbc6b3d74b439c3df2fe209c49497d74f751a0dc40db041bc0e56fa419b45f47"
+    },
+    {
+      "path": "src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx",
+      "sha256": "3b65f2ac1faf927a628f346ea341cb86c97cad7dfb4e263069b65944eca4ec02"
+    },
+    {
+      "path": "src/v2/screens/35-cashflow-comparison/CompareCashflow35DataPage.tsx",
+      "sha256": "195d3431b0cb4d4b6f83b6e278037132c14a5a0fcd486ab55b73e88dd328db5e"
+    },
+    {
+      "path": "src/v2/screens/36-financing-comparison/CompareFinancing36DataPage.tsx",
+      "sha256": "c554e5048652ac51cb91016146eedd2415e7722e81c562afe0b268561fd6d75c"
+    },
+    {
+      "path": "src/v2/screens/39-property-actions/PropertyActions39Page.tsx",
+      "sha256": "9a5dae0ca405587774af7c6f6fd4034c6c9372a2f06b1d6cc9f6ef3a371889a0"
+    },
+    {
+      "path": "src/v2/screens/40-plan-management/PlanManagement40Page.tsx",
+      "sha256": "c18b3b6e373c38ed704808b08768a6f7135eea81ee5d9e6acd7aa8ef89befab1"
+    },
+    {
+      "path": "src/v2/screens/40-plan-management/PlanManagementHeader.tsx",
+      "sha256": "75104ab79e2b030161d86d9dc62c334f6dade6af111e29e976149d6ba3edd0d1"
+    },
+    {
+      "path": "src/v2/screens/41-plan-property/PlanProperty41Page.tsx",
+      "sha256": "a3859574ea8cb67a910aa57b42de49bc870220e155c8821a9998ade59fac19cc"
+    },
+    {
+      "path": "src/v2/screens/42-prepayment/Prepayment42DataPage.tsx",
+      "sha256": "97f061d1c5050ab03ec52ee9edd3f456539a76771213bf0f7572bc935cf9cd17"
+    },
+    {
+      "path": "src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx",
+      "sha256": "7dbe01ac5325f00aad8857bb7b3a3470bf94bfde35bef6b06715a8a1af475989"
+    },
+    {
+      "path": "src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx",
+      "sha256": "87105a0281a1ebdecb9334a61f8c4e5c0a0de8dbdb59dad569705eef66ba30f1"
+    },
+    {
+      "path": "src/v2/screens/45-contributions/Contributions45Page.tsx",
+      "sha256": "c01880d9b7c939b127ef7a7b7aaaf0a557047c0e009015c54b13d166a3c8925f"
+    },
+    {
+      "path": "src/v2/screens/46-history/History46DataPage.tsx",
+      "sha256": "defa316d9625f86ea06dd3eab4b321c66eca46e2cd88d88316768d7a3c2c0166"
+    },
+    {
+      "path": "src/v2/screens/47-export/Export47Page.tsx",
+      "sha256": "a2c1cf600c563bb55bccb0db0edb222feaf743c02691fa27947799a54c152700"
+    },
+    {
+      "path": "src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx",
+      "sha256": "17cfd399dd92e434e78685914cfa1c784624453964a7f5b1099f45fcbaa2ab60"
+    },
+    {
+      "path": "src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx",
+      "sha256": "584eab4453767b491fd5bbabae16158d0036a20511b7c2627e079c09bcc795f9"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import {moneyTotal,type MoneyTotals} from '../../../moneyClassification';
+type Row={label:string;confirmed:number|null;internal:number|null;simulation:number|null};
+export function MonthlyMoneyTable({rows,totals}:{rows:Row[];totals:MoneyTotals}){
+ const amount=(v:number|null)=>v===null?'—':!Number.isFinite(v)?'算定不可':(v>0?'+':'')+Math.round(v).toLocaleString('ja-JP');
+ return <><div className="v2-monthly-money-scroll" tabIndex={0} role="region" aria-label="月額内訳（円／月）"><table data-monthly-money><caption>月額内訳（円／月）</caption><thead><tr>{['項目','確定','積立','シミュレーション','合計'].map(v=><th scope="col" key={v}>{v}</th>)}</tr></thead><tbody>{rows.map(row=><tr key={row.label}><th scope="row">{row.label}</th>{([row.confirmed,row.internal,row.simulation,row.confirmed===null&&row.internal===null&&row.simulation===null?null:(row.confirmed??0)+(row.internal??0)+(row.simulation??0)]).map((v,i)=><td key={i} data-amount={v??undefined}>{amount(v)}</td>)}</tr>)}</tbody><tfoot><tr><th scope="row">合計</th>{[totals.confirmed,totals.internal,totals.simulation,moneyTotal(totals)].map((v,i)=><td key={i} data-amount={v}>{amount(v)}</td>)}</tr></tfoot></table></div><p className="v2-muted">確定分は登録条件の月額目安です。内部積立は支払いではなく資金確保です。家賃・返済は既存の月額基準を使い、年次予測の増減は含みません。表示は円単位に丸めるため明細と合計に端数差が生じる場合があります。</p></>;
+}

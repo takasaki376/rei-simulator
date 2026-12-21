@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-20",
+  "basis": "User accepted tasks/finish Markdown tasks as completed; archive their program-reflected screen SVGs. Not a new full visual certification.",
+  "moves": [
+    {
+      "from": "ui/02-1440.svg",
+      "to": "ui/finish/02-1440.svg",
+      "sha256": "d3d0aa4331e6ccc2224d6c8d7e98fbfb919c59a3a750d91b723c9f785568bff0"
+    },
+    {
+      "from": "ui/02-480.svg",
+      "to": "ui/finish/02-480.svg",
+      "sha256": "9165e9dba2224a9503f60a25f97bc7d0d5ceecb29fd8de50d8002a644206de3b"
+    },
+    {
+      "from": "ui/02-new-1440.svg",
+      "to": "ui/finish/02-new-1440.svg",
+      "sha256": "9ac386c262dce92d56fa6b76cf9e2982bc6248cd3c2aee3f3837806c48f5f3ff"
+    },
+    {
+      "from": "ui/02-new-480.svg",
+      "to": "ui/finish/02-new-480.svg",
+      "sha256": "15a6316d7af969f9264689ed575c89cc47837fa7123c4c3d69e3e8c24212ad9f"
+    },
+    {
+      "from": "ui/02-その他構造の法定耐用年数-1440.svg",
+      "to": "ui/finish/02-その他構造の法定耐用年数-1440-received-2026-12-20.svg",
+      "sha256": "6ea4bb0c34e59c8b5fd3da9fdc5eaf6112e4cd2e15798b31af1156715b450d49"
+    },
+    {
+      "from": "ui/02-その他構造の耐用年数-480.svg",
+      "to": "ui/finish/02-その他構造の耐用年数-480.svg",
+      "sha256": "c16c71ae9e60840108a1f16300919702796021d5deb016f3ba7c0412ab8cd5df"
+    },
+    {
+      "from": "ui/02-一棟アパート-1440.svg",
+      "to": "ui/finish/02-一棟アパート-1440.svg",
+      "sha256": "fe0490dfa972fbe35b604a18389587ca7c8411bf7d41d29f874520d8dce3f3ad"
+    },
+    {
+      "from": "ui/02-一棟アパート-480.svg",
+      "to": "ui/finish/02-一棟アパート-480.svg",
+      "sha256": "dfa16c6ef2b359977ca129d8ba4bbf60d9d6249004291cfa5bdf402644ec237d"
+    },
+    {
+      "from": "ui/02-任意欄・選択欄・建築年月が未登録-1440.svg",
+      "to": "ui/finish/02-任意欄・選択欄・建築年月が未登録-1440.svg",
+      "sha256": "4728e88b626fdbe4fadeadbb5cb31b8202291cb31bfcdff74cbed83708249916"
+    },
+    {
+      "from": "ui/02-任意欄・選択欄・建築年月が未登録-480.svg",
+      "to": "ui/finish/02-任意欄・選択欄・建築年月が未登録-480.svg",
+      "sha256": "d60f12ebb4ecc5d488e8ab129713f0757d9ab026318c6b46b29d79de75c09060"
+    },
+    {
+      "from": "ui/02-保険・税金・その他の手入力0円-1440.svg",
+      "to": "ui/finish/02-保険・税金・その他の手入力0円-1440.svg",
+      "sha256": "90212bec02cb3a0a24b5a7954032a14742c4b9fa5742d3845fcc9c8026e8b62b"
+    },
+    {
+      "from": "ui/02-保険・税金・その他の概算参照-1440.svg",
+      "to": "ui/finish/02-保険・税金・その他の概算参照-1440.svg",
+      "sha256": "699592ae3e83f087610e3799801de7aaa5b3ab86c9caad6b2a20b9fcb065ae16"
+    },
+    {
+      "from": "ui/02-保険対象年数の入力エラー-480.svg",
+      "to": "ui/finish/02-保険対象年数の入力エラー-480.svg",
+      "sha256": "f751ec8872ace71b505f79bc7971c59648b7c873cf086cb6704e853ca47c61eb"
+    },
+    {
+      "from": "ui/02-保険対象年数小数エラー-1440.svg",
+      "to": "ui/finish/02-保険対象年数小数エラー-1440-received-2026-12-20.svg",
+      "sha256": "82fd4c3badb7f49639a78bd2d7bb7421cc4e21ee8af1991bfd383024b959fb5f"
+    },
+    {
+      "from": "ui/02-保険対象年数未入力-1440.svg",
+      "to": "ui/finish/02-保険対象年数未入力-1440-received-2026-12-20.svg",
+      "sha256": "4e7babb8e267a7e94db81f37b73dcdf22c425111763506009ad36206737ff13e"
+    },
+    {
+      "from": "ui/02-保険対象年数範囲外-1440.svg",
+      "to": "ui/finish/02-保険対象年数範囲外-1440-received-2026-12-20.svg",
+      "sha256": "cf733e2d7966e3f42f562cc45167b408bf00cee9f022f9a7998a9203956d9fd4"
+    },
+    {
+      "from": "ui/02-保険年額・手入力-1440.svg",
+      "to": "ui/finish/02-保険年額・手入力-1440-received-2026-12-20.svg",
+      "sha256": "52201da897153c3afb1c73b2e2850f034a3591e72001a0db9096a0889fe34f2d"
+    },
+    {
+      "from": "ui/02-保険月額・手入力-1440.svg",
+      "to": "ui/finish/02-保険月額・手入力-1440-received-2026-12-20.svg",
+      "sha256": "84e885e0665710ac538d78e1bc0ec78aacfd0e1373e4f0452655bad74dddd80e"
+    },
+    {
+      "from": "ui/02-入力エラー・入力内容を確認-1440.svg",
+      "to": "ui/finish/02-入力エラー・入力内容を確認-1440.svg",
+      "sha256": "bd7fa42b4c9c46b9e58fe82cceeaccb8c51f9ad8ebd77ff488ce593c57a4ce58"
+    },
+    {
+      "from": "ui/02-入力エラー・入力内容を確認-480.svg",
+      "to": "ui/finish/02-入力エラー・入力内容を確認-480.svg",
+      "sha256": "4466b18cdd230b608814fb8e26c9320cb1a2587f25d6dfca5ad733d60c5acb43"
+    },
+    {
+      "from": "ui/02-共有持分が1を超える-1440.svg",
+      "to": "ui/finish/02-共有持分が1を超える-1440.svg",
+      "sha256": "1b7917ae42c35bc2309a842fb51c228b6babd038d951aab14b674a133bd65cd2"
+    },
+    {
+      "from": "ui/02-共有持分が1を超える-480.svg",
+      "to": "ui/finish/02-共有持分が1を超える-480.svg",
+      "sha256": "4c38b112569b471bd641580c3188e51e94cfff47adb5aad27d95edfe3520e9b7"
+    },
+    {
+      "from": "ui/02-共有持分と金額の小数入力-1440.svg",
+      "to": "ui/finish/02-共有持分と金額の小数入力-1440.svg",
+      "sha256": "3aa388e90bac2eda3fc65d0d845b0c30673a70c0d9642d3ef63106e0262ac6d6"
+    },
+    {
+      "from": "ui/02-共有持分の分子0-1440.svg",
+      "to": "ui/finish/02-共有持分の分子0-1440.svg",
+      "sha256": "d9ea4274bda6a8edfa702030a5540b7e869c5e2aa91a361551616c12c53d70af"
+    },
+    {
+      "from": "ui/02-共有持分の分母0-1440.svg",
+      "to": "ui/finish/02-共有持分の分母0-1440.svg",
+      "sha256": "83a6a6d2decaa265256430c7c64e4e3402884102b7fe8877e01d07551b8b670a"
+    },
+    {
+      "from": "ui/02-共有持分の分母0-480.svg",
+      "to": "ui/finish/02-共有持分の分母0-480.svg",
+      "sha256": "fb9d6f1d65a26f1e2ed08ba6b6f3d4bc0972e376338013034406e9188363bd3d"
+    },
+    {
+      "from": "ui/02-土地の平均単価0円-1440.svg",
+      "to": "ui/finish/02-土地の平均単価0円-1440.svg",
+      "sha256": "7a77ce09cb34a07b6ecbc8c4132868fb3bdc10b85792522f3bb4b5451f619cb6"
+    },
+    {
+      "from": "ui/02-建物割合を手入力-1440.svg",
+      "to": "ui/finish/02-建物割合を手入力-1440.svg",
+      "sha256": "6652b9479fa86c3cb8d0f8c986f906e5c665a64effdcdb53a291911eddd3eaba"
+    },
+    {
+      "from": "ui/02-建物消費税額0円-1440.svg",
+      "to": "ui/finish/02-建物消費税額0円-1440.svg",
+      "sha256": "89c3a531bdf133e36fbba794121b9ffdc3a1295fd958ccb425a7352e7ebec4ec"
+    },
+    {
+      "from": "ui/02-建物規模・必要情報未入力で未判定-1440.svg",
+      "to": "ui/finish/02-建物規模・必要情報未入力で未判定-1440.svg",
+      "sha256": "74ed19281d7b2b5f864a04dafe030b14e7f103669cc195d98cb4b23e72c9dc03"
+    },
+    {
+      "from": "ui/02-建物規模・必要情報未入力で未判定-480.svg",
+      "to": "ui/finish/02-建物規模・必要情報未入力で未判定-480.svg",
+      "sha256": "eaa837971d58e11f40192a45b4f641a63f57fb6929537dd9c2754c46ac30474b"
+    },
+    {
+      "from": "ui/02-建物規模・比較区分を指定-1440.svg",
+      "to": "ui/finish/02-建物規模・比較区分を指定-1440.svg",
+      "sha256": "7eab719409ad0ccb1652efe009a98420355894fc8a5be05d0b9a9b4e98d0130b"
+    },
+    {
+      "from": "ui/02-建物規模・比較区分を指定-480.svg",
+      "to": "ui/finish/02-建物規模・比較区分を指定-480.svg",
+      "sha256": "844c009bdb60fb7ee380431c2718a165bc90f7fc132146ce73f3b417dcdd48be"
+    },
+    {
+      "from": "ui/02-建築年2008・月未登録-1440.svg",
+      "to": "ui/finish/02-建築年2008・月未登録-1440.svg",
+      "sha256": "e450a6f2a891100a1951934d05d3ffcc247754440ce4de0214ce3978c94ba647"
+    },
+    {
+      "from": "ui/02-建築年2008・月未登録-480.svg",
+      "to": "ui/finish/02-建築年2008・月未登録-480.svg",
+      "sha256": "7f7b34a925895c573d3dc6f67a9b6b248a06a3f4d629ebee45718e89112f3da9"
+    },
+    {
+      "from": "ui/02-建築年月カレンダー展開-1440.svg",
+      "to": "ui/finish/02-建築年月カレンダー展開-1440.svg",
+      "sha256": "db55a78409517348ac578a75c95d05e1214237167a4e3594d3f4e5d41e5212bb"
+    },
+    {
+      "from": "ui/02-建築年月カレンダー展開-480.svg",
+      "to": "ui/finish/02-建築年月カレンダー展開-480.svg",
+      "sha256": "70b670d5e9d321b7d1545ce5e347d95ca2c0c7283afd792ecebf2f94d8130c8b"
+    },
+    {
+      "from": "ui/02-手入力-1440.svg",
+      "to": "ui/finish/02-手入力-1440.svg",
+      "sha256": "0df3b4a5db3fa2282effdd7d43ecb613d9d2c33399fbee0305dd645b5ceb5811"
+    },
+    {
+      "from": "ui/02-手入力-480.svg",
+      "to": "ui/finish/02-手入力-480.svg",
+      "sha256": "6505bf358fa4a6ba1257a421fba1605dd9fce0fe9901fa98dae2170a26c53a10"
+    },
+    {
+      "from": "ui/02-新しい物件の登録-1440.svg",
+      "to": "ui/finish/02-新しい物件の登録-1440.svg",
+      "sha256": "034a88cfbffb2726c36eafaee29ccc3a3dbde71f8e588ff888963383eafe89bb"
+    },
+    {
+      "from": "ui/02-新しい物件の登録-480.svg",
+      "to": "ui/finish/02-新しい物件の登録-480.svg",
+      "sha256": "198413ff25e8b7808a48a95466bcb4247f78270f6ebc79b1b2da8da143441e90"
+    },
+    {
+      "from": "ui/02-旧駅名保持-1440.svg",
+      "to": "ui/finish/02-旧駅名保持-1440.svg",
+      "sha256": "5fc2134c27af2d37523da25b7247551196bb9aaeb5683ac42c06e1ba29cac479"
+    },
+    {
+      "from": "ui/02-旧駅名保持-480.svg",
+      "to": "ui/finish/02-旧駅名保持-480.svg",
+      "sha256": "19c404c491a653ca63b2e17c9b4e62d390b610d1ec027568fa136b61c0703055"
+    },
+    {
+      "from": "ui/02-未登録-1440.svg",
+      "to": "ui/finish/02-未登録-1440.svg",
+      "sha256": "acd0bf7da30b3033386e5775595d6316fa40b0d8cc85c05547827581ce0cd104"
+    },
+    {
+      "from": "ui/02-構造8区分・選択肢展開-1440.svg",
+      "to": "ui/finish/02-構造8区分・選択肢展開-1440.svg",
+      "sha256": "a1346ebe4e416f0de35c255de4b341364147de922806e2a28920f12f7189521c"
+    },
+    {
+      "from": "ui/02-構造8区分・選択肢展開-480.svg",
+      "to": "ui/finish/02-構造8区分・選択肢展開-480.svg",
+      "sha256": "ddbad839f4beecf1064b7c2c689677ccfcf23912f78e6d10512c233479145117"
+    },
+    {
+      "from": "ui/02-構造その他・耐用年数入力-1440.svg",
+      "to": "ui/finish/02-構造その他・耐用年数入力-1440.svg",
+      "sha256": "6ea4bb0c34e59c8b5fd3da9fdc5eaf6112e4cd2e15798b31af1156715b450d49"
+    },
+    {
+      "from": "ui/02-構造その他・耐用年数入力-480.svg",
+      "to": "ui/finish/02-構造その他・耐用年数入力-480.svg",
+      "sha256": "c16c71ae9e60840108a1f16300919702796021d5deb016f3ba7c0412ab8cd5df"
+    },
+    {
+      "from": "ui/02-構造未登録・選択肢展開-1440.svg",
+      "to": "ui/finish/02-構造未登録・選択肢展開-1440.svg",
+      "sha256": "bb343415bda6177e73144c78f19f3794838927e809a869e266ac62b5bd3fa81d"
+    },
+    {
+      "from": "ui/02-構造未登録・選択肢展開-480.svg",
+      "to": "ui/finish/02-構造未登録・選択肢展開-480.svg",
+      "sha256": "cadc83bc716ee2f12799f715c250251a3c92f372a6d6528b72170c7a34f18b27"
+    },
+    {
+      "from": "ui/02-比較区分5区分・選択肢展開-1440.svg",
+      "to": "ui/finish/02-比較区分5区分・選択肢展開-1440.svg",
+      "sha256": "3276f9bbe6a0c1d762687cb95ab748e54257472a9e42bd88057bd951119fc24d"
+    },
+    {
+      "from": "ui/02-比較区分5区分・選択肢展開-480.svg",
+      "to": "ui/finish/02-比較区分5区分・選択肢展開-480.svg",
+      "sha256": "3d78e5cf09bd432aa239b787fe1883b94669d33d024b319737fd0120a6db0ac7"
+    },
+    {
+      "from": "ui/02-登録済み保険料の範囲外値を保持-1440.svg",
+      "to": "ui/finish/02-登録済み保険料の範囲外値を保持-1440.svg",
+      "sha256": "3cd28dba1ddd85210e669e2cb5939ffa6183fcc791581d4e29e41a10e8ee986c"
+    },
+    {
+      "from": "ui/02-登録済み範囲外値を保持-1440.svg",
+      "to": "ui/finish/02-登録済み範囲外値を保持-1440-received-2026-12-20.svg",
+      "sha256": "79d31c60663b468a73c2cb3925544769bab370bb9ab4b0fd4521e10f90eb713e"
+    },
+    {
+      "from": "ui/02-自動保存・保存できませんでした-1440.svg",
+      "to": "ui/finish/02-自動保存・保存できませんでした-1440.svg",
+      "sha256": "83e33940ee91f870ad8375087f2277632cd482e5573fd0231fc83a777101cb76"
+    },
+    {
+      "from": "ui/02-自動保存・保存できませんでした-480.svg",
+      "to": "ui/finish/02-自動保存・保存できませんでした-480.svg",
+      "sha256": "b7419eafd29ab9aa65c8d991dd0bf16f14622a233b0b0f5f84421c3d559d31b0"
+    },
+    {
+      "from": "ui/02-自動保存・保存中-1440.svg",
+      "to": "ui/finish/02-自動保存・保存中-1440.svg",
+      "sha256": "5410448469ac86841b7fffec7c095319721773fa3b3835654ac82758c0e746eb"
+    },
+    {
+      "from": "ui/02-自動保存・保存中-480.svg",
+      "to": "ui/finish/02-自動保存・保存中-480.svg",
+      "sha256": "8e9ae961458bb6d35d9d5dce2527dca58cc481009756bb48964467f1f35546a1"
+    },
+    {
+      "from": "ui/02-自動保存・別の画面で変更-1440.svg",
+      "to": "ui/finish/02-自動保存・別の画面で変更-1440.svg",
+      "sha256": "4d64697ad614d1765b7dfbaacce615720b880e509d71d08f102a33003b40f193"
+    },
+    {
+      "from": "ui/02-自動保存・別の画面で変更-480.svg",
+      "to": "ui/finish/02-自動保存・別の画面で変更-480.svg",
+      "sha256": "f0e5f73844880beff21a87560d09302462b72dfad1133ff732f177997e58a10a"
+    },
+    {
+      "from": "ui/02-購入地域20区分・選択肢展開-1440.svg",
+      "to": "ui/finish/02-購入地域20区分・選択肢展開-1440.svg",
+      "sha256": "ca5203912ac718d718217cb8e22f9da9853e86edab1a56788806e36ead402029"
+    },
+    {
+      "from": "ui/02-購入地域20区分・選択肢展開-480.svg",
+      "to": "ui/finish/02-購入地域20区分・選択肢展開-480.svg",
+      "sha256": "92387c1a09df643ab12e8cfc60bb5d0d621132202762c013bcd6c8140f1df115"
+    },
+    {
+      "from": "ui/02-路線展開-1440.svg",
+      "to": "ui/finish/02-路線展開-1440.svg",
+      "sha256": "ff7ddfdfca7ef119ae37efe68483988085830fd472e36c6f5a6060636a2f87e9"
+    },
+    {
+      "from": "ui/02-路線展開-480.svg",
+      "to": "ui/finish/02-路線展開-480.svg",
+      "sha256": "c46762a85c2cce12b1d814f6189e3afd538c76029d8eeec4396d5420209a0d97"
+    },
+    {
+      "from": "ui/02-路線未選択-1440.svg",
+      "to": "ui/finish/02-路線未選択-1440.svg",
+      "sha256": "ab538fce92d93aa9471c40680748e82785e46c7a17d5ffcb7eab5a45e4851227"
+    },
+    {
+      "from": "ui/02-路線未選択-480.svg",
+      "to": "ui/finish/02-路線未選択-480.svg",
+      "sha256": "7c468bc77a08a36e2eabf7c6e15725b486c6f60ef39d515ba1ae1b846317b0e6"
+    },
+    {
+      "from": "ui/02-通常-1440.svg",
+      "to": "ui/finish/02-通常-1440.svg",
+      "sha256": "d7438063422e32ac510c8f4ed1a2c4f6fce9cb8cbc263d2d85241ec1fb574bd5"
+    },
+    {
+      "from": "ui/02-通常-480.svg",
+      "to": "ui/finish/02-通常-480.svg",
+      "sha256": "f0d083576ba53fd8a59282693263cfbb90d8b156fd585cb631467cff85414f8f"
+    },
+    {
+      "from": "ui/02-金額が負数-1440.svg",
+      "to": "ui/finish/02-金額が負数-1440.svg",
+      "sha256": "7930a2a676a0a46911e4ce9bcb38c5d019b47ebe81c69814ed172feb4679562b"
+    },
+    {
+      "from": "ui/02-間取り9区分・選択肢展開-1440.svg",
+      "to": "ui/finish/02-間取り9区分・選択肢展開-1440.svg",
+      "sha256": "e1962b6470aa0130b74449d490fae29b5cb5d6adc1ed6732b0f10692e5c5cab7"
+    },
+    {
+      "from": "ui/02-間取り9区分・選択肢展開-480.svg",
+      "to": "ui/finish/02-間取り9区分・選択肢展開-480.svg",
+      "sha256": "471b71edd3ca72fb398e4b57d1c5f09a58fc9cbfbea1dea263def01f96888697"
+    },
+    {
+      "from": "ui/02-駅から徒歩0分-1440.svg",
+      "to": "ui/finish/02-駅から徒歩0分-1440.svg",
+      "sha256": "b5671d1a8226883654f4c699173b4723f2ba4128026e83dcaa1c2d983c9453e1"
+    },
+    {
+      "from": "ui/02-駅から徒歩0分-480.svg",
+      "to": "ui/finish/02-駅から徒歩0分-480.svg",
+      "sha256": "faf549cb53cd9803d352c5d7fa85837fb07e41cfc450e23cd2650ef1023917d5"
+    },
+    {
+      "from": "ui/02-駅候補展開-1440.svg",
+      "to": "ui/finish/02-駅候補展開-1440.svg",
+      "sha256": "f3c135db090a3a3022b8270cbf8eedc6edddd2138d91a0d1ce0987e369add47c"
+    },
+    {
+      "from": "ui/02-駅候補展開-480.svg",
+      "to": "ui/finish/02-駅候補展開-480.svg",
+      "sha256": "3c8ea898027a9cfed95ecff7518cce5c527059c022e24ae859a6dace5c4ceba1"
+    },
+    {
+      "from": "ui/04-1440.svg",
+      "to": "ui/finish/04-1440.svg",
+      "sha256": "76d19797e45286d86b99607fc21e90401043495ae7e7768d3997fbabf77d2fca"
+    },
+    {
+      "from": "ui/04-2045年末を選択・内訳とツールチップ-1440.svg",
+      "to": "ui/finish/04-2045年末を選択・内訳とツールチップ-1440-received-2026-12-20.svg",
+      "sha256": "3283cf777db391e394f7f6ebc66f80b29090f956db341675501723685a943443"
+    },
+    {
+      "from": "ui/04-2045年末を選択・内訳とツールチップ-480.svg",
+      "to": "ui/finish/04-2045年末を選択・内訳とツールチップ-480-received-2026-12-20.svg",
+      "sha256": "85b6bb52dccbc99f3e8dc1eeefc342db4206c8caea1019d712deae5e41477cd8"
+    },
+    {
+      "from": "ui/04-480.svg",
+      "to": "ui/finish/04-480.svg",
+      "sha256": "efad307208f3d542f3e986ff065b181bd76ad566b4d36687e64688033da62eee"
+    },
+    {
+      "from": "ui/04-入力エラー・年月と初期自己負担-1440.svg",
+      "to": "ui/finish/04-入力エラー・年月と初期自己負担-1440-received-2026-12-20.svg",
+      "sha256": "d245262a848020f6de5bb04cb9a6be5c078e31db18bf32e68da453c0c06302d2"
+    },
+    {
+      "from": "ui/04-入力エラー・年月と初期自己負担-480.svg",
+      "to": "ui/finish/04-入力エラー・年月と初期自己負担-480-received-2026-12-20.svg",
+      "sha256": "16455ee4f81900f41fd6cc54d1cffcc1fb61c0547d4e93ae694827eb4722f304"
+    },
+    {
+      "from": "ui/04-入力不足・年月未設定と築年数未判定-1440.svg",
+      "to": "ui/finish/04-入力不足・年月未設定と築年数未判定-1440-received-2026-12-20.svg",
+      "sha256": "cdd6ee3a78afab49400765501cc14b6f7f753a9d4545412fb499c368bffa9b8a"
+    },
+    {
+      "from": "ui/04-入力不足・年月未設定と築年数未判定-480.svg",
+      "to": "ui/finish/04-入力不足・年月未設定と築年数未判定-480-received-2026-12-20.svg",
+      "sha256": "221e1f8fa2a1a43f952b778ba668e18f34e18a9456f53dbfa4d78072eaf215c8"
+    },
+    {
+      "from": "ui/04-全物件を折りたたみ-1440.svg",
+      "to": "ui/finish/04-全物件を折りたたみ-1440-received-2026-12-20.svg",
+      "sha256": "6aabb45299a585c8cc6b3dcc9c3123be1d01bcc2f270c7bf9912faec7ce6751b"
+    },
+    {
+      "from": "ui/04-全物件を折りたたみ-480.svg",
+      "to": "ui/finish/04-全物件を折りたたみ-480-received-2026-12-20.svg",
+      "sha256": "793c1ce032d4cb2916643719804c9402bd3fc8fe7e22dbdd5bac49b6704371b4"
+    },
+    {
+      "from": "ui/04-初期自己負担0円・登録時の築年数を維持-1440.svg",
+      "to": "ui/finish/04-初期自己負担0円・登録時の築年数を維持-1440-received-2026-12-20.svg",
+      "sha256": "cb1b4b9779f716c17353731fcc693c8f1c04ad0c587f6d703b86485ba895eeb4"
+    },
+    {
+      "from": "ui/04-初期自己負担0円・登録時の築年数を維持-480.svg",
+      "to": "ui/finish/04-初期自己負担0円・登録時の築年数を維持-480-received-2026-12-20.svg",
+      "sha256": "d92f43c48bba4a70f5f8270c09c6edaef4e6c3288d4183b151a36924581e6dbf"
+    },
+    {
+      "from": "ui/04-年間CF・拡大OFF・全体表示-1440.svg",
+      "to": "ui/finish/04-年間CF・拡大OFF・全体表示-1440-received-2026-12-20.svg",
+      "sha256": "445b8f39762a63035fd21aebab32634cf049c278228176e56bb5f6670baaba72"
+    },
+    {
+      "from": "ui/04-年間CF・拡大OFF・全体表示-480.svg",
+      "to": "ui/finish/04-年間CF・拡大OFF・全体表示-480-received-2026-12-20.svg",
+      "sha256": "9749d617552557eff904dd742856611448ff5dbb868c38777c0daa4fee6d0f2e"
+    },
+    {
+      "from": "ui/04-年間CF・拡大ON・年のツールチップ-1440.svg",
+      "to": "ui/finish/04-年間CF・拡大ON・年のツールチップ-1440-received-2026-12-20.svg",
+      "sha256": "2cbbbcd03ec3586b5f632655e3b390bf1e3a1ac04042764b7cff93f7dad94798"
+    },
+    {
+      "from": "ui/04-年間CF・拡大ON・年のツールチップ-480.svg",
+      "to": "ui/finish/04-年間CF・拡大ON・年のツールチップ-480-received-2026-12-20.svg",
+      "sha256": "5a2ef12352cdcbf0511aef2ba02cfd6dd990415c26f592d6767d39087e338dde"
+    },
+    {
+      "from": "ui/04-年間CF・本業の税効果ON-1440.svg",
+      "to": "ui/finish/04-年間CF・本業の税効果ON-1440-received-2026-12-20.svg",
+      "sha256": "e03865128cd022cc4ed05291b2f0f264f8a7404901cdfd328ba666aef043025b"
+    },
+    {
+      "from": "ui/04-年間CF・本業の税効果ON-480.svg",
+      "to": "ui/finish/04-年間CF・本業の税効果ON-480-received-2026-12-20.svg",
+      "sha256": "2e5b8cc8819ace9a0ffba95be94df7f55b3f527cfa0928bd54fdda0a1348a27b"
+    },
+    {
+      "from": "ui/04-年間収支・拡大OFF-1440.svg",
+      "to": "ui/finish/04-年間収支・拡大OFF-1440-received-2026-12-20.svg",
+      "sha256": "03dcbcb608415adba5ddf834b50b32109cbcf9d8804e8a17828af05f45d6d700"
+    },
+    {
+      "from": "ui/04-年間収支・拡大OFF-480.svg",
+      "to": "ui/finish/04-年間収支・拡大OFF-480-received-2026-12-20.svg",
+      "sha256": "2e7a5a2e275ddaa3b843a17d7434e91e3eefc6c142373f7fa8e8f2065d2b4f93"
+    },
+    {
+      "from": "ui/04-年間収支・拡大ON-1440.svg",
+      "to": "ui/finish/04-年間収支・拡大ON-1440-received-2026-12-20.svg",
+      "sha256": "a8aa1feec102d1717b9d38fef99cae14691e5eb63801e2f0159d243b7e5d3d99"
+    },
+    {
+      "from": "ui/04-年間収支・拡大ON-480.svg",
+      "to": "ui/finish/04-年間収支・拡大ON-480-received-2026-12-20.svg",
+      "sha256": "359c81680d741d50b1cfe1c0ad778582ddb680aa444aaec7a3f4a5fece821a68"
+    },
+    {
+      "from": "ui/04-物件・金利優遇・使用予測の選択肢展開-1440.svg",
+      "to": "ui/finish/04-物件・金利優遇・使用予測の選択肢展開-1440-received-2026-12-20.svg",
+      "sha256": "2d7359922f9d42165c0172d0c2f9c8ec819e67ca69384d4cc306bf0c578b1fc7"
+    },
+    {
+      "from": "ui/04-物件・金利優遇・使用予測の選択肢展開-480.svg",
+      "to": "ui/finish/04-物件・金利優遇・使用予測の選択肢展開-480-received-2026-12-20.svg",
+      "sha256": "3d35eed4db564385d42097a8aebf344b5355e37861d57ee78e7d2760038b65ab"
+    },
+    {
+      "from": "ui/04-算定済み全額0円・拠出なし-1440.svg",
+      "to": "ui/finish/04-算定済み全額0円・拠出なし-1440-received-2026-12-20.svg",
+      "sha256": "ae598704dbe5b2d46689ba54ca8faf16cac392635f017796217acb84ee1cf5e6"
+    },
+    {
+      "from": "ui/04-算定済み全額0円・拠出なし-480.svg",
+      "to": "ui/finish/04-算定済み全額0円・拠出なし-480-received-2026-12-20.svg",
+      "sha256": "bfd2a7add376db9c3890ca3990e1d24b4d20e4a2c9409492922a3f83f25832e4"
+    },
+    {
+      "from": "ui/04-累計収支・ツールチップ-1440.svg",
+      "to": "ui/finish/04-累計収支・ツールチップ-1440-received-2026-12-20.svg",
+      "sha256": "2c42ee9a92ff154f378ad5005bcea466fbb488255f3533b2c2c17e371e28086a"
+    },
+    {
+      "from": "ui/04-累計収支・ツールチップ-480.svg",
+      "to": "ui/finish/04-累計収支・ツールチップ-480-received-2026-12-20.svg",
+      "sha256": "0c85bb29b51f9c995ba292bb372cae41ded8cca73bfdad99da3079bcf205b4fa"
+    },
+    {
+      "from": "ui/04-結果なし-1440.svg",
+      "to": "ui/finish/04-結果なし-1440-received-2026-12-20.svg",
+      "sha256": "795e28c49d4b73acca1d5ee45f1a0fb4cbe505adf502a4267d1ace65b33e11a1"
+    },
+    {
+      "from": "ui/04-結果なし-480.svg",
+      "to": "ui/finish/04-結果なし-480-received-2026-12-20.svg",
+      "sha256": "b83efabe8ada2a96c4531c07b2dbd36ebae3029adc89e9017068b15b6413e03e"
+    },
+    {
+      "from": "ui/04-結果更新中-1440.svg",
+      "to": "ui/finish/04-結果更新中-1440-received-2026-12-20.svg",
+      "sha256": "b125bd0757f2f42bc04e5178b2eba0dfa5d265b87148450a4373c2ee2a4fde16"
+    },
+    {
+      "from": "ui/04-結果更新中-480.svg",
+      "to": "ui/finish/04-結果更新中-480-received-2026-12-20.svg",
+      "sha256": "4e0ba6c9f360342ed2db1781831423240fabd39cb484386297e2bffe785bc543"
+    },
+    {
+      "from": "ui/04-結果未算出-1440.svg",
+      "to": "ui/finish/04-結果未算出-1440-received-2026-12-20.svg",
+      "sha256": "550b926b2d0a254df7a49800200516fa0650ac5c8321c8d3463cd0a5d41f83ae"
+    },
+    {
+      "from": "ui/04-結果未算出-480.svg",
+      "to": "ui/finish/04-結果未算出-480-received-2026-12-20.svg",
+      "sha256": "c80c95f18db47d4451ef47c63b6f6105a294908a727e464c446ff5fce36ffce1"
+    },
+    {
+      "from": "ui/04-繰上返済なし-1440.svg",
+      "to": "ui/finish/04-繰上返済なし-1440-received-2026-12-20.svg",
+      "sha256": "d6ddac31983b8824a359b8ae7117a99a4b54b4bedcdcc8bd5740dd9e86980aff"
+    },
+    {
+      "from": "ui/04-繰上返済なし-480.svg",
+      "to": "ui/finish/04-繰上返済なし-480-received-2026-12-20.svg",
+      "sha256": "b7f049c18a04e3a3985ddc86151bc7eb1ceee070f5a560b7dbdfa663b2010d3e"
+    },
+    {
+      "from": "ui/04-繰上返済の充当額0円と理由-1440.svg",
+      "to": "ui/finish/04-繰上返済の充当額0円と理由-1440-received-2026-12-20.svg",
+      "sha256": "dd3025650d6e4269f798961b9b9e4eab3f641030e19572d2555c11feb7b0365c"
+    },
+    {
+      "from": "ui/04-繰上返済の充当額0円と理由-480.svg",
+      "to": "ui/finish/04-繰上返済の充当額0円と理由-480-received-2026-12-20.svg",
+      "sha256": "00ffe073530a12d7206e95a9e03c2a3a32492ec4620d305d21ce12d55ba07cda"
+    },
+    {
+      "from": "ui/04-自動保存・保存できませんでした-1440.svg",
+      "to": "ui/finish/04-自動保存・保存できませんでした-1440-received-2026-12-20.svg",
+      "sha256": "a62853054c0bd2ed1864d165b1b53692d48c0751c28cca41ceb6a0173045543a"
+    },
+    {
+      "from": "ui/04-自動保存・保存できませんでした-480.svg",
+      "to": "ui/finish/04-自動保存・保存できませんでした-480-received-2026-12-20.svg",
+      "sha256": "f4d408c9d4b88953a418dff5727a0d793a1ef13d4531b91ced7550a4de32564a"
+    },
+    {
+      "from": "ui/04-自動保存・保存中-1440.svg",
+      "to": "ui/finish/04-自動保存・保存中-1440-received-2026-12-20.svg",
+      "sha256": "0bc179e2e2b80a22db59a837982cd8b02f82a09ff576a6b36a4091cab562c7b5"
+    },
+    {
+      "from": "ui/04-自動保存・保存中-480.svg",
+      "to": "ui/finish/04-自動保存・保存中-480-received-2026-12-20.svg",
+      "sha256": "f3b9de4405090b6348bc8372262747c221c3836b024edaddcade58e2d055932f"
+    },
+    {
+      "from": "ui/04-自動保存・別の画面で変更-1440.svg",
+      "to": "ui/finish/04-自動保存・別の画面で変更-1440-received-2026-12-20.svg",
+      "sha256": "8327316c9619a891a86727df44fd5a1132884ed9064716905c9bf562c1763753"
+    },
+    {
+      "from": "ui/04-自動保存・別の画面で変更-480.svg",
+      "to": "ui/finish/04-自動保存・別の画面で変更-480-received-2026-12-20.svg",
+      "sha256": "1e6fb0fb12e7a7874180faeeaa86427047c644c102860c481a95305c0eb0b119"
+    },
+    {
+      "from": "ui/04-計算エラー-1440.svg",
+      "to": "ui/finish/04-計算エラー-1440-received-2026-12-20.svg",
+      "sha256": "243f0ed11678e8c671eff8b99644b86bdf16c8fe930cbb498567576dab1f3a46"
+    },
+    {
+      "from": "ui/04-計算エラー-480.svg",
+      "to": "ui/finish/04-計算エラー-480-received-2026-12-20.svg",
+      "sha256": "471f7a5ce4bc8011d280455c92307cfaa8c9494a40a125a3a6c287e16cdce606"
+    },
+    {
+      "from": "ui/04-購入・売却の年月カレンダー展開-1440.svg",
+      "to": "ui/finish/04-購入・売却の年月カレンダー展開-1440-received-2026-12-20.svg",
+      "sha256": "d946a9bc1205c7337b36ff4797351057b8a77756303b746f07b55973dbc624ea"
+    },
+    {
+      "from": "ui/04-購入・売却の年月カレンダー展開-480.svg",
+      "to": "ui/finish/04-購入・売却の年月カレンダー展開-480-received-2026-12-20.svg",
+      "sha256": "d27bac189f25f7cfc7dc23fb4fdf5979e901bfb246d100d84994c01b430bc274"
+    },
+    {
+      "from": "ui/04-購入日と金利初期負担が確定-1440.svg",
+      "to": "ui/finish/04-購入日と金利初期負担が確定-1440.svg",
+      "sha256": "4503c93293372157f150836a7775b2f470f493660845ad31c7fa16bc59050801"
+    },
+    {
+      "from": "ui/04-購入日と金利初期負担が確定-480.svg",
+      "to": "ui/finish/04-購入日と金利初期負担が確定-480.svg",
+      "sha256": "668eff5b7710b02bfd51dbffa09f0a30f028cf4ee35e66e2dcb327348524cb7e"
+    },
+    {
+      "from": "ui/04-通常-1440.svg",
+      "to": "ui/finish/04-通常-1440.svg",
+      "sha256": "6ac56c1cfae7adfae997ec367851c32387266c3fc2cc7e07b056b22fdafb1318"
+    },
+    {
+      "from": "ui/04-通常-480.svg",
+      "to": "ui/finish/04-通常-480.svg",
+      "sha256": "ec3434006a9955db200c5dd245110c408eb9c81b2dbb5d917a42490e55e3d1fc"
+    },
+    {
+      "from": "ui/04-１件目の初期自己負担・売却年月を計画指定-1440.svg",
+      "to": "ui/finish/04-１件目の初期自己負担・売却年月を計画指定-1440-received-2026-12-20.svg",
+      "sha256": "bf8b12293d24352a988abea378794fc9aaed5c7f1204d0dd9d0d7d8814cbe588"
+    },
+    {
+      "from": "ui/04-１件目の初期自己負担・売却年月を計画指定-480.svg",
+      "to": "ui/finish/04-１件目の初期自己負担・売却年月を計画指定-480-received-2026-12-20.svg",
+      "sha256": "6696baeefb884c6a37f70a39cd5cc6198271c2333861cc141d00569f967064a3"
+    },
+    {
+      "from": "ui/04-３区分内訳展開-1440.svg",
+      "to": "ui/finish/04-３区分内訳展開-1440.svg",
+      "sha256": "712d594b2be4b48d91081337395425de253cf6e5c909b5cf4d2775dce3ed219a"
+    },
+    {
+      "from": "ui/04-３区分内訳展開-480.svg",
+      "to": "ui/finish/04-３区分内訳展開-480.svg",
+      "sha256": "766b26b234335e3ac98143fbb4cca3d7346cc0efd61043343450022842137633"
+    },
+    {
+      "from": "ui/04-３物件の条件を展開-1440.svg",
+      "to": "ui/finish/04-３物件の条件を展開-1440-received-2026-12-20.svg",
+      "sha256": "d63f53a6a869ef09341d2ff1b1219bc104b3dee298f8af79412c8054eb74f092"
+    },
+    {
+      "from": "ui/04-３物件の条件を展開-480.svg",
+      "to": "ui/finish/04-３物件の条件を展開-480-received-2026-12-20.svg",
+      "sha256": "e2dfe701d320149e1f87c9a2833266f97dcbc8a572039fd299d7a6873f42751a"
+    }
+  ]
+}

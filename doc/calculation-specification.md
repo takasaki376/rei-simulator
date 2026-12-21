@@ -1,0 +1,90 @@
+# 現在の計算仕様
+
+最終更新：2026-12-20（画面04の表示対象年・計算待機の接続）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
+
+## 処理の入口・計算単位
+
+- 単体：[calculateV2PropertyResults](../src/v2PropertyResults.ts) → `withSharedFinance` → `calculate`（通常月目安）／`projectCashFlow`（保有継続・売却反映）→ 財務・表示アダプタ。
+- 購入計画：[calculateV2PurchaseResults](../src/v2PurchaseResults.ts) → [multiInvestment](../src/multiInvestment.ts)。通常計画・繰上返済なし・１件目参考を区別。個別物件の結果の単純合算で税額を求めない。
+- PDF：[reportData](../src/reportData.ts)／[reportHtml](../src/reportHtml.ts)。Excelは各TSV共通関数。画面で独自の再予測をしない。
+- 金額は計算内部では円。購入価格・頭金・購入諸費用等は保存時に万円のものがあり、計算入口で×10000。率はUI／保存で％、演算時に÷100（価格モデル入力は小数率）。
+
+## 起算日・保有期間・丸め
+
+[purchaseTerms](../src/purchaseTerms.ts)：購入確定日があれば全計算の起点とし、計画の購入年月も優先固定する。未登録は既存の試算開始条件を維持。旧の取得年だけの登録は１月１日扱い。取得日と試算開始日を勝手に同一保存キーに統合しない。
+
+購入初月は購入日を含む残日数÷その月の日数。家賃・月額管理費・修繕積立金・委託費・税理士費用・その他・月払い保証料に適用。ローン返済、一括保険、税、初期自己負担、内部積立には日割りしない。保有期間は月単位、売却は月末。取得前の暦月は０、売却後は家賃・通常費用０だが未払税・譲渡税の精算月は残す。
+
+途中で一律の円丸めはしない。空室損失、契約上の委託料・更新料等は各共通関数の所定位置で丸め、表示／TSVは円へ丸める。TSVの階層合計と円明細に差があれば明示的な端数調整行を出す。
+
+## 家賃・更新料・金利
+
+| 項目 | 式と適用範囲 | 実装 |
+|---|---|---|
+| 空室 | 満額家賃を保存したまま、`round(家賃×空室率/100)`を独立の予測控除。物件別OFFなら０。未登録ON | [rentalIncome](../src/rentalIncome.ts) |
+| 家賃予測 | 開始後２年ごとの期間別％／金額改定、上限条件。登録家賃との差額を別表示。更新料を空室率で減額しない | [rentSchedule](../src/rentSchedule.ts) |
+| 更新料 | 完全な更新間隔経過後の月に、新家賃×月数または固定円×会社のオーナー受取率を丸める | [renewalIncome](../src/renewalIncome.ts) |
+| 借入額 | 販売価格−頭金＋借入組込の購入諸費用。初期自己負担合計を変えても元金を変更しない | [calculator](../src/calculator.ts)のloanPrincipal／initialCash |
+| 返済 | 月利r、回数n：元金×r÷(1−(1+r)^−n)。０％は元金÷n。利息＝月初残債×月利、元金＝返済−利息 | [loan](../src/loan.ts) |
+| 金利予測 | 期間別の見直し月数と変動幅。０〜20％へ制限。残期間で元利均等返済を更新 | [rateSchedule](../src/rateSchedule.ts) |
+| 繰上返済 | 通常返済後・月末に実行。当初期限を保ち、翌月から返済額を軽減。資金不足を勝手にオーナー追加負担で補わない | multiInvestment／loan |
+
+## 管理費・修繕積立金・保証・メンテ
+
+- 管理費の確定月額は物件別の年月期間。新しい確定額はその開始月から使い、旧起点からの過去インフレを重ねない。該当期間なし／OFFは元の登録額・概算へ戻る。[managementFeePlan](../src/managementFeePlan.ts)。
+- 修繕積立金の確定計画は物件別の年期間。従来どおり購入起点のインフレを適用する。[reserveContributionPlan](../src/reserveContributionPlan.ts)。
+- 管理費と修繕積立金の％改定は全物件共通の期間・独立した改定間隔。各物件の上昇リスクOFFは％差額のみ０で、確定計画は反映する。委託費・保証料にはこの率を適用しない。[operatingCash](../src/operatingCash.ts)、[costInflation](../src/costInflation.ts)。
+- 保証の提供有無・費用・補償は会社共通、加入／加入日は物件別。提供ON・加入ON・加入月以後だけ課金・補償。会社未設定／提供なしなら旧物件別金額へ戻さない。[repairWarranty](../src/repairWarranty.ts)。
+- 故障予定・保証後の自己負担から内部積立を求める。内部積立はCFから控除してBSへ積み上げ、故障時に取り崩す。不足分のみ追加CF、PLは実費全額。売却時に残高を戻す。[repairPlan](../src/repairPlan.ts)、[maintenanceCash](../src/maintenanceCash.ts)。
+- 保険は原則５年分を初回・60か月ごとに支払う。固定資産税は５月・６月・12月・翌３月。PLでは期間按分し、月額目安の確保額と実支払を二重控除しない。[periodCosts](../src/periodCosts.ts)。
+
+## CF・PL・BSと３区分
+
+CFは初期自己負担、満額家賃・更新料、空室控除、外部費用、返済、内部積立・不足分・戻し、売却と譲渡税精算を含む。本業の所得税・住民税の差は参考のみ。通常月目安01/26に購入・売却を混ぜない。23の月額平均は年額÷12で、登録月額とは別。
+
+PLは満額家賃＋更新料−空室控除−期間按分経費−利息−減価償却−初年度取得税。元金返済・内部積立は経費外。管理組合修繕積立金の経費要件OFFなら当該経費も０。BSは購入価格基準の物件価値、預金、独立した内部積立資産、残債、純資産。売却後の物件価値・返済後残債は０。[annualStatements](../src/annualStatements.ts)、[cashFlowLedger](../src/cashFlowLedger.ts)。
+
+| 金額区分 | 対象 |
+|---|---|
+| 確定収入・支出 | 登録条件を据え置いた家賃・更新料・金利・明示費用・確定期間計画。実績入出金ではない |
+| 内部積立 | 手元で確保するメンテ資金と戻し。通常月目安では税・保険の確保額も含むが、実支払CFでは同じ月割り控除を追加しない |
+| シミュレーション増減 | 家賃、返済元金／利息、管理費／修繕積立金、家賃連動の委託費／更新料の差額、空室、未登録概算、故障不足分、想定売却・精算 |
+
+固定登録金利の比較用ローンを同じ繰上返済で並走させ、本計算との差額だけ分類する。本計算へ比較用残債を戻さない。３区分の合計＝既存CF。[moneyClassification](../src/moneyClassification.ts)、[classifiedCashFlows](../src/classifiedCashFlows.ts)、[classifiedPl](../src/classifiedPl.ts)。資産残高・非現金経費・小計等は集計／参考で、３区分の現金明細へ加算しない。
+
+## 建物割合・償却・税・売却
+
+- 建物割合は手入力モードなら登録値、それ以外は消費税額優先（税率10％前提で税込建物額＝税額×11）。税額なしなら敷地面積×共有持分×土地単価。専有面積は検算用で二重按分しない。[buildingAllocation](../src/buildingAllocation.ts)。
+- 償却は構造・建築年月・取得時点の中古耐用年数または手入力年額。初年度の表示は取得年基準。残存価額等の細則は[building](../src/building.ts)。
+- 所得税／住民税は[calculator](../src/calculator.ts)の税率・控除を用いた概算。所得と税額・源泉徴収税額を別扱い。土地取得負債利息は不動産所得の計算から最初に除くのではなく、赤字の損益通算対象から制限する。会社提供条件と個人控除を混同しない。
+- 想定売却額は購入額×割合、手取りは売却額−諸費用−残債−譲渡所得税等。過去の初期自己負担や毎月の持出しを手取りから差し引かない。譲渡税には所得税・復興税・住民税を含む。課税譲渡益は千円未満切捨て。長短区分は実装の取得年と売却年で判定する。[saleTax](../src/saleTax.ts)。
+- 譲渡の所得税等は翌３月、住民税は翌６・８・10月と翌々１月。元の利益発生年と現金支払年を分ける。個人本業税をここへ二重控除しない。
+
+## 購入計画・価格モデル・比較
+
+画面04は[PurchasePlanScreen](../src/v2/screens/04-purchase-plan/PurchasePlanScreen.tsx)からcalculateV2PurchaseResultsを呼ぶ。入力変更直後は以前の結果を隠し、待機表示を描画後に既存の同期計算を実行する。予約済みの旧入力の処理は取消し、現在の入力と一致する結果だけ表示する。計算式・期間・税の合算・丸めは変更しない。
+
+結果の「内訳を見る年」は初期値が計算済み最終年。拠出・残債３カードと円グラフはinvestmentOutlayの同じ年末スナップショット、３区分５カードは同じ暦年のresult.rows[].moneyを参照する。全期間の３区分合算を選択年の代替にしない。年額明細はその年のparts[].moneyLinesをmergeClassifiedLinesで区分・費目別に合算する。確保後＝confirmed＋internal、反映後＝confirmed＋internal＋simulation。途中丸めは行わず、各表示時に円へ四捨五入するため、明細と合計の表示端数差はあり得る。グラフの税効果ONはCF３モードの既存系列にのみ適用し、年額３区分・拠出・円内訳を変更しない。０円と未算出の「—」を区別する。
+
+検証入口：scripts/check-v2-04-results.mjs（共通スナップショットとの金額・明細比較）、scripts/check-v2-04-alignment.mjs、scripts/check-v2-04-editing.mjs。標準予測の計算・保存接続は未実装を維持する。
+
+売却原資は売却翌月に未充当手取り全額を残債上限で返済。完済物件の家賃原資は翌月から売却まで毎月、月の費用・留保等を引いた利用可能残高を使う。物件間振替は全体の収益・費用に再加算しない。計画の順序と表示用委託先ソートを混同しない。将来購入で登録時築年を維持する仮定は建築年月を仮想的にずらす。購入確定済みは確定条件優先。[purchasePlan](../src/purchasePlan.ts)、multiInvestment。
+
+価格モデルは[app-model.json](../src/data/mansion/app-model.json)を参照する実装を起点に確認する。経年維持率＝売却築年指数÷購入築年指数×面積築年補正、売却額＝購入額×経年維持率×市場倍率。手入力市況は(1+年率+ケース差)^年数、需給感度は需給比の比の弾力性乗。支持不足・系列欠落は他地域へ自動置換せず保留。０年は有効曲線があれば購入額。丸めは表示時。既存の市況・築年効果を二重適用しない。[mansionExit](../src/mansionExit.ts)。
+
+表面利回り＝満室年額÷価格。NET＝(満室家賃−管理費・修繕積立金・その他)×12÷価格。実質＝(空室反映家賃−年間運営費)÷(価格＋購入諸費用＋取得税)。ROI／CCRは[saleMetrics](../src/holdingTotals.ts)を参照し、初期自己負担基準のサンプル値で置換しない。NISAは既存の積立枠・成長枠・元本上限を使う比較計算。[nisaComparison](../src/nisaComparison.ts)。
+
+## 出力と検証先
+
+Excelは符号付き円、カンマ・単位なし。年月・項目の次に金額区分を置き、階層小計は右へずらす。複数物件は年月・物件・BS/PL/CF・項目・金額区分・金額階層。表示フィルタによらず全期間コピー。年次／月次横持ち表は３区分列を持つ。参考行と合計行を明細へ二重加算しない。
+
+主要テスト：`moneyClassification.test.ts`、`purchaseTerms.test.ts`、`rentalIncome.test.ts`、`prepayment.test.ts`、`managementFeePlan.test.ts`、`companyWarrantyEnrollment.test.ts`。実行入口は`node scripts/run-unit-tests.mjs`。ブラウザ・PDF生成確認とPDFファイルの画像化目視は区別する。今回は文書整理であり、過去のテスト件数を今回の実行結果として記載しない。
+
+## 画面01の表示用スナップショット（2026-12-06）
+
+月額表はsrc/v2PropertyResults.tsのmoneyRowsを使用し、既存monthlyMoneyEstimateの区分合計と一致させる。年額÷12や予測の再計算を表示先へ追加しない。保険・税の積立を実支払へ重複加算しない。表示円丸め、明細と合計の端数差あり。 検証：scripts/check-v2-01-money-table.mjs。
+
+
+## 画面02の換算・入力検証（2026-12-08）
+
+[ConditionEditors](../src/v2/screens/02-property-conditions/ConditionEditors.tsx)は保険換算にinsuranceMonthly、単位変更にchangeInsurancePeriod、税換算にoperatingCostsを用いる。月額／年額の保険はyearsを参照せず、複数年のみ整数1〜100の対象年数を編集する。途中丸めはせず表示時に円四捨五入し、入力エラー時は—。実支払の５年周期・税の支払月・年次／出力計算は変更なし。概算復帰は対応する入力上書きを解除して既存estimateCostsへ戻す。建物規模は既存buildingScaleの自動優先・登録scale参照を維持し、手動方式は未接続。検証は[通常モード検証](../scripts/check-v2-02-alignment.mjs)。

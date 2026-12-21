@@ -1,0 +1,11 @@
+node_modules/
+.bun-cache/
+dist/
+.next/
+*.tsbuildinfo
+.env*
+
+# Local research inputs; only src/data/mansion is distributed.
+/mansion/
+
+tmp/

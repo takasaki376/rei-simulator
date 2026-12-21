@@ -1,0 +1,2034 @@
+{
+  "date": "2026-12-06",
+  "total": 626,
+  "pending": 94,
+  "completed": false,
+  "records": [
+    {
+      "file": "ui/finish/02-構造8区分・選択肢展開-1440.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。選択RCにチェックと緑背景。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a1346ebe4e416f0de35c255de4b341364147de922806e2a28920f12f7189521c",
+      "liveImage": "tmp/audit02/live-45.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.859375,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R045"
+    },
+    {
+      "file": "ui/finish/02-構造8区分・選択肢展開-480.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。選択RCにチェックと緑背景。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ddbad839f4beecf1064b7c2c689677ccfcf23912f78e6d10512c233479145117",
+      "liveImage": "tmp/audit02/live-46.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.46875,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R046"
+    },
+    {
+      "file": "ui/finish/02-構造未登録・選択肢展開-1440.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。さらに地域・年月・間取り・戸数・階数が未登録。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "bb343415bda6177e73144c78f19f3794838927e809a869e266ac62b5bd3fa81d",
+      "liveImage": "tmp/audit02/live-49.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.859375,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R049"
+    },
+    {
+      "file": "ui/finish/02-構造未登録・選択肢展開-480.svg",
+      "svgDelta": "構造selectの８構造候補を本文内に展開。さらに地域・年月・間取り・戸数・階数が未登録。",
+      "currentObservation": "候補データ８構造＋未登録をDOMで確認。現行はネイティブselect。撮影に候補が写らず、SVGの本文内リスト形状への一致は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "cadc83bc716ee2f12799f715c250251a3c92f372a6d6528b72170c7a34f18b27",
+      "liveImage": "tmp/audit02/live-50.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "構造",
+          "result": {
+            "options": [
+              "未登録",
+              "RC造（鉄筋コンクリート）",
+              "SRC造（鉄骨鉄筋コンクリート）",
+              "木造",
+              "木骨モルタル造",
+              "鉄骨造（骨格材４mm超）",
+              "鉄骨造（骨格材３mm超～４mm）",
+              "鉄骨造（骨格材３mm以下）",
+              "その他（耐用年数を手入力）"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.46875,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R050"
+    },
+    {
+      "file": "ui/finish/02-路線展開-1440.svg",
+      "svgDelta": "路線selectに未登録・JR中央線・東京メトロ東西線・一覧にないため手入力を展開。",
+      "currentObservation": "候補は保存カタログに依存する。今回カタログの別路線はJR総武線。サンプルの名称差と外観差を分け、展開の外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ff7ddfdfca7ef119ae37efe68483988085830fd472e36c6f5a6060636a2f87e9",
+      "liveImage": "tmp/audit02/live-63.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "路線 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "JR中央線",
+              "JR総武線",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 247,
+              "y": 526.546875,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R063"
+    },
+    {
+      "file": "ui/finish/02-路線展開-480.svg",
+      "svgDelta": "路線selectに未登録・JR中央線・東京メトロ東西線・一覧にないため手入力を展開。",
+      "currentObservation": "候補は保存カタログに依存する。今回カタログの別路線はJR総武線。サンプルの名称差と外観差を分け、展開の外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "c46762a85c2cce12b1d814f6189e3afd538c76029d8eeec4396d5420209a0d97",
+      "liveImage": "tmp/audit02/live-64.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "路線 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "JR中央線",
+              "JR総武線",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 525.9375,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R064"
+    },
+    {
+      "file": "ui/finish/02-駅候補展開-1440.svg",
+      "svgDelta": "駅selectを展開し、選択路線の駅だけ・未登録・手入力を表示。JR中央線の駅だけを表示する説明を追加。",
+      "currentObservation": "選択路線に絞った候補データを取得。今回カタログは中野・新宿の２駅。標準ポップアップの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f3c135db090a3a3022b8270cbf8eedc6edddd2138d91a0d1ce0987e369add47c",
+      "liveImage": "tmp/audit02/live-74.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "駅名 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "中野駅",
+              "新宿駅",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 642.921875,
+              "y": 526.546875,
+              "width": 374,
+              "height": 44
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R074"
+    },
+    {
+      "file": "ui/finish/02-駅候補展開-480.svg",
+      "svgDelta": "駅selectを展開し、選択路線の駅だけ・未登録・手入力を表示。JR中央線の駅だけを表示する説明を追加。",
+      "currentObservation": "選択路線に絞った候補データを取得。今回カタログは中野・新宿の２駅。標準ポップアップの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3c8ea898027a9cfed95ecff7518cce5c527059c022e24ae859a6dace5c4ceba1",
+      "liveImage": "tmp/audit02/live-75.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "駅名 任意",
+          "result": {
+            "options": [
+              "未登録",
+              "中野駅",
+              "新宿駅",
+              "一覧にないため手入力"
+            ],
+            "rect": {
+              "x": 35,
+              "y": 526.03125,
+              "width": 393,
+              "height": 46
+            }
+          }
+        }
+      ],
+      "alerts": [],
+      "screen": "02",
+      "section": "R075"
+    },
+    {
+      "file": "ui/13-入力不足・必要項目の案内-1440.svg",
+      "svgDelta": "不足項目（価格・家賃・基準金利・返済期間）の案内カードと物件情報リンク。金利と年数が未入力、個別の必須案内。",
+      "currentObservation": "基準金利と返済期間を空欄にし、両欄の赤枠と「入力してください。」を両幅で確認。現行に不足項目一覧・物件情報リンクのカードはない。価格と家賃も未入力にした同時状態は未再現。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "089b8644749c59764b74adae8609b84d88366324f67f8ed01a4d1e81ef6b8672",
+      "liveImage": "tmp/audit13/live-07.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "基準金利",
+          "value": "",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "返済期間",
+          "value": "",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力してください。",
+        "入力してください。",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "13",
+      "section": "R007"
+    },
+    {
+      "file": "ui/13-入力不足・必要項目の案内-480.svg",
+      "svgDelta": "不足項目（価格・家賃・基準金利・返済期間）の案内カードと物件情報リンク。金利と年数が未入力、個別の必須案内。",
+      "currentObservation": "基準金利と返済期間を空欄にし、両欄の赤枠と「入力してください。」を両幅で確認。現行に不足項目一覧・物件情報リンクのカードはない。価格と家賃も未入力にした同時状態は未再現。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5c328b10a916a2e1c8848b380c0322a2d53eff98994153501c61bf34ac27c2f0",
+      "liveImage": "tmp/audit13/live-08.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "基準金利",
+          "value": "",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "返済期間",
+          "value": "",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力してください。",
+        "入力してください。",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "13",
+      "section": "R008"
+    },
+    {
+      "file": "ui/13-管理委託先の選択肢展開-1440.svg",
+      "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
+      "currentObservation": "委託先未設定と物件別費用4000円・2000円の分離データで選択欄を開き再取得。DOMでは未設定・旧の選択会社参照・登録会社の３候補。SVGより互換候補が１つ多い。ネイティブ候補は取得画像に写らず、ページ内候補リストの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "1391f2d75ae26e7b2a103f47a6ea4e5291efb9d6c6e2fdba3d7b16688423f9a6",
+      "liveImage": "tmp/audit13/live-21.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "この物件の管理委託先を変更",
+          "result": {
+            "x": 930.5625,
+            "y": 526.5,
+            "w": 423.4375,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "13",
+      "section": "R021"
+    },
+    {
+      "file": "ui/13-管理委託先の選択肢展開-480.svg",
+      "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
+      "currentObservation": "委託先未設定と物件別費用4000円・2000円の分離データで選択欄を開き再取得。DOMでは未設定・旧の選択会社参照・登録会社の３候補。SVGより互換候補が１つ多い。ネイティブ候補は取得画像に写らず、ページ内候補リストの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "01f02bd52711148e1b33a5423ce2b9ab1ef3cbebcf2fada34839375146a04495",
+      "liveImage": "tmp/audit13/live-22.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "この物件の管理委託先を変更",
+          "result": {
+            "x": 35,
+            "y": 525.953125,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "13",
+      "section": "R022"
+    },
+    {
+      "file": "ui/15-管理委託先の選択肢展開-1440.svg",
+      "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
+      "currentObservation": "未設定・物件別保持費用4000円／2000円にして両幅で再取得・目視。費用は管理会社カード内の説明帯だけに表示され、SVGの右列の２入力欄はない。selectのDOMは未設定・旧会社参照・登録会社の３候補。ネイティブ候補は取得画像に写らず候補リストの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "70007b042d0c8c9418c94e36db30ee89b98ecd7ed41de65c38b70b7574cf0473",
+      "liveImage": "tmp/audit15/live-17.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "選択中の管理会社",
+          "result": {
+            "x": 247,
+            "y": 716.34375,
+            "w": 1123,
+            "h": 24
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "15",
+      "section": "R017"
+    },
+    {
+      "file": "ui/15-管理委託先の選択肢展開-480.svg",
+      "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
+      "currentObservation": "未設定・物件別保持費用4000円／2000円にして両幅で再取得・目視。費用は管理会社カード内の説明帯だけに表示され、SVGの右列の２入力欄はない。selectのDOMは未設定・旧会社参照・登録会社の３候補。ネイティブ候補は取得画像に写らず候補リストの外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "b77f8779cd06149017e88d75625ef7f6bb4e88acb7e73f6a0e5d1e28bbdab97a",
+      "liveImage": "tmp/audit15/live-18.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "選択中の管理会社",
+          "result": {
+            "x": 35,
+            "y": 707.34375,
+            "w": 395,
+            "h": 24
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "15",
+      "section": "R018"
+    },
+    {
+      "file": "ui/16-日付カレンダー-1440.svg",
+      "svgDelta": "加入日の直下に「日付カレンダー」の枠、2028年4月の前後移動と日付一覧を本文内へ展開。",
+      "currentObservation": "date入力右端をクリックして取得。現行はネイティブdateで、本文内にこの専用枠は生成しない。OS／ブラウザのポップアップが撮影画像に写らないため、その外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "63fde2f4d6d1db5fd53240430c30074b56b3a53f6fe3389c64d25c6ffd524131",
+      "liveImage": "tmp/audit16/live-15.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "設備保証の加入年月日",
+          "result": {
+            "x": 1340,
+            "y": 550.4375
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "16",
+      "section": "R015"
+    },
+    {
+      "file": "ui/16-日付カレンダー-480.svg",
+      "svgDelta": "加入日の直下に「日付カレンダー」の枠、2028年4月の前後移動と日付一覧を本文内へ展開。",
+      "currentObservation": "date入力右端をクリックして取得。現行はネイティブdateで、本文内にこの専用枠は生成しない。OS／ブラウザのポップアップが撮影画像に写らないため、その外観は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "d2cac6191e11c0a023c0f40855b81d85b4ed46a65cf941dbe6dc0e62cf311420",
+      "liveImage": "tmp/audit16/live-16.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "設備保証の加入年月日",
+          "result": {
+            "x": 400,
+            "y": 549.921875
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "16",
+      "section": "R016"
+    },
+    {
+      "file": "ui/16-旧予定・月カレンダー展開-1440.svg",
+      "svgDelta": "旧予定１件・初回のみ。初回2030/06直下に年選択と12か月ボタンの月カレンダーを本文内に展開。",
+      "currentObservation": "旧予定１件・初回2030/06・２回目なしで再取得。Monthはtype=monthとshowPickerを使うブラウザ標準選択で、SVGの本文内の枠・年入力・12か月ボタンは生成しない。ポップアップ自体の外観は取得画像に写らず未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "6c68732479799ed6cadfbceadbc997015b0c19bb6c546cc02d1369cd094925a3",
+      "liveImage": "tmp/audit16/live-22.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "予定1 初回の実施年月",
+          "result": {
+            "x": 726.5,
+            "y": 550.1171875
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "16",
+      "section": "R022"
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-1440.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。期間入力の直下に年2027のselectと12か月のボタン、日を入力しない説明を展開。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "月単位に切替え終了年月のカレンダーをクリックして両幅を再取得。Fieldはtype=monthとshowPickerによるブラウザ標準選択で、SVGの本文内の年select＋12か月ボタンと説明枠は生成しない。ブラウザのポップアップの外観は画像に写らず未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5915d4c0398decfa354210812b9d16ac87d33e7b3326e59340b174e1fae8ab76",
+      "liveImage": "tmp/audit17/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "calendarField",
+          "label": "表示終了年月",
+          "result": {
+            "x": 1298,
+            "y": 550.2109375
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R017"
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-480.svg",
+      "svgDelta": "月単位、2026/01〜2027/12。期間入力の直下に年2027のselectと12か月のボタン、日を入力しない説明を展開。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "月単位に切替え終了年月のカレンダーをクリックして両幅を再取得。Fieldはtype=monthとshowPickerによるブラウザ標準選択で、SVGの本文内の年select＋12か月ボタンと説明枠は生成しない。ブラウザのポップアップの外観は画像に写らず未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "938e29b0716f7ca6fec6cd708886bcb757c786eaf18bbb41458bc5c885e0bc7f",
+      "liveImage": "tmp/audit17/live-18.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-timeline-connected] button')].find(e=>e.textContent.trim()===\"月単位\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "calendarField",
+          "label": "表示終了年月",
+          "result": {
+            "x": 358,
+            "y": 549.953125
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R018"
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-1440.svg",
+      "svgDelta": "終点の下に2031／2036／2041／2046／2051／2056の６候補、2056に背景とチェック。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "ネイティブselectを開く操作を実施。現行候補は未登録・開始前年・開始年から各年までで６候補限定ではない。標準ポップアップの外観は撮影で未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f59c3244b4cbca18b23d0183aff75283deac2d89bfc62a4c53ad1dc96afc1c99",
+      "liveImage": "tmp/audit17/live-31.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "表示終点の年",
+          "result": {
+            "x": 818.5,
+            "y": 527.015625,
+            "w": 551.5,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R031"
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-480.svg",
+      "svgDelta": "終点の下に2031／2036／2041／2046／2051／2056の６候補、2056に背景とチェック。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "ネイティブselectを開く操作を実施。現行候補は未登録・開始前年・開始年から各年までで６候補限定ではない。標準ポップアップの外観は撮影で未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a95aea247d0e5a513df3ad14dabb4dcaa71aab042d720bf3d8036f27da1def8d",
+      "liveImage": "tmp/audit17/live-32.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "表示終点の年",
+          "result": {
+            "x": 35,
+            "y": 526.15625,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R032"
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-1440.svg",
+      "svgDelta": "グラフと比較欄を「結果を取得できませんでした」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "正常計算の画像しか取得しておらず、取得失敗条件は未再現。通常経路もsnapshot.errorを案内に渡すため、エラー表示自体がないとは断定しない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "42c0114efe1add2bc2283480a6d00cda72bc41af262c41629f95b7bf48f2a8c6",
+      "liveImage": "tmp/audit17/live-33.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R033"
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-480.svg",
+      "svgDelta": "グラフと比較欄を「結果を取得できませんでした」の状態枠へ置換。３区分・指標も—にする。このSVGは通常新版と異なり上段３タブ・物件操作を省き、下段を運用／年次／月次／BS／PL／CF／NISAの７リンクにした構成も含む。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "正常計算の画像しか取得しておらず、取得失敗条件は未再現。通常経路もsnapshot.errorを案内に渡すため、エラー表示自体がないとは断定しない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "724844c445e7421d632becb5507c85ed7d64cf8c26e728664cc14b3f95f6dfb9",
+      "liveImage": "tmp/audit17/live-34.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "17",
+      "section": "R034"
+    },
+    {
+      "file": "ui/18-入力不足-1440.svg",
+      "svgDelta": "購入価格・建築年の不足案内と物件情報リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e0b17c342836fba9aca60fa6582a369a6c4487d8182b75747039772656c82892",
+      "liveImage": "tmp/audit18/live-05.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R005"
+    },
+    {
+      "file": "ui/18-入力不足-480.svg",
+      "svgDelta": "購入価格・建築年の不足案内と物件情報リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "59ab4dfa27c9ae3b025dd6787053c8e8fd5418a60b8d055736de0f7952d1d9b4",
+      "liveImage": "tmp/audit18/live-06.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R006"
+    },
+    {
+      "file": "ui/18-属性の未算出・対象外-480.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ce11a9b3a3d0e2992c52f5f39ed5c641a308ecb31374450a9afe4c3e05cad8f2",
+      "liveImage": "tmp/audit18/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('.v2-annual18-scroll');if(e)e.scrollLeft=e.scrollWidth;return e?.scrollLeft})()",
+          "result": 4309
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R008"
+    },
+    {
+      "file": "ui/18-更新中-1440.svg",
+      "svgDelta": "最新結果を更新中、変更前を最新として表示しない案内。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2ac3c471988c55a186beb1093905438f8df37372d3904b1dc1130233dce62c3e",
+      "liveImage": "tmp/audit18/live-12.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R012"
+    },
+    {
+      "file": "ui/18-更新中-480.svg",
+      "svgDelta": "最新結果を更新中、変更前を最新として表示しない案内。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "00ceb0c3da9e068713176d90e600335a73cfa6f4291aa97c77fbcb6292355c6e",
+      "liveImage": "tmp/audit18/live-13.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R013"
+    },
+    {
+      "file": "ui/18-未登録-1440.svg",
+      "svgDelta": "対象物件は未登録、登録案内と空の表。年次データなしのリンク。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "d2fb38d895a3c5c7c3f76567588cd75546b742ece1678fee996e0e7381dc287b",
+      "liveImage": "tmp/audit18/live-14.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R014"
+    },
+    {
+      "file": "ui/18-未登録-480.svg",
+      "svgDelta": "対象物件は未登録、登録案内と空の表。年次データなしのリンク。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "05f6fba9ddc64b5d001b99cd2a2c5555ca4796e6c008ef8cd75ab8fac5773458",
+      "liveImage": "tmp/audit18/live-15.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R015"
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-1440.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5a43884fb65e7950d4155055928d82145636cd09cdfdd908d61394dd2fe779a2",
+      "liveImage": "tmp/audit18/live-16.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R016"
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-480.svg",
+      "svgDelta": "追加属性・税の列へスクロール。算定済0、未算出、対象外、未登録を区別する緑の説明帯。2027の金利は未算出・償却は対象外・年齢は未登録、2028の税は未算出等を混在。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回は全列を選択しただけで、混在する0・未算出・対象外の同時データを作っていない。説明の一般文はあるがSVGの専用帯はない。実データでの混在状態は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "6c9e2d1bb2975984b7d2f414b59c1dd5e3f170d00d76dddc19ef87d8da4f04dc",
+      "liveImage": "tmp/audit18/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{for(const e of document.querySelectorAll('.v2-annual18-columns input'))if(!e.checked)e.click();return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[data-annual18] button')].find(e=>e.textContent.trim()===\"表示列を選択\");e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R017"
+    },
+    {
+      "file": "ui/18-計算エラー-1440.svg",
+      "svgDelta": "赤い計算結果取得失敗の案内と条件確認リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "cd85b5884d7049670d12594f063e0dc50ebdeeb508ecf29deebf27925ebce23d",
+      "liveImage": "tmp/audit18/live-28.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R028"
+    },
+    {
+      "file": "ui/18-計算エラー-480.svg",
+      "svgDelta": "赤い計算結果取得失敗の案内と条件確認リンク。年度を残し値だけ未算出。３区分と３指標も未算出に変更。通常新版にある上段３タブ・物件操作を省き、下段７リンクにした原本も含む。現行の共通ナビの削除指示にはしない。",
+      "currentObservation": "今回の分離データは正常のままで、この状態は未再現。通常コードはエラー時に行配列が空となり、SVGの年度行を残すプレースホルダーとは異なる。未登録の空表示と、更新中・エラーの原因を同一扱いしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e3e9e9f1819b6500987a7a2f62b81f792570dfb8c10540597e583250faa0d5ee",
+      "liveImage": "tmp/audit18/live-29.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "18",
+      "section": "R029"
+    },
+    {
+      "file": "ui/19-入力不足-1440.svg",
+      "svgDelta": "購入価格・家賃不足の案内と物件情報リンク。年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ea26f6f4e46ae180679af62f8b9f45a40b0185d66b85b45c84ed0ceab49d0363",
+      "liveImage": "tmp/audit19/live-05.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R005"
+    },
+    {
+      "file": "ui/19-入力不足-480.svg",
+      "svgDelta": "購入価格・家賃不足の案内と物件情報リンク。年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "833dd17713cc166dfc9c745ce5bf7872762d1e919fe82aef5fca3115d89d0a6f",
+      "liveImage": "tmp/audit19/live-06.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R006"
+    },
+    {
+      "file": "ui/19-更新中-1440.svg",
+      "svgDelta": "入力変更後更新中・以前の結果を最新として表示しない案内、年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ffd031eb1efd47eea64158b07c4b6bdb3016c3f80602b80557e0aecac697465f",
+      "liveImage": "tmp/audit19/live-12.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R012"
+    },
+    {
+      "file": "ui/19-更新中-480.svg",
+      "svgDelta": "入力変更後更新中・以前の結果を最新として表示しない案内、年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "d7a26218f8b18738f53c5328635ae5d24db435f1029cd0cdc45a33f1fcc1129f",
+      "liveImage": "tmp/audit19/live-13.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R013"
+    },
+    {
+      "file": "ui/19-未登録-1440.svg",
+      "svgDelta": "未登録の案内・登録リンクと空の表。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "7e9e5727b687c2b668c38226881d4a77178bc23392044f86a8c49d5da67394de",
+      "liveImage": "tmp/audit19/live-16.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R016"
+    },
+    {
+      "file": "ui/19-未登録-480.svg",
+      "svgDelta": "未登録の案内・登録リンクと空の表。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3cadd8c0a1d3c5d24e4b13d7f2aa9fa39ada19dd2a3520c31ca06d47e23225e1",
+      "liveImage": "tmp/audit19/live-17.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R017"
+    },
+    {
+      "file": "ui/19-未算出・0円・対象外-1440.svg",
+      "svgDelta": "実支払と内部振替が見える位置に移動。0円・未算出・対象外・未登録を区別する説明帯を追加。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回正常データのまま取得し、混在状態は未再現。現行に一般的な区別の説明はあるが、専用の状態帯と同時データの検証は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "46dd2f0849c63cd57f7e3e2ce0523bcd0b268caea4a89b83a42157564dc6feeb",
+      "liveImage": "tmp/audit19/live-18.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R018"
+    },
+    {
+      "file": "ui/19-未算出・0円・対象外-480.svg",
+      "svgDelta": "実支払と内部振替が見える位置に移動。0円・未算出・対象外・未登録を区別する説明帯を追加。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回正常データのまま取得し、混在状態は未再現。現行に一般的な区別の説明はあるが、専用の状態帯と同時データの検証は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ccf9f11d1fee171803c3d195a79775d4f1eb5aa74df0c6cf8343c40ab9447988",
+      "liveImage": "tmp/audit19/live-19.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R019"
+    },
+    {
+      "file": "ui/19-計算エラー-1440.svg",
+      "svgDelta": "赤い月次結果取得失敗の案内と条件リンク、年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a0fb09e4f32f925e1c8d8271b942893649ee0186eab71ff3f3923a72c9b3a440",
+      "liveImage": "tmp/audit19/live-27.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R027"
+    },
+    {
+      "file": "ui/19-計算エラー-480.svg",
+      "svgDelta": "赤い月次結果取得失敗の案内と条件リンク、年月は残し全値未算出。通常新版の上段３タブ・物件操作を省き、下段７リンクにした原本もある。現行の共通ナビを削除する候補にはしない。",
+      "currentObservation": "今回fixtureは正常のままで、この状態は未再現。通常コードはエラー時に行配列を空にするため、年月だけを残すSVGのプレースホルダー表とは異なる。未登録・計算エラー・更新中を同じ理由で扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2ef62d02f8c1b544e908a8e38f6360fd4dbb787461be4b7e8181778e8edac2d8",
+      "liveImage": "tmp/audit19/live-28.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "19",
+      "section": "R028"
+    },
+    {
+      "file": "ui/20-算定不可-1440.svg",
+      "svgDelta": "３指標、BS全行とメンテ明細を算定不可へ。既存結果未取得・０円と区別する専用説明、金額を推定しない。この状態原本は結果用ナビを通常新版より少なくした構成も含む。現行の共通タブを削除する根拠にはしない。",
+      "currentObservation": "今回fixtureは正常のままで算定不可は未再現。現行にも値なしの表示分岐はあるが、表示中の状態ラベルは通常の保有年のままになるため、SVGの専用状態名とは異なる。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "037e3ff7856ed4438c4529a1fc3a6d83591f0c86f4414017c114f83efb483abd",
+      "liveImage": "tmp/audit20/live-08.png",
+      "actions": [],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "20",
+      "section": "R008"
+    },
+    {
+      "file": "ui/21-算定不可-1440.svg",
+      "svgDelta": "３指標と４表の全金額を算定不可にし、結果未取得・0と区別する説明。項目・年は残す。",
+      "currentObservation": "今回は正常データで未再現。現行は結果なしならタイトル・タブ・エラーで早期returnし、４表の金額だけを算定不可にする構成ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "14e8bfea1c760873dc23e47caf50c66d0022a10959d7fbdfc727e611a5c47527",
+      "liveImage": "tmp/audit21/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"対象年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'2027');e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "2027"
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "21",
+      "section": "R006"
+    },
+    {
+      "file": "ui/22-算定不可-1440.svg",
+      "svgDelta": "３指標と５表の全額を算定不可へ。項目と対象年を保持し未取得と0円を区別。",
+      "currentObservation": "今回は正常データで未再現。現行は結果なしならタイトル・ナビ・エラーだけで早期returnし、５表の金額だけを算定不可にする実装ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "4da32615da5d62d670f4f9e575f886402b6626fb0829fee74be34662039941c9",
+      "liveImage": "tmp/audit22/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=document.querySelector('[aria-label=\"対象年\"]');if(!e)return false;Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,'value').set.call(e,'2027');e.dispatchEvent(new Event('change',{bubbles:true}));return e.value})()",
+          "result": "2027"
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "22",
+      "section": "R006"
+    },
+    {
+      "file": "ui/24-売却年月の年・月カレンダー展開-1440.svg",
+      "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
+      "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "64298b86011e0936e20917e1b63c4aade7608509aa8f2d8e955b1cb9e79684e2",
+      "liveImage": "tmp/audit24/live-11.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "売却年月（月末）",
+          "result": {
+            "x": 726.5,
+            "y": 549.5234375
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "24",
+      "section": "R011"
+    },
+    {
+      "file": "ui/24-売却年月の年・月カレンダー展開-480.svg",
+      "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
+      "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "98578d95665b8eeed4812000791928f71054177b0a065ac6cc9b5afc154ed633",
+      "liveImage": "tmp/audit24/live-12.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "売却年月（月末）",
+          "result": {
+            "x": 358,
+            "y": 549.65625
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "24",
+      "section": "R012"
+    },
+    {
+      "file": "ui/24-編集中の３予測の候補を展開-1440.svg",
+      "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a8f1c145fbba1de8abdfacf2768792706ef3a9201b8235f0e50e605e22a2e67b",
+      "liveImage": "tmp/audit24/live-29.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "編集中の予測",
+          "result": {
+            "x": 1009,
+            "y": 527.328125,
+            "w": 361,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "24",
+      "section": "R029"
+    },
+    {
+      "file": "ui/24-編集中の３予測の候補を展開-480.svg",
+      "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
+      "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a60822d1517097666e8647425dba3812927d07511a679e47161a78a1c90386b5",
+      "liveImage": "tmp/audit24/live-30.png",
+      "actions": [
+        {
+          "kind": "select",
+          "label": "編集中の予測",
+          "result": {
+            "x": 35,
+            "y": 526.40625,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "保存済み",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "24",
+      "section": "R030"
+    },
+    {
+      "file": "ui/28-入力不足・残債と償却明細の参照待ち-1440.svg",
+      "svgDelta": "計算に必要な参照情報が不足しています。売却時残債・償却明細を元条件で確認する案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "b081fb855b466665b8dffef2b244b7952490abe4fea70741d302c335b2d2cd79",
+      "liveImage": "tmp/audit28/live-09.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R009"
+    },
+    {
+      "file": "ui/28-入力不足・残債と償却明細の参照待ち-480.svg",
+      "svgDelta": "計算に必要な参照情報が不足しています。売却時残債・償却明細を元条件で確認する案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a381543608631f85e4f6930479bc1b8520c7a7263a427e3b0dafb5d0ee32d5af",
+      "liveImage": "tmp/audit28/live-10.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R010"
+    },
+    {
+      "file": "ui/28-売却条件未登録-1440.svg",
+      "svgDelta": "売却時点を未登録、売却条件が未登録です。0円と扱わない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ae2835b655cfb4d31f5e9becada6feb25e9cbff561b61b3a9b192545bcb154a3",
+      "liveImage": "tmp/audit28/live-13.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R013"
+    },
+    {
+      "file": "ui/28-売却条件未登録-480.svg",
+      "svgDelta": "売却時点を未登録、売却条件が未登録です。0円と扱わない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "623185afa9338f477e7a2fddeaf9233dd380f0f5ed9e28b188df8cc79888a0ea",
+      "liveImage": "tmp/audit28/live-14.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R014"
+    },
+    {
+      "file": "ui/28-売却根拠未算出-1440.svg",
+      "svgDelta": "売却時点を保持、未算出と接続前の説明、全額は—。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a9f69ea791b87d2787756cc2e4efbb3d9264ce0d8e47c16a764dabc802e10ba5",
+      "liveImage": "tmp/audit28/live-15.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R015"
+    },
+    {
+      "file": "ui/28-売却根拠未算出-480.svg",
+      "svgDelta": "売却時点を保持、未算出と接続前の説明、全額は—。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "25a74414e6392fd7b070b0d6c2a52cc485d80a6f5ffb19e346cb603bd9e78ade",
+      "liveImage": "tmp/audit28/live-16.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R016"
+    },
+    {
+      "file": "ui/28-売却結果が試算対象外-1440.svg",
+      "svgDelta": "売却時点2070年12月末を保持し指定試算期間外の注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3751742955782efe717ba7fe789fd1243819222504061a511853ba1292ed99a0",
+      "liveImage": "tmp/audit28/live-17.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R017"
+    },
+    {
+      "file": "ui/28-売却結果が試算対象外-480.svg",
+      "svgDelta": "売却時点2070年12月末を保持し指定試算期間外の注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "25c9a36e02f016ba726e13e3a7f28fd5551c2db21e194e51b86216ea8f0accb1",
+      "liveImage": "tmp/audit28/live-18.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R018"
+    },
+    {
+      "file": "ui/28-売却結果更新中-1440.svg",
+      "svgDelta": "売却結果を更新しています、古い手取り・総損益・ROI・CCRを表示しない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "9e095c929dfc6aec5aa006e0719af7a333382a7de79d35382294d8796e27b88e",
+      "liveImage": "tmp/audit28/live-19.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R019"
+    },
+    {
+      "file": "ui/28-売却結果更新中-480.svg",
+      "svgDelta": "売却結果を更新しています、古い手取り・総損益・ROI・CCRを表示しない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f4cfe96a7b177887366947ba6b019e3c64447d392415c8837a2d3c7b67880d9c",
+      "liveImage": "tmp/audit28/live-20.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R020"
+    },
+    {
+      "file": "ui/28-登録売却年月の入力エラー-1440.svg",
+      "svgDelta": "売却時点2036/13（登録値）を赤枠、月1〜12の文と元入力画面への修正案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f3a5fde29dca48c84ce3b41fdc47ff29fa2d17865ba45c5e1fe334e0a0a96de4",
+      "liveImage": "tmp/audit28/live-21.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R021"
+    },
+    {
+      "file": "ui/28-登録売却年月の入力エラー-480.svg",
+      "svgDelta": "売却時点2036/13（登録値）を赤枠、月1〜12の文と元入力画面への修正案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "49fe10339bf32999c95f9652d65a9d605dc4be092570889c15e6dad3b8759fd0",
+      "liveImage": "tmp/audit28/live-22.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R022"
+    },
+    {
+      "file": "ui/28-総損益・月次収支0円・比率0パーセント-1440.svg",
+      "svgDelta": "売却手取り580万円を維持し、保有累計−140万円と初期負担440万円により総損益0。月次収支0・分母ありでROI／CCRは0%。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "8243dae3278d16dc9fddcae50ac728a46333ebaa24a877f29ad8bd625e270256",
+      "liveImage": "tmp/audit28/live-23.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R023"
+    },
+    {
+      "file": "ui/28-総損益・月次収支0円・比率0パーセント-480.svg",
+      "svgDelta": "売却手取り580万円を維持し、保有累計−140万円と初期負担440万円により総損益0。月次収支0・分母ありでROI／CCRは0%。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "405fd267bbadded837b69680d15a9852095f4a52adcfa08ee47ee1f8517de05d",
+      "liveImage": "tmp/audit28/live-24.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R024"
+    },
+    {
+      "file": "ui/28-計算結果の取得エラー-1440.svg",
+      "svgDelta": "売却結果を取得できませんでした、入力条件・計算状態を確認する赤字。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "c2ba58ffcc3c889ebc29cc121cf83306cd041ac9226b7f7db5d71736a5996b8d",
+      "liveImage": "tmp/audit28/live-25.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R025"
+    },
+    {
+      "file": "ui/28-計算結果の取得エラー-480.svg",
+      "svgDelta": "売却結果を取得できませんでした、入力条件・計算状態を確認する赤字。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "6e707822c32f33bef39a79ca4e072951f9f7fb5c2c5a6fe88c38c67325db8b97",
+      "liveImage": "tmp/audit28/live-26.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R026"
+    },
+    {
+      "file": "ui/28-金額0円・分母0で比率対象外-1440.svg",
+      "svgDelta": "算定済みの金額は0、ROI／CCRは分母0のため対象外で、0%と区別。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "f4c4fb80762386e5b09626270ca3d88ce128465296bdb5e20875d51db11cd8a3",
+      "liveImage": "tmp/audit28/live-33.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R033"
+    },
+    {
+      "file": "ui/28-金額0円・分母0で比率対象外-480.svg",
+      "svgDelta": "算定済みの金額は0、ROI／CCRは分母0のため対象外で、0%と区別。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
+      "currentObservation": "今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "c86183b39ab754414092750294eb1bf7d7f0120fcefc8af86e09b35921518d18",
+      "liveImage": "tmp/audit28/live-34.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "28",
+      "section": "R034"
+    },
+    {
+      "file": "ui/29-日付カレンダー-1440.svg",
+      "svgDelta": "取得日2026/01/01の下へ2027年6月の日付カレンダーをインライン表示。通常以外の多くは上下タブと操作アイコンを省くが、局所入力状態の差と混同してナビを削除しない。",
+      "currentObservation": "native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "352296b047b315479404206b58f11e7349098310195a524225d8013d7c6cb194",
+      "liveImage": "tmp/audit29/live-17.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "取得・賃貸開始日（未登録なら試算開始年の1月1日）",
+          "result": {
+            "x": 768.5,
+            "y": 549.71875
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "29",
+      "section": "R017"
+    },
+    {
+      "file": "ui/29-日付カレンダー-480.svg",
+      "svgDelta": "取得日2026/01/01の下へ2027年6月の日付カレンダーをインライン表示。通常以外の多くは上下タブと操作アイコンを省くが、局所入力状態の差と混同してナビを削除しない。",
+      "currentObservation": "native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ec7009e5bfe88d74194a426e2f21119b68910fe1b09bd87d85065397e8fc3706",
+      "liveImage": "tmp/audit29/live-18.png",
+      "actions": [
+        {
+          "kind": "calendarField",
+          "label": "取得・賃貸開始日（未登録なら試算開始年の1月1日）",
+          "result": {
+            "x": 400,
+            "y": 550.453125
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "29",
+      "section": "R018"
+    },
+    {
+      "file": "ui/33-削除確認-1440.svg",
+      "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
+      "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e4fe816c21d1d958079ecb8b7324db7b4dcf1810f7da355b74fc50332db57349",
+      "liveImage": "tmp/audit33/live-03.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[role=tablist] button')].find(e=>e.textContent==='路線・駅');e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{let text='';window.confirm=message=>{text=message;return false;};const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='路線を削除');e?.click();return {called:!!text,message:text};})()",
+          "result": {
+            "called": true,
+            "message": "この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "33",
+      "section": "R003"
+    },
+    {
+      "file": "ui/33-削除確認-480.svg",
+      "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
+      "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "773406fef9d20f639c057d546491c9df7483ae203e5561ff29608b65427e551f",
+      "liveImage": "tmp/audit33/live-04.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('[role=tablist] button')].find(e=>e.textContent==='路線・駅');e?.click();return !!e})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{let text='';window.confirm=message=>{text=message;return false;};const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='路線を削除');e?.click();return {called:!!text,message:text};})()",
+          "result": {
+            "called": true,
+            "message": "この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。"
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "33",
+      "section": "R004"
+    },
+    {
+      "file": "ui/33-関連状態-480-SLp1U.svg",
+      "svgDelta": "480の複数エラー。副業経費−10000・所得税控除−1・abc、期間重複と終了年逆転、合計未算出・保存disabled。",
+      "currentObservation": "副業経費−1万円（SVGの−10000円相当）・社会保険料所得税−1円・生命保険料所得税abcを入力し目視。各欄は赤枠、負数は共通範囲エラー、abcは「数値を入力してください。」を表示する。SVGの上部エラー帯・副業所得—の欄・控除合計停止・保存disabledは現行にない。期間の重複と終了年逆転を同時入力する部分は未再現のため、このSVG全体の追加確認を残す。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2f588837eb5c140aac5cdcb58c98b20621f9b26d769fbaf34721e5b77e56bcfc",
+      "liveImage": "tmp/audit33/live-12.png",
+      "actions": [
+        {
+          "kind": "type",
+          "label": "副業の年間経費",
+          "value": "-1",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "社会保険料控除（所得税）",
+          "value": "-1",
+          "result": true
+        },
+        {
+          "kind": "type",
+          "label": "生命保険料控除（所得税）",
+          "value": "abc",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "範囲・数値を確認してください。",
+        "範囲・数値を確認してください。",
+        "数値を入力してください。",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "33",
+      "section": "R012"
+    },
+    {
+      "file": "ui/40-1440.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3fad706d3e41f20b60901f91bb5590c40c0221df70fe8eeaf7f8090d12685726",
+      "liveImage": "tmp/audit40/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "40",
+      "section": "R001"
+    },
+    {
+      "file": "ui/40-480.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ffd58dda701d2ee61dd739318c8741d95cd3f93efede0a8296f8de066220dfc6",
+      "liveImage": "tmp/audit40/live-02.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "40",
+      "section": "R002"
+    },
+    {
+      "file": "ui/40-参照先-1440.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "3fad706d3e41f20b60901f91bb5590c40c0221df70fe8eeaf7f8090d12685726",
+      "liveImage": "tmp/audit40/live-03.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "40",
+      "section": "R003"
+    },
+    {
+      "file": "ui/40-参照先-480.svg",
+      "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
+      "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ffd58dda701d2ee61dd739318c8741d95cd3f93efede0a8296f8de066220dfc6",
+      "liveImage": "tmp/audit40/live-04.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "40",
+      "section": "R004"
+    },
+    {
+      "file": "ui/44-算定不可-1440.svg",
+      "svgDelta": "2031年。サマリー—、指標と各表の算定不可、未取得理由の警告。0円へ置換しない。",
+      "currentObservation": "2031年を選択した正常計算の取得。未取得・算定不可は未再現。ソースは結果なしでヘッダーと警告だけ返し、表の枠と算定不可セルを残す構造ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "eff7d872275209262a06be5034a4e38f4dde2e9d71462d7a769466ff72e35855",
+      "liveImage": "tmp/audit44/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "44",
+      "section": "R006"
+    },
+    {
+      "file": "ui/44-通常-1440.svg",
+      "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
+      "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a6003e655b7d32810fa5481947d4e52f962445797df92bb1cce7d380b89f6ae9",
+      "liveImage": "tmp/audit44/live-08.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2026);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "44",
+      "section": "R008"
+    },
+    {
+      "file": "ui/44-通常-480.svg",
+      "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
+      "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "95c834c3eb8f7357c9269a717f0063b4f7c64c073db60416d87a1e5dbfdc1df9",
+      "liveImage": "tmp/audit44/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='表示年');if(!e)return false;e.value=String(2031);e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "44",
+      "section": "R009"
+    },
+    {
+      "file": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+      "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
+      "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "7a3d937828c844e1485227fdbf87dacedf29e4edfa6ebcfa87e7f0edc2dab6a7",
+      "liveImage": "tmp/audit45/live-05.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R005"
+    },
+    {
+      "file": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+      "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
+      "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "5d8d7c8b83f82d1b5ed20343ea296d93d578ec54664144e74817b38359a60fa6",
+      "liveImage": "tmp/audit45/live-06.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R006"
+    },
+    {
+      "file": "ui/45-出力・コピーの選択肢展開-1440.svg",
+      "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
+      "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e6208cabfeee7e0d2e8073093d0ba2f69773661177ef04dd07710dc1de9f460f",
+      "liveImage": "tmp/audit45/live-09.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='出力・コピー');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R009"
+    },
+    {
+      "file": "ui/45-出力・コピーの選択肢展開-480.svg",
+      "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
+      "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "535ae8e9fcdeceb901b4ebda4874d10a737fc618932262fd069a12eaf3d76ace",
+      "liveImage": "tmp/audit45/live-10.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('button')].find(e=>e.textContent==='出力・コピー');e?.click();return !!e})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "",
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R010"
+    },
+    {
+      "file": "ui/45-計算結果の取得エラー-1440.svg",
+      "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
+      "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "85a8c4384e9ab34170f81bf0c5994b3e0c22c08563a30aaa910279d72a775e8a",
+      "liveImage": "tmp/audit45/live-17.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R017"
+    },
+    {
+      "file": "ui/45-計算結果の取得エラー-480.svg",
+      "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
+      "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2e7c47efab7f6902bf5b55bed111371ed1ee3a073484cb29b70d5ea3bb1607b1",
+      "liveImage": "tmp/audit45/live-18.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R018"
+    },
+    {
+      "file": "ui/45-費目別内訳更新中-1440.svg",
+      "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
+      "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "dd86c2d4b96d0526178677423114fac7574accfdaff45cf1200c3122cce54162",
+      "liveImage": "tmp/audit45/live-19.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R019"
+    },
+    {
+      "file": "ui/45-費目別内訳更新中-480.svg",
+      "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
+      "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "ac78d14f2f56d3fea72d24b23cb9262a93af8b0583e125ef20f6a350950e10c6",
+      "liveImage": "tmp/audit45/live-20.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R020"
+    },
+    {
+      "file": "ui/45-費目別内訳未算出-1440.svg",
+      "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
+      "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "28496bc11ccb667e501430b56869ab5d907146581fb5e878c5b1a1e9c2435659",
+      "liveImage": "tmp/audit45/live-21.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R021"
+    },
+    {
+      "file": "ui/45-費目別内訳未算出-480.svg",
+      "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
+      "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "8b91a217f8c5dc797c9428ecc4f430b6ecd075372ab770f5c8a4062f4e4849b7",
+      "liveImage": "tmp/audit45/live-22.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R022"
+    },
+    {
+      "file": "ui/45-集計年の選択肢展開-1440.svg",
+      "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
+      "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "a091c5bc8eea239657b3d94db64ce31595e2cf2d70f6b8ea82d2ac4b8d867b4a",
+      "liveImage": "tmp/audit45/live-31.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "select",
+          "label": "集計する年",
+          "result": {
+            "x": 247,
+            "y": 470.40625,
+            "w": 1123,
+            "h": 46
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R031"
+    },
+    {
+      "file": "ui/45-集計年の選択肢展開-480.svg",
+      "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
+      "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "e6dd4e678fd36d2500a10d879041a37e65076cd4dd1138e5cf25ad3f1e0413cd",
+      "liveImage": "tmp/audit45/live-32.png",
+      "actions": [
+        {
+          "kind": "eval",
+          "code": "(()=>{const e=[...document.querySelectorAll('select')].find(e=>e.getAttribute('aria-label')==='集計する年');if(!e)return false;e.value='2040';e.dispatchEvent(new Event('change',{bubbles:true}));return true})()",
+          "result": true
+        },
+        {
+          "kind": "select",
+          "label": "集計する年",
+          "result": {
+            "x": 35,
+            "y": 525.71875,
+            "w": 395,
+            "h": 48
+          }
+        }
+      ],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "45",
+      "section": "R032"
+    },
+    {
+      "file": "ui/47-参照先-1440.svg",
+      "svgDelta": "finish版と同じ２列・コピー後の完了帯・PDFプレビュー。受領版のグラフは右端を切り抜き、finish版は2036終点まで表示。",
+      "currentObservation": "両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。",
+      "status": "additional-verification-required",
+      "captureStatus": "captured",
+      "svgHash": "2af8180e8c30cda1c0825b4ad5ee0d8b65d5a9bf01858368812647246a87da4c",
+      "liveImage": "tmp/audit47/live-01.png",
+      "actions": [],
+      "alerts": [
+        "入力内容は変更時に自動保存されます。"
+      ],
+      "screen": "47",
+      "section": "R001"
+    }
+  ]
+}

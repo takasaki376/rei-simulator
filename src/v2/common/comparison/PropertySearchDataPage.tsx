@@ -1,0 +1,28 @@
+'use client';
+import {Compare03Layout} from "../../screens/03-property-comparison/Compare03Layout";
+import {PageIntro,Footer} from "../ui/PreviewParts";
+import {useEffect,useMemo,useState} from 'react';
+import {useRouter} from 'next/navigation';
+import {calculateV2PropertyResults} from "../../../v2PropertyResults";
+import {selectedManagementCompany,addProperty} from "../../../portfolio";
+import {propertyDisplayOrder} from "../../../propertyDisplayOrder";
+import {Button,Card,Note,Select} from "../ui/components";
+import {useData} from "../data/DataContext";
+const key='rei-v2-property-list-view-v1';
+const columns=['価格','家賃','表面利回り','実質利回り','毎月CF','初期自己負担','売却年月','想定売却価格','総損益','借入額・金利','返済期間','評価','書類確認状況','設備・懸念事項'];
+type Preferences={query:string;company:string;type:string;cf:string;columns:string[]};
+const defaults:Preferences={query:'',company:'all',type:'all',cf:'all',columns:columns.slice(0,6)};
+const money=(n:number)=>Math.round(n).toLocaleString('ja-JP')+'円';
+export function PropertySearchDataPage({settings=false}:{settings?:boolean}){const c=useData(),data=c.data!,router=useRouter(),[prefs,setPrefs]=useState<Preferences>(defaults),[message,setMessage]=useState('');
+ useEffect(()=>{try{const raw=localStorage.getItem(key);if(raw){const p=JSON.parse(raw);if(p&&['query','company','type','cf'].every(k=>typeof p[k]==='string')&&Array.isArray(p.columns)&&p.columns.every((v:unknown)=>typeof v==='string'&&columns.includes(v)))setPrefs(p);else setMessage('表示設定を読み込めないため標準の列で表示します。');}}catch{setMessage('表示設定を読み込めないため標準の列で表示します。');}},[]);
+ const rows=useMemo(()=>propertyDisplayOrder(data.portfolio).map(entry=>{const {result,error}=calculateV2PropertyResults({...data,portfolio:{...data.portfolio,selectedId:entry.id}});return {entry,result,error,company:selectedManagementCompany(data.portfolio,entry.id)};}),[data]);
+ const shown=rows.filter(({entry,result,company})=>(!prefs.query||`${entry.facts.name} ${entry.facts.nearestStation??''}`.toLocaleLowerCase().includes(prefs.query.trim().toLocaleLowerCase()))&&(prefs.company==='all'||(company?.id??'none')===prefs.company)&&(prefs.type==='all'||(entry.facts.propertyType??'condominium')===prefs.type)&&(prefs.cf==='all'||!!result&&(prefs.cf==='positive'?result.flow.available>=0:result.flow.available<0)));
+ const patch=(v:Partial<Preferences>)=>setPrefs(p=>({...p,...v}));
+ const apply=()=>{try{localStorage.setItem(key,JSON.stringify(prefs));setMessage('検索・表示列を適用しました。このブラウザーの物件比較に反映します。');}catch{setMessage('表示設定を保存できませんでした。この画面内では指定条件で表示します。');}};
+ const cell=(label:string,row:typeof rows[number])=>{const r=row.result;if(!r)return label==='価格'?money(row.entry.facts.price*10000):label==='家賃'?money(row.entry.facts.rent):'算定不可';switch(label){case '価格':return money(r.property.price*10000);case '家賃':return money(r.property.rent);case '表面利回り':return r.current.yield.toFixed(2)+'％';case '実質利回り':return r.current.netYield.toFixed(2)+'％';case '毎月CF':return money(r.flow.available);case '初期自己負担':return money(r.initial);case '売却年月':return `${r.sale.calendarYear}年${r.sale.month}月`;case '想定売却価格':return money(r.sale.salePrice);case '総損益':return money(r.sale.saleProfitAfterTransferTax);case '借入額・金利':return money(r.current.principal)+'／'+r.property.rate+'％';case '返済期間':return r.property.years+'年';case '評価':return '評価計算は未接続';case '書類確認状況':return '物件評価・書類で確認';case '設備・懸念事項':return '物件評価・書類で確認';default:return '—';}};
+ if(!settings)return <Compare03Layout rows={rows} shown={shown} prefs={prefs} columns={columns} message={message} patch={patch} apply={apply} reset={()=>{setPrefs({...defaults,columns:[...defaults.columns]});setMessage('標準の検索条件・列へ戻しました。適用すると保存します。');}} open={(id,path)=>{if(c.selectProperty(id))router.push(path);}} register={()=>{if(!c.save())return;c.edit('portfolio',p=>Object.assign(p,addProperty(p,crypto.randomUUID())));if(c.save())router.push('/v2/conditions');}} cell={(label,row)=>{const full=rows.find(r=>r.entry.id===row.entry.id);return full?cell(label,full):'—';}}/>;
+ return <div data-property-search><PageIntro title="物件の検索・表示列" description="比較目的に合わせて列を選びます。必須の物件名と選択欄は常に表示します。" back="/v2/compare" backLabel="登録物件へ戻る"/><Card title="物件を絞り込む"><div className="v2-grid two"><label className="v2-field"><span>物件名・駅名</span><input aria-label="物件名・駅名" value={prefs.query} onChange={e=>patch({query:e.target.value})}/></label><Select label="管理会社" value={prefs.company} onChange={v=>patch({company:v})} options={[{value:'all',label:'すべて'},{value:'none',label:'未設定'},...(data.portfolio.managementCompanies??[]).map(p=>({value:p.id,label:p.name}))]}/><Select label="物件種別" value={prefs.type} onChange={v=>patch({type:v})} options={[{value:'all',label:'すべて'},{value:'condominium',label:'区分マンション'},{value:'apartmentBuilding',label:'一棟アパート'}]}/><Select label="月次CF" value={prefs.cf} onChange={v=>patch({cf:v})} options={[{value:'all',label:'すべて（黒字／赤字）'},{value:'positive',label:'黒字・０円'},{value:'negative',label:'赤字'}]}/></div><p>月次CFは試算開始時点のメンテ積立後・本業の税効果除外。計算できない物件は黒字・赤字の絞り込み対象外です。</p></Card>{settings&&<Card title="表示する列を選択"><label><input type="checkbox" checked readOnly disabled/>物件名・選択（固定）</label><div className="v2-grid three">{columns.map(label=><label key={label}><input type="checkbox" checked={prefs.columns.includes(label)} onChange={e=>patch({columns:e.target.checked?[...prefs.columns,label]:prefs.columns.filter(v=>v!==label)})}/>{label}</label>)}</div></Card>}<Note><b>スクロールしても比較の基準は残します</b><p>列が多い場合は表の領域内だけ横スクロール。見出し行と物件名列を固定し、横スクロールの操作領域は画面内に置きます。</p></Note><div className="v2-actions"><Button onClick={()=>{setPrefs({...defaults,columns:[...defaults.columns]});setMessage('標準の検索条件・列へ戻しました。適用すると保存します。');}}>標準の列に戻す</Button><Button primary onClick={apply}>検索・表示列を適用</Button></div>{message&&<p role="status">{message}</p>}<Footer/></div>;
+}
+
+
+

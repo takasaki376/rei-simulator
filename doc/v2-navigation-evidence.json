@@ -1,0 +1,8049 @@
+{
+  "date": "2026-11-26",
+  "scope": "v2 design preview",
+  "pages": [
+    {
+      "route": "/v2",
+      "source": "ui/finish/【1440】01 物件の結果.svg",
+      "httpStatus": 200,
+      "title": "中野レジデンス区分マンション",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "Excel用コピー",
+          "href": "/v2/export?from=%2Fv2",
+          "kind": "content"
+        },
+        {
+          "text": "PDF出力",
+          "href": "/v2/export?from=%2Fv2",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "運営費用の内訳・計算根拠を見る →",
+          "href": "/v2/operating-basis",
+          "kind": "content"
+        },
+        {
+          "text": "翌年の税効果・計算根拠を見る →",
+          "href": "/v2/tax-effects",
+          "kind": "content"
+        },
+        {
+          "text": "月次・年次の明細を見る →",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次 / 月次一覧 ↗",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "BS / PL / CF ↗",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "家賃・支出の明細 ↗",
+          "href": "/v2/income-details",
+          "kind": "content"
+        },
+        {
+          "text": "計算前提 ↗",
+          "href": "/v2/scenario-settings",
+          "kind": "content"
+        },
+        {
+          "text": "参考価格を見る・モデル詳細 →",
+          "href": "/v2/sale-reference",
+          "kind": "content"
+        },
+        {
+          "text": "総損益 +236万円 / 根拠を見る →",
+          "href": "/v2/sale-basis",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "悲観",
+          "disabled": false
+        },
+        {
+          "text": "標準",
+          "disabled": false
+        },
+        {
+          "text": "楽観",
+          "disabled": false
+        },
+        {
+          "text": "累計CF",
+          "disabled": false
+        },
+        {
+          "text": "年間CF",
+          "disabled": false
+        },
+        {
+          "text": "年末売却時の総損益",
+          "disabled": false
+        },
+        {
+          "text": "NISAと比較",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "売却条件を再計算",
+          "disabled": false
+        },
+        {
+          "text": "この価格を想定売却価格へ反映",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/conditions",
+      "source": "ui/finish/02-土地建物-通常入力-1440.svg",
+      "httpStatus": 200,
+      "title": "物件の条件を入力",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "結果を確認",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "01 物件情報・費用",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02 委託先・融資",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "取得年・償却方式・経費算入を29で確認 →",
+          "href": "/v2/depreciation",
+          "kind": "content"
+        },
+        {
+          "text": "税務詳細で確認・編集 →",
+          "href": "/v2/depreciation",
+          "kind": "content"
+        },
+        {
+          "text": "次へ：委託先・融資",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02 委託先・融資 →",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画 →",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "変更範囲を確認して編集 →",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "土地・建物評価と減価償却",
+          "href": "/v2/depreciation",
+          "kind": "content"
+        },
+        {
+          "text": "更新料・募集・退去費用",
+          "href": "/v2/renewal-costs",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "保険料を概算値に戻す",
+          "disabled": false
+        },
+        {
+          "text": "固定資産税を概算値に戻す",
+          "disabled": false
+        },
+        {
+          "text": "概算値に戻す",
+          "disabled": false
+        },
+        {
+          "text": "費用の入力を確認",
+          "disabled": false
+        },
+        {
+          "text": "✓ 入力内容を保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/compare",
+      "source": "ui/finish/【1440】03 物件の比較.svg",
+      "httpStatus": 200,
+      "title": "登録物件",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "＋ 物件を登録",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "条件を編集",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "結果を見る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "…",
+          "href": "/v2/property-actions",
+          "kind": "content"
+        },
+        {
+          "text": "条件を編集",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "結果を見る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "…",
+          "href": "/v2/property-actions",
+          "kind": "content"
+        },
+        {
+          "text": "条件を編集",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "結果を見る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "…",
+          "href": "/v2/property-actions",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画に追加",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "評価・書類・懸念事項を確認 →",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "評価・書類・懸念事項を確認 →",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "評価・書類・懸念事項を確認 →",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "検索・表示列の詳細設定",
+          "href": "/v2/compare/settings",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "主要指標",
+          "disabled": false
+        },
+        {
+          "text": "収支・売却",
+          "disabled": false
+        },
+        {
+          "text": "融資・評価",
+          "disabled": false
+        },
+        {
+          "text": "物件名で検索",
+          "disabled": false
+        },
+        {
+          "text": "表示列を選択⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan",
+      "source": "ui/finish/04-繰上返済の要約と詳細への導線-1440.svg",
+      "httpStatus": 200,
+      "title": "購入から売却まで、まとめて見通す",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "Excel用コピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "PDF出力",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "＋ 新規",
+          "href": "/v2/purchase-plan/plans",
+          "kind": "content"
+        },
+        {
+          "text": "複製",
+          "href": "/v2/purchase-plan/plans",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の物件条件を詳しく編集 →",
+          "href": "/v2/purchase-plan/property",
+          "kind": "content"
+        },
+        {
+          "text": "個別シミュレーションを開く ↗",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の物件条件を詳しく編集 →",
+          "href": "/v2/purchase-plan/property",
+          "kind": "content"
+        },
+        {
+          "text": "個別シミュレーションを開く ↗",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の物件条件を詳しく編集 →",
+          "href": "/v2/purchase-plan/property",
+          "kind": "content"
+        },
+        {
+          "text": "個別シミュレーションを開く ↗",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "繰上返済の設定を編集 →",
+          "href": "/v2/purchase-plan/transfers",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧 ↗",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "BS / PL / CF ↗",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "充当額・計算根拠 ↗",
+          "href": "/v2/purchase-plan/transfers",
+          "kind": "content"
+        },
+        {
+          "text": "拠出の内訳 ↗",
+          "href": "/v2/purchase-plan/contributions",
+          "kind": "content"
+        },
+        {
+          "text": "条件の変更履歴 ↗",
+          "href": "/v2/purchase-plan/history",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "保存",
+          "disabled": false
+        },
+        {
+          "text": "＋ 物件を追加",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "年間CF",
+          "disabled": false
+        },
+        {
+          "text": "累計CF",
+          "disabled": false
+        },
+        {
+          "text": "繰上返済なしと比較",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/sale-reference",
+      "source": "ui/finish/【1440】12 参考売却価格の詳細.svg",
+      "httpStatus": 200,
+      "title": "参考価格を確認してから、売却条件へ",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "利回り維持価格の根拠を見る",
+          "href": "/v2/sale-basis",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "この価格を想定売却価格へ反映",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/financing",
+      "source": "ui/finish/13 融資・運用の詳細設定 · 1440.svg",
+      "httpStatus": 200,
+      "title": "融資と運用の条件を整える",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "01 物件情報・費用",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02 委託先・融資",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報に戻って入力する →",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "メンテ計画の詳細設定へ →",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報へ戻る",
+          "href": "/v2/conditions",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "＋ 管理会社を登録",
+          "disabled": false
+        },
+        {
+          "text": "対象の2物件を確認して会社条件を編集",
+          "disabled": false
+        },
+        {
+          "text": "下書きを保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/assessment",
+      "source": "ui/finish/14-物件評価・書類-通常-1440.svg",
+      "httpStatus": 200,
+      "title": "物件評価・書類",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "結果を確認",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "長期資金計画を開く",
+          "disabled": false
+        },
+        {
+          "text": "物件評価を保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/finance-conditions",
+      "source": "ui/finish/15-紹介銀行名・融資プラン共有-1440.svg",
+      "httpStatus": 200,
+      "title": "委託先・融資を設定",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "結果を確認",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "01 物件情報・費用",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02 委託先・融資",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "計算前提・シナリオ設定",
+          "href": "/v2/scenario-settings",
+          "kind": "content"
+        },
+        {
+          "text": "＋ 管理会社を登録",
+          "href": "/v2/companies",
+          "kind": "content"
+        },
+        {
+          "text": "対象物件を確認して会社条件を編集",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        },
+        {
+          "text": "01 物件情報・費用へ戻る",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画へ",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "同じ委託先の2物件への影響を確認して保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/maintenance",
+      "source": "ui/finish/16-旧メンテ予定-予定なし-1440.svg",
+      "httpStatus": 200,
+      "title": "メンテ計画を設定",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "結果を確認",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "01 物件情報・費用",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02 委託先・融資",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03 メンテ計画",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "共通設定を編集 →",
+          "href": "/v2/settings/maintenance-master",
+          "kind": "content"
+        },
+        {
+          "text": "キャンセル",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "融資・運用の詳細へ戻る",
+          "href": "/v2/financing",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "メンテ計画を保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/timeline",
+      "source": "ui/finish/【1440】17 運用と売却のタイミング.svg",
+      "httpStatus": 200,
+      "title": "運用と売却のタイミング",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Ftimeline",
+          "kind": "content"
+        },
+        {
+          "text": "運用・売却",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "月次一覧",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf",
+          "kind": "content"
+        },
+        {
+          "text": "NISA比較",
+          "href": "/v2/nisa",
+          "kind": "content"
+        },
+        {
+          "text": "この時期を売却条件へ",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "この時期を売却条件へ",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "この時期を売却条件へ",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "この時期を売却条件へ",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "現在の売却条件",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/annual",
+      "source": "ui/finish/【1440】18 年次の資産・収支一覧.svg",
+      "httpStatus": 200,
+      "title": "年次の資産・収支一覧",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fannual",
+          "kind": "content"
+        },
+        {
+          "text": "運用・売却",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "月次一覧",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf",
+          "kind": "content"
+        },
+        {
+          "text": "NISA比較",
+          "href": "/v2/nisa",
+          "kind": "content"
+        },
+        {
+          "text": "2027",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2028",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2029",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2030",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2031",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2032",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2033",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2034",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2035",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2036",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "2027年の月次を見る",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "BSを見る",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "PLを見る",
+          "href": "/v2/pl",
+          "kind": "content"
+        },
+        {
+          "text": "CFを見る",
+          "href": "/v2/cf",
+          "kind": "content"
+        },
+        {
+          "text": "税効果の明細",
+          "href": "/v2/tax-effects",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "表示列を選択",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/monthly",
+      "source": "ui/finish/【1440】19 月次の資産・収支一覧.svg",
+      "httpStatus": 200,
+      "title": "月次の資産・収支一覧",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fmonthly",
+          "kind": "content"
+        },
+        {
+          "text": "運用・売却",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "月次一覧",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf",
+          "kind": "content"
+        },
+        {
+          "text": "NISA比較",
+          "href": "/v2/nisa",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧へ戻る",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "家賃・支出の明細",
+          "href": "/v2/income-details",
+          "kind": "content"
+        },
+        {
+          "text": "毎月CFの計算根拠",
+          "href": "/v2/operating-basis",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/bs",
+      "source": "ui/finish/【1440】20 BS 貸借対照表.svg",
+      "httpStatus": 200,
+      "title": "BS 貸借対照表",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 物件のシミュレーション結果へ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "Excelコピー",
+          "href": "/v2/export?from=%2Fv2%2Fbs",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "融資条件・自己負担を確認",
+          "href": "/v2/financing",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "通常の保有年",
+          "disabled": false
+        },
+        {
+          "text": "購入初年",
+          "disabled": false
+        },
+        {
+          "text": "売却年",
+          "disabled": false
+        },
+        {
+          "text": "売却後の納税年",
+          "disabled": false
+        },
+        {
+          "text": "赤字・預金マイナス",
+          "disabled": false
+        },
+        {
+          "text": "積立・取崩し",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/pl",
+      "source": "ui/finish/【1440】21 PL 損益計算書.svg",
+      "httpStatus": 200,
+      "title": "PL 損益計算書",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 物件のシミュレーション結果へ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "Excelコピー",
+          "href": "/v2/export?from=%2Fv2%2Fpl",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "融資条件・自己負担を確認",
+          "href": "/v2/financing",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "通常の保有年",
+          "disabled": false
+        },
+        {
+          "text": "購入初年",
+          "disabled": false
+        },
+        {
+          "text": "売却年",
+          "disabled": false
+        },
+        {
+          "text": "売却後の納税年",
+          "disabled": false
+        },
+        {
+          "text": "赤字・預金マイナス",
+          "disabled": false
+        },
+        {
+          "text": "積立・取崩し",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/cf",
+      "source": "ui/finish/【1440】22 CF キャッシュフロー計算書.svg",
+      "httpStatus": 200,
+      "title": "CF キャッシュフロー計算書",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 物件のシミュレーション結果へ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "Excelコピー",
+          "href": "/v2/export?from=%2Fv2%2Fcf",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf?state=normal",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "融資条件・自己負担を確認",
+          "href": "/v2/financing",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "通常の保有年",
+          "disabled": false
+        },
+        {
+          "text": "購入初年",
+          "disabled": false
+        },
+        {
+          "text": "売却年",
+          "disabled": false
+        },
+        {
+          "text": "売却後の納税年",
+          "disabled": false
+        },
+        {
+          "text": "赤字・預金マイナス",
+          "disabled": false
+        },
+        {
+          "text": "積立・取崩し",
+          "disabled": false
+        },
+        {
+          "text": "ON",
+          "disabled": false
+        },
+        {
+          "text": "OFF",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/nisa",
+      "source": "ui/finish/【1440】25 NISAとの比較.svg",
+      "httpStatus": 200,
+      "title": "NISAと比較",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fnisa",
+          "kind": "content"
+        },
+        {
+          "text": "運用・売却",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次一覧",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "月次一覧",
+          "href": "/v2/monthly",
+          "kind": "content"
+        },
+        {
+          "text": "BS",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "PL",
+          "href": "/v2/pl",
+          "kind": "content"
+        },
+        {
+          "text": "CF",
+          "href": "/v2/cf",
+          "kind": "content"
+        },
+        {
+          "text": "NISA比較",
+          "href": "/v2/nisa",
+          "kind": "content"
+        },
+        {
+          "text": "共通のNISA利回りを編集",
+          "href": "/v2/settings",
+          "kind": "content"
+        },
+        {
+          "text": "悲観シナリオを確認",
+          "href": "/v2/scenario-settings",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/income-details",
+      "source": "ui/finish/【1440】23 家賃収入と支出の明細.svg",
+      "httpStatus": 200,
+      "title": "家賃収入と支出の明細",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "月額平均",
+          "disabled": false
+        },
+        {
+          "text": "年額",
+          "disabled": false
+        },
+        {
+          "text": "月ごとの支払予定",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/scenario-settings",
+      "source": "ui/finish/24-通常・登録条件参照と予測別入力-1440.svg",
+      "httpStatus": 200,
+      "title": "計算前提・シナリオ設定",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスの結果に戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報で編集 →",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "委託先・融資で編集 →",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "委託先・融資で編集 →",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "共通設定で編集 →",
+          "href": "/v2/settings#cost-schedule",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "この期間を削除",
+          "disabled": false
+        },
+        {
+          "text": "この期間の適用結果を確認",
+          "disabled": false
+        },
+        {
+          "text": "＋ 家賃の期間を追加",
+          "disabled": false
+        },
+        {
+          "text": "この期間を削除",
+          "disabled": false
+        },
+        {
+          "text": "この期間の適用結果を確認",
+          "disabled": false
+        },
+        {
+          "text": "＋ 金利の期間を追加",
+          "disabled": false
+        },
+        {
+          "text": "変更を破棄",
+          "disabled": false
+        },
+        {
+          "text": "悲観シナリオに保存して再計算",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/operating-basis",
+      "source": "ui/finish/【1440】26 毎月CF・運営費用の根拠.svg",
+      "httpStatus": 200,
+      "title": "毎月CF・運営費用の計算根拠",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/tax-effects",
+      "source": "ui/finish/【1440】27 初年度・翌年の税効果.svg",
+      "httpStatus": 200,
+      "title": "取得初年度・翌年の税効果",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "費用内訳",
+          "href": "/v2/operating-basis",
+          "kind": "content"
+        },
+        {
+          "text": "償却設定",
+          "href": "/v2/depreciation",
+          "kind": "content"
+        },
+        {
+          "text": "共通の収入・控除を確認",
+          "href": "/v2/settings",
+          "kind": "content"
+        },
+        {
+          "text": "減価償却の内訳",
+          "href": "/v2/depreciation",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/sale-basis",
+      "source": "ui/finish/【1440】28 売却手取り・総損益の根拠.svg",
+      "httpStatus": 200,
+      "title": "売却手取り・総損益の計算根拠",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "この参考価格の反映を確認",
+          "href": "/v2/sale-reference/confirm",
+          "kind": "content"
+        },
+        {
+          "text": "地域モデル参考価格へ",
+          "href": "/v2/sale-reference",
+          "kind": "content"
+        },
+        {
+          "text": "売却年月・価格を変更",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/depreciation",
+      "source": "ui/finish/29-土地建物-通常入力-1440.svg",
+      "httpStatus": 200,
+      "title": "土地・建物評価と減価償却",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報で建築年月・構造を編集 →",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報へ戻る",
+          "href": "/v2/conditions",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "この物件に保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/renewal-costs",
+      "source": "ui/finish/30-共通費用参照・固定更新料・18か月-1440.svg",
+      "httpStatus": 200,
+      "title": "更新料・募集・退去費用",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 中野レジデンスへ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "管理会社の共通条件を確認・編集 →",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        },
+        {
+          "text": "32 管理会社の共通条件で費目を編集 →",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        },
+        {
+          "text": "物件情報へ戻る",
+          "href": "/v2/conditions",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "この物件の更新条件を保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/companies",
+      "source": "ui/finish/【1440】31 管理会社一覧.svg",
+      "httpStatus": 200,
+      "title": "管理会社",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通条件を編集",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        },
+        {
+          "text": "共通条件を編集",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "＋ 管理会社を登録",
+          "disabled": false
+        },
+        {
+          "text": "会社名で検索",
+          "disabled": false
+        },
+        {
+          "text": "管理会社を登録",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/companies/edit",
+      "source": "ui/finish/32-会社費用全項目・割合方式-1440.svg",
+      "httpStatus": 200,
+      "title": "青葉プロパティの共通条件を編集",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "変更を破棄して戻る",
+          "href": "/v2/companies",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "会社共通条件を保存",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "route": "/v2/settings",
+      "source": "ui/finish/33-費用改定の共有範囲と保存前確認-1440.svg",
+      "httpStatus": 200,
+      "title": "共通設定",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通メンテ対象マスターを開く",
+          "href": "/v2/settings/maintenance-master",
+          "kind": "content"
+        },
+        {
+          "text": "変更を破棄",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "この期間を削除",
+          "disabled": false
+        },
+        {
+          "text": "この期間の適用結果を確認",
+          "disabled": false
+        },
+        {
+          "text": "＋ 費用インフレの期間を追加",
+          "disabled": false
+        },
+        {
+          "text": "3物件への影響を確認して保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/settings/maintenance-master",
+      "source": "ui/finish/34 共通メンテ対象マスター · 1440.svg",
+      "httpStatus": 200,
+      "title": "全物件共通のメンテ対象・時期・単価",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 物件のメンテ計画へ戻る",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "物件のメンテ計画へ戻る",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "＋ メンテ対象を追加",
+          "disabled": false
+        },
+        {
+          "text": "共通設定を保存",
+          "disabled": false
+        },
+        {
+          "text": "キャンセル",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/compare/cashflow",
+      "source": "ui/finish/【1440】35 物件比較 収支・売却.svg",
+      "httpStatus": 200,
+      "title": "物件比較 / 収支・売却",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 登録物件へ戻る",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "主要指標",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "収支・売却",
+          "href": "/v2/compare/cashflow",
+          "kind": "content"
+        },
+        {
+          "text": "融資・評価",
+          "href": "/v2/compare/financing",
+          "kind": "content"
+        },
+        {
+          "text": "検索・表示列",
+          "href": "/v2/compare/settings",
+          "kind": "content"
+        },
+        {
+          "text": "＋ 物件を登録",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "選択した3件を購入計画へ追加",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fcompare%2Fcashflow",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/compare/financing",
+      "source": "ui/finish/【1440】36 物件比較 融資・評価.svg",
+      "httpStatus": 200,
+      "title": "物件比較 / 融資・評価",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 登録物件へ戻る",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "主要指標",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "収支・売却",
+          "href": "/v2/compare/cashflow",
+          "kind": "content"
+        },
+        {
+          "text": "融資・評価",
+          "href": "/v2/compare/financing",
+          "kind": "content"
+        },
+        {
+          "text": "検索・表示列",
+          "href": "/v2/compare/settings",
+          "kind": "content"
+        },
+        {
+          "text": "＋ 物件を登録",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "中野レジデンス",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "4 / 6",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "三軒茶屋ハイツ",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "3 / 6",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "大宮ガーデン",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "4 / 6",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "中野の評価・書類を確認",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "中野の融資条件を編集",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/compare/settings",
+      "source": "ui/finish/【1440】37 物件検索・表示列設定.svg",
+      "httpStatus": 200,
+      "title": "物件の検索・表示列",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 登録物件へ戻る",
+          "href": "/v2/compare",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "標準の列に戻す",
+          "disabled": false
+        },
+        {
+          "text": "検索・表示列を適用",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/property-actions",
+      "source": "ui/finish/【1440】39 物件の複製・削除.svg",
+      "httpStatus": 200,
+      "title": "中野レジデンスの操作",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 登録物件へ戻る",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画への影響を確認",
+          "href": "/v2/purchase-plan/property",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "複製して条件を編集",
+          "disabled": false
+        },
+        {
+          "text": "物件を削除",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/plans",
+      "source": "ui/finish/【1440】40 購入プランの管理.svg",
+      "httpStatus": 200,
+      "title": "購入プランを管理",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "開く",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "開く",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "開く",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "＋ 新規プラン",
+          "disabled": false
+        },
+        {
+          "text": "現在のプランを複製",
+          "disabled": false
+        },
+        {
+          "text": "複製",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "複製",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "複製",
+          "disabled": false
+        },
+        {
+          "text": "削除",
+          "disabled": false
+        },
+        {
+          "text": "別プランとして保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/property",
+      "source": "ui/finish/【1440】41 購入計画の物件条件.svg",
+      "httpStatus": 200,
+      "title": "購入計画の物件条件",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "個別シミュレーションを確認",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "プランから外す",
+          "disabled": false
+        },
+        {
+          "text": "この計画に保存",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/transfers",
+      "source": "ui/finish/42-原資の異なる複数設定-1440.svg",
+      "httpStatus": 200,
+      "title": "繰上返済・物件間の資金充当",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "購入・売却の予定を確認 →",
+          "href": "/v2/purchase-plan#purchase-schedule",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画へ戻る",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "繰上返済1を削除",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "繰上返済2を削除",
+          "disabled": false
+        },
+        {
+          "text": "繰上返済3を削除",
+          "disabled": false
+        },
+        {
+          "text": "＋ 繰上返済を追加",
+          "disabled": false
+        },
+        {
+          "text": "この購入計画に保存",
+          "disabled": false
+        },
+        {
+          "text": "キャンセル",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/repayment-comparison",
+      "source": "ui/finish/【1440】43 繰上返済あり・なし比較.svg",
+      "httpStatus": 200,
+      "title": "繰上返済あり・なしで比較",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "CF比較",
+          "href": "/v2/purchase-plan/repayment-comparison",
+          "kind": "content"
+        },
+        {
+          "text": "年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "拠出内訳",
+          "href": "/v2/purchase-plan/contributions",
+          "kind": "content"
+        },
+        {
+          "text": "変更履歴",
+          "href": "/v2/purchase-plan/history",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Frepayment-comparison",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/statements",
+      "source": "ui/finish/【1440】44 購入計画の年次・財務明細.svg",
+      "httpStatus": 200,
+      "title": "購入計画の年次・財務明細",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "Excelコピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fstatements",
+          "kind": "content"
+        },
+        {
+          "text": "Excel用にコピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fstatements",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "通常の保有年",
+          "disabled": false
+        },
+        {
+          "text": "購入初年",
+          "disabled": false
+        },
+        {
+          "text": "売却年",
+          "disabled": false
+        },
+        {
+          "text": "売却後の納税年",
+          "disabled": false
+        },
+        {
+          "text": "赤字・預金マイナス",
+          "disabled": false
+        },
+        {
+          "text": "積立・取崩し",
+          "disabled": false
+        },
+        {
+          "text": "0円の項目を表示：ON",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/contributions",
+      "source": "ui/finish/【1440】45 オーナー拠出の内訳.svg",
+      "httpStatus": 200,
+      "title": "オーナー拠出と物件間充当の内訳",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "CF比較",
+          "href": "/v2/purchase-plan/repayment-comparison",
+          "kind": "content"
+        },
+        {
+          "text": "年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "拠出内訳",
+          "href": "/v2/purchase-plan/contributions",
+          "kind": "content"
+        },
+        {
+          "text": "変更履歴",
+          "href": "/v2/purchase-plan/history",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fcontributions",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/purchase-plan/history",
+      "source": "ui/finish/【1440】46 購入計画の変更履歴.svg",
+      "httpStatus": 200,
+      "title": "購入計画の変更履歴",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 購入計画へ戻る / 段階購入・3物件プラン",
+          "href": "/v2/purchase-plan",
+          "kind": "content"
+        },
+        {
+          "text": "CF比較",
+          "href": "/v2/purchase-plan/repayment-comparison",
+          "kind": "content"
+        },
+        {
+          "text": "年次・財務明細",
+          "href": "/v2/purchase-plan/statements",
+          "kind": "content"
+        },
+        {
+          "text": "拠出内訳",
+          "href": "/v2/purchase-plan/contributions",
+          "kind": "content"
+        },
+        {
+          "text": "変更履歴",
+          "href": "/v2/purchase-plan/history",
+          "kind": "content"
+        },
+        {
+          "text": "出力・コピー",
+          "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fhistory",
+          "kind": "content"
+        },
+        {
+          "text": "充当の計算根拠",
+          "href": "/v2/purchase-plan/transfers",
+          "kind": "content"
+        },
+        {
+          "text": "この時点を別プランとして複製",
+          "href": "/v2/purchase-plan/plans",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "残債を再計算・詳細",
+          "disabled": false
+        },
+        {
+          "text": "CF・手取りを再計算",
+          "disabled": false
+        },
+        {
+          "text": "現金拠出のみ変更",
+          "disabled": false
+        },
+        {
+          "text": "プラン作成",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/export",
+      "source": "ui/finish/【1440】47 Excelコピー・PDF出力.svg",
+      "httpStatus": 200,
+      "title": "Excelコピー・PDF出力",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 元の画面へ戻る",
+          "href": "/v2",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "Excel用にコピー",
+          "disabled": false
+        },
+        {
+          "text": "PDFを出力",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/help",
+      "source": "ui/finish/【1440】48 使い方・ヘルプ.svg",
+      "httpStatus": 200,
+      "title": "使い方・ヘルプ",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 元の画面へ戻る",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "01物件を登録価格・家賃・建築年月などを入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "02条件を整える融資・管理会社・メンテを設定",
+          "href": "/v2/finance-conditions",
+          "kind": "content"
+        },
+        {
+          "text": "03要点を確認月々の手残り・税効果・売却を確認",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "04比較して計画へ物件と購入・売却時期を比べる",
+          "href": "/v2/compare",
+          "kind": "content"
+        },
+        {
+          "text": "毎月CFの計算根拠",
+          "href": "/v2/operating-basis",
+          "kind": "content"
+        },
+        {
+          "text": "税効果の詳細",
+          "href": "/v2/tax-effects",
+          "kind": "content"
+        },
+        {
+          "text": "メンテ計画",
+          "href": "/v2/maintenance",
+          "kind": "content"
+        },
+        {
+          "text": "地域モデルの参考価格",
+          "href": "/v2/sale-reference",
+          "kind": "content"
+        },
+        {
+          "text": "購入計画の物件条件",
+          "href": "/v2/purchase-plan/property",
+          "kind": "content"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "content"
+        },
+        {
+          "text": "管理会社の条件",
+          "href": "/v2/companies/edit",
+          "kind": "content"
+        },
+        {
+          "text": "比較用の現在の画面を開く →",
+          "href": "/",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/document-preview",
+      "source": "ui/finish/【1440】49 確認書類のプレビュー.svg",
+      "httpStatus": 200,
+      "title": "確認書類のプレビュー",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "← 元の画面へ戻る",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類へ戻る",
+          "href": "/v2/assessment",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "確認状況を保存",
+          "disabled": false
+        },
+        {
+          "text": "資料を選択",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/sale-reference/confirm",
+      "source": "ui/finish/【1440】50 参考価格の反映確認.svg",
+      "httpStatus": 200,
+      "title": "参考価格を確認してから、売却条件へ",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "キャンセル",
+          "disabled": false
+        },
+        {
+          "text": "反映して再計算",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "route": "/v2/sale-applied",
+      "source": "ui/finish/【1440】51 参考価格の反映後.svg",
+      "httpStatus": 200,
+      "title": "中野レジデンス区分マンション",
+      "links": [
+        {
+          "text": "rei.",
+          "href": "/v2",
+          "kind": "header"
+        },
+        {
+          "text": "使い方・ヘルプ",
+          "href": "/v2/help",
+          "kind": "header"
+        },
+        {
+          "text": "登録物件",
+          "href": "/v2",
+          "kind": "sidebar"
+        },
+        {
+          "text": "物件を比較",
+          "href": "/v2/compare",
+          "kind": "sidebar"
+        },
+        {
+          "text": "購入計画",
+          "href": "/v2/purchase-plan",
+          "kind": "sidebar"
+        },
+        {
+          "text": "管理会社",
+          "href": "/v2/companies",
+          "kind": "sidebar"
+        },
+        {
+          "text": "共通設定",
+          "href": "/v2/settings",
+          "kind": "sidebar"
+        },
+        {
+          "text": "Excel用コピー",
+          "href": "/v2/export?from=%2Fv2%2Fsale-applied",
+          "kind": "content"
+        },
+        {
+          "text": "PDF出力",
+          "href": "/v2/export?from=%2Fv2%2Fsale-applied",
+          "kind": "content"
+        },
+        {
+          "text": "シミュレーション結果",
+          "href": "/v2",
+          "kind": "content"
+        },
+        {
+          "text": "条件を入力",
+          "href": "/v2/conditions",
+          "kind": "content"
+        },
+        {
+          "text": "物件評価・書類",
+          "href": "/v2/assessment",
+          "kind": "content"
+        },
+        {
+          "text": "運営費用の内訳・計算根拠を見る →",
+          "href": "/v2/operating-basis",
+          "kind": "content"
+        },
+        {
+          "text": "翌年の税効果・計算根拠を見る →",
+          "href": "/v2/tax-effects",
+          "kind": "content"
+        },
+        {
+          "text": "月次・年次の明細を見る →",
+          "href": "/v2/timeline",
+          "kind": "content"
+        },
+        {
+          "text": "年次 / 月次一覧 ↗",
+          "href": "/v2/annual",
+          "kind": "content"
+        },
+        {
+          "text": "BS / PL / CF ↗",
+          "href": "/v2/bs",
+          "kind": "content"
+        },
+        {
+          "text": "家賃・支出の明細 ↗",
+          "href": "/v2/income-details",
+          "kind": "content"
+        },
+        {
+          "text": "計算前提 ↗",
+          "href": "/v2/scenario-settings",
+          "kind": "content"
+        },
+        {
+          "text": "参考価格を見る・モデル詳細 →",
+          "href": "/v2/sale-reference",
+          "kind": "content"
+        },
+        {
+          "text": "総損益 +166万円 / 根拠を見る →",
+          "href": "/v2/sale-basis",
+          "kind": "content"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "個人ワークスペース⌄",
+          "disabled": false
+        },
+        {
+          "text": "悲観",
+          "disabled": false
+        },
+        {
+          "text": "標準",
+          "disabled": false
+        },
+        {
+          "text": "楽観",
+          "disabled": false
+        },
+        {
+          "text": "累計CF",
+          "disabled": false
+        },
+        {
+          "text": "年間CF",
+          "disabled": false
+        },
+        {
+          "text": "年末売却時の総損益",
+          "disabled": false
+        },
+        {
+          "text": "NISAと比較",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "disabled": false
+        },
+        {
+          "text": "売却条件を再計算",
+          "disabled": false
+        },
+        {
+          "text": "反映を取り消す",
+          "disabled": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "/v2",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/export",
+      "label": "Excel用コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/export",
+      "label": "PDF出力",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/operating-basis",
+      "label": "運営費用の内訳・計算根拠を見る →",
+      "kind": "content",
+      "href": "/v2/operating-basis"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/tax-effects",
+      "label": "翌年の税効果・計算根拠を見る →",
+      "kind": "content",
+      "href": "/v2/tax-effects"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/timeline",
+      "label": "月次・年次の明細を見る →",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/annual",
+      "label": "年次 / 月次一覧 ↗",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/bs",
+      "label": "BS / PL / CF ↗",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/income-details",
+      "label": "家賃・支出の明細 ↗",
+      "kind": "content",
+      "href": "/v2/income-details"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/scenario-settings",
+      "label": "計算前提 ↗",
+      "kind": "content",
+      "href": "/v2/scenario-settings"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/sale-reference",
+      "label": "参考価格を見る・モデル詳細 →",
+      "kind": "content",
+      "href": "/v2/sale-reference"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/sale-basis",
+      "label": "総損益 +236万円 / 根拠を見る →",
+      "kind": "content",
+      "href": "/v2/sale-basis"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2",
+      "label": "結果を確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/conditions",
+      "label": "01 物件情報・費用",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/finance-conditions",
+      "label": "02 委託先・融資",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/depreciation",
+      "label": "取得年・償却方式・経費算入を29で確認 →",
+      "kind": "content",
+      "href": "/v2/depreciation"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/depreciation",
+      "label": "税務詳細で確認・編集 →",
+      "kind": "content",
+      "href": "/v2/depreciation"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/finance-conditions",
+      "label": "次へ：委託先・融資",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/finance-conditions",
+      "label": "02 委託先・融資 →",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画 →",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/finance-conditions",
+      "label": "変更範囲を確認して編集 →",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/depreciation",
+      "label": "土地・建物評価と減価償却",
+      "kind": "content",
+      "href": "/v2/depreciation"
+    },
+    {
+      "from": "/v2/conditions",
+      "to": "/v2/renewal-costs",
+      "label": "更新料・募集・退去費用",
+      "kind": "content",
+      "href": "/v2/renewal-costs"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/conditions",
+      "label": "＋ 物件を登録",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/conditions",
+      "label": "条件を編集",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2",
+      "label": "結果を見る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/property-actions",
+      "label": "…",
+      "kind": "content",
+      "href": "/v2/property-actions"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画に追加",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/assessment",
+      "label": "評価・書類・懸念事項を確認 →",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/compare/settings",
+      "label": "検索・表示列の詳細設定",
+      "kind": "content",
+      "href": "/v2/compare/settings"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/export",
+      "label": "Excel用コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/export",
+      "label": "PDF出力",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/plans",
+      "label": "＋ 新規",
+      "kind": "content",
+      "href": "/v2/purchase-plan/plans"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/plans",
+      "label": "複製",
+      "kind": "content",
+      "href": "/v2/purchase-plan/plans"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/property",
+      "label": "購入計画の物件条件を詳しく編集 →",
+      "kind": "content",
+      "href": "/v2/purchase-plan/property"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2",
+      "label": "個別シミュレーションを開く ↗",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/transfers",
+      "label": "繰上返済の設定を編集 →",
+      "kind": "content",
+      "href": "/v2/purchase-plan/transfers"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/statements",
+      "label": "年次一覧 ↗",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/statements",
+      "label": "BS / PL / CF ↗",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/transfers",
+      "label": "充当額・計算根拠 ↗",
+      "kind": "content",
+      "href": "/v2/purchase-plan/transfers"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/contributions",
+      "label": "拠出の内訳 ↗",
+      "kind": "content",
+      "href": "/v2/purchase-plan/contributions"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/history",
+      "label": "条件の変更履歴 ↗",
+      "kind": "content",
+      "href": "/v2/purchase-plan/history"
+    },
+    {
+      "from": "/v2/sale-reference",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-reference",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/sale-reference",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-reference",
+      "to": "/v2/sale-basis",
+      "label": "利回り維持価格の根拠を見る",
+      "kind": "content",
+      "href": "/v2/sale-basis"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/conditions",
+      "label": "01 物件情報・費用",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/finance-conditions",
+      "label": "02 委託先・融資",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/conditions",
+      "label": "物件情報に戻って入力する →",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/maintenance",
+      "label": "メンテ計画の詳細設定へ →",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/financing",
+      "to": "/v2/conditions",
+      "label": "物件情報へ戻る",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2",
+      "label": "結果を確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/assessment",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2",
+      "label": "結果を確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/conditions",
+      "label": "01 物件情報・費用",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/finance-conditions",
+      "label": "02 委託先・融資",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/scenario-settings",
+      "label": "計算前提・シナリオ設定",
+      "kind": "content",
+      "href": "/v2/scenario-settings"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/companies",
+      "label": "＋ 管理会社を登録",
+      "kind": "content",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/companies/edit",
+      "label": "対象物件を確認して会社条件を編集",
+      "kind": "content",
+      "href": "/v2/companies/edit"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/conditions",
+      "label": "01 物件情報・費用へ戻る",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/finance-conditions",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画へ",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2",
+      "label": "結果を確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/conditions",
+      "label": "01 物件情報・費用",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/finance-conditions",
+      "label": "02 委託先・融資",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/maintenance",
+      "label": "03 メンテ計画",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/settings/maintenance-master",
+      "label": "共通設定を編集 →",
+      "kind": "content",
+      "href": "/v2/settings/maintenance-master"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/finance-conditions",
+      "label": "キャンセル",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/maintenance",
+      "to": "/v2/financing",
+      "label": "融資・運用の詳細へ戻る",
+      "kind": "content",
+      "href": "/v2/financing"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Ftimeline"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/timeline",
+      "label": "運用・売却",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/annual",
+      "label": "年次一覧",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/monthly",
+      "label": "月次一覧",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/nisa",
+      "label": "NISA比較",
+      "kind": "content",
+      "href": "/v2/nisa"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2",
+      "label": "この時期を売却条件へ",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2",
+      "label": "現在の売却条件",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fannual"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/timeline",
+      "label": "運用・売却",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/annual",
+      "label": "年次一覧",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "月次一覧",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/nisa",
+      "label": "NISA比較",
+      "kind": "content",
+      "href": "/v2/nisa"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2027",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2028",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2029",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2030",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2031",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2032",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2033",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2034",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2035",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2036",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/monthly",
+      "label": "2027年の月次を見る",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/bs",
+      "label": "BSを見る",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/pl",
+      "label": "PLを見る",
+      "kind": "content",
+      "href": "/v2/pl"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/cf",
+      "label": "CFを見る",
+      "kind": "content",
+      "href": "/v2/cf"
+    },
+    {
+      "from": "/v2/annual",
+      "to": "/v2/tax-effects",
+      "label": "税効果の明細",
+      "kind": "content",
+      "href": "/v2/tax-effects"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fmonthly"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/timeline",
+      "label": "運用・売却",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/annual",
+      "label": "年次一覧",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/monthly",
+      "label": "月次一覧",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/nisa",
+      "label": "NISA比較",
+      "kind": "content",
+      "href": "/v2/nisa"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/annual",
+      "label": "年次一覧へ戻る",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/income-details",
+      "label": "家賃・支出の明細",
+      "kind": "content",
+      "href": "/v2/income-details"
+    },
+    {
+      "from": "/v2/monthly",
+      "to": "/v2/operating-basis",
+      "label": "毎月CFの計算根拠",
+      "kind": "content",
+      "href": "/v2/operating-basis"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2",
+      "label": "← 物件のシミュレーション結果へ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/export",
+      "label": "Excelコピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fbs"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs?state=normal"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl?state=normal"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf?state=normal"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/purchase-plan/statements",
+      "label": "購入計画の年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/bs",
+      "to": "/v2/financing",
+      "label": "融資条件・自己負担を確認",
+      "kind": "content",
+      "href": "/v2/financing"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2",
+      "label": "← 物件のシミュレーション結果へ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/export",
+      "label": "Excelコピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpl"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs?state=normal"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl?state=normal"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf?state=normal"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/purchase-plan/statements",
+      "label": "購入計画の年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/pl",
+      "to": "/v2/financing",
+      "label": "融資条件・自己負担を確認",
+      "kind": "content",
+      "href": "/v2/financing"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2",
+      "label": "← 物件のシミュレーション結果へ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/export",
+      "label": "Excelコピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fcf"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs?state=normal"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl?state=normal"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf?state=normal"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/purchase-plan/statements",
+      "label": "購入計画の年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/cf",
+      "to": "/v2/financing",
+      "label": "融資条件・自己負担を確認",
+      "kind": "content",
+      "href": "/v2/financing"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fnisa"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/timeline",
+      "label": "運用・売却",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/annual",
+      "label": "年次一覧",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/monthly",
+      "label": "月次一覧",
+      "kind": "content",
+      "href": "/v2/monthly"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/bs",
+      "label": "BS",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/pl",
+      "label": "PL",
+      "kind": "content",
+      "href": "/v2/pl"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/cf",
+      "label": "CF",
+      "kind": "content",
+      "href": "/v2/cf"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/nisa",
+      "label": "NISA比較",
+      "kind": "content",
+      "href": "/v2/nisa"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/settings",
+      "label": "共通のNISA利回りを編集",
+      "kind": "content",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/nisa",
+      "to": "/v2/scenario-settings",
+      "label": "悲観シナリオを確認",
+      "kind": "content",
+      "href": "/v2/scenario-settings"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/income-details",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2",
+      "label": "← 中野レジデンスの結果に戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/conditions",
+      "label": "物件情報で編集 →",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/finance-conditions",
+      "label": "委託先・融資で編集 →",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/scenario-settings",
+      "to": "/v2/settings",
+      "label": "共通設定で編集 →",
+      "kind": "content",
+      "href": "/v2/settings#cost-schedule"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/operating-basis",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/operating-basis",
+      "label": "費用内訳",
+      "kind": "content",
+      "href": "/v2/operating-basis"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/depreciation",
+      "label": "償却設定",
+      "kind": "content",
+      "href": "/v2/depreciation"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/settings",
+      "label": "共通の収入・控除を確認",
+      "kind": "content",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/tax-effects",
+      "to": "/v2/depreciation",
+      "label": "減価償却の内訳",
+      "kind": "content",
+      "href": "/v2/depreciation"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/sale-reference/confirm",
+      "label": "この参考価格の反映を確認",
+      "kind": "content",
+      "href": "/v2/sale-reference/confirm"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2/sale-reference",
+      "label": "地域モデル参考価格へ",
+      "kind": "content",
+      "href": "/v2/sale-reference"
+    },
+    {
+      "from": "/v2/sale-basis",
+      "to": "/v2",
+      "label": "売却年月・価格を変更",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/conditions",
+      "label": "物件情報で建築年月・構造を編集 →",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/depreciation",
+      "to": "/v2/conditions",
+      "label": "物件情報へ戻る",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2",
+      "label": "← 中野レジデンスへ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/companies/edit",
+      "label": "管理会社の共通条件を確認・編集 →",
+      "kind": "content",
+      "href": "/v2/companies/edit"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/companies/edit",
+      "label": "32 管理会社の共通条件で費目を編集 →",
+      "kind": "content",
+      "href": "/v2/companies/edit"
+    },
+    {
+      "from": "/v2/renewal-costs",
+      "to": "/v2/conditions",
+      "label": "物件情報へ戻る",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/companies",
+      "to": "/v2/companies/edit",
+      "label": "共通条件を編集",
+      "kind": "content",
+      "href": "/v2/companies/edit"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/companies/edit",
+      "to": "/v2/companies",
+      "label": "変更を破棄して戻る",
+      "kind": "content",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2/settings/maintenance-master",
+      "label": "共通メンテ対象マスターを開く",
+      "kind": "content",
+      "href": "/v2/settings/maintenance-master"
+    },
+    {
+      "from": "/v2/settings",
+      "to": "/v2",
+      "label": "変更を破棄",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/maintenance",
+      "label": "← 物件のメンテ計画へ戻る",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/settings/maintenance-master",
+      "to": "/v2/maintenance",
+      "label": "物件のメンテ計画へ戻る",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare",
+      "label": "← 登録物件へ戻る",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare",
+      "label": "主要指標",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare/cashflow",
+      "label": "収支・売却",
+      "kind": "content",
+      "href": "/v2/compare/cashflow"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare/financing",
+      "label": "融資・評価",
+      "kind": "content",
+      "href": "/v2/compare/financing"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/compare/settings",
+      "label": "検索・表示列",
+      "kind": "content",
+      "href": "/v2/compare/settings"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/conditions",
+      "label": "＋ 物件を登録",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/purchase-plan",
+      "label": "選択した3件を購入計画へ追加",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare/cashflow",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fcompare%2Fcashflow"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare",
+      "label": "← 登録物件へ戻る",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare",
+      "label": "主要指標",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare/cashflow",
+      "label": "収支・売却",
+      "kind": "content",
+      "href": "/v2/compare/cashflow"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare/financing",
+      "label": "融資・評価",
+      "kind": "content",
+      "href": "/v2/compare/financing"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/compare/settings",
+      "label": "検索・表示列",
+      "kind": "content",
+      "href": "/v2/compare/settings"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/conditions",
+      "label": "＋ 物件を登録",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/finance-conditions",
+      "label": "中野レジデンス",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/assessment",
+      "label": "4 / 6",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/finance-conditions",
+      "label": "三軒茶屋ハイツ",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/assessment",
+      "label": "3 / 6",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/finance-conditions",
+      "label": "大宮ガーデン",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/assessment",
+      "label": "中野の評価・書類を確認",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/compare/financing",
+      "to": "/v2/finance-conditions",
+      "label": "中野の融資条件を編集",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/compare/settings",
+      "to": "/v2/compare",
+      "label": "← 登録物件へ戻る",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/compare",
+      "label": "← 登録物件へ戻る",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/property-actions",
+      "to": "/v2/purchase-plan/property",
+      "label": "購入計画への影響を確認",
+      "kind": "content",
+      "href": "/v2/purchase-plan/property"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/plans",
+      "to": "/v2/purchase-plan",
+      "label": "開く",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/property",
+      "to": "/v2",
+      "label": "個別シミュレーションを確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/purchase-plan",
+      "label": "購入・売却の予定を確認 →",
+      "kind": "content",
+      "href": "/v2/purchase-plan#purchase-schedule"
+    },
+    {
+      "from": "/v2/purchase-plan/transfers",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画へ戻る",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan/repayment-comparison",
+      "label": "CF比較",
+      "kind": "content",
+      "href": "/v2/purchase-plan/repayment-comparison"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan/statements",
+      "label": "年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan/contributions",
+      "label": "拠出内訳",
+      "kind": "content",
+      "href": "/v2/purchase-plan/contributions"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/purchase-plan/history",
+      "label": "変更履歴",
+      "kind": "content",
+      "href": "/v2/purchase-plan/history"
+    },
+    {
+      "from": "/v2/purchase-plan/repayment-comparison",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Frepayment-comparison"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/export",
+      "label": "Excelコピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fstatements"
+    },
+    {
+      "from": "/v2/purchase-plan/statements",
+      "to": "/v2/export",
+      "label": "Excel用にコピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fstatements"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan/repayment-comparison",
+      "label": "CF比較",
+      "kind": "content",
+      "href": "/v2/purchase-plan/repayment-comparison"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan/statements",
+      "label": "年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan/contributions",
+      "label": "拠出内訳",
+      "kind": "content",
+      "href": "/v2/purchase-plan/contributions"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/purchase-plan/history",
+      "label": "変更履歴",
+      "kind": "content",
+      "href": "/v2/purchase-plan/history"
+    },
+    {
+      "from": "/v2/purchase-plan/contributions",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fcontributions"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan",
+      "label": "← 購入計画へ戻る / 段階購入・3物件プラン",
+      "kind": "content",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/repayment-comparison",
+      "label": "CF比較",
+      "kind": "content",
+      "href": "/v2/purchase-plan/repayment-comparison"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/statements",
+      "label": "年次・財務明細",
+      "kind": "content",
+      "href": "/v2/purchase-plan/statements"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/contributions",
+      "label": "拠出内訳",
+      "kind": "content",
+      "href": "/v2/purchase-plan/contributions"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/history",
+      "label": "変更履歴",
+      "kind": "content",
+      "href": "/v2/purchase-plan/history"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/export",
+      "label": "出力・コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fpurchase-plan%2Fhistory"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/transfers",
+      "label": "充当の計算根拠",
+      "kind": "content",
+      "href": "/v2/purchase-plan/transfers"
+    },
+    {
+      "from": "/v2/purchase-plan/history",
+      "to": "/v2/purchase-plan/plans",
+      "label": "この時点を別プランとして複製",
+      "kind": "content",
+      "href": "/v2/purchase-plan/plans"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/export",
+      "to": "/v2",
+      "label": "← 元の画面へ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2",
+      "label": "← 元の画面へ戻る",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/conditions",
+      "label": "01物件を登録価格・家賃・建築年月などを入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/finance-conditions",
+      "label": "02条件を整える融資・管理会社・メンテを設定",
+      "kind": "content",
+      "href": "/v2/finance-conditions"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2",
+      "label": "03要点を確認月々の手残り・税効果・売却を確認",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/compare",
+      "label": "04比較して計画へ物件と購入・売却時期を比べる",
+      "kind": "content",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/operating-basis",
+      "label": "毎月CFの計算根拠",
+      "kind": "content",
+      "href": "/v2/operating-basis"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/tax-effects",
+      "label": "税効果の詳細",
+      "kind": "content",
+      "href": "/v2/tax-effects"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/maintenance",
+      "label": "メンテ計画",
+      "kind": "content",
+      "href": "/v2/maintenance"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/sale-reference",
+      "label": "地域モデルの参考価格",
+      "kind": "content",
+      "href": "/v2/sale-reference"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/purchase-plan/property",
+      "label": "購入計画の物件条件",
+      "kind": "content",
+      "href": "/v2/purchase-plan/property"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "content",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/v2/companies/edit",
+      "label": "管理会社の条件",
+      "kind": "content",
+      "href": "/v2/companies/edit"
+    },
+    {
+      "from": "/v2/help",
+      "to": "/",
+      "label": "比較用の現在の画面を開く →",
+      "kind": "content",
+      "href": "/"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/assessment",
+      "label": "← 元の画面へ戻る",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/document-preview",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類へ戻る",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/sale-reference/confirm",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-reference/confirm",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2",
+      "label": "rei.",
+      "kind": "header",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/help",
+      "label": "使い方・ヘルプ",
+      "kind": "header",
+      "href": "/v2/help"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2",
+      "label": "登録物件",
+      "kind": "sidebar",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/compare",
+      "label": "物件を比較",
+      "kind": "sidebar",
+      "href": "/v2/compare"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/purchase-plan",
+      "label": "購入計画",
+      "kind": "sidebar",
+      "href": "/v2/purchase-plan"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/companies",
+      "label": "管理会社",
+      "kind": "sidebar",
+      "href": "/v2/companies"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/settings",
+      "label": "共通設定",
+      "kind": "sidebar",
+      "href": "/v2/settings"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/export",
+      "label": "Excel用コピー",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fsale-applied"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/export",
+      "label": "PDF出力",
+      "kind": "content",
+      "href": "/v2/export?from=%2Fv2%2Fsale-applied"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2",
+      "label": "シミュレーション結果",
+      "kind": "content",
+      "href": "/v2"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/conditions",
+      "label": "条件を入力",
+      "kind": "content",
+      "href": "/v2/conditions"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/assessment",
+      "label": "物件評価・書類",
+      "kind": "content",
+      "href": "/v2/assessment"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/operating-basis",
+      "label": "運営費用の内訳・計算根拠を見る →",
+      "kind": "content",
+      "href": "/v2/operating-basis"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/tax-effects",
+      "label": "翌年の税効果・計算根拠を見る →",
+      "kind": "content",
+      "href": "/v2/tax-effects"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/timeline",
+      "label": "月次・年次の明細を見る →",
+      "kind": "content",
+      "href": "/v2/timeline"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/annual",
+      "label": "年次 / 月次一覧 ↗",
+      "kind": "content",
+      "href": "/v2/annual"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/bs",
+      "label": "BS / PL / CF ↗",
+      "kind": "content",
+      "href": "/v2/bs"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/income-details",
+      "label": "家賃・支出の明細 ↗",
+      "kind": "content",
+      "href": "/v2/income-details"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/scenario-settings",
+      "label": "計算前提 ↗",
+      "kind": "content",
+      "href": "/v2/scenario-settings"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/sale-reference",
+      "label": "参考価格を見る・モデル詳細 →",
+      "kind": "content",
+      "href": "/v2/sale-reference"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/sale-basis",
+      "label": "総損益 +166万円 / 根拠を見る →",
+      "kind": "content",
+      "href": "/v2/sale-basis"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/nisa",
+      "label": "NISAと比較",
+      "kind": "handler",
+      "source": "src/v2/common/preview/ResultsPage.tsx"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2/nisa",
+      "label": "NISAと比較",
+      "kind": "handler",
+      "source": "src/v2/common/preview/ResultsPage.tsx"
+    },
+    {
+      "from": "/v2",
+      "to": "/v2/sale-reference/confirm",
+      "label": "この価格を想定売却価格へ反映（未反映時）",
+      "kind": "handler",
+      "source": "src/v2/common/preview/ResultsPage.tsx"
+    },
+    {
+      "from": "/v2/sale-applied",
+      "to": "/v2",
+      "label": "反映を取り消す",
+      "kind": "handler",
+      "source": "src/v2/common/preview/ResultsPage.tsx"
+    },
+    {
+      "from": "/v2/sale-reference",
+      "to": "/v2/sale-reference/confirm",
+      "label": "この価格を想定売却価格へ反映",
+      "kind": "handler",
+      "source": "src/v2/screens/12-sale-reference/SaleReferencePage.tsx"
+    },
+    {
+      "from": "/v2/sale-reference/confirm",
+      "to": "/v2/sale-reference",
+      "label": "キャンセル / Escape",
+      "kind": "handler",
+      "source": "src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx"
+    },
+    {
+      "from": "/v2/sale-reference/confirm",
+      "to": "/v2/sale-applied",
+      "label": "反映して再計算（表示のみ）",
+      "kind": "handler",
+      "source": "src/v2/screens/50-sale-confirmation/SaleConfirmation.tsx"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/compare/cashflow",
+      "label": "収支・売却",
+      "kind": "handler",
+      "source": "src/v2/screens/03-property-comparison/ComparePage.tsx"
+    },
+    {
+      "from": "/v2/compare",
+      "to": "/v2/compare/financing",
+      "label": "融資・評価",
+      "kind": "handler",
+      "source": "src/v2/screens/03-property-comparison/ComparePage.tsx"
+    },
+    {
+      "from": "/v2/purchase-plan",
+      "to": "/v2/purchase-plan/repayment-comparison",
+      "label": "繰上返済なしと比較",
+      "kind": "handler",
+      "source": "src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx"
+    }
+  ],
+  "missing": [],
+  "unreachable": [
+    "/v2/document-preview"
+  ],
+  "notes": []
+}

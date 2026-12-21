@@ -1,0 +1,106 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+
+const manifest=JSON.parse(fs.readFileSync('docs/v2-design-sources.json','utf8'));
+const receipt=fs.existsSync('doc/latest-ui-receipt.json')?JSON.parse(fs.readFileSync('doc/latest-ui-receipt.json','utf8')):null;
+const receivedFor=route=>{
+ const files=receipt?.files.filter(f=>f.route===route)??[];
+ const normal=files.filter(f=>/通常-(1440|480)\.svg$/.test(f.file));
+ return normal.length?normal.map(f=>({...f,variant:'screen'})):(manifest.latestComparison?.files??[]).filter(f=>f.route===route);
+};
+const organization=fs.readFileSync('doc/v2-file-organization.md','utf8');
+const descriptions={
+ '01':['物件の結果','月額収支・利回り・税参考・売却損益・統合グラフを表示。','物件／選択予測'],
+ '02':['物件の条件を入力','価格・家賃・月額費用・建築情報・地域・駅・更新料等を表示し自動保存。','物件'],
+ '03':['物件の比較','複数物件の一覧比較、条件検索、一括選択、表内スクロール。','全物件／比較選択'],
+ '04':['複数物件の購入計画','購入・売却・初期自己負担・資金充当を設定し、合算CFを確認。','購入計画'],
+ '12':['参考売却価格の詳細','地域モデルの条件・推論結果・参考上下限と根拠を表示。割合への反映操作。','物件／地域モデル'],
+ '13':['融資・運用の詳細設定','委託先共通の融資・運用条件と会社情報を確認・編集。','管理委託先共通'],
+ '14':['物件評価・長期資金計画','評価、確認状態、書類、設備・入居条件、長期資金計画を表示・編集。','物件／共通評価基準'],
+ '15':['管理委託先共通の融資・運用条件','頭金・金利・返済年数・空室率・借入組込・会社を設定。','管理委託先共通'],
+ '16':['メンテ計画','対象台数、故障予定、旧メンテ予定と物件の保証加入を設定。','物件／共通メンテ対象'],
+ '17':['運用と売却のタイミング','年・月のCFと累計、各年末売却時の損益をグラフで比較。','物件／選択予測'],
+ '18':['年次の資産・収支一覧','年ごとの資産・負債・収支・税等を一覧表示し、明細へ遷移。','物件／選択予測'],
+ '19':['月次の資産・収支一覧','月ごとの収入・支出・積立・残債等を表示。','物件／選択予測'],
+ '20':['BS 貸借対照表','指定年末の資産・負債・純資産と内部積立を表示・コピー。','物件／選択年'],
+ '21':['PL 損益計算書','指定年の収益・必要経費・不動産所得を表示・コピー。','物件／選択年'],
+ '22':['CF キャッシュフロー計算書','実支払月基準の通常収支と購入・売却等の一時収支を表示・コピー。','物件／選択年'],
+ '23':['家賃収入と支出の明細','月額平均・年額・月別支払、費目別３区分と全期間コピー。','物件／選択年・予測'],
+ '24':['計算前提・シナリオ設定','試算期間、個別売却条件、家賃・金利の予測変動を表示・更新。','物件／予測別'],
+ '25':['NISAとの比較','不動産投資とNISA積立の比較結果を表示。','物件／選択予測'],
+ '26':['毎月CF・運営費用の根拠','通常月の収入・費用・返済・積立と計算根拠を表示。','物件／選択予測'],
+ '27':['税金の還付・軽減の根拠','取得年と翌年の税効果、減価償却、損益通算等の根拠を表示。','物件／全体税務設定参照'],
+ '28':['売却手取り・総損益の根拠','売却価格・諸費用・残債・譲渡税と累計損益を表示。','物件／売却条件'],
+ '29':['土地・建物評価・減価償却','土地持分、建物割合、消費税、取得日、償却方式等を表示・更新。','物件'],
+ '30':['更新料・更新関連費用','物件の受取更新料と委託先共通費用の参照・入力。','物件／管理委託先参照'],
+ '31':['管理会社一覧','管理委託先の一覧・登録・編集入口。','管理委託先'],
+ '32':['管理会社の費用・保証条件','共通料金・更新料受取割合・保証提供有無・保証料・補償内容を編集。','管理委託先共通'],
+ '33':['共通設定','税務入力、費用改定、路線・駅候補など全体設定を表示・更新。','全物件共通／個人税務'],
+ '34':['共通メンテ対象マスター','メンテ対象、交換費用・周期等の共通マスターを管理。','全物件共通'],
+ '35':['物件比較 収支・売却','物件ごとの収支・売却結果を横並びに比較。','比較対象物件'],
+ '36':['物件比較 融資・評価','融資条件と修繕・管理等の評価を比較。','比較対象物件／会社参照'],
+ '37':['物件検索・表示列設定','物件比較の検索条件と表示列を設定。物件一覧の重複表示はしない。','比較表示設定'],
+ '39':['物件の複製・削除','物件を複製・削除。購入計画使用中と最後の１件を削除保護。','物件／購入計画参照'],
+ '40':['購入プランを管理','購入計画の切替・新規作成・名称等を管理。','購入計画一覧'],
+ '41':['購入計画の物件条件','計画内の物件条件・購入売却時期等を表示・編集。','購入計画の物件'],
+ '42':['繰上返済・物件間の資金充当','返済先・原資・資金元を設定し、充当額と実行時期を表示。','購入計画'],
+ '43':['繰上返済あり・なし比較','同じ購入計画の繰上返済あり／なしのCF等を比較。','購入計画'],
+ '44':['購入計画の年次・財務明細','合算／物件別の年次BS・PL・CFを表示し全期間コピー。','購入計画／選択年'],
+ '45':['オーナー拠出内訳','指定年までの累計拠出を費目・原資・購入時明細と円グラフで確認。','購入計画／選択年'],
+ '46':['購入計画の変更履歴','履歴画面の空状態を表示。履歴記録機能は未実装。','購入計画'],
+ '47':['Excelコピー・PDF出力','この画面の対象・予測・収録指定で既存Excel／PDF出力を実行。','出力対象・収録条件'],
+ '48':['使い方・ヘルプ','操作説明を表示。新設の購入条件画面とは別。','ヘルプ'],
+ '49':['確認書類のプレビュー','書類プレビューのデザイン。通常モードは汎用保存情報表示。','物件／未接続書類'],
+ '50':['参考価格の反映確認','参考売却価格反映の確認デザイン。通常モードは12と同じモデル画面へ接続。','物件／地域モデル'],
+ '51':['参考価格の反映後','反映後結果のデザイン。通常モードは汎用保存情報表示で専用画面未接続。','物件'],
+};
+const notes={
+ '13':'返済期間方式の接続はD01を参照。', '14':'実ファイル保管は未実装。',
+ '15':'会社共通値を物件へコピーしない。方式選択等の保留あり。',
+ '16':'保証内容は会社32、加入と加入日は物件。',
+ '21':'通常モードの明細配置はSVG展開配置と完全一致ではない。',
+ '22':'通常モードの明細配置はSVG展開配置と完全一致ではない。',
+ '23':'月額平均は年額÷12。端数年は契約月額とは異なる。',
+ '24':'標準はUIのみ。保存・計算は未接続。',
+ '29':'敷地面積等はfactsへ保存。確定購入日を優先。',
+ '30':'02と重複する更新料リンクは削除済み。URLは維持。',
+ '32':'物件の加入／加入日とは分離。',
+ '40':'更新日時の記録は未実装。',
+ '42':'現行は返済額軽減型。最新SVGの短縮型表記と相違。',
+ '44':'上部CF比較等と表示年・区分操作は利用者指定で維持。',
+ '46':'過去履歴を架空作成しない。',
+ '47':'未対応の新規収録章は有効扱いにしない。',
+ '48':'番号48は購入条件と重複。URLで識別。',
+ '49':'実ファイル保存・専用プレビュー未接続。',
+ '50':'専用確認デザインと通常ルートの実装を混同しない。',
+ '51':'専用結果・取消表示は未接続。',
+};
+const link=(file,label=path.basename(file))=>`[${label}](<../${file}>)`;
+const sourceRows=new Map(organization.split('\n').filter(line=>/^\| \d{2} \|/.test(line)).map(line=>{const cells=line.split('|').map(c=>c.trim());const route=cells[2].match(/\[(\/v2[^\]]*)\]/)?.[1];return [route,{normal:cells[3],preview:cells[4]}];}));
+const rows=manifest.screens.map(screen=>{
+ const number=path.basename(screen.source).match(/(?:】|^)(\d{2})/)?.[1];assert.ok(descriptions[number],screen.route);
+ const [title,summary,scope]=descriptions[number];
+ assert.ok(fs.existsSync(screen.archive),screen.archive);
+ const variants=(screen.variants??[]).filter(v=>v.archive?.startsWith('ui/finish/')&&fs.existsSync(v.archive));
+ const mobile=screen.archive.replace('-1440.svg','-480.svg');
+ const newer=receivedFor(screen.route);
+ return {number,title,route:screen.route,svg:screen.archive,mobile:mobile!==screen.archive&&fs.existsSync(mobile)?mobile:null,variants:variants.map(v=>v.archive),newer,summary,scope,note:notes[number]??'接続状況・既知の差分は現行仕様と残課題を参照。',...sourceRows.get(screen.route)};
+});
+rows.push({number:'48（新設）',title:'購入時の条件',route:'/v2/purchase-conditions',svg:null,mobile:null,variants:[],newer:receivedFor('/v2/purchase-conditions'),summary:'確定購入日・金利・初期自己負担合計・保証加入日、管理費／修繕積立金の将来計画を入力。',scope:'物件／購入後の確定条件',note:'新設SVGを受領済み・finish未移動。旧48ヘルプとは別。購入確定日を計算起算日に使用。',...sourceRows.get('/v2/purchase-conditions')});
+rows.sort((a,b)=>parseInt(a.number)-parseInt(b.number)||a.route.localeCompare(b.route));
+const actual=fs.readdirSync('src/app/v2',{recursive:true}).filter(f=>path.basename(f)==='page.tsx').map(f=>'/v2'+('/'+f.replaceAll('\\','/')).replace(/\/page\.tsx$/,'')).sort();
+assert.deepEqual(rows.map(r=>r.route).sort(),actual,'Every v2 route must have one inventory row');
+let md=`# 画面一覧\n\n更新：2026-12-05。現行のv2全44経路と旧画面の入口を記載。番号はデザイン上の番号で、連番ではない。05〜11・38等を欠番だけで未実装と判断しない。\n\n## 読み方・SVGの優先順位\n\n- **最新SVG（finish）**は[原本台帳](v2-design-sources.json)で現在の主原本として登録された\`ui/finish/\`内のファイル。更新日時やファイル名の辞書順で主状態を選ばない。通常状態と入力エラー等の別状態を区別する。\n- 追加受領後は675 SVGが\`ui/\`直下にある。反映済み原本と完全同一の45の２ファイルはfinishへ移動済み。対応する画面には**さらに新しい受領SVG**を併記した。これらの見た目がfinishより新しい。移動の判定は[SVG移動状況](svg-finish-status.md)を参照。01の緑の月額カードのみ部分反映済み。その他を一括適用したものではない。詳細は[最新比較](../doc/latest-ui-comparison.md)。\n- 新設48購入条件のSVGはui直下に受領済み。finishへの全体反映完了を確認するまで、主原本欄と受領欄を区別する。旧48ヘルプとはURLで識別する。\n- URL欄のリンクはNext.jsのソース入口。ブラウザでは表示されたパスを現在の開発サーバーのURLへ付ける。通常モードと\`?preview=design\`／\`state\`による比較用表示は別。主SVGがあることは、同じ配置・機能での実装完了を意味しない。\n\n## 画面番号・パス・SVG・機能\n\n| 番号 | 画面名／URLパス | 最新SVG（finish内の主原本） | さらに新しい受領SVG | 機能の概要 | データの範囲・注意 |\n|---|---|---|---|---|---|\n`;
+for(const r of rows){const latest=r.newer.filter(f=>f.variant==='screen').map(f=>link(f.file,`${f.width}px`)).join(' ／ ');md+=`| ${r.number} | **${r.title}**<br>${link(`src/app${r.route}/page.tsx`,r.route)} | ${r.svg?link(r.svg)+(r.mobile?'<br>'+link(r.mobile,'480px'):''):'finish未移動（受領SVGを参照）'} | ${latest||'今回の追加なし'} | ${r.summary} | ${r.scope}。${r.note} |\n`;}
+md+='\n## 実装を編集するときの入口\n\n[DataPages](../src/v2/common/data/DataPages.tsx)が通常モードの接続を選ぶ。App Routerのpageがnull／再exportでも未実装とは限らない。以下は[画面とファイル対応表](../doc/v2-file-organization.md)と照合した実装入口。通常表示を直す際に比較用レイアウトだけを変更しない。\n\n| 番号 | パス | 通常表示の主実装 | 比較用表示 |\n|---|---|---|---|\n';
+for(const r of rows){assert.ok(r.normal,r.route+' implementation');md+=`| ${r.number} | \`${r.route}\` | ${r.normal} | ${r.preview} |\n`;}
+md+='\n## 状態別SVG・共通操作\n\n主原本以外の展開・エラー・幅違いは台帳のvariants、旧版はpreviousVersionsで追う。台帳に登録された状態ファイルの一覧を[機械可読版](screen-list.json)のvariantsに収録した。以下の数は主原本以外を含む台帳登録数で、全状態の実装完了件数ではない。\n\n| 番号 | 状態SVG登録数 | 新しく受領した追加状態 |\n|---|---|---|\n';
+for(const r of rows.filter(r=>r.variants.length||r.newer.some(f=>f.variant!=='screen'))){md+=`| ${r.number} | ${r.variants.length} | ${r.newer.filter(f=>f.variant!=='screen').map(f=>link(f.file)).join('<br>')||'—'} |\n`;}
+const dialogs=(manifest.latestComparison?.files??[]).filter(f=>f.variant==='property-dialog');
+md+='\n物件切替・削除ダイアログは独立URL／画面番号を持たない。上段タブ脇のアイコンから開く。最新受領SVG：'+dialogs.map(f=>link(f.file)).join(' ／ ')+'。\n\n';
+md+='## 旧画面と共通改修の注意\n\n| 番号 | URLパス | SVG | 機能の概要・入口 |\n|---|---|---|---|\n| 旧画面（番号なし） | [/](../src/app/page.tsx) | v2のSVGは適用しない | 従来の物件入力・試算・比較・購入計画等。[Simulator](../src/Simulator.tsx)を起点に確認。v2と同じ保存・共通計算を使うため、独立した数値再計算を加えない |\n\n';
+md+='- 上段・下段タブ、物件操作、ヘッダは共通実装を先に確認する。結果の[ResultTabs](../src/v2/common/navigation/ResultTabs.tsx)、入力の[Steps](../src/v2/common/ui/components.tsx)、計画の[PurchasePlanTabs](../src/v2/common/navigation/PurchasePlanTabs.tsx)、[PropertyActions](../src/v2/common/navigation/PropertyActions.tsx)。共有リンクの変更は既存利用画面へ反映し、未指定画面への新設とは分ける。\n- [現行画面仕様](../doc/current-screen-specification.md)、[計算仕様](../doc/calculation-specification.md)、[データ仕様](../doc/data-specification.md)、[残課題](../doc/v2-input-connection-priorities.md)を確認する。タブ・物件操作は最新Figmaにもあり、購入条件・収支３区分等は後続React仕様。SVGとの差だけを理由に削除しない。\n- この一覧の再生成：`node scripts/write-screen-list.mjs`。主原本・経路・機能変更時に本スクリプトの説明と台帳／画面対応表を更新して再生成する。`node scripts/check-screen-list.mjs`で経路網羅・リンク・台帳との対応を検証する。\n- 今回の追加受領と01の月額カード部分反映の検証範囲は[現行画面仕様](../doc/current-screen-specification.md)を参照。画面一覧は全状態の実装完了を保証しない。\n';
+fs.writeFileSync('docs/screen-list.md',md);
+fs.writeFileSync('docs/screen-list.json',JSON.stringify({updated:'2026-12-05',source:'docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2',screens:rows},null,2)+'\n');
+console.log(`Wrote ${rows.length} v2 routes and the legacy entry to docs/screen-list.md.`);
