@@ -516,7 +516,7 @@
       "number": "22",
       "title": "CF キャッシュフロー計算書",
       "route": "/v2/cf",
-      "file": "tasks/v2-svg-align-22-cf.md",
+      "file": "tasks/v2-svg-align-22-cf_new.md",
       "svgFiles": [
         "ui/22-1440.svg",
         "ui/22-480.svg",
@@ -537,7 +537,7 @@
       "number": "23",
       "title": "家賃収入と支出の明細",
       "route": "/v2/income-details",
-      "file": "tasks/v2-svg-align-23-income-details.md",
+      "file": "tasks/v2-svg-align-23-income-details_new.md",
       "svgFiles": [
         "ui/23-1440.svg",
         "ui/23-480.svg",
