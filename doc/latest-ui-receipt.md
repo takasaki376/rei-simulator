@@ -11,7 +11,7 @@ SVG 675件、番号・共通状態の分類 34群。以前の比較記録とハ�
 | 04 | /v2/purchase-plan | 58 | [04-通常-1440.svg](<../ui/finish/04-通常-1440.svg>) |
 | 13 | /v2/financing | 34 | [13-通常-1440.svg](<../ui/13-通常-1440.svg>) |
 | 14 | /v2/assessment | 24 | [14-通常-1440.svg](<../ui/finish/14-通常-1440.svg>) |
-| 15 | /v2/finance-conditions | 30 | [15-通常-1440.svg](<../ui/15-通常-1440.svg>) |
+| 15 | /v2/finance-conditions | 30 | [15-通常-1440.svg](<../ui/finish/15-通常-1440.svg>) |
 | 16 | /v2/maintenance | 30 | [16-通常-1440.svg](<../ui/16-通常-1440.svg>) |
 | 17 | /v2/timeline | 40 | [17-通常-1440.svg](<../ui/17-通常-1440.svg>) |
 | 18 | /v2/annual | 35 | [18-通常-1440.svg](<../ui/18-通常-1440.svg>) |

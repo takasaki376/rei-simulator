@@ -397,7 +397,7 @@
       "section": "R022"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-1440.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-1440-received-2026-12-21.svg",
       "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
       "currentObservation": "未設定・物件別保持費用4000円／2000円にして両幅で再取得・目視。費用は管理会社カード内の説明帯だけに表示され、SVGの右列の２入力欄はない。selectのDOMは未設定・旧会社参照・登録会社の３候補。ネイティブ候補は取得画像に写らず候補リストの外観は未確認。",
       "status": "additional-verification-required",
@@ -423,7 +423,7 @@
       "section": "R017"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-480.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-480-received-2026-12-21.svg",
       "svgDelta": "管理委託先selectを未設定で開き、未設定と青葉プロパティの２候補。右下は未設定の物件別費用。",
       "currentObservation": "未設定・物件別保持費用4000円／2000円にして両幅で再取得・目視。費用は管理会社カード内の説明帯だけに表示され、SVGの右列の２入力欄はない。selectのDOMは未設定・旧会社参照・登録会社の３候補。ネイティブ候補は取得画像に写らず候補リストの外観は未確認。",
       "status": "additional-verification-required",

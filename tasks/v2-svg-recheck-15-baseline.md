@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/finance-conditions`。原本：[15-通常-1440.svg](../ui/15-通常-1440.svg)、[480版](../ui/15-通常-480.svg)。実装：`src/v2/common/forms/SharedDataPages.tsx`のFinanceDataPage。この調査ではアプリを変更しない。
+確認日：2026-12-06。URL：`/v2/finance-conditions`。原本：[15-通常-1440.svg](../ui/finish/15-通常-1440.svg)、[480版](../ui/finish/15-通常-480.svg)。実装：`src/v2/common/forms/SharedDataPages.tsx`のFinanceDataPage。この調査ではアプリを変更しない。
 
 通常1440／480の全体を、同じ会社・共有２物件の分離テストデータを使った通常画面と目視比較。旧画面・デザインpreviewのスクリーンショットを代用していない。
 

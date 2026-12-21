@@ -2038,7 +2038,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E4%BC%9A%E7%A4%BE%E8%A8%AD%E5%AE%9A%E3%81%82%E3%82%8A%E3%83%BB%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A-480.svg"
         },
         {
-          "source": "ui/15-入力エラー・返済期間と物件別費用-1440.svg",
+          "source": "ui/finish/15-入力エラー・返済期間と物件別費用-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-入力エラー・返済期間と物件別費用-1440.svg",
           "sha256": "788a49757b87b1c9ba008184dba2f91d73b843e1e58f6df1a535e80e58ffad82",
           "route": "/v2/finance-conditions",
@@ -2046,7 +2046,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%BB%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%81%A8%E7%89%A9%E4%BB%B6%E5%88%A5%E8%B2%BB%E7%94%A8-1440.svg"
         },
         {
-          "source": "ui/15-入力エラー・返済期間と物件別費用-480.svg",
+          "source": "ui/finish/15-入力エラー・返済期間と物件別費用-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-入力エラー・返済期間と物件別費用-480.svg",
           "sha256": "8b0d5b5d43dd118471f6d2492c33ebf875fccf6d5dcf89c244b8c2e0a354eaad",
           "route": "/v2/finance-conditions",
@@ -2054,7 +2054,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%BB%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%81%A8%E7%89%A9%E4%BB%B6%E5%88%A5%E8%B2%BB%E7%94%A8-480.svg"
         },
         {
-          "source": "ui/15-共有対象一覧を閉じた状態-1440.svg",
+          "source": "ui/finish/15-共有対象一覧を閉じた状態-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-共有対象一覧を閉じた状態-1440.svg",
           "sha256": "5882509ded758a01bd5cd630ec56bfa94ea5e1997a0c0e20a25e99fcbca39592",
           "route": "/v2/finance-conditions",
@@ -2062,7 +2062,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%85%B1%E6%9C%89%E5%AF%BE%E8%B1%A1%E4%B8%80%E8%A6%A7%E3%82%92%E9%96%89%E3%81%98%E3%81%9F%E7%8A%B6%E6%85%8B-1440.svg"
         },
         {
-          "source": "ui/15-共有対象一覧を閉じた状態-480.svg",
+          "source": "ui/finish/15-共有対象一覧を閉じた状態-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-共有対象一覧を閉じた状態-480.svg",
           "sha256": "3ed75bf083dd6a43c70b31483b66533bdbc97aba5694e8648b1c4e9fdca9a99a",
           "route": "/v2/finance-conditions",
@@ -2070,7 +2070,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%85%B1%E6%9C%89%E5%AF%BE%E8%B1%A1%E4%B8%80%E8%A6%A7%E3%82%92%E9%96%89%E3%81%98%E3%81%9F%E7%8A%B6%E6%85%8B-480.svg"
         },
         {
-          "source": "ui/15-委託先未設定・実額0円-1440.svg",
+          "source": "ui/finish/15-委託先未設定・実額0円-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・実額0円-1440.svg",
           "sha256": "9296d17b70664627244c73633d50e03e34643b7e413c43a9ae363a0e58597d39",
           "route": "/v2/finance-conditions",
@@ -2078,7 +2078,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D0%E5%86%86-1440.svg"
         },
         {
-          "source": "ui/15-委託先未設定・実額0円-480.svg",
+          "source": "ui/finish/15-委託先未設定・実額0円-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・実額0円-480.svg",
           "sha256": "1adefdd4325cc9b1ad53153216a1755e7151f7024df59ad731697a880a408437",
           "route": "/v2/finance-conditions",
@@ -2086,7 +2086,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D0%E5%86%86-480.svg"
         },
         {
-          "source": "ui/15-委託先未設定・実額未登録-1440.svg",
+          "source": "ui/finish/15-委託先未設定・実額未登録-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・実額未登録-1440.svg",
           "sha256": "a7b3200527a6a46131d34b62449f274c261f342f19db0ac789de6d90790f12b5",
           "route": "/v2/finance-conditions",
@@ -2094,7 +2094,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D%E6%9C%AA%E7%99%BB%E9%8C%B2-1440.svg"
         },
         {
-          "source": "ui/15-委託先未設定・実額未登録-480.svg",
+          "source": "ui/finish/15-委託先未設定・実額未登録-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・実額未登録-480.svg",
           "sha256": "d63823dc01c0e2c004a8150666550135770e141e49141da18509234e79002fb5",
           "route": "/v2/finance-conditions",
@@ -2102,7 +2102,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D%E6%9C%AA%E7%99%BB%E9%8C%B2-480.svg"
         },
         {
-          "source": "ui/15-委託先未設定・概算未算出-1440.svg",
+          "source": "ui/finish/15-委託先未設定・概算未算出-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・概算未算出-1440.svg",
           "sha256": "04598e5716682337286ffbd296b7aa47e1a16aab3fa357442a5dcac6b660f9e8",
           "route": "/v2/finance-conditions",
@@ -2110,7 +2110,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E6%A6%82%E7%AE%97%E6%9C%AA%E7%AE%97%E5%87%BA-1440.svg"
         },
         {
-          "source": "ui/15-委託先未設定・概算未算出-480.svg",
+          "source": "ui/finish/15-委託先未設定・概算未算出-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・概算未算出-480.svg",
           "sha256": "bd846bf68f07fef3dfcae8ea8e9f44efd56b3c0b49cd0d1326a04a1eb6a09216",
           "route": "/v2/finance-conditions",
@@ -2118,7 +2118,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E6%A6%82%E7%AE%97%E6%9C%AA%E7%AE%97%E5%87%BA-480.svg"
         },
         {
-          "source": "ui/15-委託先未設定・費用実額-1440.svg",
+          "source": "ui/finish/15-委託先未設定・費用実額-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・費用実額-1440.svg",
           "sha256": "530e01247ab7337c6001b18da4d31c02ef8094f54950206566712e0a6e7d569e",
           "route": "/v2/finance-conditions",
@@ -2126,7 +2126,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E5%AE%9F%E9%A1%8D-1440.svg"
         },
         {
-          "source": "ui/15-委託先未設定・費用実額-480.svg",
+          "source": "ui/finish/15-委託先未設定・費用実額-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・費用実額-480.svg",
           "sha256": "c94e7d2d20d34091090c4f77fb46f80219b2da49487c9802200ef57ab0bc496a",
           "route": "/v2/finance-conditions",
@@ -2134,7 +2134,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E5%AE%9F%E9%A1%8D-480.svg"
         },
         {
-          "source": "ui/15-委託先未設定・費用概算-1440.svg",
+          "source": "ui/finish/15-委託先未設定・費用概算-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・費用概算-1440.svg",
           "sha256": "07362dca77d2339d1cc9ef53bda4ffe5dcc933bbee78f1ad4bc33f687e8cf49e",
           "route": "/v2/finance-conditions",
@@ -2142,7 +2142,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E6%A6%82%E7%AE%97-1440.svg"
         },
         {
-          "source": "ui/15-委託先未設定・費用概算-480.svg",
+          "source": "ui/finish/15-委託先未設定・費用概算-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-委託先未設定・費用概算-480.svg",
           "sha256": "ca5d58e4e822af1632bcf845677e5e30e5ab478d07ff3d497ab90570443093c8",
           "route": "/v2/finance-conditions",
@@ -2150,7 +2150,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E6%A6%82%E7%AE%97-480.svg"
         },
         {
-          "source": "ui/15-管理委託先の選択肢展開-1440.svg",
+          "source": "ui/finish/15-管理委託先の選択肢展開-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-管理委託先の選択肢展開-1440.svg",
           "sha256": "2118ed8ed070ac54736390e9168b8c7419b66a64df647127ac33cb4fb5239de5",
           "route": "/v2/finance-conditions",
@@ -2158,7 +2158,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E7%AE%A1%E7%90%86%E5%A7%94%E8%A8%97%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/15-管理委託先の選択肢展開-480.svg",
+          "source": "ui/finish/15-管理委託先の選択肢展開-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-管理委託先の選択肢展開-480.svg",
           "sha256": "33f867889aec9ca1bc13f8ff3a4dcb97bf72871eba5f448f8f10bc97f5b447a4",
           "route": "/v2/finance-conditions",
@@ -2166,7 +2166,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E7%AE%A1%E7%90%86%E5%A7%94%E8%A8%97%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/15-自動保存・保存できませんでした-1440.svg",
+          "source": "ui/finish/15-自動保存・保存できませんでした-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・保存できませんでした-1440.svg",
           "sha256": "0da74c94f2a095169a776fd90a74e36d9e582ebc83ecdafd134dec272aed3327",
           "route": "/v2/finance-conditions",
@@ -2174,7 +2174,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-1440.svg"
         },
         {
-          "source": "ui/15-自動保存・保存できませんでした-480.svg",
+          "source": "ui/finish/15-自動保存・保存できませんでした-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・保存できませんでした-480.svg",
           "sha256": "9e26062512adab2f9e3c1cc5cf277bbcc5e50307844ad5e59ba7eb4de22b10d4",
           "route": "/v2/finance-conditions",
@@ -2182,7 +2182,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-480.svg"
         },
         {
-          "source": "ui/15-自動保存・保存中-1440.svg",
+          "source": "ui/finish/15-自動保存・保存中-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・保存中-1440.svg",
           "sha256": "f59ebdffde21e6cd5d0503c40c73ee06e5312bbc32c942feaadfecf5e72ea5f2",
           "route": "/v2/finance-conditions",
@@ -2190,7 +2190,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-1440.svg"
         },
         {
-          "source": "ui/15-自動保存・保存中-480.svg",
+          "source": "ui/finish/15-自動保存・保存中-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・保存中-480.svg",
           "sha256": "391ec6ac1774b7441dff8a49521203cca42786ccdf035651ffcfb65500c96407",
           "route": "/v2/finance-conditions",
@@ -2198,7 +2198,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-480.svg"
         },
         {
-          "source": "ui/15-自動保存・別画面で変更-1440.svg",
+          "source": "ui/finish/15-自動保存・別画面で変更-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・別画面で変更-1440.svg",
           "sha256": "1e0db7e35b9282fd3f0c731d8e1ec39c03535ea4e2a4e5a2caaf8bec64e29288",
           "route": "/v2/finance-conditions",
@@ -2206,7 +2206,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E5%88%A5%E7%94%BB%E9%9D%A2%E3%81%A7%E5%A4%89%E6%9B%B4-1440.svg"
         },
         {
-          "source": "ui/15-自動保存・別画面で変更-480.svg",
+          "source": "ui/finish/15-自動保存・別画面で変更-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動保存・別画面で変更-480.svg",
           "sha256": "db7123c0c8688bdf42c19d2cb6d181ebba58097275494973446409b5fa5dde2b",
           "route": "/v2/finance-conditions",
@@ -2214,7 +2214,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E5%88%A5%E7%94%BB%E9%9D%A2%E3%81%A7%E5%A4%89%E6%9B%B4-480.svg"
         },
         {
-          "source": "ui/15-自動設定・償却期間未判定-1440.svg",
+          "source": "ui/finish/15-自動設定・償却期間未判定-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動設定・償却期間未判定-1440.svg",
           "sha256": "56639854a3cd4d953ea10dfca1998c503605bc088059de9ce33216c84e35955c",
           "route": "/v2/finance-conditions",
@@ -2222,7 +2222,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%84%9F%E5%8D%B4%E6%9C%9F%E9%96%93%E6%9C%AA%E5%88%A4%E5%AE%9A-1440.svg"
         },
         {
-          "source": "ui/15-自動設定・償却期間未判定-480.svg",
+          "source": "ui/finish/15-自動設定・償却期間未判定-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-自動設定・償却期間未判定-480.svg",
           "sha256": "efa0145bbbde86505e6772267c57b4ae621c87a2d69071c99f5596e93036024e",
           "route": "/v2/finance-conditions",
@@ -2230,7 +2230,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%84%9F%E5%8D%B4%E6%9C%9F%E9%96%93%E6%9C%AA%E5%88%A4%E5%AE%9A-480.svg"
         },
         {
-          "source": "ui/15-返済期間を手動指定-1440.svg",
+          "source": "ui/finish/15-返済期間を手動指定-1440-received-2026-12-21.svg",
           "archive": "ui/finish/15-返済期間を手動指定-1440.svg",
           "sha256": "aa9eb127c4721016cc93b5144883a73d22c2dac4f482b16e58727ed619889712",
           "route": "/v2/finance-conditions",
@@ -2238,7 +2238,7 @@
           "previewUrl": "/v2/finance-conditions?state=15-%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%82%92%E6%89%8B%E5%8B%95%E6%8C%87%E5%AE%9A-1440.svg"
         },
         {
-          "source": "ui/15-返済期間を手動指定-480.svg",
+          "source": "ui/finish/15-返済期間を手動指定-480-received-2026-12-21.svg",
           "archive": "ui/finish/15-返済期間を手動指定-480.svg",
           "sha256": "d2d1d326e85ef4d9cb72620b1f7deb10614f42143045b4ff6c18ca3077ce97c4",
           "route": "/v2/finance-conditions",

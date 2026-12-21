@@ -125,6 +125,7 @@ export function DataPages({
             path !== "/v2/purchase-plan" &&
             path !== "/v2/companies" &&
             path !== "/v2/companies/edit" &&
+            path !== "/v2/finance-conditions" &&
             path !== "/v2/operating-basis" && <PageDataControls />}
         </div>
       )}

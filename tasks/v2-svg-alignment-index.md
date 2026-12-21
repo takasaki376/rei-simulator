@@ -39,7 +39,7 @@
 | 04         | [複数物件の購入計画](finish/v2-svg-align-04-purchase-plan.md)               | /v2/purchase-plan                                 | 58    |
 | 13         | [融資・運用の詳細設定](finish/v2-svg-align-13-financing_new.md)             | /v2/financing → 15（廃止対応完了・SVGは履歴保持） | 34    |
 | 14         | [物件評価・長期資金計画](finish/v2-svg-align-14-assessment_new.md)          | /v2/assessment                                    | 24    |
-| 15         | [管理委託先共通の融資・運用条件](v2-svg-align-15-finance-conditions_new.md) | /v2/finance-conditions                            | 30    |
+| 15         | [管理委託先共通の融資・運用条件](finish/v2-svg-align-15-finance-conditions_new.md) | /v2/finance-conditions                            | 30    |
 | 16         | [メンテ計画](v2-svg-align-16-maintenance_new.md)                            | /v2/maintenance                                   | 30    |
 | 17         | [運用と売却のタイミング](v2-svg-align-17-timeline_new.md)                   | /v2/timeline                                      | 40    |
 | 18         | [年次の資産・収支一覧](v2-svg-align-18-annual_new.md)                       | /v2/annual                                        | 35    |

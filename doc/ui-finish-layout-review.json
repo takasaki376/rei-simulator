@@ -53,7 +53,7 @@
     {
       "number": "15",
       "route": "/v2/finance-conditions",
-      "file": "ui/15-通常-1440.svg",
+      "file": "ui/finish/15-通常-1440.svg",
       "status": "layout-difference",
       "reason": "SVGは物件選択カードと左右２カラム、通常画面は融資・会社を上下に配置している。",
       "reference": "tmp/finish-review/svg-15.png",
@@ -1937,7 +1937,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-入力エラー・返済期間と物件別費用-1440.svg",
+      "file": "ui/finish/15-入力エラー・返済期間と物件別費用-1440-received-2026-12-21.svg",
       "sha256": "cf9fa58525352688528b0e2cf8f5b19569b3f03cb8b52c7e1d20e248beca0672",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1945,7 +1945,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-入力エラー・返済期間と物件別費用-480.svg",
+      "file": "ui/finish/15-入力エラー・返済期間と物件別費用-480-received-2026-12-21.svg",
       "sha256": "5606fc97c2c890579a9f2319d49b765b76a0dc94bdc7fe524f6c8b7b80efc403",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1953,7 +1953,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-共有対象一覧を閉じた状態-1440.svg",
+      "file": "ui/finish/15-共有対象一覧を閉じた状態-1440-received-2026-12-21.svg",
       "sha256": "db1b1e6a2ee8b076edd166f3f3afc4dc711d4dd359a8f5c2698a342318578d35",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1961,7 +1961,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-共有対象一覧を閉じた状態-480.svg",
+      "file": "ui/finish/15-共有対象一覧を閉じた状態-480-received-2026-12-21.svg",
       "sha256": "74175dae7111342a783b825277d80bbe07866dbc70be370ecbbc1813c2ba8c03",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1969,7 +1969,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・実額0円-1440.svg",
+      "file": "ui/finish/15-委託先未設定・実額0円-1440-received-2026-12-21.svg",
       "sha256": "9bbb6a48344742ebeff55d7dbc1c88ad382b3f53756b8ac162db5354fe5e5df5",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1977,7 +1977,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・実額0円-480.svg",
+      "file": "ui/finish/15-委託先未設定・実額0円-480-received-2026-12-21.svg",
       "sha256": "aec9ddcf6de56bbb2984aba78d482c5aee324bbce8917fb5cc7e1b9c6559e464",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1985,7 +1985,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・実額未登録-1440.svg",
+      "file": "ui/finish/15-委託先未設定・実額未登録-1440-received-2026-12-21.svg",
       "sha256": "81e69f394ee8a5b2fa0d7bf2cbc36881849690d49ffe7cb87c24b0604ea72649",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -1993,7 +1993,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・実額未登録-480.svg",
+      "file": "ui/finish/15-委託先未設定・実額未登録-480-received-2026-12-21.svg",
       "sha256": "3df485e983356bdddca9203f110c45be913c1b601851dc4267d6aa061846e220",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2001,7 +2001,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・概算未算出-1440.svg",
+      "file": "ui/finish/15-委託先未設定・概算未算出-1440-received-2026-12-21.svg",
       "sha256": "6aad560ab00e813e381944098e1d5796228f57727d6c4e0deeb84f325b146eec",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2009,7 +2009,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・概算未算出-480.svg",
+      "file": "ui/finish/15-委託先未設定・概算未算出-480-received-2026-12-21.svg",
       "sha256": "8e48feed143035cb968a043ec0df2303b2d16b3d504950430de03276f4a3e665",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2017,7 +2017,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・費用実額-1440.svg",
+      "file": "ui/finish/15-委託先未設定・費用実額-1440-received-2026-12-21.svg",
       "sha256": "daecccdced42ed455da09b6a0ed8633cf13f28835dff3dff406e4f7a0aac3366",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2025,7 +2025,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・費用実額-480.svg",
+      "file": "ui/finish/15-委託先未設定・費用実額-480-received-2026-12-21.svg",
       "sha256": "62cef1ab04e9d510a9bd5655fb82bce72b591f452f6451a4a2a273bc65547993",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2033,7 +2033,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・費用概算-1440.svg",
+      "file": "ui/finish/15-委託先未設定・費用概算-1440-received-2026-12-21.svg",
       "sha256": "9e2609a8b76f72245699012b11521b9a95b836705db044f35a02263f165df6e5",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2041,7 +2041,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-委託先未設定・費用概算-480.svg",
+      "file": "ui/finish/15-委託先未設定・費用概算-480-received-2026-12-21.svg",
       "sha256": "bbdbf81175ec36baac570efcf30161021f8a11df80fb3de2e0b411c73cf9b466",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2049,7 +2049,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-1440.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-1440-received-2026-12-21.svg",
       "sha256": "70007b042d0c8c9418c94e36db30ee89b98ecd7ed41de65c38b70b7574cf0473",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2057,7 +2057,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-480.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-480-received-2026-12-21.svg",
       "sha256": "b77f8779cd06149017e88d75625ef7f6bb4e88acb7e73f6a0e5d1e28bbdab97a",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2065,7 +2065,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・保存できませんでした-1440.svg",
+      "file": "ui/finish/15-自動保存・保存できませんでした-1440-received-2026-12-21.svg",
       "sha256": "8697e061be604ce95b46143d319d75cf5a438ec30a5eec53f7bdab12cd7267a3",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2073,7 +2073,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・保存できませんでした-480.svg",
+      "file": "ui/finish/15-自動保存・保存できませんでした-480-received-2026-12-21.svg",
       "sha256": "0b95d7f95f46419b046b997ce846ef7c4d4f5e7341231f01599fee2e9cdeb963",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2081,7 +2081,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・保存中-1440.svg",
+      "file": "ui/finish/15-自動保存・保存中-1440-received-2026-12-21.svg",
       "sha256": "e43683e5bb28c0151f089a131a9f87255697224d3d537d9f3a82468cb3a4d8a9",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2089,7 +2089,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・保存中-480.svg",
+      "file": "ui/finish/15-自動保存・保存中-480-received-2026-12-21.svg",
       "sha256": "fbc1bf2f5330f19236b224fd77bf979dd646b5c3034349339a01f480ea34275d",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2097,7 +2097,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・別画面で変更-1440.svg",
+      "file": "ui/finish/15-自動保存・別画面で変更-1440-received-2026-12-21.svg",
       "sha256": "c0b4ca3dbc17e54b1fabf072c50f5db047586df8d8f20aaa0068d510d2625bdc",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2105,7 +2105,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動保存・別画面で変更-480.svg",
+      "file": "ui/finish/15-自動保存・別画面で変更-480-received-2026-12-21.svg",
       "sha256": "6e28735b033381be219b66f5de680df1246a4463aa81d19f82ea03a41a30da37",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2113,7 +2113,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動設定・償却期間未判定-1440.svg",
+      "file": "ui/finish/15-自動設定・償却期間未判定-1440-received-2026-12-21.svg",
       "sha256": "ac39fca1c1b1cb095816ad32c5a32db4fd699ee166d18a2c7511ea824f8f0ace",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2121,7 +2121,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-自動設定・償却期間未判定-480.svg",
+      "file": "ui/finish/15-自動設定・償却期間未判定-480-received-2026-12-21.svg",
       "sha256": "1dffee415494dd08d3901f898202bacb6d324955cdc9679ce9ae0bc8673b90ca",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2129,7 +2129,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-返済期間を手動指定-1440.svg",
+      "file": "ui/finish/15-返済期間を手動指定-1440-received-2026-12-21.svg",
       "sha256": "85c35d3d9686aec187c49852cab3ae05943136e9cf29a7d2115a22674614b284",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2137,7 +2137,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-返済期間を手動指定-480.svg",
+      "file": "ui/finish/15-返済期間を手動指定-480-received-2026-12-21.svg",
       "sha256": "6d46c3df49dab98e968ead766f1479cde189a5a7a0ac74d6c9279ebb0ea1e1fa",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2145,7 +2145,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/15-通常-1440.svg",
+      "file": "ui/finish/15-通常-1440.svg",
       "sha256": "58bea1458280a22461f6f335f2ad94b1a6b740b840318ab39d163597abea3691",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -2153,7 +2153,7 @@
       "reason": "SVGは物件選択カードと左右２カラム、通常画面は融資・会社を上下に配置している。"
     },
     {
-      "file": "ui/15-通常-480.svg",
+      "file": "ui/finish/15-通常-480.svg",
       "sha256": "3ebb93c4077948aecae9fe5df15d323b5493628a4b05de9611f76e2ea16d3388",
       "number": "15",
       "route": "/v2/finance-conditions",
@@ -5720,5 +5720,14 @@
       "status": "unverified-state-or-viewport",
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     }
-  ]
+  ],
+  "followUps": {
+    "15": {
+      "date": "2026-12-21",
+      "status": "task-scope-reviewed",
+      "review": "docs/finance15-svg-review-2026-12-21.json",
+      "moves": "docs/svg-finish-moves-15-2026-12-21.json",
+      "note": "The 2026-12-05 records are historical. N01-N09 now implemented with approved F01/F02 exceptions; no pixel-perfect certification."
+    }
+  }
 }

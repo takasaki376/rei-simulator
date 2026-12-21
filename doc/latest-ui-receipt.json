@@ -2024,7 +2024,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-入力エラー・返済期間と物件別費用-1440.svg",
+      "file": "ui/finish/15-入力エラー・返済期間と物件別費用-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2034,7 +2034,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-入力エラー・返済期間と物件別費用-480.svg",
+      "file": "ui/finish/15-入力エラー・返済期間と物件別費用-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2044,7 +2044,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-共有対象一覧を閉じた状態-1440.svg",
+      "file": "ui/finish/15-共有対象一覧を閉じた状態-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2054,7 +2054,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-共有対象一覧を閉じた状態-480.svg",
+      "file": "ui/finish/15-共有対象一覧を閉じた状態-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2064,7 +2064,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・実額0円-1440.svg",
+      "file": "ui/finish/15-委託先未設定・実額0円-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2074,7 +2074,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・実額0円-480.svg",
+      "file": "ui/finish/15-委託先未設定・実額0円-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2084,7 +2084,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・実額未登録-1440.svg",
+      "file": "ui/finish/15-委託先未設定・実額未登録-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2094,7 +2094,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・実額未登録-480.svg",
+      "file": "ui/finish/15-委託先未設定・実額未登録-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2104,7 +2104,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・概算未算出-1440.svg",
+      "file": "ui/finish/15-委託先未設定・概算未算出-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2114,7 +2114,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・概算未算出-480.svg",
+      "file": "ui/finish/15-委託先未設定・概算未算出-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2124,7 +2124,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・費用実額-1440.svg",
+      "file": "ui/finish/15-委託先未設定・費用実額-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2134,7 +2134,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・費用実額-480.svg",
+      "file": "ui/finish/15-委託先未設定・費用実額-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2144,7 +2144,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・費用概算-1440.svg",
+      "file": "ui/finish/15-委託先未設定・費用概算-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2154,7 +2154,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-委託先未設定・費用概算-480.svg",
+      "file": "ui/finish/15-委託先未設定・費用概算-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2164,7 +2164,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-1440.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2174,7 +2174,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-管理委託先の選択肢展開-480.svg",
+      "file": "ui/finish/15-管理委託先の選択肢展開-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2184,7 +2184,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・保存できませんでした-1440.svg",
+      "file": "ui/finish/15-自動保存・保存できませんでした-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2194,7 +2194,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・保存できませんでした-480.svg",
+      "file": "ui/finish/15-自動保存・保存できませんでした-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2204,7 +2204,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・保存中-1440.svg",
+      "file": "ui/finish/15-自動保存・保存中-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2214,7 +2214,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・保存中-480.svg",
+      "file": "ui/finish/15-自動保存・保存中-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2224,7 +2224,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・別画面で変更-1440.svg",
+      "file": "ui/finish/15-自動保存・別画面で変更-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2234,7 +2234,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動保存・別画面で変更-480.svg",
+      "file": "ui/finish/15-自動保存・別画面で変更-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2244,7 +2244,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動設定・償却期間未判定-1440.svg",
+      "file": "ui/finish/15-自動設定・償却期間未判定-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2254,7 +2254,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-自動設定・償却期間未判定-480.svg",
+      "file": "ui/finish/15-自動設定・償却期間未判定-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2264,7 +2264,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-返済期間を手動指定-1440.svg",
+      "file": "ui/finish/15-返済期間を手動指定-1440-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2274,7 +2274,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-返済期間を手動指定-480.svg",
+      "file": "ui/finish/15-返済期間を手動指定-480-received-2026-12-21.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -2284,7 +2284,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-通常-1440.svg",
+      "file": "ui/finish/15-通常-1440.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 1440,
@@ -2294,7 +2294,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/15-通常-480.svg",
+      "file": "ui/finish/15-通常-480.svg",
       "number": "15",
       "route": "/v2/finance-conditions",
       "width": 480,
@@ -6789,7 +6789,7 @@
       "number": "15",
       "count": 30,
       "route": "/v2/finance-conditions",
-      "primary": "ui/15-通常-1440.svg"
+      "primary": "ui/finish/15-通常-1440.svg"
     },
     {
       "number": "16",

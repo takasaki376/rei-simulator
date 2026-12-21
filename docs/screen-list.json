@@ -333,7 +333,7 @@
       ],
       "newer": [
         {
-          "file": "ui/13-通常-1440.svg",
+          "file": "ui/finish/13-通常-1440.svg",
           "number": "13",
           "route": "/v2/financing",
           "width": 1440,
@@ -344,7 +344,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/13-通常-480.svg",
+          "file": "ui/finish/13-通常-480.svg",
           "number": "13",
           "route": "/v2/financing",
           "width": 480,
@@ -459,7 +459,7 @@
       ],
       "newer": [
         {
-          "file": "ui/15-通常-1440.svg",
+          "file": "ui/finish/15-通常-1440.svg",
           "number": "15",
           "route": "/v2/finance-conditions",
           "width": 1440,
@@ -470,7 +470,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/15-通常-480.svg",
+          "file": "ui/finish/15-通常-480.svg",
           "number": "15",
           "route": "/v2/finance-conditions",
           "width": 480,
@@ -484,7 +484,7 @@
       "summary": "頭金・金利・返済年数・空室率・借入組込・会社を設定。",
       "scope": "管理委託先共通",
       "note": "会社共通値を物件へコピーしない。方式選択等の保留あり。",
-      "normal": "[src/v2/common/forms/SharedDataPages.tsx](../src/v2/common/forms/SharedDataPages.tsx)：`FinanceDataPage`",
+      "normal": "[src/v2/screens/15-finance-conditions/FinanceDataPage.tsx](../src/v2/screens/15-finance-conditions/FinanceDataPage.tsx)：`FinanceDataPage`",
       "preview": "[src/v2/common/finance/FinanceConditionsDesign.tsx](../src/v2/common/finance/FinanceConditionsDesign.tsx)"
     },
     {

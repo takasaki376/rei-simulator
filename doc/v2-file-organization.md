@@ -22,7 +22,7 @@
 | 12 | [/v2/sale-reference](../src/app/v2/sale-reference/page.tsx) | [src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage` | [src/v2/screens/12-sale-reference/SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx) |
 | 13 | [/v2/financing](../src/app/v2/financing/page.tsx) | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) | [src/app/v2/financing/page.tsx](../src/app/v2/financing/page.tsx) |
 | 14 | [/v2/assessment](../src/app/v2/assessment/page.tsx) | [src/v2/screens/14-assessment/AssessmentDataPage.tsx](../src/v2/screens/14-assessment/AssessmentDataPage.tsx)：`AssessmentDataPage` | [src/v2/screens/14-assessment/AssessmentPage.tsx](../src/v2/screens/14-assessment/AssessmentPage.tsx) |
-| 15 | [/v2/finance-conditions](../src/app/v2/finance-conditions/page.tsx) | [src/v2/common/forms/SharedDataPages.tsx](../src/v2/common/forms/SharedDataPages.tsx)：`FinanceDataPage` | [src/v2/common/finance/FinanceConditionsDesign.tsx](../src/v2/common/finance/FinanceConditionsDesign.tsx) |
+| 15 | [/v2/finance-conditions](../src/app/v2/finance-conditions/page.tsx) | [src/v2/screens/15-finance-conditions/FinanceDataPage.tsx](../src/v2/screens/15-finance-conditions/FinanceDataPage.tsx)：`FinanceDataPage` | [src/v2/common/finance/FinanceConditionsDesign.tsx](../src/v2/common/finance/FinanceConditionsDesign.tsx) |
 | 16 | [/v2/maintenance](../src/app/v2/maintenance/page.tsx) | [src/v2/common/maintenance/MaintenanceDataPage.tsx](../src/v2/common/maintenance/MaintenanceDataPage.tsx)：`MaintenanceDataPage` | [src/v2/screens/16-maintenance/MaintenancePage.tsx](../src/v2/screens/16-maintenance/MaintenancePage.tsx) |
 | 17 | [/v2/timeline](../src/app/v2/timeline/page.tsx) | [src/v2/screens/17-timeline/TimelinePage.tsx](../src/v2/screens/17-timeline/TimelinePage.tsx)：`TimelinePage` | [src/v2/screens/17-timeline/TimelinePage.tsx](../src/v2/screens/17-timeline/TimelinePage.tsx) |
 | 18 | [/v2/annual](../src/app/v2/annual/page.tsx) | [src/v2/screens/18-annual/Annual18Page.tsx](../src/v2/screens/18-annual/Annual18Page.tsx)：`Annual18Page` | [src/v2/screens/18-annual/Annual18Preview.tsx](../src/v2/screens/18-annual/Annual18Preview.tsx) |
@@ -85,3 +85,7 @@
 ## 画面14の専用部品（2026-12-21）
 
 通常画面の入口は[AssessmentDataPage](../src/v2/screens/14-assessment/AssessmentDataPage.tsx)。保存値の編集・章と資金入力の切替・実取込を担当する。[AssessmentFields](../src/v2/screens/14-assessment/AssessmentFields.tsx)に状態要約付きの章・複数行入力・共通資金計算サマリーのダイアログを置き、[assessment.css](../src/v2/screens/14-assessment/assessment.css)で通常画面専用の余白・開閉・警告・狭幅配置を定義する。共通Inputs.tsxの任意表示ラベル・桁区切りを使用する。比較用AssessmentPage.tsxは通常データ接続の検証先に代用しない。検証：scripts/check-v2-14-alignment.mjs、check-v2-model-assessment.mjs、check-v2-14-completion.mjs。
+
+## 画面15の専用部品（2026-12-21）
+
+通常画面の入口は[FinanceDataPage](../src/v2/screens/15-finance-conditions/FinanceDataPage.tsx)、画面専用の余白・保存状態・狭幅配置は[finance.css](../src/v2/screens/15-finance-conditions/finance.css)。SharedDataPagesからの再exportを維持。共通計算はloanPeriod・withSharedFinance・operatingCosts・calculateV2PropertyResultsを参照し、保存はDataContextを使用する。検証：scripts/check-v2-15-alignment.mjs、check-v2-15-completion.mjs。

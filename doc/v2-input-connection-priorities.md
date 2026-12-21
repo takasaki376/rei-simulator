@@ -4,7 +4,7 @@
 
 | ID | 現在の残課題 | 状態・次に決めること | 根拠 |
 |---|---|---|---|
-| D01 | 返済期間の自動／手動方式 | 保存比較表では方式選択の通常モード接続が保留。年数入力・既存値保持を壊さず対象画面の接続を確認 | [比較JSON](v2-field-comparison.json)、[SharedDataPages](../src/v2/common/forms/SharedDataPages.tsx) |
+| D01 | 返済期間の自動／手動方式 | 画面15は共通算出値を1〜40年で表示・編集し、数値編集時に手動化。方式切替・自動へ戻すUIは決定により追加しない。旧41〜50年は閲覧で保持 | [比較JSON](v2-field-comparison.json)、[SharedDataPages](../src/v2/common/forms/SharedDataPages.tsx) |
 | D03 | 未委託時の物件別委託費・税理士費用 | facts.costs.agency/accountantの編集接続が比較表で保留。会社共通値へ黙って移さない | 同上 |
 | D04 | 建物規模の手動比較区分 | 自動／指定UIと通常モードの保存・算出を区別。旧scaleを破棄しない | [buildingScale](../src/buildingScale.ts)、比較JSON |
 | D05/N01 | 旧④の表面利回り独立ツール | 新URL・配置が未定。参考売却価格で代替しない | [依頼候補](figma-n01-gross-yield-tool-prompt.md) |
@@ -19,7 +19,7 @@
 | B09 | PDF/Excelの将来拡張 | 税務入力値・NISA収録選択、追加章選択等は旧出力の移植とは別。無効UIを有効扱いにしない | [新規項目](v2-new-features-and-fields.md)、[Export47](../src/v2/screens/47-export/Export47Page.tsx) |
 | 同期A | 11/29依頼の最新SVG受領 | 上下タブ・物件操作・削除ダイアログは最新SVGにも存在。Figma未対応として再依頼しない。Reactの全配置一致とは別 | [最新比較](latest-ui-comparison.md) |
 | 同期B | 11/29以降のReact変更 | 修正版SVGを追加受領済み（ui直下675件）。01の緑の月額カードだけ部分反映済み。購入条件・３区分・保証分離等の全体一致は未完了として状態ごとに確認する | [依頼本文](figma-post-2026-11-29-ui-prompt.md)、[対象と根拠](figma-post-2026-11-29-ui-scope.md) |
-| UI-C | 最新SVGとReactの差 | 02/15上部カード、狭幅メニュー、21/22の展開配置、51専用表示等。42はSVG短縮型／現行軽減型の意味の差。比較のみ、UI・計算未変更 | [画面別比較](latest-ui-comparison.md) |
+| UI-C | 最新SVGとReactの差 | 02上部カード、狭幅メニュー、21/22の展開配置、51専用表示等。42はSVG短縮型／現行軽減型の意味の差。比較のみ、UI・計算未変更 | [画面別比較](latest-ui-comparison.md) |
 
 D02（個別売却条件）、D08（建物割合モード）、16/14/33の既存データ接続、01/18/19/23等の結果・出力接続は実装済みとして扱う。過去表の「次工程」という表現だけで再着手しない。
 
@@ -44,3 +44,5 @@ D02（個別売却条件）、D08（建物割合モード）、16/14/33の既存
 B01とD02の上部物件選択・再読込パネル、B03とD03の同一リスク配置、D04の右側カード配置は利用者の対応不要指定で現行維持。未実装の追加依頼と混同しない。R055〜060の保存状態はパネル新設と分け、実際の保存中・エラー・競合を簡潔な状態表示へ接続した。
 
 実装入口：[PropertyDataPage](../src/v2/common/forms/PropertyDataPage.tsx)、[ConditionEditors](../src/v2/screens/02-property-conditions/ConditionEditors.tsx)。検証先：[通常モード検証](../scripts/check-v2-02-alignment.mjs)。SVG全75件の各状態の全要素一致・全体目視照合は未完了。撮影や代表ケースの合格で全件完了にしない。
+
+2026-12-21：画面15の上部保存カード・２列・会社料金・共通算出年数は通常モードへ反映。F01/F02の決定による非追加UIを未実装課題へ戻さない。検証：scripts/check-v2-15-alignment.mjs。

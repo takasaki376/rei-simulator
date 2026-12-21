@@ -8,7 +8,7 @@
 
 実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
 
-N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタスク](../v2-svg-align-15-finance-conditions_new.md)へ引継ぎ済み。以下の棚卸しは旧13の比較履歴で、未完了の実装要求ではない。対象SVG34件はui直下に保持し、ui/finishへの移動・目視一致認定は行わない。
+N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタスク](v2-svg-align-15-finance-conditions_new.md)へ引継ぎ済み。以下の棚卸しは旧13の比較履歴で、未完了の実装要求ではない。対象SVG34件はui直下に保持し、ui/finishへの移動・目視一致認定は行わない。
 
 ## 本人の決定（2026-12-21）
 
