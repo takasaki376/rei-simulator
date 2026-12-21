@@ -5,6 +5,14 @@ import type {AnnualProjectionRow} from './annualStatements';
 import {integratedForecast} from './integratedForecast';
 import {monthlyBreakdown} from './monthlyBreakdown';
 export type TimelinePoint={label:string;year:number;month:number;cf:number;income:number;expenses:number;cumulative:number;sale:number;price:number;breakEven:number};
+// Comparison is a projection adapter: never recalculate a hypothetical sale in a view.
+export function timelineSaleCandidates(holding:AnnualProjectionRow[],from:number,to:number){
+ const points=new Map(integratedForecast(holding,holding).map(p=>[p.year,p]));
+ return holding.filter(r=>r.calendarYear>=from&&r.calendarYear<=to&&((r.calendarYear-from)%5===0||r.calendarYear===to)).flatMap(r=>{
+  const month=r.months.at(-1),point=points.get(r.calendarYear);
+  return month&&point?[{year:r.calendarYear,balance:month.balance,cumulative:point.cumulative,net:month.saleNetAfterTransferTax,profit:month.saleProfitAfterTransferTax}]:[];
+ });
+}
 // Display adapters only; all tax, payment and sale amounts come from shared projections.
 export function timelineForecast(property:Property,rows:AnnualProjectionRow[],holding:AnnualProjectionRow[]){
  const years:TimelinePoint[]=integratedForecast(rows,holding).map((p,i)=>({label:String(p.year),year:p.year,month:12,cf:p.annualCashFlow,income:p.income,expenses:p.expenses,cumulative:p.cumulative,sale:p.saleCumulative??NaN,price:p.hypotheticalSalePrice??NaN,breakEven:holding[i]?.months.at(-1)?.breakEvenSalePriceAfterTransferTax??NaN}));

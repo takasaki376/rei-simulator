@@ -578,7 +578,7 @@
       ],
       "newer": [
         {
-          "file": "ui/17-通常-1440.svg",
+          "file": "ui/finish/17-通常-1440.svg",
           "number": "17",
           "route": "/v2/timeline",
           "width": 1440,
@@ -589,7 +589,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/17-通常-480.svg",
+          "file": "ui/finish/17-通常-480.svg",
           "number": "17",
           "route": "/v2/timeline",
           "width": 480,

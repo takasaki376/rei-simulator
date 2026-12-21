@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-21",
+  "task": "tasks/finish/v2-svg-align-17-timeline_new.md",
+  "basis": "N01-N06 and decided F01-F03 implemented; normal 1440/480 reviewed by section/state. Approved horizontal scrolling and real values retained. Not pixel equality.",
+  "moves": [
+    {
+      "from": "ui/17-入力エラー・終点が開始年より前-1440.svg",
+      "to": "ui/finish/17-入力エラー・終点が開始年より前-received-2026-12-21-1440.svg",
+      "sha256": "214aad7f58f3a1d7a1108cadea9dd43286bb1c1b855cb51bfff78a21a8beda89",
+      "preservedOriginal": "ui/finish/17-入力エラー・終点が開始年より前-1440.svg"
+    },
+    {
+      "from": "ui/17-入力エラー・終点が開始年より前-480.svg",
+      "to": "ui/finish/17-入力エラー・終点が開始年より前-received-2026-12-21-480.svg",
+      "sha256": "31fff10f66d242e3a6d405827fdefe2525a9db8f6e100854d11bda5dab8aa770",
+      "preservedOriginal": "ui/finish/17-入力エラー・終点が開始年より前-480.svg"
+    },
+    {
+      "from": "ui/17-出力・コピーの選択肢展開-1440.svg",
+      "to": "ui/finish/17-出力・コピーの選択肢展開-received-2026-12-21-1440.svg",
+      "sha256": "2faf032cc9b9e3fd2ecf6f8843bb0c8b7056c31d197ee06f50d89d8f8db242c2",
+      "preservedOriginal": "ui/finish/17-出力・コピーの選択肢展開-1440.svg"
+    },
+    {
+      "from": "ui/17-出力・コピーの選択肢展開-480.svg",
+      "to": "ui/finish/17-出力・コピーの選択肢展開-received-2026-12-21-480.svg",
+      "sha256": "e35b33d194369445bc66530ba3bdc3a0c3539b695b5b341a6d33871cea10af7d",
+      "preservedOriginal": "ui/finish/17-出力・コピーの選択肢展開-480.svg"
+    },
+    {
+      "from": "ui/17-年2036の内訳をホバー・タップ-1440.svg",
+      "to": "ui/finish/17-年2036の内訳をホバー・タップ-received-2026-12-21-1440.svg",
+      "sha256": "110703c4e078b7efb8a590596d0a1e178faaca8193a0457469a570169a5fb4c5",
+      "preservedOriginal": "ui/finish/17-年2036の内訳をホバー・タップ-1440.svg"
+    },
+    {
+      "from": "ui/17-年2036の内訳をホバー・タップ-480.svg",
+      "to": "ui/finish/17-年2036の内訳をホバー・タップ-received-2026-12-21-480.svg",
+      "sha256": "c87e1c312aa7d31e9672135f87a584a0085f43ee642b559a29dacea58a9fe6ec",
+      "preservedOriginal": "ui/finish/17-年2036の内訳をホバー・タップ-480.svg"
+    },
+    {
+      "from": "ui/17-年単位の終点2036・開始年から表示-1440.svg",
+      "to": "ui/finish/17-年単位の終点2036・開始年から表示-received-2026-12-21-1440.svg",
+      "sha256": "7f930bc9c169881e8edccde46757417d104daf9ac823a3415d0a544f555e9020",
+      "preservedOriginal": "ui/finish/17-年単位の終点2036・開始年から表示-1440.svg"
+    },
+    {
+      "from": "ui/17-年単位の終点2036・開始年から表示-480.svg",
+      "to": "ui/finish/17-年単位の終点2036・開始年から表示-received-2026-12-21-480.svg",
+      "sha256": "fa7a7d581784724af8b80c2b9cb7a43fee9d88891ee609ccc383ed4527d8890a",
+      "preservedOriginal": "ui/finish/17-年単位の終点2036・開始年から表示-480.svg"
+    },
+    {
+      "from": "ui/17-悲観へ切替・年の内訳-1440.svg",
+      "to": "ui/finish/17-悲観へ切替・年の内訳-received-2026-12-21-1440.svg",
+      "sha256": "72a724b6531425911d9058fec9f26ecf9bd6f46bfd61a72b282d60eb21d720a1",
+      "preservedOriginal": "ui/finish/17-悲観へ切替・年の内訳-1440.svg"
+    },
+    {
+      "from": "ui/17-悲観へ切替・年の内訳-480.svg",
+      "to": "ui/finish/17-悲観へ切替・年の内訳-received-2026-12-21-480.svg",
+      "sha256": "8c2b65954d6dd86098e0be736c004ca8be74377cea5c93ccda1040a3f298e32c",
+      "preservedOriginal": "ui/finish/17-悲観へ切替・年の内訳-480.svg"
+    },
+    {
+      "from": "ui/17-月単位の内訳をホバー・タップ-1440.svg",
+      "to": "ui/finish/17-月単位の内訳をホバー・タップ-received-2026-12-21-1440.svg",
+      "sha256": "8b0b9bc33fdecbb5d7d42a3ce333f59c647b91a1decda31c6e94626f172eab06",
+      "preservedOriginal": "ui/finish/17-月単位の内訳をホバー・タップ-1440.svg"
+    },
+    {
+      "from": "ui/17-月単位の内訳をホバー・タップ-480.svg",
+      "to": "ui/finish/17-月単位の内訳をホバー・タップ-received-2026-12-21-480.svg",
+      "sha256": "b7db289b627dd9cf2173041d87911d4932b44d255476a022bd9902bbbe26408e",
+      "preservedOriginal": "ui/finish/17-月単位の内訳をホバー・タップ-480.svg"
+    },
+    {
+      "from": "ui/17-月単位・表示期間を指定-1440.svg",
+      "to": "ui/finish/17-月単位・表示期間を指定-received-2026-12-21-1440.svg",
+      "sha256": "233f334c4d526da6011618acfed4eb7cedadbcf4b45c05e6b4c2853c00d84442",
+      "preservedOriginal": "ui/finish/17-月単位・表示期間を指定-1440.svg"
+    },
+    {
+      "from": "ui/17-月単位・表示期間を指定-480.svg",
+      "to": "ui/finish/17-月単位・表示期間を指定-received-2026-12-21-480.svg",
+      "sha256": "ab08200d1d5bf0819fba8c7874343d496c3aa13574732433377435f720f3dd7f",
+      "preservedOriginal": "ui/finish/17-月単位・表示期間を指定-480.svg"
+    },
+    {
+      "from": "ui/17-月指定期間が試算対象外-1440.svg",
+      "to": "ui/finish/17-月指定期間が試算対象外-received-2026-12-21-1440.svg",
+      "sha256": "c426dfb1f5f57b1347060647afd25ad7a67f1746e6119a3bb3aa202968860a7b",
+      "preservedOriginal": "ui/finish/17-月指定期間が試算対象外-1440.svg"
+    },
+    {
+      "from": "ui/17-月指定期間が試算対象外-480.svg",
+      "to": "ui/finish/17-月指定期間が試算対象外-received-2026-12-21-480.svg",
+      "sha256": "3a9d3c7bcd7e41042e8ac7b4f8d1eb557d77c9cd5ae7e7c668eb1abc9109d0f1",
+      "preservedOriginal": "ui/finish/17-月指定期間が試算対象外-480.svg"
+    },
+    {
+      "from": "ui/17-表示期間未登録-1440.svg",
+      "to": "ui/finish/17-表示期間未登録-received-2026-12-21-1440.svg",
+      "sha256": "545340bf5953dff2b280960aca4255ffc35fa1efbd8aa19d5c612a24a13aae11",
+      "preservedOriginal": "ui/finish/17-表示期間未登録-1440.svg"
+    },
+    {
+      "from": "ui/17-表示期間未登録-480.svg",
+      "to": "ui/finish/17-表示期間未登録-received-2026-12-21-480.svg",
+      "sha256": "318a59c2a2c150fb4261bfb71fb13b71b79561b150a4d737356b8c5c2ce0bc85",
+      "preservedOriginal": "ui/finish/17-表示期間未登録-480.svg"
+    },
+    {
+      "from": "ui/17-通常-1440.svg",
+      "to": "ui/finish/17-通常-1440.svg",
+      "sha256": "da6b14e5e2d8abf2a08dedfbb2553771e44d0ab37e70fed94268b6e390a2cc71"
+    },
+    {
+      "from": "ui/17-通常-480.svg",
+      "to": "ui/finish/17-通常-480.svg",
+      "sha256": "6c8fc831c796182dc0ccd110e4e8b9e016397e2c226b83b0f2dbc5fd59d90f2a"
+    },
+    {
+      "from": "ui/17-３区分内訳展開-1440.svg",
+      "to": "ui/finish/17-３区分内訳展開-1440.svg",
+      "sha256": "03b217ff65f55c2e8f7238e40f91abffdb0e600b0231917a6b05b863ea3b81c3"
+    },
+    {
+      "from": "ui/17-３区分内訳展開-480.svg",
+      "to": "ui/finish/17-３区分内訳展開-480.svg",
+      "sha256": "3235dc8fddc8eaf0359b72d80b30058e70aaa4a70302454c71d1e02985a0ebe2"
+    },
+    {
+      "from": "ui/17-５系列の見方と計算前提を展開-1440.svg",
+      "to": "ui/finish/17-５系列の見方と計算前提を展開-received-2026-12-21-1440.svg",
+      "sha256": "a41e487d1768dc7d0a97ecb9e447cdb49d0e240e9a41d5bff9bbf0ee11bc48be",
+      "preservedOriginal": "ui/finish/17-５系列の見方と計算前提を展開-1440.svg"
+    },
+    {
+      "from": "ui/17-５系列の見方と計算前提を展開-480.svg",
+      "to": "ui/finish/17-５系列の見方と計算前提を展開-received-2026-12-21-480.svg",
+      "sha256": "962fc0adea3d972f385838c7e3548a755ec3d73aff167a04c0aa89bbc5c88a9e",
+      "preservedOriginal": "ui/finish/17-５系列の見方と計算前提を展開-480.svg"
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/17-1440.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-480.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-入力不足・基準金利の登録待ち-1440.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    },
+    {
+      "file": "ui/17-入力不足・基準金利の登録待ち-480.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-1440.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-月単位・年月カレンダー展開-480.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-算定済み0円・５系列0-1440.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    },
+    {
+      "file": "ui/17-算定済み0円・５系列0-480.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    },
+    {
+      "file": "ui/17-結果更新中-1440.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-結果更新中-480.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-結果未算出-1440.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-結果未算出-480.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-1440.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-表示終点の年を選択・展開-480.svg",
+      "reason": "Explicitly excluded old layout, native picker or synchronous calculation state."
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-1440.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    },
+    {
+      "file": "ui/17-計算結果の取得エラー-480.svg",
+      "reason": "Same normal-mode state not reproduced; not verified for movement."
+    }
+  ]
+}

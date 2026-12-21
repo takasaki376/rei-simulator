@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/timeline`。原本：[1440](../../ui/17-通常-1440.svg)、[480](../../ui/17-通常-480.svg)。実装：`src/v2/screens/17-timeline/TimelinePage.tsx`、共通`MoneySummary`・`ClassifiedYearDetails`。
+確認日：2026-12-06。URL：`/v2/timeline`。原本：[1440](../../ui/finish/17-通常-1440.svg)、[480](../../ui/finish/17-通常-480.svg)。実装：`src/v2/screens/17-timeline/TimelinePage.tsx`、共通`MoneySummary`・`ClassifiedYearDetails`。
 
 通常1440／480のSVG全体と、分離データによる通常画面の全体を目視比較。実画面：[1440](../../tmp/audit17/live-35.png)、[480](../../tmp/audit17/live-36.png)。架空サンプル用previewは代用していない。
 

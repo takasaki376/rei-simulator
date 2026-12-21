@@ -624,3 +624,54 @@
 .rei-v2 .v2-maintenance16 [data-legacy-warranty]{background:transparent;padding:0;margin-top:8px}
 .rei-v2 .v2-maintenance16 .v2-input-wrap.readonly{background:#f5f8f6}
 .rei-v2 .v2-maintenance16 .v2-warranty16-fields>.v2-field>span{color:var(--ink)}
+
+/* Screen 17: approved horizontal chart and responsive summaries. */
+.rei-v2 .v2-timeline-money .money-classification{border:0;background:transparent;padding:0;min-width:0}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div{display:block;grid-column:span 2;border:1px solid var(--line);border-radius:8px;padding:16px;background:#f5f8f6;min-width:0}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div:nth-child(n+4){grid-column:span 3;background:#edf5ef}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dd{margin:10px 0 0;text-align:left;font-weight:700;font-size:22px;overflow-wrap:anywhere;white-space:normal}
+.rei-v2 .v2-timeline-money details{overflow-x:auto;margin-top:18px}
+.rei-v2 .v2-timeline-money table{width:100%;table-layout:fixed;border-collapse:collapse}
+.rei-v2 .v2-timeline-money th,.rei-v2 .v2-timeline-money td{padding:10px 6px;overflow-wrap:anywhere;white-space:normal;text-align:left}
+.rei-v2 .v2-timeline-money td{text-align:right}
+.rei-v2 .v2-timeline-choices .v2-button{justify-content:flex-start;text-align:left}
+.rei-v2 .v2-timeline-page .v2-input-wrap.readonly{background:#f1f3f2}
+.rei-v2 .v2-timeline-output{position:relative}
+.rei-v2 .v2-timeline-output-menu{position:relative;margin-top:8px;display:grid;gap:8px;min-width:190px;padding:12px;border:1px solid var(--line);background:white;border-radius:8px;box-shadow:0 4px 12px #1232}
+.rei-v2 .v2-timeline-page .v2-timeline-choices{gap:12px;margin:14px 0}
+.rei-v2 .v2-timeline-chart rect[role=button]:focus{outline:none;stroke:#195e4b;stroke-width:2}
+.rei-v2 .v2-timeline-page details[open] .v2-timeline-closed{display:none}
+.rei-v2 .v2-timeline-assumptions>p{padding:12px 0;border-bottom:1px solid var(--line)}
+.rei-v2 .v2-timeline-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rei-v2 .v2-timeline-sale-table table{width:100%;border-collapse:collapse;font-size:13px}
+.rei-v2 .v2-timeline-sale-table th,.rei-v2 .v2-timeline-sale-table td{padding:14px 8px;text-align:left;border-bottom:1px solid var(--line)}
+@media(max-width:640px){
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl{grid-template-columns:minmax(0,1fr)}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div,.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div:nth-child(n+4){grid-column:span 1}
+.rei-v2 .v2-timeline-page .v2-timeline-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rei-v2 .v2-timeline-links{grid-template-columns:minmax(0,1fr)}
+.rei-v2 .v2-timeline-sale-table :is(table,tbody,tr,td){display:block}
+.rei-v2 .v2-timeline-sale-table thead{display:none}
+.rei-v2 .v2-timeline-sale-table tr{border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0}
+.rei-v2 .v2-timeline-sale-table td:before{content:attr(data-label);display:block;color:var(--muted);font-size:12px;margin-bottom:4px}
+.rei-v2 .v2-timeline-sale-table td{padding:8px 0;overflow-wrap:anywhere}
+.rei-v2 .v2-timeline-sale-table .v2-button{width:100%}
+}
+
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary])>b{display:block;font-size:18px;margin:20px 0 16px}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl{gap:16px}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div{border:0;background:#f3f6f4}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div:nth-child(4){background:#f3f6f4}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dl>div:nth-child(5){background:#eaf4ee;color:var(--green)}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dt{font-weight:700;font-size:13px}
+.rei-v2 .v2-timeline-money :is([data-money-classification],[data-timeline-empty-summary]) dd{font-size:24px;margin-top:16px}
+.rei-v2 .v2-timeline-page>.v2-disclosure summary small{display:block;margin-top:12px;font-weight:400;color:var(--muted)}
+.rei-v2 .v2-timeline-page>.v2-disclosure summary:before{content:'⌄ ';font-size:18px}
+.rei-v2 .v2-timeline-page>.v2-disclosure[open] summary:before{content:'⌃ '}
+.rei-v2 .v2-timeline-page>.v2-disclosure:not([open]) .v2-timeline-open{display:none}
+.rei-v2 .v2-timeline-assumptions .v2-actions{display:grid;grid-template-columns:minmax(0,1fr)}
+.rei-v2 .v2-timeline-assumptions .v2-button,.rei-v2 .v2-timeline-links .v2-button{justify-content:flex-start;text-align:left}
+
+.rei-v2 .v2-timeline-page [data-timeline-range-error]{color:#b82b23}
+.rei-v2 .v2-timeline-page .v2-grid:has(+[data-timeline-range-error]) select{border-color:#b82b23}

@@ -18,7 +18,7 @@
 | UI | 49/51等の専用表示 | 仮の保存情報・未接続表示が残る。全画面一括で接続完了としない | [DataPages](../src/v2/common/data/DataPages.tsx)、[PropertyListDataPage](../src/v2/common/data/PropertyListDataPage.tsx) |
 | B09 | PDF/Excelの将来拡張 | 税務入力値・NISA収録選択、追加章選択等は旧出力の移植とは別。無効UIを有効扱いにしない | [新規項目](v2-new-features-and-fields.md)、[Export47](../src/v2/screens/47-export/Export47Page.tsx) |
 | 同期A | 11/29依頼の最新SVG受領 | 上下タブ・物件操作・削除ダイアログは最新SVGにも存在。Figma未対応として再依頼しない。Reactの全配置一致とは別 | [最新比較](latest-ui-comparison.md) |
-| 同期B | 11/29以降のReact変更 | 修正版SVGを追加受領済み（ui直下675件）。01の緑の月額カードだけ部分反映済み。購入条件・３区分・保証分離等の全体一致は未完了として状態ごとに確認する | [依頼本文](figma-post-2026-11-29-ui-prompt.md)、[対象と根拠](figma-post-2026-11-29-ui-scope.md) |
+| 同期B | 11/29以降のReact変更 | 修正版SVGを追加受領済み（ui直下675件）。01の緑の月額カードだけ部分反映済み。購入条件・３区分・保証分離等の全体一致は未完了として状態ごとに確認する | [依頼本文](old/figma-post-2026-11-29-ui-prompt.md)、[対象と根拠](old/figma-post-2026-11-29-ui-scope.md) |
 | UI-C | 最新SVGとReactの差 | 02上部カード、狭幅メニュー、21/22の展開配置、51専用表示等。42はSVG短縮型／現行軽減型の意味の差。比較のみ、UI・計算未変更 | [画面別比較](latest-ui-comparison.md) |
 
 D02（個別売却条件）、D08（建物割合モード）、16/14/33の既存データ接続、01/18/19/23等の結果・出力接続は実装済みとして扱う。過去表の「次工程」という表現だけで再着手しない。

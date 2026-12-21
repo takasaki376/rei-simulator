@@ -1424,7 +1424,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-1440.svg",
+      "file": "ui/finish/13-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1434,7 +1434,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-480.svg",
+      "file": "ui/finish/13-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1444,7 +1444,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-会社共通料金・管理委託費は固定額-1440.svg",
+      "file": "ui/finish/13-会社共通料金・管理委託費は固定額-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1454,7 +1454,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-会社共通料金・管理委託費は固定額-480.svg",
+      "file": "ui/finish/13-会社共通料金・管理委託費は固定額-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1464,7 +1464,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-入力エラー・返済期間と物件別費用-1440.svg",
+      "file": "ui/finish/13-入力エラー・返済期間と物件別費用-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1474,7 +1474,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-入力エラー・返済期間と物件別費用-480.svg",
+      "file": "ui/finish/13-入力エラー・返済期間と物件別費用-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1484,7 +1484,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-入力不足・必要項目の案内-1440.svg",
+      "file": "ui/finish/13-入力不足・必要項目の案内-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1494,7 +1494,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-入力不足・必要項目の案内-480.svg",
+      "file": "ui/finish/13-入力不足・必要項目の案内-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1504,7 +1504,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-共有対象一覧を閉じた状態-1440.svg",
+      "file": "ui/finish/13-共有対象一覧を閉じた状態-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1514,7 +1514,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-共有対象一覧を閉じた状態-480.svg",
+      "file": "ui/finish/13-共有対象一覧を閉じた状態-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1524,7 +1524,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・実額0円-1440.svg",
+      "file": "ui/finish/13-委託先未設定・実額0円-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1534,7 +1534,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・実額0円-480.svg",
+      "file": "ui/finish/13-委託先未設定・実額0円-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1544,7 +1544,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・実額未登録-1440.svg",
+      "file": "ui/finish/13-委託先未設定・実額未登録-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1554,7 +1554,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・実額未登録-480.svg",
+      "file": "ui/finish/13-委託先未設定・実額未登録-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1564,7 +1564,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・概算未算出-1440.svg",
+      "file": "ui/finish/13-委託先未設定・概算未算出-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1574,7 +1574,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・概算未算出-480.svg",
+      "file": "ui/finish/13-委託先未設定・概算未算出-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1584,7 +1584,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・費用実額-1440.svg",
+      "file": "ui/finish/13-委託先未設定・費用実額-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1594,7 +1594,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・費用実額-480.svg",
+      "file": "ui/finish/13-委託先未設定・費用実額-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1604,7 +1604,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・費用概算-1440.svg",
+      "file": "ui/finish/13-委託先未設定・費用概算-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1614,7 +1614,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-委託先未設定・費用概算-480.svg",
+      "file": "ui/finish/13-委託先未設定・費用概算-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1624,7 +1624,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-管理委託先の選択肢展開-1440.svg",
+      "file": "ui/finish/13-管理委託先の選択肢展開-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1634,7 +1634,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-管理委託先の選択肢展開-480.svg",
+      "file": "ui/finish/13-管理委託先の選択肢展開-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1644,7 +1644,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・保存できませんでした-1440.svg",
+      "file": "ui/finish/13-自動保存・保存できませんでした-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1654,7 +1654,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・保存できませんでした-480.svg",
+      "file": "ui/finish/13-自動保存・保存できませんでした-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1664,7 +1664,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・保存中-1440.svg",
+      "file": "ui/finish/13-自動保存・保存中-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1674,7 +1674,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・保存中-480.svg",
+      "file": "ui/finish/13-自動保存・保存中-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1684,7 +1684,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・別画面で変更-1440.svg",
+      "file": "ui/finish/13-自動保存・別画面で変更-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1694,7 +1694,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動保存・別画面で変更-480.svg",
+      "file": "ui/finish/13-自動保存・別画面で変更-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1704,7 +1704,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動設定・償却期間未判定-1440.svg",
+      "file": "ui/finish/13-自動設定・償却期間未判定-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1714,7 +1714,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-自動設定・償却期間未判定-480.svg",
+      "file": "ui/finish/13-自動設定・償却期間未判定-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1724,7 +1724,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-返済期間を手動指定-1440.svg",
+      "file": "ui/finish/13-返済期間を手動指定-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1734,7 +1734,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-返済期間を手動指定-480.svg",
+      "file": "ui/finish/13-返済期間を手動指定-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -1744,7 +1744,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-通常-1440.svg",
+      "file": "ui/finish/13-通常-1440.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -1754,7 +1754,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/13-通常-480.svg",
+      "file": "ui/finish/13-通常-480.svg",
       "number": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -2624,7 +2624,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-入力エラー・終点が開始年より前-1440.svg",
+      "file": "ui/finish/17-入力エラー・終点が開始年より前-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2634,7 +2634,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-入力エラー・終点が開始年より前-480.svg",
+      "file": "ui/finish/17-入力エラー・終点が開始年より前-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2664,7 +2664,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-出力・コピーの選択肢展開-1440.svg",
+      "file": "ui/finish/17-出力・コピーの選択肢展開-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2674,7 +2674,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-出力・コピーの選択肢展開-480.svg",
+      "file": "ui/finish/17-出力・コピーの選択肢展開-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2684,7 +2684,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-年2036の内訳をホバー・タップ-1440.svg",
+      "file": "ui/finish/17-年2036の内訳をホバー・タップ-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2694,7 +2694,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-年2036の内訳をホバー・タップ-480.svg",
+      "file": "ui/finish/17-年2036の内訳をホバー・タップ-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2704,7 +2704,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-年単位の終点2036・開始年から表示-1440.svg",
+      "file": "ui/finish/17-年単位の終点2036・開始年から表示-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2714,7 +2714,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-年単位の終点2036・開始年から表示-480.svg",
+      "file": "ui/finish/17-年単位の終点2036・開始年から表示-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2724,7 +2724,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-悲観へ切替・年の内訳-1440.svg",
+      "file": "ui/finish/17-悲観へ切替・年の内訳-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2734,7 +2734,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-悲観へ切替・年の内訳-480.svg",
+      "file": "ui/finish/17-悲観へ切替・年の内訳-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2744,7 +2744,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月単位の内訳をホバー・タップ-1440.svg",
+      "file": "ui/finish/17-月単位の内訳をホバー・タップ-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2754,7 +2754,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月単位の内訳をホバー・タップ-480.svg",
+      "file": "ui/finish/17-月単位の内訳をホバー・タップ-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2784,7 +2784,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月単位・表示期間を指定-1440.svg",
+      "file": "ui/finish/17-月単位・表示期間を指定-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2794,7 +2794,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月単位・表示期間を指定-480.svg",
+      "file": "ui/finish/17-月単位・表示期間を指定-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2804,7 +2804,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月指定期間が試算対象外-1440.svg",
+      "file": "ui/finish/17-月指定期間が試算対象外-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2814,7 +2814,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-月指定期間が試算対象外-480.svg",
+      "file": "ui/finish/17-月指定期間が試算対象外-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2884,7 +2884,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-表示期間未登録-1440.svg",
+      "file": "ui/finish/17-表示期間未登録-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2894,7 +2894,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-表示期間未登録-480.svg",
+      "file": "ui/finish/17-表示期間未登録-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2944,7 +2944,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-通常-1440.svg",
+      "file": "ui/finish/17-通常-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2954,7 +2954,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-通常-480.svg",
+      "file": "ui/finish/17-通常-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2964,7 +2964,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-３区分内訳展開-1440.svg",
+      "file": "ui/finish/17-３区分内訳展開-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2974,7 +2974,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-３区分内訳展開-480.svg",
+      "file": "ui/finish/17-３区分内訳展開-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -2984,7 +2984,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-５系列の見方と計算前提を展開-1440.svg",
+      "file": "ui/finish/17-５系列の見方と計算前提を展開-received-2026-12-21-1440.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 1440,
@@ -2994,7 +2994,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/17-５系列の見方と計算前提を展開-480.svg",
+      "file": "ui/finish/17-５系列の見方と計算前提を展開-received-2026-12-21-480.svg",
       "number": "17",
       "route": "/v2/timeline",
       "width": 480,
@@ -6777,7 +6777,7 @@
       "number": "13",
       "count": 34,
       "route": "/v2/financing",
-      "primary": "ui/13-通常-1440.svg"
+      "primary": "ui/finish/13-通常-1440.svg"
     },
     {
       "number": "14",
@@ -6801,7 +6801,7 @@
       "number": "17",
       "count": 40,
       "route": "/v2/timeline",
-      "primary": "ui/17-通常-1440.svg"
+      "primary": "ui/finish/17-通常-1440.svg"
     },
     {
       "number": "18",
