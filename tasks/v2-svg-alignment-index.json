@@ -176,7 +176,7 @@
       "number": "13",
       "title": "融資・運用の詳細設定",
       "route": "/v2/financing",
-      "file": "tasks/v2-svg-align-13-financing.md",
+      "file": "tasks/v2-svg-align-13-financing_new.md",
       "svgFiles": [
         "ui/13-1440.svg",
         "ui/13-480.svg",
@@ -219,7 +219,7 @@
       "number": "14",
       "title": "物件評価・長期資金計画",
       "route": "/v2/assessment",
-      "file": "tasks/v2-svg-align-14-assessment.md",
+      "file": "tasks/v2-svg-align-14-assessment_new.md",
       "svgFiles": [
         "ui/14-1440.svg",
         "ui/14-1列入力・書類・権利・災害リスク-480.svg",
@@ -252,7 +252,7 @@
       "number": "15",
       "title": "管理委託先共通の融資・運用条件",
       "route": "/v2/finance-conditions",
-      "file": "tasks/v2-svg-align-15-finance-conditions.md",
+      "file": "tasks/v2-svg-align-15-finance-conditions_new.md",
       "svgFiles": [
         "ui/15-1440.svg",
         "ui/15-480.svg",
@@ -291,7 +291,7 @@
       "number": "16",
       "title": "メンテ計画",
       "route": "/v2/maintenance",
-      "file": "tasks/v2-svg-align-16-maintenance.md",
+      "file": "tasks/v2-svg-align-16-maintenance_new.md",
       "svgFiles": [
         "ui/16-1440.svg",
         "ui/16-480.svg",
@@ -330,7 +330,7 @@
       "number": "17",
       "title": "運用と売却のタイミング",
       "route": "/v2/timeline",
-      "file": "tasks/v2-svg-align-17-timeline.md",
+      "file": "tasks/v2-svg-align-17-timeline_new.md",
       "svgFiles": [
         "ui/17-1440.svg",
         "ui/17-480.svg",
@@ -379,7 +379,7 @@
       "number": "18",
       "title": "年次の資産・収支一覧",
       "route": "/v2/annual",
-      "file": "tasks/v2-svg-align-18-annual.md",
+      "file": "tasks/v2-svg-align-18-annual_new.md",
       "svgFiles": [
         "ui/18-1440.svg",
         "ui/18-480.svg",
@@ -423,7 +423,7 @@
       "number": "19",
       "title": "月次の資産・収支一覧",
       "route": "/v2/monthly",
-      "file": "tasks/v2-svg-align-19-monthly.md",
+      "file": "tasks/v2-svg-align-19-monthly_new.md",
       "svgFiles": [
         "ui/19-1440.svg",
         "ui/19-480.svg",
@@ -470,7 +470,7 @@
       "number": "20",
       "title": "BS 貸借対照表",
       "route": "/v2/bs",
-      "file": "tasks/v2-svg-align-20-bs.md",
+      "file": "tasks/v2-svg-align-20-bs_new.md",
       "svgFiles": [
         "ui/20-1440.svg",
         "ui/20-480.svg",
@@ -493,7 +493,7 @@
       "number": "21",
       "title": "PL 損益計算書",
       "route": "/v2/pl",
-      "file": "tasks/v2-svg-align-21-pl.md",
+      "file": "tasks/v2-svg-align-21-pl_new.md",
       "svgFiles": [
         "ui/21-1440.svg",
         "ui/21-480.svg",
@@ -635,7 +635,7 @@
       "number": "27",
       "title": "税金の還付・軽減の根拠",
       "route": "/v2/tax-effects",
-      "file": "tasks/v2-svg-align-27-tax-effects.md",
+      "file": "tasks/v2-svg-align-27-tax-effects_new.md",
       "svgFiles": [
         "ui/27-参照先-1440.svg",
         "ui/27-参照先-480.svg"

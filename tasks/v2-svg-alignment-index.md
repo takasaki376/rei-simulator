@@ -38,21 +38,21 @@
 | 01 | [物件の結果](finish/v2-svg-align-01-v2.md) | /v2 | 9 |
 | 02 | [物件の条件を入力](finish/v2-svg-align-02-conditions.md) | /v2/conditions | 75 |
 | 04 | [複数物件の購入計画](finish/v2-svg-align-04-purchase-plan.md) | /v2/purchase-plan | 58 |
-| 13 | [融資・運用の詳細設定](v2-svg-align-13-financing.md) | /v2/financing | 34 |
-| 14 | [物件評価・長期資金計画](v2-svg-align-14-assessment.md) | /v2/assessment | 24 |
-| 15 | [管理委託先共通の融資・運用条件](v2-svg-align-15-finance-conditions.md) | /v2/finance-conditions | 30 |
-| 16 | [メンテ計画](v2-svg-align-16-maintenance.md) | /v2/maintenance | 30 |
-| 17 | [運用と売却のタイミング](v2-svg-align-17-timeline.md) | /v2/timeline | 40 |
-| 18 | [年次の資産・収支一覧](v2-svg-align-18-annual.md) | /v2/annual | 35 |
-| 19 | [月次の資産・収支一覧](v2-svg-align-19-monthly.md) | /v2/monthly | 38 |
-| 20 | [BS 貸借対照表](v2-svg-align-20-bs.md) | /v2/bs | 14 |
-| 21 | [PL 損益計算書](v2-svg-align-21-pl.md) | /v2/pl | 12 |
+| 13 | [融資・運用の詳細設定](v2-svg-align-13-financing_new.md) | /v2/financing | 34 |
+| 14 | [物件評価・長期資金計画](v2-svg-align-14-assessment_new.md) | /v2/assessment | 24 |
+| 15 | [管理委託先共通の融資・運用条件](v2-svg-align-15-finance-conditions_new.md) | /v2/finance-conditions | 30 |
+| 16 | [メンテ計画](v2-svg-align-16-maintenance_new.md) | /v2/maintenance | 30 |
+| 17 | [運用と売却のタイミング](v2-svg-align-17-timeline_new.md) | /v2/timeline | 40 |
+| 18 | [年次の資産・収支一覧](v2-svg-align-18-annual_new.md) | /v2/annual | 35 |
+| 19 | [月次の資産・収支一覧](v2-svg-align-19-monthly_new.md) | /v2/monthly | 38 |
+| 20 | [BS 貸借対照表](v2-svg-align-20-bs_new.md) | /v2/bs | 14 |
+| 21 | [PL 損益計算書](v2-svg-align-21-pl_new.md) | /v2/pl | 12 |
 | 22 | [CF キャッシュフロー計算書](v2-svg-align-22-cf.md) | /v2/cf | 12 |
 | 23 | [家賃収入と支出の明細](v2-svg-align-23-income-details.md) | /v2/income-details | 6 |
 | 24 | [計算前提・シナリオ設定](v2-svg-align-24-scenario-settings.md) | /v2/scenario-settings | 46 |
 | 25 | [NISAとの比較](v2-svg-align-25-nisa.md) | /v2/nisa | 6 |
 | 26 | [毎月CF・運営費用の根拠](v2-svg-align-26-operating-basis.md) | /v2/operating-basis | 6 |
-| 27 | [税金の還付・軽減の根拠](v2-svg-align-27-tax-effects.md) | /v2/tax-effects | 2 |
+| 27 | [税金の還付・軽減の根拠](v2-svg-align-27-tax-effects_new.md) | /v2/tax-effects | 2 |
 | 28 | [売却手取り・総損益の根拠](v2-svg-align-28-sale-basis.md) | /v2/sale-basis | 36 |
 | 29 | [土地・建物評価・減価償却](v2-svg-align-29-depreciation.md) | /v2/depreciation | 27 |
 | 30 | [更新料・更新関連費用](v2-svg-align-30-renewal-costs.md) | /v2/renewal-costs | 2 |
