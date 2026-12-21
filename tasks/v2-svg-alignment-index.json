@@ -535,7 +535,7 @@
       "number": "23",
       "title": "家賃収入と支出の明細",
       "route": "/v2/income-details",
-      "file": "tasks/v2-svg-align-23-income-details.md",
+      "file": "tasks/v2-svg-align-23-income-details_new.md",
       "svgFiles": [
         "ui/23-1440.svg",
         "ui/23-480.svg",

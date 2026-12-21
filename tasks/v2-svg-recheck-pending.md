@@ -27,7 +27,7 @@
 |20|14|1|[通常版](old/v2-svg-recheck-20-baseline.md)・[SVG別](old/v2-svg-recheck-20-states.md)|
 |21|12|1|[通常版](old/v2-svg-recheck-21-baseline.md)・[SVG別](old/v2-svg-recheck-21-states.md)|
 |22|12|1|[通常版](old/v2-svg-recheck-22-baseline.md)・[SVG別](old/v2-svg-recheck-22-states.md)|
-|23|6|0|[通常版](v2-svg-recheck-23-baseline.md)・[SVG別](v2-svg-recheck-23-states.md)|
+|23|6|0|[通常版](old/v2-svg-recheck-23-baseline.md)・[SVG別](old/v2-svg-recheck-23-states.md)|
 |24|46|4|[通常版](v2-svg-recheck-24-baseline.md)・[SVG別](v2-svg-recheck-24-states.md)|
 |25|6|0|[通常版](v2-svg-recheck-25-baseline.md)・[SVG別](v2-svg-recheck-25-states.md)|
 |26|6|0|[通常版](v2-svg-recheck-26-baseline.md)・[SVG別](v2-svg-recheck-26-states.md)|
