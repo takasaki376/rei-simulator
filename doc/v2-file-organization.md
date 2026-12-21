@@ -81,3 +81,7 @@
 ## 画面04の専用部品
 
 入口は引き続きPurchasePlan04Page.tsx。画面専用の配置・保存状態・計算待機は[PurchasePlanScreen](../src/v2/screens/04-purchase-plan/PurchasePlanScreen.tsx)、独立候補一覧と年月カレンダーは[PurchasePlanInputs](../src/v2/screens/04-purchase-plan/PurchasePlanInputs.tsx)、選択年の３＋２カードと年額明細は[PlanMoneySummary](../src/v2/screens/04-purchase-plan/PlanMoneySummary.tsx)、グラフ・拠出内訳は[PurchasePlanResults](../src/v2/screens/04-purchase-plan/PurchasePlanResults.tsx)に配置。共通計算と保存コンテキストの所在は変更していない。検証：scripts/check-v2-04-results.mjs、scripts/check-v2-04-alignment.mjs、scripts/check-v2-04-editing.mjs、scripts/check-v2-file-layout.mjs。
+
+## 画面14の専用部品（2026-12-21）
+
+通常画面の入口は[AssessmentDataPage](../src/v2/screens/14-assessment/AssessmentDataPage.tsx)。保存値の編集・章と資金入力の切替・実取込を担当する。[AssessmentFields](../src/v2/screens/14-assessment/AssessmentFields.tsx)に状態要約付きの章・複数行入力・共通資金計算サマリーのダイアログを置き、[assessment.css](../src/v2/screens/14-assessment/assessment.css)で通常画面専用の余白・開閉・警告・狭幅配置を定義する。共通Inputs.tsxの任意表示ラベル・桁区切りを使用する。比較用AssessmentPage.tsxは通常データ接続の検証先に代用しない。検証：scripts/check-v2-14-alignment.mjs、check-v2-model-assessment.mjs、check-v2-14-completion.mjs。

@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-21",
+  "mode": "normal",
+  "records": [
+    {
+      "file": "ui/finish/14-1440.svg",
+      "width": 1440,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/01-live.png",
+      "svg": "tmp/assessment14-svg-review/01-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "F02 autosave and F03 basic-only initial folds override SVG."
+    },
+    {
+      "file": "ui/finish/14-1列入力・書類・権利・災害リスク-480-received-2026-12-21.svg",
+      "width": 480,
+      "section": "documents",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/02-live.png",
+      "svg": "tmp/assessment14-svg-review/02-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-1列入力・管理・会計・維持費-480-received-2026-12-21.svg",
+      "width": 480,
+      "section": "management",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/03-live.png",
+      "svg": "tmp/assessment14-svg-review/03-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-1列入力・設備・入居条件と購入判断メモ-480-received-2026-12-21.svg",
+      "width": 480,
+      "section": "amenities",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/04-live.png",
+      "svg": "tmp/assessment14-svg-review/04-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-480.svg",
+      "width": 480,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/05-live.png",
+      "svg": "tmp/assessment14-svg-review/05-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "F02 autosave and F03 basic-only initial folds override SVG."
+    },
+    {
+      "file": "ui/finish/14-中古の修繕確認-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/06-live.png",
+      "svg": "tmp/assessment14-svg-review/06-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-個人修繕計画から置き換え後-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/07-live.png",
+      "svg": "tmp/assessment14-svg-review/07-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-対象外理由未入力・数値入力エラー-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/08-live.png",
+      "svg": "tmp/assessment14-svg-review/08-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-工事予定なし-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/09-live.png",
+      "svg": "tmp/assessment14-svg-review/09-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-所有者負担分へ切替・置き換え可能-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/10-live.png",
+      "svg": "tmp/assessment14-svg-review/10-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-所有者負担分・取り込み元なし-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/11-live.png",
+      "svg": "tmp/assessment14-svg-review/11-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-新築の確認項目-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/12-live.png",
+      "svg": "tmp/assessment14-svg-review/12-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-書類7区分・リスク7項目-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "documents",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/13-live.png",
+      "svg": "tmp/assessment14-svg-review/13-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-未確認中心の初期状態-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/14-live.png",
+      "svg": "tmp/assessment14-svg-review/14-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-残高と積立収入が未入力-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/15-live.png",
+      "svg": "tmp/assessment14-svg-review/15-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-確認チェック未完了-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/16-live.png",
+      "svg": "tmp/assessment14-svg-review/16-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-管理・会計・維持費9項目-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "management",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/17-live.png",
+      "svg": "tmp/assessment14-svg-review/17-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-維持費9項目・全設備なし-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "management",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/18-live.png",
+      "svg": "tmp/assessment14-svg-review/18-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-計画期間外の工事あり-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/19-live.png",
+      "svg": "tmp/assessment14-svg-review/19-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-設備・入居条件26項目-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "amenities",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/20-live.png",
+      "svg": "tmp/assessment14-svg-review/20-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-資金計画入力済み・工事3件-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "repair",
+      "funding": true,
+      "live": "tmp/assessment14-svg-review/21-live.png",
+      "svg": "tmp/assessment14-svg-review/21-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Stored values preserved; compare item structure, inputs and state presentation."
+    },
+    {
+      "file": "ui/finish/14-通常-1440.svg",
+      "width": 1440,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/22-live.png",
+      "svg": "tmp/assessment14-svg-review/22-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "F02 autosave and F03 basic-only initial folds override SVG."
+    },
+    {
+      "file": "ui/finish/14-通常-480.svg",
+      "width": 480,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/23-live.png",
+      "svg": "tmp/assessment14-svg-review/23-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "F02 autosave and F03 basic-only initial folds override SVG."
+    },
+    {
+      "file": "ui/finish/14-選択欄の展開-1440-received-2026-12-21.svg",
+      "width": 1440,
+      "section": "basic",
+      "funding": false,
+      "live": "tmp/assessment14-svg-review/24-live.png",
+      "svg": "tmp/assessment14-svg-review/24-svg.png",
+      "overflow": false,
+      "status": "task-scope-reviewed",
+      "notes": "Candidate popup mock is excluded; native select maintained."
+    }
+  ],
+  "task": "tasks/finish/v2-svg-align-14-assessment_new.md",
+  "scope": "N01-N05 plus F01-F03 and explicit exclusions. Fixture values are not production data. No pixel-identity assertion."
+}

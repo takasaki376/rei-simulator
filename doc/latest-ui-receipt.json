@@ -1764,7 +1764,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-1440.svg",
+      "file": "ui/finish/14-1440.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1774,7 +1774,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-1列入力・書類・権利・災害リスク-480.svg",
+      "file": "ui/finish/14-1列入力・書類・権利・災害リスク-480-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 480,
@@ -1784,7 +1784,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-1列入力・管理・会計・維持費-480.svg",
+      "file": "ui/finish/14-1列入力・管理・会計・維持費-480-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 480,
@@ -1794,7 +1794,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-1列入力・設備・入居条件と購入判断メモ-480.svg",
+      "file": "ui/finish/14-1列入力・設備・入居条件と購入判断メモ-480-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 480,
@@ -1804,7 +1804,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-480.svg",
+      "file": "ui/finish/14-480.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 480,
@@ -1814,7 +1814,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-中古の修繕確認-1440.svg",
+      "file": "ui/finish/14-中古の修繕確認-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1824,7 +1824,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-個人修繕計画から置き換え後-1440.svg",
+      "file": "ui/finish/14-個人修繕計画から置き換え後-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1834,7 +1834,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-対象外理由未入力・数値入力エラー-1440.svg",
+      "file": "ui/finish/14-対象外理由未入力・数値入力エラー-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1844,7 +1844,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-工事予定なし-1440.svg",
+      "file": "ui/finish/14-工事予定なし-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1854,7 +1854,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-所有者負担分へ切替・置き換え可能-1440.svg",
+      "file": "ui/finish/14-所有者負担分へ切替・置き換え可能-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1864,7 +1864,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-所有者負担分・取り込み元なし-1440.svg",
+      "file": "ui/finish/14-所有者負担分・取り込み元なし-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1874,7 +1874,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-新築の確認項目-1440.svg",
+      "file": "ui/finish/14-新築の確認項目-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1884,7 +1884,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-書類7区分・リスク7項目-1440.svg",
+      "file": "ui/finish/14-書類7区分・リスク7項目-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1894,7 +1894,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-未確認中心の初期状態-1440.svg",
+      "file": "ui/finish/14-未確認中心の初期状態-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1904,7 +1904,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-残高と積立収入が未入力-1440.svg",
+      "file": "ui/finish/14-残高と積立収入が未入力-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1914,7 +1914,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-確認チェック未完了-1440.svg",
+      "file": "ui/finish/14-確認チェック未完了-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1924,7 +1924,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-管理・会計・維持費9項目-1440.svg",
+      "file": "ui/finish/14-管理・会計・維持費9項目-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1934,7 +1934,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-維持費9項目・全設備なし-1440.svg",
+      "file": "ui/finish/14-維持費9項目・全設備なし-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1944,7 +1944,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-計画期間外の工事あり-1440.svg",
+      "file": "ui/finish/14-計画期間外の工事あり-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1954,7 +1954,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-設備・入居条件26項目-1440.svg",
+      "file": "ui/finish/14-設備・入居条件26項目-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1964,7 +1964,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-資金計画入力済み・工事3件-1440.svg",
+      "file": "ui/finish/14-資金計画入力済み・工事3件-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1974,7 +1974,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-通常-1440.svg",
+      "file": "ui/finish/14-通常-1440.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -1984,7 +1984,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-通常-480.svg",
+      "file": "ui/finish/14-通常-480.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 480,
@@ -1994,7 +1994,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/14-選択欄の展開-1440.svg",
+      "file": "ui/finish/14-選択欄の展開-1440-received-2026-12-21.svg",
       "number": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -6783,7 +6783,7 @@
       "number": "14",
       "count": 24,
       "route": "/v2/assessment",
-      "primary": "ui/14-通常-1440.svg"
+      "primary": "ui/finish/14-通常-1440.svg"
     },
     {
       "number": "15",

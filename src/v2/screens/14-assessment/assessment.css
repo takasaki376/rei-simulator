@@ -1,0 +1,24 @@
+/* Connected screen 14: retain shared navigation, match the assessment SVG cards. */
+.rei-v2 .v2-assessment-connected>section.v2-card .v2-grid{margin:12px 0}
+.rei-v2 .v2-assessment-connected>section.v2-card>p{margin:8px 0}
+.rei-v2 .v2-assessment-connected>details.v2-card .v2-grid{margin:0}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body{margin-top:16px;padding-top:16px}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold>summary p{margin-top:6px}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold>summary::after{content:'';width:7px;height:7px;border-right:1.5px solid #185b47;border-bottom:1.5px solid #185b47;transform:rotate(45deg);top:16px}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold[open]>summary::after{content:'';transform:rotate(225deg)}
+.rei-v2 .v2-assessment-connected .v2-assessment-work>.v2-assessment-work-heading{margin:0 0 14px}
+.rei-v2 .v2-assessment-connected .v2-assessment-input-hint{font-size:12px;margin:8px 0 0}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body>.v2-assessment-work-heading{border-top:1px solid var(--line);padding-top:18px}
+.rei-v2 .v2-assessment-connected [data-assessment-section=basic] .v2-grid.two{grid-template-columns:1.2fr 1fr}
+.rei-v2 .v2-assessment-connected .v2-assessment-work+.v2-button+.v2-muted{border-bottom:1px solid var(--line);padding-bottom:18px}
+.rei-v2 .v2-assessment-connected textarea:focus-visible{outline:2px solid #287f66;outline-offset:3px}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body>h3:first-child{margin-top:0}
+.rei-v2 .v2-assessment-connected .v2-check-row{font-weight:700}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body>.v2-actions:first-child{justify-content:space-between;margin-bottom:16px}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body>.v2-actions:first-child h3{margin:0}
+.rei-v2 .v2-assessment-connected .v2-assessment-fold-body>.v2-actions:first-child .v2-button{padding:6px 12px}
+.rei-v2 .v2-assessment-connected .v2-field .v2-warning{color:#b52d1f}
+.rei-v2 .v2-assessment-connected .v2-assessment-input-error{background:#fdf0ed;color:#b52d1f;border-radius:6px;padding:14px;margin:16px 0;font-size:13px}
+.rei-v2 .v2-assessment-connected .v2-assessment-input-error>.v2-note{background:transparent;color:inherit;margin:0;padding:0}
+@media(max-width:1000px){.rei-v2 .v2-assessment-connected [data-assessment-section=basic] .v2-grid.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.rei-v2 .v2-assessment-connected{margin:0 8px}.rei-v2 .v2-assessment-connected>.v2-card{padding:20px}}

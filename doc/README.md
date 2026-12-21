@@ -1,5 +1,8 @@
 # 開発再開時の入口
 
+2026-12-21：画面14のN01〜N05・決定済みF01〜F03を通常画面へ反映。状態要約・複数行入力・修繕／資金の統合・対象範囲クリアと実取込・設備分類・共通計算サマリーの結果ダイアログを実装し、自動保存と両幅の基本情報だけの初期展開を採用。採点式・保存型・CF・Excel/PDF処理は変更なし。対象SVG24件（同名原本20件保持）と今回タスクをfinishへ移動した。[完了記録](../tasks/finish/v2-svg-align-14-assessment_new.md)／[移動台帳](../docs/svg-finish-moves-14-2026-12-21.json)。通常1440/480の操作・保存検証、対象SVGの章別・状態別照合を実施。完全ピクセル一致の認定ではない。検証入口：scripts/check-v2-14-alignment.mjs、check-v2-14-completion.mjs。
+
+
 2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。
 
 2026-12-21：画面13を廃止し15へ統一。旧URLは307転送、財務画面は15へ、メンテ画面の重複リンクは削除。13専用カードは移植しない。計算・保存型の変更なし。[完了記録](../tasks/finish/v2-svg-align-13-financing_new.md)。

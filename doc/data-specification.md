@@ -1,6 +1,6 @@
 # データ構造・論理テーブル定義
 
-最終更新：2026-12-21（画面13の廃止に伴う編集入口の統一）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
+最終更新：2026-12-21（画面14の範囲切替・取込、自動保存運用を同期）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
 
 ## 保存単位
 
@@ -60,6 +60,12 @@
 - rate・vacancy・改定率は％。面積は㎡、土地単価は円/㎡、共有持分は分子／分母。
 - purchaseTerms.date、保証startDate、取得年月日はYYYY-MM-DD。年のみの旧取得値は１月１日。建築月未登録は保存状態を残したまま計算時１月とみなす。
 - 管理費期間は年月、修繕積立金期間は年。これらを同じスケジュールへ統合しない。
+
+### 画面14の保存操作
+
+物件ごとのfacts.assessmentを既存のDataContextで自動保存する。新規保存項目・型変更・移行はないため辞書再生成は不要。複数行のevidence・notes・checks/risksのnoteは改行を保持する。画面の開閉、資金入力の表示、状態要約、通知、結果ダイアログ、桁区切り文字は保存しない。未登録fundingは閲覧だけでは生成せず、編集時に選択予測の開始年・30年・率０％・工事０件・確認OFFを初期値とする。
+
+funding.basisの変更ではbalance・annualContributionをundefined（JSONではキーなし）、worksを[]、completeをfalseにする。年・期間・率は保持する。個人修繕計画の取り込みは同じ物件のrepairEventsの初回・２回目を新規IDのworksへ置換し、２回目金額未登録は初回金額を使う。completeはfalse、他の資金入力と元のrepairEventsは保持。取込元０件／200件超は置換不可。新築／中古切替はchecks.collection・conditionをunknown・note空欄に戻す。既存保存互換・物件分離を維持する。実装：src/v2/screens/14-assessment/AssessmentDataPage.tsx、AssessmentFields.tsx。検証：scripts/check-v2-14-alignment.mjs、scripts/check-v2-model-assessment.mjs。
 
 ## 保存しないデータ
 

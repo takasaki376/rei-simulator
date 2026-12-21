@@ -95,7 +95,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/14-1440.svg",
+      "file": "ui/finish/14-1440.svg",
       "screen": "14",
       "route": "/v2/assessment",
       "width": 1440,
@@ -104,7 +104,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/14-480.svg",
+      "file": "ui/finish/14-480.svg",
       "screen": "14",
       "route": "/v2/assessment",
       "width": 480,

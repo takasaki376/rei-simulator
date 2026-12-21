@@ -1,6 +1,6 @@
 # 現在の計算仕様
 
-最終更新：2026-12-21（画面13の廃止に伴う編集入口の統一）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
+最終更新：2026-12-21（画面14の資金結果確認入口を同期）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
 
 ## 処理の入口・計算単位
 
@@ -90,3 +90,7 @@ Excelは符号付き円、カンマ・単位なし。年月・項目の次に金
 ## 画面02の換算・入力検証（2026-12-08）
 
 [ConditionEditors](../src/v2/screens/02-property-conditions/ConditionEditors.tsx)は保険換算にinsuranceMonthly、単位変更にchangeInsurancePeriod、税換算にoperatingCostsを用いる。月額／年額の保険はyearsを参照せず、複数年のみ整数1〜100の対象年数を編集する。途中丸めはせず表示時に円四捨五入し、入力エラー時は—。実支払の５年周期・税の支払月・年次／出力計算は変更なし。概算復帰は対応する入力上書きを解除して既存estimateCostsへ戻す。建物規模は既存buildingScaleの自動優先・登録scale参照を維持し、手動方式は未接続。検証は[通常モード検証](../scripts/check-v2-02-alignment.mjs)。
+
+## 画面14の資金結果確認
+
+2026-12-21：通常画面の結果確認ダイアログはassessPropertyが返すfunding（共通fundingForecast）をそのまま参照する。年初残高から各月に年間積立収入÷12を加え、工事支払月に基準年価格×(1＋上昇率÷100)^(実施年−基準年)を控除する既存式を維持。最少残高は表示時のみMath.roundで円へ丸め、最初の不足年月と期間外工事件数は既存値を使用する。残高・積立収入未登録は未計算、０円は計算可能。入力エラー時は結果確認不可。資金計画は通常CF・税額へ加算しない。年次表・グラフは追加しない。実装：src/propertyAssessment.ts、src/v2/screens/14-assessment/AssessmentDataPage.tsx・AssessmentFields.tsx。検証：src/propertyAssessment.test.ts、scripts/check-v2-14-alignment.mjs、check-v2-model-assessment.mjs。
