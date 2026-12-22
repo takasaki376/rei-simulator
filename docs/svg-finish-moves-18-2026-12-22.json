@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-22",
+  "task": "tasks/finish/v2-svg-align-18-annual_new.md",
+  "basis": "N01-N05 and decided F01-F03 reflected. 22 reviewed implementation moves, 2 user-authorized storage-only old versions. Not pixel equality; 11 excluded or unmatched states retained.",
+  "moves": [
+    {
+      "from": "ui/18-1440.svg",
+      "to": "ui/finish/18-1440.svg",
+      "sha256": "1b9508a3e6e9e798cd78e5544989ccd0ef1e5725bb69ab940e0b75d617381c08",
+      "kind": "storage-only-old-version",
+      "reason": "利用者の2026-12-22指示で旧版も保管移動。実装済み・検証済みへの格上げではない。"
+    },
+    {
+      "from": "ui/18-480.svg",
+      "to": "ui/finish/18-480.svg",
+      "sha256": "91f4dfa93c289999542ffc922a3171ea69392691f63e9f9b069bfbf2108bd7a0",
+      "kind": "storage-only-old-version",
+      "reason": "利用者の2026-12-22指示で旧版も保管移動。実装済み・検証済みへの格上げではない。"
+    },
+    {
+      "from": "ui/18-住民税・税累計を表示-480.svg",
+      "to": "ui/finish/18-住民税・税累計を表示-received-2026-12-22-480.svg",
+      "sha256": "cd6ef936c5d97c5fc3f9859746fc4b61d0fa90723430a751c7fe8d1dc1e38877",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-住民税・税累計を表示-480.svg",
+      "preservedOriginalSha256": "3da5b77e0b5399dc384dba6c50611a702c8284c61c47d312f2e382d03fb5e0ad"
+    },
+    {
+      "from": "ui/18-償却・年齢を表示-480.svg",
+      "to": "ui/finish/18-償却・年齢を表示-received-2026-12-22-480.svg",
+      "sha256": "ad52baad92c1e218d2846d000a5348080733c7b4f0b3de55b06a58410d1c5ac2",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-償却・年齢を表示-480.svg",
+      "preservedOriginalSha256": "028462f7bc7cc831b638c58dcbcbb501a514bf3225ebae9d068175511d6038de"
+    },
+    {
+      "from": "ui/18-売却手取りを表示-480.svg",
+      "to": "ui/finish/18-売却手取りを表示-received-2026-12-22-480.svg",
+      "sha256": "d49e9e8349c128a8e0e55ce95f89c7b31e31eac70f4b7f420583bb15361d61d1",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-売却手取りを表示-480.svg",
+      "preservedOriginalSha256": "17d2b2091966a37de0c7707879555d6e7699bbfed71b3a8b8320585a869ef9d0"
+    },
+    {
+      "from": "ui/18-年次詳細を展開-1440.svg",
+      "to": "ui/finish/18-年次詳細を展開-received-2026-12-22-1440.svg",
+      "sha256": "fa3ca2d2b06790e22280013945c3d51a624240e3f62f009f9c6a8e64e187ec62",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-年次詳細を展開-1440.svg",
+      "preservedOriginalSha256": "da3e63d8839b3d3b08696785f693c5360fa12417a98eedc5048d960608efa00d"
+    },
+    {
+      "from": "ui/18-年次詳細を展開-480.svg",
+      "to": "ui/finish/18-年次詳細を展開-received-2026-12-22-480.svg",
+      "sha256": "49d094e4d99ea72b04e94ab2c5c6068b9916f5432b209df6af1dd18492370f45",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-年次詳細を展開-480.svg",
+      "preservedOriginalSha256": "5aecd644daf08a6fead08d0fcbb588ac0b0554429fd2f103c753b9660b511666"
+    },
+    {
+      "from": "ui/18-所得税・住民税を表示-480.svg",
+      "to": "ui/finish/18-所得税・住民税を表示-received-2026-12-22-480.svg",
+      "sha256": "af00a362efa812ee36893d62541725bb3c9fc38cca9337e15af1d7e37fd686e3",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-所得税・住民税を表示-480.svg",
+      "preservedOriginalSha256": "e268fcbb9afa474d075a1813d699e3778dcdb0741a2deaa6bb5967544e6f1788"
+    },
+    {
+      "from": "ui/18-満室家賃を表示-480.svg",
+      "to": "ui/finish/18-満室家賃を表示-received-2026-12-22-480.svg",
+      "sha256": "15365ed9891bc7cf5e779a918d26f2674e6b879e8e3fa3ccf1230e4adef3b67b",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-満室家賃を表示-480.svg",
+      "preservedOriginalSha256": "c2f201228a7d9c3c730b8a1d6ed5b618cdcd3748e58dd644349ee78ebfd433ec"
+    },
+    {
+      "from": "ui/18-税・売却・年次詳細を表示-1440.svg",
+      "to": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-1440.svg",
+      "sha256": "f1517ff90b50796e201e3b3f38aec833e02425de98fd2d202ab279aad668aa54",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-税・売却・年次詳細を表示-1440.svg",
+      "preservedOriginalSha256": "9830a7cacbf661e41f52b7cc48f1582586a4a3fc79a628f2a085681d1e1ac678"
+    },
+    {
+      "from": "ui/18-税・売却・年次詳細を表示-480.svg",
+      "to": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-480.svg",
+      "sha256": "0bbb0b9659dc3affdfea32f68730cd1d497fd372a4a50e289157d997d7d2d69a",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-税・売却・年次詳細を表示-480.svg",
+      "preservedOriginalSha256": "b80d529940b9b47f1c686d9c3b52d731444f394b7a46b86fec1933fe5bc5d9e1"
+    },
+    {
+      "from": "ui/18-築年数を表示-480.svg",
+      "to": "ui/finish/18-築年数を表示-received-2026-12-22-480.svg",
+      "sha256": "f87d7e65c01f9a00472cefe12dfe7999a4e388d1f731e61fb712190bcf203a44",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-築年数を表示-480.svg",
+      "preservedOriginalSha256": "44178706321cb509924d12032914db4ce305a8a7b1363db7caa3ef5bb7581a2c"
+    },
+    {
+      "from": "ui/18-表示列を一部非表示-1440.svg",
+      "to": "ui/finish/18-表示列を一部非表示-received-2026-12-22-1440.svg",
+      "sha256": "276ec5ba360c948643ed822afaefb7fca2953f7984dada668a315579a74589dd",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示列を一部非表示-1440.svg",
+      "preservedOriginalSha256": "b2cce4173af1bc56cafcd86c676eb0e4f7d63a68e74b838a82e0fa9854db94c7"
+    },
+    {
+      "from": "ui/18-表示列を一部非表示-480.svg",
+      "to": "ui/finish/18-表示列を一部非表示-received-2026-12-22-480.svg",
+      "sha256": "bfb511854c467039469f633ddadb4227f5ceff0b96ad18ad356876dc4ed39875",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示列を一部非表示-480.svg",
+      "preservedOriginalSha256": "93cd289ebb8157c4fdcac6327c78b7be63da2fd525f96d50a5df01e1ef2ec83e"
+    },
+    {
+      "from": "ui/18-表示列設定を展開-1440.svg",
+      "to": "ui/finish/18-表示列設定を展開-received-2026-12-22-1440.svg",
+      "sha256": "6e1c542a31a0c839261aa8bfbc84deda5c21c845509c0ad5601160dca7b5d8b8",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示列設定を展開-1440.svg",
+      "preservedOriginalSha256": "24d446c712a9e54678699c989174a8ca157f695cd8755d6a7ad19c9245c59d26"
+    },
+    {
+      "from": "ui/18-表示列設定を展開-480.svg",
+      "to": "ui/finish/18-表示列設定を展開-received-2026-12-22-480.svg",
+      "sha256": "310285ced7c20ac06d5677fa59a0d31c8f02754e64276fb80860121f9faacee6",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示列設定を展開-480.svg",
+      "preservedOriginalSha256": "491108198f3c0989ded7c4c6318e60015e1dab4d5dc44f2ed7cda95f3020c293"
+    },
+    {
+      "from": "ui/18-表示期間を展開-1440.svg",
+      "to": "ui/finish/18-表示期間を展開-received-2026-12-22-1440.svg",
+      "sha256": "2eb9bb3f48689d29b4e9893bd1908185c0c26d053516208d5ca220a7bcca70cb",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示期間を展開-1440.svg",
+      "preservedOriginalSha256": "52bc2147d69358c8f2b62d503fb7c8ee6e1608fb08b36df44b92487931b1a68b"
+    },
+    {
+      "from": "ui/18-表示期間を展開-480.svg",
+      "to": "ui/finish/18-表示期間を展開-received-2026-12-22-480.svg",
+      "sha256": "74c16f76135ff0391e76ae879a1c1929d8b9c4223a4992d3ca789e4f278a7556",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-表示期間を展開-480.svg",
+      "preservedOriginalSha256": "0e9e2070942e0d10d1cc9ee75778c6952566e74313a39b47102e616360f9180d"
+    },
+    {
+      "from": "ui/18-追加列・属性を表示-1440.svg",
+      "to": "ui/finish/18-追加列・属性を表示-received-2026-12-22-1440.svg",
+      "sha256": "9ae9fdaa7229319c50093f8906bfa8864aab6b43f953a229da662841224c8f45",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-追加列・属性を表示-1440.svg",
+      "preservedOriginalSha256": "bfbf5e5f4650c0ef4ff3c0984570b875cff80bc2c56e68917fa6ddf322097f38"
+    },
+    {
+      "from": "ui/18-追加列・属性を表示-480.svg",
+      "to": "ui/finish/18-追加列・属性を表示-received-2026-12-22-480.svg",
+      "sha256": "7829252352a826fdc4293b92c519de51d8866c8b996ee99a3fe9b26f8eabd98c",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/18-追加列・属性を表示-480.svg",
+      "preservedOriginalSha256": "c803b736cb20100e7be3d062ed774db27e3f368a7a3a00b94eb6203087c736d5"
+    },
+    {
+      "from": "ui/18-通常-1440.svg",
+      "to": "ui/finish/18-通常-1440.svg",
+      "sha256": "2e6a8b1d5c8ec014616b11495178a7349ba9cec557c43de89f0d9ab3a2e4402e",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/18-通常-480.svg",
+      "to": "ui/finish/18-通常-480.svg",
+      "sha256": "d984ab30b9bc1b26546926512cecd8598d1d319ec34194ba8bfe40a795c3c6a6",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/18-３区分内訳展開-1440.svg",
+      "to": "ui/finish/18-３区分内訳展開-1440.svg",
+      "sha256": "8f284b5cb6cadc85286d8a02c8f5e880dee7815636d98aa316edff12ae3eec6e",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/18-３区分内訳展開-480.svg",
+      "to": "ui/finish/18-３区分内訳展開-480.svg",
+      "sha256": "3025520a2eb6bbc004173286165efd9c18641b23f281ca5b626615d8621b4b60",
+      "kind": "implemented-and-reviewed"
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/18-入力不足-1440.svg",
+      "reason": "現行ローダーの読込拒否は検証済み。年度行を残すSVGの専用状態と同一ではない。"
+    },
+    {
+      "file": "ui/18-入力不足-480.svg",
+      "reason": "現行ローダーの読込拒否は検証済み。年度行を残すSVGの専用状態と同一ではない。"
+    },
+    {
+      "file": "ui/18-属性の未算出・対象外-480.svg",
+      "reason": "0・未算出・未登録・売却なしの個別値は検証済み。SVGの部分的な未算出混在とサマリーだけ未算出の組合せは未再現。"
+    },
+    {
+      "file": "ui/18-更新中-1440.svg",
+      "reason": "除外済み：通常は同期計算のため更新中専用状態を追加しない。"
+    },
+    {
+      "file": "ui/18-更新中-480.svg",
+      "reason": "除外済み：通常は同期計算のため更新中専用状態を追加しない。"
+    },
+    {
+      "file": "ui/18-未登録-1440.svg",
+      "reason": "現行ローダーの読込拒否は検証済み。年度行を残すSVGの専用状態と同一ではない。"
+    },
+    {
+      "file": "ui/18-未登録-480.svg",
+      "reason": "現行ローダーの読込拒否は検証済み。年度行を残すSVGの専用状態と同一ではない。"
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-1440.svg",
+      "reason": "0・未算出・未登録・売却なしの個別値は検証済み。SVGの部分的な未算出混在とサマリーだけ未算出の組合せは未再現。"
+    },
+    {
+      "file": "ui/18-未算出・0円・対象外-480.svg",
+      "reason": "0・未算出・未登録・売却なしの個別値は検証済み。SVGの部分的な未算出混在とサマリーだけ未算出の組合せは未再現。"
+    },
+    {
+      "file": "ui/18-計算エラー-1440.svg",
+      "reason": "実エラーの5カード・理由・空表は検証済み。SVGの年度行を残す配置は再現せず、現行の未算出1行を維持。"
+    },
+    {
+      "file": "ui/18-計算エラー-480.svg",
+      "reason": "実エラーの5カード・理由・空表は検証済み。SVGの年度行を残す配置は再現せず、現行の未算出1行を維持。"
+    }
+  ]
+}

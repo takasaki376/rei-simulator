@@ -3004,7 +3004,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-1440.svg",
+      "file": "ui/finish/18-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3014,7 +3014,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-480.svg",
+      "file": "ui/finish/18-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3024,7 +3024,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-住民税・税累計を表示-480.svg",
+      "file": "ui/finish/18-住民税・税累計を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3034,7 +3034,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-償却・年齢を表示-480.svg",
+      "file": "ui/finish/18-償却・年齢を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3064,7 +3064,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-売却手取りを表示-480.svg",
+      "file": "ui/finish/18-売却手取りを表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3084,7 +3084,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-年次詳細を展開-1440.svg",
+      "file": "ui/finish/18-年次詳細を展開-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3094,7 +3094,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-年次詳細を展開-480.svg",
+      "file": "ui/finish/18-年次詳細を展開-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3104,7 +3104,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-所得税・住民税を表示-480.svg",
+      "file": "ui/finish/18-所得税・住民税を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3174,7 +3174,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-満室家賃を表示-480.svg",
+      "file": "ui/finish/18-満室家賃を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3184,7 +3184,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-税・売却・年次詳細を表示-1440.svg",
+      "file": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3194,7 +3194,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-税・売却・年次詳細を表示-480.svg",
+      "file": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3204,7 +3204,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-築年数を表示-480.svg",
+      "file": "ui/finish/18-築年数を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3214,7 +3214,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示列を一部非表示-1440.svg",
+      "file": "ui/finish/18-表示列を一部非表示-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3224,7 +3224,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示列を一部非表示-480.svg",
+      "file": "ui/finish/18-表示列を一部非表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3234,7 +3234,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示列設定を展開-1440.svg",
+      "file": "ui/finish/18-表示列設定を展開-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3244,7 +3244,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示列設定を展開-480.svg",
+      "file": "ui/finish/18-表示列設定を展開-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3254,7 +3254,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示期間を展開-1440.svg",
+      "file": "ui/finish/18-表示期間を展開-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3264,7 +3264,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-表示期間を展開-480.svg",
+      "file": "ui/finish/18-表示期間を展開-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3294,7 +3294,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-追加列・属性を表示-1440.svg",
+      "file": "ui/finish/18-追加列・属性を表示-received-2026-12-22-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3304,7 +3304,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-追加列・属性を表示-480.svg",
+      "file": "ui/finish/18-追加列・属性を表示-received-2026-12-22-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3314,7 +3314,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-通常-1440.svg",
+      "file": "ui/finish/18-通常-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3324,7 +3324,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-通常-480.svg",
+      "file": "ui/finish/18-通常-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -3334,7 +3334,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-３区分内訳展開-1440.svg",
+      "file": "ui/finish/18-３区分内訳展開-1440.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -3344,7 +3344,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/18-３区分内訳展開-480.svg",
+      "file": "ui/finish/18-３区分内訳展開-480.svg",
       "number": "18",
       "route": "/v2/annual",
       "width": 480,
@@ -6807,7 +6807,7 @@
       "number": "18",
       "count": 35,
       "route": "/v2/annual",
-      "primary": "ui/18-通常-1440.svg"
+      "primary": "ui/finish/18-通常-1440.svg"
     },
     {
       "number": "19",

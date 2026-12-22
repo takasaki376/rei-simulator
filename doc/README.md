@@ -1,5 +1,9 @@
 # 開発再開時の入口
 
+2026-12-22：画面13の34 SVGは本人が過去にui/finishへ移動済みと確認。照合台帳・関連参照を実在パスへ同期し、全34件の存在と記録済みハッシュ一致を確認した。今回のSVG移動、アプリ・画面・計算・保存仕様の変更はない。監査の集計元は参照同期台帳 docs/svg-finish-moves-13-user-relocated-2026-12-22.json。検証入口：scripts/check-svg-recheck-records.mjs 13、check-current-docs.mjs、check-screen-list.mjs。
+
+2026-12-22：画面18のN01〜N05・決定済みF01〜F03を通常画面へ反映。3＋2カード・単位・狭幅操作・詳細を整備し、V2専用標準計算と物件別の画面間選択引継ぎを追加。V1の2予測と保存型を維持。反映確認済み22 SVGと今回タスクをfinishへ移動し、本人の追加指示で旧版2 SVGも保管移動。除外／同一状態未再現11件は保持。完全ピクセル一致ではない。 [実施記録](../tasks/finish/v2-svg-align-18-annual_new.md)／[移動台帳](../docs/svg-finish-moves-18-2026-12-22.json)。検証入口：scripts/check-v2-18-alignment.mjs、check-v2-18-completion.mjs、check-current-docs.mjs。
+
 2026-12-22：利用者指定により、ui直下に残っていた画面17のSVG16件もui/finishへ移動。既存の同名原本は保持し、受領日付き名称で衝突を回避した。文書・台帳・検証スクリプトの参照先を同期。保存場所の整理であり、除外10件・同一状態未再現6件を新たに実装済み・検証済みとするものではない。アプリ・計算・保存仕様の変更はない。検証入口：scripts/check-v2-17-completion.mjs、check-current-docs.mjs、check-screen-list.mjs。
 
 2026-12-22：Figma依頼文は履歴の doc/old/ を参照し、画面13の移動済みSVGは ui/finish/ を参照するよう、文書リンクと受領・比較台帳のパスを修正。履歴文書内の相対リンクも移動後の階層へ補正した。アプリ・計算・保存・画面仕様の変更はない。検証：node scripts/check-current-docs.mjs、node scripts/check-screen-list.mjs。
@@ -69,5 +73,6 @@ SVGを正解として実装へ反映する対応候補は[tasksの画面別一�
 - `node scripts/write-current-data-docs.mjs`：現行保存型の辞書・スナップショット生成。
 - `node scripts/write-v2-file-organization.mjs`：画面と実装先の対応表生成。
 - `node scripts/check-current-docs.mjs`：現行文書のリンク、保存型、アーカイブの存在を検証。
+- `node scripts/check-svg-recheck-records.mjs 18`：画面18の移動済み・残存35 SVGの記録・画像・リンクを検証する。棚卸し済みMarkdownはtasks/oldも参照する。視覚的一致の判定とは別。2026-12-22の18指定は成功。全画面実行で停止した画面13 coverage（記録34／集計0）は、本人が過去に移動した34件のパスと参照同期台帳を補正して解消した。
 - 過去用の`write-v2-audit-reports.mjs`、`write-v2-screen-priorities.mjs`等の比較文書出力先は`old/`へ変更した。現在の画面仕様を古い依頼テンプレートで再生成しない。
 - 今回は文書・型・参照整合性を検証する。過去の単体テストやブラウザ確認を今回実行した結果として転記しない。

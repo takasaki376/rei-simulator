@@ -8,7 +8,7 @@
 
 実装入口：next.config.ts、src/app/v2/financing/page.tsx、src/v2/common/data/DataPages.tsx、common/layout/V2Shell.tsx、common/financial/StatementPages.tsx・PropertyFinancialDataPages.tsx、common/maintenance/MaintenanceDataPage.tsx、screens/16-maintenance/MaintenancePage.tsx。検証入口：scripts/check-v2-financing-redirect.mjs（通常／比較用の転送・財務とメンテ導線・1440/480px・15の会社共通金利の自動保存と再読込・閲覧時データ保持・37の表なし）、npm run build、scripts/check-v2-file-layout.mjs、scripts/check-screen-list.mjs、scripts/check-current-docs.mjs。実際の結果は完了タスクに記載する。
 
-N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタスク](v2-svg-align-15-finance-conditions_new.md)へ引継ぎ済み。以下の棚卸しは旧13の比較履歴で、未完了の実装要求ではない。対象SVG34件はui直下に保持し、ui/finishへの移動・目視一致認定は行わない。
+N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタスク](v2-svg-align-15-finance-conditions_new.md)へ引継ぎ済み。以下の棚卸しは旧13の比較履歴で、未完了の実装要求ではない。対象SVG34件は本人が過去にui/finishへ移動済み。2026-12-22に照合台帳・関連参照を実在パスへ同期した。廃止画面の目視一致認定や実装完了への格上げは行わない。
 
 ## 本人の決定（2026-12-21）
 
@@ -126,3 +126,8 @@ N01〜N08およびF01は廃止により実施不要。F02/F03は[画面15のタ�
 ## 導線証跡の再取得（2026-12-21）
 
 2026-12-21 導線証跡更新：`scripts/audit-v2-navigation.mjs`で現行44経路の比較用画面（1440px、明示的な`?preview=design`）を再取得し、`doc/v2-navigation-evidence.json`と`doc/v2-navigation-links.csv`を同期。719件の内部アンカー／転送、存在しない遷移先0件。旧13は本文なし・HTTP 307で15へ転送、PL/CFの融資リンクと16の戻りリンク削除も検証。onClick遷移は推測で加えず到達性集計の対象外とし、旧JSON／CSVをdoc/oldへ履歴保存。実装・計算・保存仕様の追加変更はない。全リンクのクリック・SVG目視一致・全通常画面の再検証とは区別する。 通常／比較用1440/480pxの転送・保存検証は前節の結果。今回の追加検証は比較用44経路のリンク収集とJSON／CSV・履歴参照の整合確認。
+
+
+## 2026-12-22 パス参照の同期
+
+本人が過去に移動した34 SVGの参照をui/finishへ変更。実在と記録済みSHA-256の一致を全34件で確認し、参照同期の台帳を作成した。今回のSVGの移動・変更はない。照合記録の差分・未完了状態は保持する。検証：node scripts/check-svg-recheck-records.mjs 13、node scripts/check-current-docs.mjs、node scripts/check-screen-list.mjs。

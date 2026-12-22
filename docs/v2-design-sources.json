@@ -1518,7 +1518,7 @@
       "previewUrl": "/v2/financing?state=13-%E4%BC%9A%E7%A4%BE%E8%A8%AD%E5%AE%9A%E3%81%82%E3%82%8A%E3%83%BB%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A-1440.svg",
       "variants": [
         {
-          "source": "ui/13-会社共通料金・管理委託費は固定額-1440.svg",
+          "source": "ui/finish/13-会社共通料金・管理委託費は固定額-1440.svg",
           "archive": "ui/finish/13-会社共通料金・管理委託費は固定額-1440.svg",
           "sha256": "77e0c2184cb8be7c447305865ee7112285a97f4f3834d2ea794d09afa6d0aa8e",
           "route": "/v2/financing",
@@ -1526,7 +1526,7 @@
           "previewUrl": "/v2/financing?state=13-%E4%BC%9A%E7%A4%BE%E5%85%B1%E9%80%9A%E6%96%99%E9%87%91%E3%83%BB%E7%AE%A1%E7%90%86%E5%A7%94%E8%A8%97%E8%B2%BB%E3%81%AF%E5%9B%BA%E5%AE%9A%E9%A1%8D-1440.svg"
         },
         {
-          "source": "ui/13-会社共通料金・管理委託費は固定額-480.svg",
+          "source": "ui/finish/13-会社共通料金・管理委託費は固定額-480.svg",
           "archive": "ui/finish/13-会社共通料金・管理委託費は固定額-480.svg",
           "sha256": "ec140d05fe0a5b78f11cc0ca7a4267a641852d86137348ce0f2f6d27b2ca7c8a",
           "route": "/v2/financing",
@@ -1542,7 +1542,7 @@
           "previewUrl": "/v2/financing?state=13-%E4%BC%9A%E7%A4%BE%E8%A8%AD%E5%AE%9A%E3%81%82%E3%82%8A%E3%83%BB%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A-480.svg"
         },
         {
-          "source": "ui/13-入力エラー・返済期間と物件別費用-1440.svg",
+          "source": "ui/finish/13-入力エラー・返済期間と物件別費用-1440.svg",
           "archive": "ui/finish/13-入力エラー・返済期間と物件別費用-1440.svg",
           "sha256": "2f41d31d26ed2731335f38ee03acc59b9533ea30547d6bdd1f8df5bfe5aa82a5",
           "route": "/v2/financing",
@@ -1550,7 +1550,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%BB%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%81%A8%E7%89%A9%E4%BB%B6%E5%88%A5%E8%B2%BB%E7%94%A8-1440.svg"
         },
         {
-          "source": "ui/13-入力エラー・返済期間と物件別費用-480.svg",
+          "source": "ui/finish/13-入力エラー・返済期間と物件別費用-480.svg",
           "archive": "ui/finish/13-入力エラー・返済期間と物件別費用-480.svg",
           "sha256": "04eb3dcb6183ea11bcb09e950e8de4b727b64187796710ce6c0a45c4e71e4c8f",
           "route": "/v2/financing",
@@ -1558,7 +1558,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%BB%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%81%A8%E7%89%A9%E4%BB%B6%E5%88%A5%E8%B2%BB%E7%94%A8-480.svg"
         },
         {
-          "source": "ui/13-入力不足・必要項目の案内-1440.svg",
+          "source": "ui/finish/13-入力不足・必要項目の案内-1440.svg",
           "archive": "ui/finish/13-入力不足・必要項目の案内-1440.svg",
           "sha256": "bc7244dd5adae4200346fa11c9065c645246343a0c5cf257b5ed720f07cf4423",
           "route": "/v2/financing",
@@ -1566,7 +1566,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%A5%E5%8A%9B%E4%B8%8D%E8%B6%B3%E3%83%BB%E5%BF%85%E8%A6%81%E9%A0%85%E7%9B%AE%E3%81%AE%E6%A1%88%E5%86%85-1440.svg"
         },
         {
-          "source": "ui/13-入力不足・必要項目の案内-480.svg",
+          "source": "ui/finish/13-入力不足・必要項目の案内-480.svg",
           "archive": "ui/finish/13-入力不足・必要項目の案内-480.svg",
           "sha256": "6e0856efa623603b78d58ca64066a07c56ec056c6909d8216a4f42cbd9d82380",
           "route": "/v2/financing",
@@ -1574,7 +1574,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%A5%E5%8A%9B%E4%B8%8D%E8%B6%B3%E3%83%BB%E5%BF%85%E8%A6%81%E9%A0%85%E7%9B%AE%E3%81%AE%E6%A1%88%E5%86%85-480.svg"
         },
         {
-          "source": "ui/13-共有対象一覧を閉じた状態-1440.svg",
+          "source": "ui/finish/13-共有対象一覧を閉じた状態-1440.svg",
           "archive": "ui/finish/13-共有対象一覧を閉じた状態-1440.svg",
           "sha256": "6d8ee2ffcc8fd95378a675a44af048b5012be120aa14cb463950b40bfb82c8d7",
           "route": "/v2/financing",
@@ -1582,7 +1582,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%B1%E6%9C%89%E5%AF%BE%E8%B1%A1%E4%B8%80%E8%A6%A7%E3%82%92%E9%96%89%E3%81%98%E3%81%9F%E7%8A%B6%E6%85%8B-1440.svg"
         },
         {
-          "source": "ui/13-共有対象一覧を閉じた状態-480.svg",
+          "source": "ui/finish/13-共有対象一覧を閉じた状態-480.svg",
           "archive": "ui/finish/13-共有対象一覧を閉じた状態-480.svg",
           "sha256": "52a40e39adcb0f0eff6ee8d2b69d13f80b99907bc8e23f81976176f4b18595b2",
           "route": "/v2/financing",
@@ -1590,7 +1590,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%85%B1%E6%9C%89%E5%AF%BE%E8%B1%A1%E4%B8%80%E8%A6%A7%E3%82%92%E9%96%89%E3%81%98%E3%81%9F%E7%8A%B6%E6%85%8B-480.svg"
         },
         {
-          "source": "ui/13-委託先未設定・実額0円-1440.svg",
+          "source": "ui/finish/13-委託先未設定・実額0円-1440.svg",
           "archive": "ui/finish/13-委託先未設定・実額0円-1440.svg",
           "sha256": "19d07888c9c175fc91d00586850fd6143bf512057255b6afee0de6ab65c0c25a",
           "route": "/v2/financing",
@@ -1598,7 +1598,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D0%E5%86%86-1440.svg"
         },
         {
-          "source": "ui/13-委託先未設定・実額0円-480.svg",
+          "source": "ui/finish/13-委託先未設定・実額0円-480.svg",
           "archive": "ui/finish/13-委託先未設定・実額0円-480.svg",
           "sha256": "4e0c578ac44e4563709653781cc965cd679fc2a2c0e45259f9e01fec17187c05",
           "route": "/v2/financing",
@@ -1606,7 +1606,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D0%E5%86%86-480.svg"
         },
         {
-          "source": "ui/13-委託先未設定・実額未登録-1440.svg",
+          "source": "ui/finish/13-委託先未設定・実額未登録-1440.svg",
           "archive": "ui/finish/13-委託先未設定・実額未登録-1440.svg",
           "sha256": "7e19828087c161adac060a6a8577c02250bb90c89d597feb00dfa280393c8636",
           "route": "/v2/financing",
@@ -1614,7 +1614,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D%E6%9C%AA%E7%99%BB%E9%8C%B2-1440.svg"
         },
         {
-          "source": "ui/13-委託先未設定・実額未登録-480.svg",
+          "source": "ui/finish/13-委託先未設定・実額未登録-480.svg",
           "archive": "ui/finish/13-委託先未設定・実額未登録-480.svg",
           "sha256": "b0f7c875bdc7d58f414a14823b2581b6a4a0bcc84323a2f8dfd396534611b55f",
           "route": "/v2/financing",
@@ -1622,7 +1622,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%AE%9F%E9%A1%8D%E6%9C%AA%E7%99%BB%E9%8C%B2-480.svg"
         },
         {
-          "source": "ui/13-委託先未設定・概算未算出-1440.svg",
+          "source": "ui/finish/13-委託先未設定・概算未算出-1440.svg",
           "archive": "ui/finish/13-委託先未設定・概算未算出-1440.svg",
           "sha256": "ac5b742d1ffa391a567081c39f4aaef1763e83ad84df58a3a27eae7a17a92869",
           "route": "/v2/financing",
@@ -1630,7 +1630,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E6%A6%82%E7%AE%97%E6%9C%AA%E7%AE%97%E5%87%BA-1440.svg"
         },
         {
-          "source": "ui/13-委託先未設定・概算未算出-480.svg",
+          "source": "ui/finish/13-委託先未設定・概算未算出-480.svg",
           "archive": "ui/finish/13-委託先未設定・概算未算出-480.svg",
           "sha256": "db076fe805c68afd9c7f44e7d5c0f2de135c2837071f4d387ca0681647fcbd37",
           "route": "/v2/financing",
@@ -1638,7 +1638,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E6%A6%82%E7%AE%97%E6%9C%AA%E7%AE%97%E5%87%BA-480.svg"
         },
         {
-          "source": "ui/13-委託先未設定・費用実額-1440.svg",
+          "source": "ui/finish/13-委託先未設定・費用実額-1440.svg",
           "archive": "ui/finish/13-委託先未設定・費用実額-1440.svg",
           "sha256": "30489c99c87fc75ecbecc9a865d01b26ef97472b7ae25d3cf8427effee6e8700",
           "route": "/v2/financing",
@@ -1646,7 +1646,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E5%AE%9F%E9%A1%8D-1440.svg"
         },
         {
-          "source": "ui/13-委託先未設定・費用実額-480.svg",
+          "source": "ui/finish/13-委託先未設定・費用実額-480.svg",
           "archive": "ui/finish/13-委託先未設定・費用実額-480.svg",
           "sha256": "c951e3503e4aab904ab105b8253f79991e4b3efa513e517a903947cb2a1160ec",
           "route": "/v2/financing",
@@ -1654,7 +1654,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E5%AE%9F%E9%A1%8D-480.svg"
         },
         {
-          "source": "ui/13-委託先未設定・費用概算-1440.svg",
+          "source": "ui/finish/13-委託先未設定・費用概算-1440.svg",
           "archive": "ui/finish/13-委託先未設定・費用概算-1440.svg",
           "sha256": "87b21b90d9514e066795338eb7eda2d84fda62c91753725b088705adf63384aa",
           "route": "/v2/financing",
@@ -1662,7 +1662,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E6%A6%82%E7%AE%97-1440.svg"
         },
         {
-          "source": "ui/13-委託先未設定・費用概算-480.svg",
+          "source": "ui/finish/13-委託先未設定・費用概算-480.svg",
           "archive": "ui/finish/13-委託先未設定・費用概算-480.svg",
           "sha256": "c09116d32ce81c292e63f427e7a8c96fbbbcdfe7790f6adda7f36d4d119d14b1",
           "route": "/v2/financing",
@@ -1670,7 +1670,7 @@
           "previewUrl": "/v2/financing?state=13-%E5%A7%94%E8%A8%97%E5%85%88%E6%9C%AA%E8%A8%AD%E5%AE%9A%E3%83%BB%E8%B2%BB%E7%94%A8%E6%A6%82%E7%AE%97-480.svg"
         },
         {
-          "source": "ui/13-管理委託先の選択肢展開-1440.svg",
+          "source": "ui/finish/13-管理委託先の選択肢展開-1440.svg",
           "archive": "ui/finish/13-管理委託先の選択肢展開-1440.svg",
           "sha256": "e4eea77d8ff78cf4c3affca6e921189ad7d0880dccd6c88f860529604d924176",
           "route": "/v2/financing",
@@ -1678,7 +1678,7 @@
           "previewUrl": "/v2/financing?state=13-%E7%AE%A1%E7%90%86%E5%A7%94%E8%A8%97%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/13-管理委託先の選択肢展開-480.svg",
+          "source": "ui/finish/13-管理委託先の選択肢展開-480.svg",
           "archive": "ui/finish/13-管理委託先の選択肢展開-480.svg",
           "sha256": "8008c1d18294a9cae0ef69dd91be01d184d4163ca9b3aa0177deafd3d737a564",
           "route": "/v2/financing",
@@ -1686,7 +1686,7 @@
           "previewUrl": "/v2/financing?state=13-%E7%AE%A1%E7%90%86%E5%A7%94%E8%A8%97%E5%85%88%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/13-自動保存・保存できませんでした-1440.svg",
+          "source": "ui/finish/13-自動保存・保存できませんでした-1440.svg",
           "archive": "ui/finish/13-自動保存・保存できませんでした-1440.svg",
           "sha256": "d7e94d85131330a7d45ddb9c2d1a753265eea552d929859f17fc3c9749da7889",
           "route": "/v2/financing",
@@ -1694,7 +1694,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-1440.svg"
         },
         {
-          "source": "ui/13-自動保存・保存できませんでした-480.svg",
+          "source": "ui/finish/13-自動保存・保存できませんでした-480.svg",
           "archive": "ui/finish/13-自動保存・保存できませんでした-480.svg",
           "sha256": "63ac1a3a6bf2619fec82144bba881bb80ad857ef4977a9e5adccf846e9cdfb1b",
           "route": "/v2/financing",
@@ -1702,7 +1702,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-480.svg"
         },
         {
-          "source": "ui/13-自動保存・保存中-1440.svg",
+          "source": "ui/finish/13-自動保存・保存中-1440.svg",
           "archive": "ui/finish/13-自動保存・保存中-1440.svg",
           "sha256": "c438dcefb136a4631c06a323e30ecf6fdd5b9b9de6b9a09b0d2608de7841e721",
           "route": "/v2/financing",
@@ -1710,7 +1710,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-1440.svg"
         },
         {
-          "source": "ui/13-自動保存・保存中-480.svg",
+          "source": "ui/finish/13-自動保存・保存中-480.svg",
           "archive": "ui/finish/13-自動保存・保存中-480.svg",
           "sha256": "ad88e72ba71a1c8104e0d8c4a1e55395ebce31e366555ec67d1f2f5742ae5790",
           "route": "/v2/financing",
@@ -1718,7 +1718,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-480.svg"
         },
         {
-          "source": "ui/13-自動保存・別画面で変更-1440.svg",
+          "source": "ui/finish/13-自動保存・別画面で変更-1440.svg",
           "archive": "ui/finish/13-自動保存・別画面で変更-1440.svg",
           "sha256": "7994860257eec0b821bd59b2d6d07b9ccb2946cc00265aba0aafa1f3d6f90969",
           "route": "/v2/financing",
@@ -1726,7 +1726,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E5%88%A5%E7%94%BB%E9%9D%A2%E3%81%A7%E5%A4%89%E6%9B%B4-1440.svg"
         },
         {
-          "source": "ui/13-自動保存・別画面で変更-480.svg",
+          "source": "ui/finish/13-自動保存・別画面で変更-480.svg",
           "archive": "ui/finish/13-自動保存・別画面で変更-480.svg",
           "sha256": "ea8a68e60c65b86ec04f2a62b63156e71fdd0dbfd09247dbddca4a9d64ad0b2c",
           "route": "/v2/financing",
@@ -1734,7 +1734,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E5%88%A5%E7%94%BB%E9%9D%A2%E3%81%A7%E5%A4%89%E6%9B%B4-480.svg"
         },
         {
-          "source": "ui/13-自動設定・償却期間未判定-1440.svg",
+          "source": "ui/finish/13-自動設定・償却期間未判定-1440.svg",
           "archive": "ui/finish/13-自動設定・償却期間未判定-1440.svg",
           "sha256": "58f3e0b648181702b2a8769c3488d949b7d7bfa32cf5cfe5ef8c19cc81db2c52",
           "route": "/v2/financing",
@@ -1742,7 +1742,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%84%9F%E5%8D%B4%E6%9C%9F%E9%96%93%E6%9C%AA%E5%88%A4%E5%AE%9A-1440.svg"
         },
         {
-          "source": "ui/13-自動設定・償却期間未判定-480.svg",
+          "source": "ui/finish/13-自動設定・償却期間未判定-480.svg",
           "archive": "ui/finish/13-自動設定・償却期間未判定-480.svg",
           "sha256": "b0deefc120111fb985c02f91e253d77bd09cb53dc46bec206599009e593687f7",
           "route": "/v2/financing",
@@ -1750,7 +1750,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%87%AA%E5%8B%95%E8%A8%AD%E5%AE%9A%E3%83%BB%E5%84%9F%E5%8D%B4%E6%9C%9F%E9%96%93%E6%9C%AA%E5%88%A4%E5%AE%9A-480.svg"
         },
         {
-          "source": "ui/13-返済期間を手動指定-1440.svg",
+          "source": "ui/finish/13-返済期間を手動指定-1440.svg",
           "archive": "ui/finish/13-返済期間を手動指定-1440.svg",
           "sha256": "7a642305af61ca267e82d27515ed2240321fdca5b0db22532723e36d86f1403c",
           "route": "/v2/financing",
@@ -1758,7 +1758,7 @@
           "previewUrl": "/v2/financing?state=13-%E8%BF%94%E6%B8%88%E6%9C%9F%E9%96%93%E3%82%92%E6%89%8B%E5%8B%95%E6%8C%87%E5%AE%9A-1440.svg"
         },
         {
-          "source": "ui/13-返済期間を手動指定-480.svg",
+          "source": "ui/finish/13-返済期間を手動指定-480.svg",
           "archive": "ui/finish/13-返済期間を手動指定-480.svg",
           "sha256": "1afd027d9f61426b883bdec91e4ae3b74740ce6f09bc950c1ac2f9084736611d",
           "route": "/v2/financing",
@@ -2668,7 +2668,7 @@
       "previewUrl": "/v2/annual?preview=design&state=18-%E9%80%9A%E5%B8%B8%E3%83%BB%E6%97%A2%E5%AD%98%E5%88%97-1440.svg",
       "variants": [
         {
-          "source": "ui/18-住民税・税累計を表示-480.svg",
+          "source": "ui/finish/18-住民税・税累計を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-住民税・税累計を表示-480.svg",
           "sha256": "3da5b77e0b5399dc384dba6c50611a702c8284c61c47d312f2e382d03fb5e0ad",
           "route": "/v2/annual",
@@ -2676,7 +2676,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E4%BD%8F%E6%B0%91%E7%A8%8E%E3%83%BB%E7%A8%8E%E7%B4%AF%E8%A8%88%E3%82%92%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/18-償却・年齢を表示-480.svg",
+          "source": "ui/finish/18-償却・年齢を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-償却・年齢を表示-480.svg",
           "sha256": "028462f7bc7cc831b638c58dcbcbb501a514bf3225ebae9d068175511d6038de",
           "route": "/v2/annual",
@@ -2700,7 +2700,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E5%85%A5%E5%8A%9B%E4%B8%8D%E8%B6%B3-480.svg"
         },
         {
-          "source": "ui/18-売却手取りを表示-480.svg",
+          "source": "ui/finish/18-売却手取りを表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-売却手取りを表示-480.svg",
           "sha256": "17d2b2091966a37de0c7707879555d6e7699bbfed71b3a8b8320585a869ef9d0",
           "route": "/v2/annual",
@@ -2716,7 +2716,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E5%B1%9E%E6%80%A7%E3%81%AE%E6%9C%AA%E7%AE%97%E5%87%BA%E3%83%BB%E5%AF%BE%E8%B1%A1%E5%A4%96-480.svg"
         },
         {
-          "source": "ui/18-年次詳細を展開-1440.svg",
+          "source": "ui/finish/18-年次詳細を展開-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-年次詳細を展開-1440.svg",
           "sha256": "da3e63d8839b3d3b08696785f693c5360fa12417a98eedc5048d960608efa00d",
           "route": "/v2/annual",
@@ -2724,7 +2724,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E5%B9%B4%E6%AC%A1%E8%A9%B3%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/18-年次詳細を展開-480.svg",
+          "source": "ui/finish/18-年次詳細を展開-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-年次詳細を展開-480.svg",
           "sha256": "5aecd644daf08a6fead08d0fcbb588ac0b0554429fd2f103c753b9660b511666",
           "route": "/v2/annual",
@@ -2732,7 +2732,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E5%B9%B4%E6%AC%A1%E8%A9%B3%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/18-所得税・住民税を表示-480.svg",
+          "source": "ui/finish/18-所得税・住民税を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-所得税・住民税を表示-480.svg",
           "sha256": "e268fcbb9afa474d075a1813d699e3778dcdb0741a2deaa6bb5967544e6f1788",
           "route": "/v2/annual",
@@ -2788,7 +2788,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E6%9C%AA%E7%AE%97%E5%87%BA%E3%83%BB0%E5%86%86%E3%83%BB%E5%AF%BE%E8%B1%A1%E5%A4%96-480.svg"
         },
         {
-          "source": "ui/18-満室家賃を表示-480.svg",
+          "source": "ui/finish/18-満室家賃を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-満室家賃を表示-480.svg",
           "sha256": "c2f201228a7d9c3c730b8a1d6ed5b618cdcd3748e58dd644349ee78ebfd433ec",
           "route": "/v2/annual",
@@ -2796,7 +2796,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E6%BA%80%E5%AE%A4%E5%AE%B6%E8%B3%83%E3%82%92%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/18-税・売却・年次詳細を表示-1440.svg",
+          "source": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-税・売却・年次詳細を表示-1440.svg",
           "sha256": "9830a7cacbf661e41f52b7cc48f1582586a4a3fc79a628f2a085681d1e1ac678",
           "route": "/v2/annual",
@@ -2804,7 +2804,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E7%A8%8E%E3%83%BB%E5%A3%B2%E5%8D%B4%E3%83%BB%E5%B9%B4%E6%AC%A1%E8%A9%B3%E7%B4%B0%E3%82%92%E8%A1%A8%E7%A4%BA-1440.svg"
         },
         {
-          "source": "ui/18-税・売却・年次詳細を表示-480.svg",
+          "source": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-税・売却・年次詳細を表示-480.svg",
           "sha256": "b80d529940b9b47f1c686d9c3b52d731444f394b7a46b86fec1933fe5bc5d9e1",
           "route": "/v2/annual",
@@ -2812,7 +2812,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E7%A8%8E%E3%83%BB%E5%A3%B2%E5%8D%B4%E3%83%BB%E5%B9%B4%E6%AC%A1%E8%A9%B3%E7%B4%B0%E3%82%92%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/18-築年数を表示-480.svg",
+          "source": "ui/finish/18-築年数を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-築年数を表示-480.svg",
           "sha256": "44178706321cb509924d12032914db4ce305a8a7b1363db7caa3ef5bb7581a2c",
           "route": "/v2/annual",
@@ -2820,7 +2820,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E7%AF%89%E5%B9%B4%E6%95%B0%E3%82%92%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/18-表示列を一部非表示-1440.svg",
+          "source": "ui/finish/18-表示列を一部非表示-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-表示列を一部非表示-1440.svg",
           "sha256": "b2cce4173af1bc56cafcd86c676eb0e4f7d63a68e74b838a82e0fa9854db94c7",
           "route": "/v2/annual",
@@ -2828,7 +2828,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A1%A8%E7%A4%BA%E5%88%97%E3%82%92%E4%B8%80%E9%83%A8%E9%9D%9E%E8%A1%A8%E7%A4%BA-1440.svg"
         },
         {
-          "source": "ui/18-表示列を一部非表示-480.svg",
+          "source": "ui/finish/18-表示列を一部非表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-表示列を一部非表示-480.svg",
           "sha256": "93cd289ebb8157c4fdcac6327c78b7be63da2fd525f96d50a5df01e1ef2ec83e",
           "route": "/v2/annual",
@@ -2836,7 +2836,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A1%A8%E7%A4%BA%E5%88%97%E3%82%92%E4%B8%80%E9%83%A8%E9%9D%9E%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/18-表示列設定を展開-1440.svg",
+          "source": "ui/finish/18-表示列設定を展開-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-表示列設定を展開-1440.svg",
           "sha256": "24d446c712a9e54678699c989174a8ca157f695cd8755d6a7ad19c9245c59d26",
           "route": "/v2/annual",
@@ -2844,7 +2844,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A1%A8%E7%A4%BA%E5%88%97%E8%A8%AD%E5%AE%9A%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/18-表示列設定を展開-480.svg",
+          "source": "ui/finish/18-表示列設定を展開-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-表示列設定を展開-480.svg",
           "sha256": "491108198f3c0989ded7c4c6318e60015e1dab4d5dc44f2ed7cda95f3020c293",
           "route": "/v2/annual",
@@ -2852,7 +2852,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A1%A8%E7%A4%BA%E5%88%97%E8%A8%AD%E5%AE%9A%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/18-表示期間を展開-1440.svg",
+          "source": "ui/finish/18-表示期間を展開-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-表示期間を展開-1440.svg",
           "sha256": "52bc2147d69358c8f2b62d503fb7c8ee6e1608fb08b36df44b92487931b1a68b",
           "route": "/v2/annual",
@@ -2860,7 +2860,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A1%A8%E7%A4%BA%E6%9C%9F%E9%96%93%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/18-表示期間を展開-480.svg",
+          "source": "ui/finish/18-表示期間を展開-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-表示期間を展開-480.svg",
           "sha256": "0e9e2070942e0d10d1cc9ee75778c6952566e74313a39b47102e616360f9180d",
           "route": "/v2/annual",
@@ -2884,7 +2884,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%A8%88%E7%AE%97%E3%82%A8%E3%83%A9%E3%83%BC-480.svg"
         },
         {
-          "source": "ui/18-追加列・属性を表示-1440.svg",
+          "source": "ui/finish/18-追加列・属性を表示-received-2026-12-22-1440.svg",
           "archive": "ui/finish/18-追加列・属性を表示-1440.svg",
           "sha256": "bfbf5e5f4650c0ef4ff3c0984570b875cff80bc2c56e68917fa6ddf322097f38",
           "route": "/v2/annual",
@@ -2892,7 +2892,7 @@
           "previewUrl": "/v2/annual?preview=design&state=18-%E8%BF%BD%E5%8A%A0%E5%88%97%E3%83%BB%E5%B1%9E%E6%80%A7%E3%82%92%E8%A1%A8%E7%A4%BA-1440.svg"
         },
         {
-          "source": "ui/18-追加列・属性を表示-480.svg",
+          "source": "ui/finish/18-追加列・属性を表示-received-2026-12-22-480.svg",
           "archive": "ui/finish/18-追加列・属性を表示-480.svg",
           "sha256": "c803b736cb20100e7be3d062ed774db27e3f368a7a3a00b94eb6203087c736d5",
           "route": "/v2/annual",
@@ -5410,7 +5410,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/13-1440.svg",
+        "file": "ui/finish/13-1440.svg",
         "screen": "13",
         "route": "/v2/financing",
         "width": 1440,
@@ -5419,7 +5419,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/13-480.svg",
+        "file": "ui/finish/13-480.svg",
         "screen": "13",
         "route": "/v2/financing",
         "width": 480,
@@ -5500,7 +5500,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/18-1440.svg",
+        "file": "ui/finish/18-1440.svg",
         "screen": "18",
         "route": "/v2/annual",
         "width": 1440,
@@ -5509,7 +5509,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/18-480.svg",
+        "file": "ui/finish/18-480.svg",
         "screen": "18",
         "route": "/v2/annual",
         "width": 480,

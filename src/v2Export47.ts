@@ -1,5 +1,6 @@
 import type {SavedData} from './v2DataStore';
-import type {ForecastKey} from './forecasts';
+import type {V2ResultForecast} from './v2ResultForecast';
+import {calculateV2PropertyResults} from './v2PropertyResults';
 import {forecastKeys} from './forecasts';
 import {calculatePropertyReport,validateReport,reportPropertyIds,type ReportOptions} from './reportData';
 import {annualProjectionTsv} from './annualProjectionTsv';
@@ -11,10 +12,11 @@ export function export47Input(data:SavedData,target:string){
  if(target!=='all'&&target!=='plan'){if(!snapshot.portfolio.properties.some(e=>e.id===target))throw Error('出力する物件が見つかりません。');snapshot.portfolio.selectedId=target;}
  return snapshot;
 }
-export function export47Copy(data:SavedData,target:string,forecast:ForecastKey,details:boolean){
+export function export47Copy(data:SavedData,target:string,forecast:V2ResultForecast,details:boolean){
  const input=export47Input(data,target);
- if(target==='plan'){const plan=input.portfolio.purchasePlans?.find(p=>p.id===input.portfolio.selectedPurchasePlanId)?.plan??input.portfolio.purchasePlan;const {result,error}=calculateV2PurchaseResults(input,plan?{...plan,forecast}:undefined);if(!result)throw Error(error);return multiInvestmentDetailsTsv(result);}
+ if(target==='plan'){if(forecast==='standard')throw Error('購入計画の標準シナリオは対象外です。');const plan=input.portfolio.purchasePlans?.find(p=>p.id===input.portfolio.selectedPurchasePlanId)?.plan??input.portfolio.purchasePlan;const {result,error}=calculateV2PurchaseResults(input,plan?{...plan,forecast}:undefined);if(!result)throw Error(error);return multiInvestmentDetailsTsv(result);}
  const ids=target==='all'?input.portfolio.properties.map(p=>p.id):[input.portfolio.selectedId];
+ if(forecast==='standard')return ids.map(id=>{const {result:r,error}=calculateV2PropertyResults({...input,portfolio:{...input.portfolio,selectedId:id}},false,'standard');if(!r)throw Error(error);return r.property.name.replace(/[\t\r\n]+/g,' ')+'\t標準\n年次一覧\n'+annualProjectionTsv(r.sold,r.property)+(details?'\n\n月ごとの家賃収入・支出\n'+monthlyBreakdownTsv(r.property,r.sold,false):'');}).join('\n\n');
  return ids.map(id=>{const r=calculatePropertyReport(input,id,forecast);return `${r.property.name.replace(/[\t\r\n]+/g,' ')}\t${forecast==='optimistic'?'楽観':'悲観'}\n年次一覧\n${annualProjectionTsv(r.rows,r.property)}${details?'\n\n月ごとの家賃収入・支出\n'+monthlyBreakdownTsv(r.property,r.rows,false):''}`;}).join('\n\n');
 }
 export async function export47Report(data:SavedData,target:string,options:ReportOptions,onProgress:(message:string)=>void=()=>{}){

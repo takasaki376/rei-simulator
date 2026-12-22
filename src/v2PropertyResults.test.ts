@@ -11,5 +11,5 @@ test('screen01 uses shared rounded income, acquisition tax years and sold snapsh
  expect(r.sold).toEqual(projectCashFlow(r.property,r.settings,data.profile,true));
  expect(r.sale.elapsedMonths).toBe(30);expect(JSON.stringify(data)).toBe(before);
  expect(calculateV2PropertyResults(data,true).result).toBe(null);
- (portfolio.properties[0] as any).selectedForecast='standard';expect(calculateV2PropertyResults(data).result).toBe(null);
+ const invalidSaved=structuredClone(data);(invalidSaved.portfolio.properties[0] as any).selectedForecast='standard';expect(calculateV2PropertyResults(invalidSaved).result).toBe(null);
 });

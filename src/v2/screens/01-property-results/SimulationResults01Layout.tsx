@@ -5,7 +5,6 @@ import {PropertyResultTabs} from "../../common/navigation/ResultTabs";
 import {useMemo} from 'react';
 import {IntegratedForecastChart} from "../../../IntegratedForecastChart";
 import {calculateV2PropertyResults} from "../../../v2PropertyResults";
-import {selectForecast} from "../../../portfolio";
 import {buildingAgeAt,buildingAgeText} from "../../../building";
 import {originalYieldReference} from "../../../grossYield";
 import {holdingTotals} from "../../../holdingTotals";
@@ -18,7 +17,7 @@ const man=(n:number)=>(n/10000).toLocaleString('ja-JP',{maximumFractionDigits:2}
 const percent=(n:number|null)=>n===null?'算定不可':n.toFixed(2)+'％';
 export function SimulationResults01Layout(){
  const c=useData();
- const snapshot=useMemo(()=>calculateV2PropertyResults(c.data!,Object.values(c.invalid).some(Boolean)),[c.data,c.invalid]),r=snapshot.result;
+ const snapshot=useMemo(()=>calculateV2PropertyResults(c.data!,Object.values(c.invalid).some(Boolean),c.resultForecast),[c.data,c.invalid,c.resultForecast]),r=snapshot.result;
  const facts=c.data!.portfolio.properties.find(e=>e.id===c.data!.portfolio.selectedId)!.facts;
  const age=buildingAgeAt(facts.constructionYear,r?.settings.startYear??c.data!.projection.startYear??2026,facts.constructionMonth,1);
  const description=[facts.nearestStation?`${facts.nearestStation}${facts.assessment?.stationMinutes!==undefined?` 徒歩${facts.assessment.stationMinutes}分`:''}`:'',`${facts.area}㎡ / ${facts.layout}`,age===undefined?'築年数未登録':`築${buildingAgeText(age)}（自動計算）`].filter(Boolean).join(' ・ ');
@@ -27,7 +26,7 @@ export function SimulationResults01Layout(){
  const saleRent=r?.holding.find(v=>v.calendarYear===r.sale.calendarYear)?.rent??0;
  const reference=r?originalYieldReference(r.property.price*10000,r.property.rent,saleRent):null;
  return <div className="v2-results01" data-results-layout="svg-01"><Heading crumb={`登録物件 / ${facts.name}`} title={facts.name} tag={facts.propertyType==='apartmentBuilding'?'一棟アパート':'区分マンション'} description={description} actions={<><Button href="/v2/export">Excel用コピー</Button><Button href="/v2/export">PDF出力</Button></>}/><PropertyResultTabs active="" forecast={r?.key}>
- <div className="v2-scenario"><span>予測シナリオ</span><div className="v2-segment">{(['pessimistic','standard','optimistic'] as const).map(key=><button key={key} disabled={key==='standard'} title={key==='standard'?'標準予測は保存・計算方式の課題対応待ちです。':undefined} aria-pressed={r?.key===key} className={r?.key===key?'active':''} onClick={()=>{if(key==='standard'||Object.values(c.invalid).some(Boolean)||!c.save())return;c.edit('portfolio',p=>Object.assign(p,selectForecast(p,key,c.data!.projection)));}}>{key==='optimistic'?'楽観':key==='pessimistic'?'悲観':'標準'}</button>)}</div><span>{r?`${r.settings.startYear??2026}年開始 / ${r.settings.horizon}年間`:'条件を確認してください'}</span><small>{c.error?'保存状態を確認してください':c.dirty?'変更を自動保存中':r?'✓ 入力条件を反映済み':'結果未算出'}</small></div></PropertyResultTabs>
+ <div className="v2-scenario"><span>予測シナリオ</span><div className="v2-segment">{(['pessimistic','standard','optimistic'] as const).map(key=><button key={key} aria-pressed={r?.key===key} className={r?.key===key?'active':''} onClick={()=>{c.setResultForecast(key);}}>{key==='optimistic'?'楽観':key==='pessimistic'?'悲観':'標準'}</button>)}</div><span>{r?`${r.settings.startYear??2026}年開始 / ${r.settings.horizon}年間`:'条件を確認してください'}</span><small>{c.error?'保存状態を確認してください':c.dirty?'変更を自動保存中':r?'✓ 入力条件を反映済み':'結果未算出'}</small></div></PropertyResultTabs>
  {!r?<Note warning>{snapshot.error}</Note>:<>
  <div className="v2-grid three v2-metrics"><MonthlyAvailableMetric amount={r.flow.available} totals={r.money}/><Metric label="売却時の総損益" value={(r.sale.saleProfitAfterTransferTax>0?'+':'')+man(r.sale.saleProfitAfterTransferTax)} detail={`${r.sale.calendarYear}年${r.sale.month}月売却 / 運用中の税効果を除く`}/><Metric label="初期自己負担" value={man(r.initial)} detail="頭金・自己負担する購入諸費用・不動産取得税"/></div>
  <div className="v2-yields v2-yields-five">{[['表面利回り',percent(r.current.yield)],['NET利回り',percent(r.current.fullOccupancyNetYield)],['実質利回り',percent(r.current.netYield)],['ROI（保有期間全体）',percent(r.metrics.roi.roi)],['CCR（月次）',percent(r.metrics.ccr.ccr)]].map(([label,value])=><span key={label} data-yield={label==='NET利回り'?'full-occupancy-net':undefined} title={label==='NET利回り'?'（年間満室家賃 −（月額管理費＋月額修繕積立金＋月額その他費用）×12）÷ 販売価格 ×100':undefined}>{label}<strong>{value}</strong></span>)}</div>

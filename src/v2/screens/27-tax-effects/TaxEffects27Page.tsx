@@ -8,7 +8,7 @@ import {useData} from "../../common/data/DataContext";
 function Ref({label,value,unit=''}:{label:string;value:string;unit?:string}){return <div className="v2-tax27-ref"><b>{label}</b><div><span>{value}</span>{unit&&<small>{unit}</small>}</div></div>;}
 export function TaxEffects27Page({preview=true}:{preview?:boolean}){
  const state=useCostDesignState(),c=useData(),f=c.data?.portfolio.properties.find(p=>p.id===c.data?.portfolio.selectedId)?.facts;
- const snapshot=useMemo(()=>!preview&&c.data?calculateV2PropertyResults(c.data,Object.values(c.invalid).some(Boolean)):null,[preview,c.data,c.invalid]),real=snapshot?.result;
+ const snapshot=useMemo(()=>!preview&&c.data?calculateV2PropertyResults(c.data,Object.values(c.invalid).some(Boolean),c.resultForecast):null,[preview,c.data,c.invalid,c.resultForecast]),real=snapshot?.result;
  const yen=(n:number)=>(Math.round(n)||0).toLocaleString('ja-JP'),man=(n:number)=>((n||0)/10000).toLocaleString('ja-JP',{maximumFractionDigits:4});
  const actual=real?.taxes??[];
  const unavailable=(!preview&&!real)||/未算出|更新中|入力不足|取得エラー|試算対象外|参照情報未登録|入力エラー/.test(state),zero=state.includes('算定済み0円'),noDep=preview?state.includes('償却なし登録'):real?.property.depreciationMode==='none',paid=state.includes('前払い税額あり');

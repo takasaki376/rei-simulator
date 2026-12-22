@@ -675,3 +675,25 @@
 
 .rei-v2 .v2-timeline-page [data-timeline-range-error]{color:#b82b23}
 .rei-v2 .v2-timeline-page .v2-grid:has(+[data-timeline-range-error]) select{border-color:#b82b23}
+
+/* Screen 18: the same 3+2 summary component and card styling as screen 17. */
+.rei-v2 .v2-annual18-money{margin-top:24px}
+.rei-v2 .v2-annual18 .v2-detail-filters{display:flex;align-items:center;flex-wrap:nowrap;gap:12px}
+.rei-v2 .v2-annual18 .v2-detail-filters .v2-field{margin:0}
+.rei-v2 .v2-annual18-columns{background:#fff}
+.rei-v2 .v2-annual18-columns .v2-check-row{margin:0;gap:8px;font-size:13px;line-height:1.8}
+.rei-v2 .v2-annual18-detail h3{margin:0 0 12px}
+.rei-v2 .v2-annual18-detail-links{display:flex;flex-direction:column;gap:0}
+.rei-v2 .v2-annual18-detail-links p{margin:4px 0;font-size:13px}
+.rei-v2 .v2-annual18-detail>.v2-annual18-link{margin-top:12px}
+@media(max-width:800px){
+ .rei-v2 .v2-annual18 .v2-detail-filters{flex-direction:column;align-items:stretch}
+ .rei-v2 .v2-annual18 .v2-detail-filters>*{width:100%}
+ .rei-v2 .v2-annual18 .v2-detail-filters select{width:100%}
+ .rei-v2 .v2-annual18-bottom-links{display:flex;flex-direction:column;align-items:stretch}
+ .rei-v2 .v2-annual18-bottom-links>*{width:100%;text-align:left;justify-content:flex-start}
+ .rei-v2 .v2-annual18 .v2-detail-filters .v2-button{text-align:left;justify-content:flex-start}
+ .rei-v2 .v2-annual18-detail-links{flex-direction:column;gap:0}
+ .rei-v2 .v2-annual18-columns .v2-check-row{white-space:normal;overflow-wrap:anywhere;align-items:flex-start}
+ .rei-v2 .v2-annual18-columns input{flex-shrink:0}
+}

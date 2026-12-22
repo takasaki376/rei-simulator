@@ -77,7 +77,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/13-1440.svg",
+      "file": "ui/finish/13-1440.svg",
       "screen": "13",
       "route": "/v2/financing",
       "width": 1440,
@@ -86,7 +86,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/13-480.svg",
+      "file": "ui/finish/13-480.svg",
       "screen": "13",
       "route": "/v2/financing",
       "width": 480,
@@ -167,7 +167,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/18-1440.svg",
+      "file": "ui/finish/18-1440.svg",
       "screen": "18",
       "route": "/v2/annual",
       "width": 1440,
@@ -176,7 +176,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/18-480.svg",
+      "file": "ui/finish/18-480.svg",
       "screen": "18",
       "route": "/v2/annual",
       "width": 480,

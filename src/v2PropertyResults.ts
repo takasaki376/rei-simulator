@@ -5,17 +5,18 @@ import {propertyForecasts,selectedForecast,selectedManagementCompany,withSharedF
 import {holdingTotals,saleMetrics} from './holdingTotals';
 import {repairPlan} from './repairPlan';
 import {monthlyMoneyFlow} from './periodCosts';
-const resultCache=new WeakMap<SavedData,{invalid:boolean;value:ReturnType<typeof computeV2PropertyResults>}>();
-export function calculateV2PropertyResults(data:SavedData,invalid=false){const cached=resultCache.get(data);if(cached?.invalid===invalid)return cached.value;const value=computeV2PropertyResults(data,invalid);resultCache.set(data,{invalid,value});return value;}
-function computeV2PropertyResults(data:SavedData,invalid=false){
+import {standardProjection,standardProperty,type V2ResultForecast} from './v2ResultForecast';
+const resultCache=new WeakMap<SavedData,Map<string,ReturnType<typeof computeV2PropertyResults>>>();
+export function calculateV2PropertyResults(data:SavedData,invalid=false,forecast?:V2ResultForecast){const key=`${invalid}:${forecast??'saved'}`,cache:Map<string,ReturnType<typeof computeV2PropertyResults>>=resultCache.get(data)??new Map();if(cache.has(key))return cache.get(key)!;const value=computeV2PropertyResults(data,invalid,forecast);cache.set(key,value);resultCache.set(data,cache);return value;}
+function computeV2PropertyResults(data:SavedData,invalid=false,forecast?:V2ResultForecast){
  try{
   if(invalid)throw Error('入力エラーがあります。条件を修正すると結果を再計算します。');
   const p=data.portfolio,entry=p.properties.find(e=>e.id===p.selectedId);
   if(!entry)throw Error('物件を選択してください。');
-  if((entry.selectedForecast as string)==='standard')throw Error('標準予測は保存・計算方式の課題対応待ちです。別の予測には置き換えません。');
-  const key=selectedForecast(entry),settings=propertyForecasts(p,entry,data.projection)[key];
+  if(!forecast&&(entry.selectedForecast as string)==='standard')throw Error('保存予測に標準は登録できません。V2の表示用シナリオを選択してください。');
+  const key=forecast??selectedForecast(entry),base=propertyForecasts(p,key==='standard'?{...entry,forecasts:undefined}:entry,data.projection)[key==='standard'?'optimistic':key],settings=key==='standard'?standardProjection(base):base;
   const errors=ratePeriodErrors(settings);if(errors.length)throw Error(errors.join('／'));
-  const property=withSharedFinance(entry.facts,p.finance,selectedManagementCompany(p),settings.startYear??2026,p.repairTargets);
+  const shared=withSharedFinance(entry.facts,p.finance,selectedManagementCompany(p),settings.startYear??2026,p.repairTargets),property=key==='standard'?standardProperty(shared):shared;
   const current=calculate(property,data.profile,settings.startYear??2026);
   const holding=projectCashFlow(property,settings,data.profile),sold=projectCashFlow(property,settings,data.profile,true);
   const recovery=recoverySummary(holding,settings),sale=recovery.selected;

@@ -80,7 +80,7 @@
     {
       "number": "18",
       "route": "/v2/annual",
-      "file": "ui/18-通常-1440.svg",
+      "file": "ui/finish/18-通常-1440.svg",
       "status": "layout-difference",
       "reason": "３区分サマリーがSVGは３＋２カード、通常画面は行形式。",
       "reference": "tmp/finish-review/svg-18.png",
@@ -2721,7 +2721,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-1440.svg",
+      "file": "ui/finish/18-1440.svg",
       "sha256": "1b9508a3e6e9e798cd78e5544989ccd0ef1e5725bb69ab940e0b75d617381c08",
       "number": "18",
       "route": "/v2/annual",
@@ -2729,7 +2729,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-480.svg",
+      "file": "ui/finish/18-480.svg",
       "sha256": "91f4dfa93c289999542ffc922a3171ea69392691f63e9f9b069bfbf2108bd7a0",
       "number": "18",
       "route": "/v2/annual",
@@ -2737,7 +2737,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-住民税・税累計を表示-480.svg",
+      "file": "ui/finish/18-住民税・税累計を表示-received-2026-12-22-480.svg",
       "sha256": "cd6ef936c5d97c5fc3f9859746fc4b61d0fa90723430a751c7fe8d1dc1e38877",
       "number": "18",
       "route": "/v2/annual",
@@ -2745,7 +2745,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-償却・年齢を表示-480.svg",
+      "file": "ui/finish/18-償却・年齢を表示-received-2026-12-22-480.svg",
       "sha256": "ad52baad92c1e218d2846d000a5348080733c7b4f0b3de55b06a58410d1c5ac2",
       "number": "18",
       "route": "/v2/annual",
@@ -2769,7 +2769,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-売却手取りを表示-480.svg",
+      "file": "ui/finish/18-売却手取りを表示-received-2026-12-22-480.svg",
       "sha256": "d49e9e8349c128a8e0e55ce95f89c7b31e31eac70f4b7f420583bb15361d61d1",
       "number": "18",
       "route": "/v2/annual",
@@ -2785,7 +2785,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-年次詳細を展開-1440.svg",
+      "file": "ui/finish/18-年次詳細を展開-received-2026-12-22-1440.svg",
       "sha256": "fa3ca2d2b06790e22280013945c3d51a624240e3f62f009f9c6a8e64e187ec62",
       "number": "18",
       "route": "/v2/annual",
@@ -2793,7 +2793,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-年次詳細を展開-480.svg",
+      "file": "ui/finish/18-年次詳細を展開-received-2026-12-22-480.svg",
       "sha256": "49d094e4d99ea72b04e94ab2c5c6068b9916f5432b209df6af1dd18492370f45",
       "number": "18",
       "route": "/v2/annual",
@@ -2801,7 +2801,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-所得税・住民税を表示-480.svg",
+      "file": "ui/finish/18-所得税・住民税を表示-received-2026-12-22-480.svg",
       "sha256": "af00a362efa812ee36893d62541725bb3c9fc38cca9337e15af1d7e37fd686e3",
       "number": "18",
       "route": "/v2/annual",
@@ -2857,7 +2857,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-満室家賃を表示-480.svg",
+      "file": "ui/finish/18-満室家賃を表示-received-2026-12-22-480.svg",
       "sha256": "15365ed9891bc7cf5e779a918d26f2674e6b879e8e3fa3ccf1230e4adef3b67b",
       "number": "18",
       "route": "/v2/annual",
@@ -2865,7 +2865,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-税・売却・年次詳細を表示-1440.svg",
+      "file": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-1440.svg",
       "sha256": "f1517ff90b50796e201e3b3f38aec833e02425de98fd2d202ab279aad668aa54",
       "number": "18",
       "route": "/v2/annual",
@@ -2873,7 +2873,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-税・売却・年次詳細を表示-480.svg",
+      "file": "ui/finish/18-税・売却・年次詳細を表示-received-2026-12-22-480.svg",
       "sha256": "0bbb0b9659dc3affdfea32f68730cd1d497fd372a4a50e289157d997d7d2d69a",
       "number": "18",
       "route": "/v2/annual",
@@ -2881,7 +2881,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-築年数を表示-480.svg",
+      "file": "ui/finish/18-築年数を表示-received-2026-12-22-480.svg",
       "sha256": "f87d7e65c01f9a00472cefe12dfe7999a4e388d1f731e61fb712190bcf203a44",
       "number": "18",
       "route": "/v2/annual",
@@ -2889,7 +2889,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示列を一部非表示-1440.svg",
+      "file": "ui/finish/18-表示列を一部非表示-received-2026-12-22-1440.svg",
       "sha256": "276ec5ba360c948643ed822afaefb7fca2953f7984dada668a315579a74589dd",
       "number": "18",
       "route": "/v2/annual",
@@ -2897,7 +2897,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示列を一部非表示-480.svg",
+      "file": "ui/finish/18-表示列を一部非表示-received-2026-12-22-480.svg",
       "sha256": "bfb511854c467039469f633ddadb4227f5ceff0b96ad18ad356876dc4ed39875",
       "number": "18",
       "route": "/v2/annual",
@@ -2905,7 +2905,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示列設定を展開-1440.svg",
+      "file": "ui/finish/18-表示列設定を展開-received-2026-12-22-1440.svg",
       "sha256": "6e1c542a31a0c839261aa8bfbc84deda5c21c845509c0ad5601160dca7b5d8b8",
       "number": "18",
       "route": "/v2/annual",
@@ -2913,7 +2913,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示列設定を展開-480.svg",
+      "file": "ui/finish/18-表示列設定を展開-received-2026-12-22-480.svg",
       "sha256": "310285ced7c20ac06d5677fa59a0d31c8f02754e64276fb80860121f9faacee6",
       "number": "18",
       "route": "/v2/annual",
@@ -2921,7 +2921,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示期間を展開-1440.svg",
+      "file": "ui/finish/18-表示期間を展開-received-2026-12-22-1440.svg",
       "sha256": "2eb9bb3f48689d29b4e9893bd1908185c0c26d053516208d5ca220a7bcca70cb",
       "number": "18",
       "route": "/v2/annual",
@@ -2929,7 +2929,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-表示期間を展開-480.svg",
+      "file": "ui/finish/18-表示期間を展開-received-2026-12-22-480.svg",
       "sha256": "74c16f76135ff0391e76ae879a1c1929d8b9c4223a4992d3ca789e4f278a7556",
       "number": "18",
       "route": "/v2/annual",
@@ -2953,7 +2953,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-追加列・属性を表示-1440.svg",
+      "file": "ui/finish/18-追加列・属性を表示-received-2026-12-22-1440.svg",
       "sha256": "9ae9fdaa7229319c50093f8906bfa8864aab6b43f953a229da662841224c8f45",
       "number": "18",
       "route": "/v2/annual",
@@ -2961,7 +2961,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-追加列・属性を表示-480.svg",
+      "file": "ui/finish/18-追加列・属性を表示-received-2026-12-22-480.svg",
       "sha256": "7829252352a826fdc4293b92c519de51d8866c8b996ee99a3fe9b26f8eabd98c",
       "number": "18",
       "route": "/v2/annual",
@@ -2969,7 +2969,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-通常-1440.svg",
+      "file": "ui/finish/18-通常-1440.svg",
       "sha256": "2e6a8b1d5c8ec014616b11495178a7349ba9cec557c43de89f0d9ab3a2e4402e",
       "number": "18",
       "route": "/v2/annual",
@@ -2977,7 +2977,7 @@
       "reason": "３区分サマリーがSVGは３＋２カード、通常画面は行形式。"
     },
     {
-      "file": "ui/18-通常-480.svg",
+      "file": "ui/finish/18-通常-480.svg",
       "sha256": "d984ab30b9bc1b26546926512cecd8598d1d319ec34194ba8bfe40a795c3c6a6",
       "number": "18",
       "route": "/v2/annual",
@@ -2985,7 +2985,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-３区分内訳展開-1440.svg",
+      "file": "ui/finish/18-３区分内訳展開-1440.svg",
       "sha256": "8f284b5cb6cadc85286d8a02c8f5e880dee7815636d98aa316edff12ae3eec6e",
       "number": "18",
       "route": "/v2/annual",
@@ -2993,7 +2993,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/18-３区分内訳展開-480.svg",
+      "file": "ui/finish/18-３区分内訳展開-480.svg",
       "sha256": "3025520a2eb6bbc004173286165efd9c18641b23f281ca5b626615d8621b4b60",
       "number": "18",
       "route": "/v2/annual",
@@ -5737,5 +5737,14 @@
     "moved": 24,
     "retained": 16,
     "notes": "N01-N06 and decided F01-F03 reflected; approved horizontal scrolling and real values retained; not pixel equality. Prior verdicts below are historical."
+  },
+  "screen18FollowUp": {
+    "date": "2026-12-22",
+    "manifest": "docs/svg-finish-moves-18-2026-12-22.json",
+    "task": "tasks/finish/v2-svg-align-18-annual_new.md",
+    "implementationMoves": 22,
+    "storageOnlyMoves": 2,
+    "retained": 11,
+    "notes": "Older observations are historical. No claim of identical error rows or mixed unavailable states."
   }
 }

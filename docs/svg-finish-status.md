@@ -1,5 +1,7 @@
 # 最新受領SVGのfinish移動状況
 
+2026-12-22：画面18のN01〜N05・決定済みF01〜F03を通常画面へ反映。3＋2カード・単位・狭幅操作・詳細を整備し、V2専用標準計算と物件別の画面間選択引継ぎを追加。V1の2予測と保存型を維持。反映確認済み22 SVGと今回タスクをfinishへ移動し、本人の追加指示で旧版2 SVGも保管移動。除外／同一状態未再現11件は保持。完全ピクセル一致ではない。 [実施記録](../tasks/finish/v2-svg-align-18-annual_new.md)／[移動台帳](svg-finish-moves-18-2026-12-22.json)。検証入口：scripts/check-v2-18-alignment.mjs、check-v2-18-completion.mjs、check-current-docs.mjs。
+
 2026-12-22：利用者指定により、ui直下に残っていた画面17のSVG16件もui/finishへ移動。既存の同名原本は保持し、受領日付き名称で衝突を回避した。文書・台帳・検証スクリプトの参照先を同期。保存場所の整理であり、除外10件・同一状態未再現6件を新たに実装済み・検証済みとするものではない。アプリ・計算・保存仕様の変更はない。検証入口：scripts/check-v2-17-completion.mjs、check-current-docs.mjs、check-screen-list.mjs。
 
 2026-12-21：画面17のN01〜N06・決定済みF01〜F03を通常画面へ反映。3＋2カード・万円表示・実データ売却比較・開閉・入力近傍エラー・出力メニューを整備。480px横スクロールと計算・保存仕様を維持。通常1440/480と実額・閲覧時保存非変更を検証し、反映確認済みSVG24件と指定タスクをfinishへ移動。除外10件・同一状態未再現6件は保持。完全ピクセル一致の認定ではない。 [完了記録](../tasks/finish/v2-svg-align-17-timeline_new.md)／[移動台帳](svg-finish-moves-17-2026-12-21.json)。検証入口：scripts/check-v2-17-alignment.mjs、check-v2-17-completion.mjs。

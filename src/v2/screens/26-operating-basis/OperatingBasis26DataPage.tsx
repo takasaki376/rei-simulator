@@ -12,7 +12,7 @@ import {useData} from "../../common/data/DataContext";
 const yen=(n:number)=>Math.round(n).toLocaleString('ja-JP')+'円';
 const signed=(n:number)=>(Math.round(n)>0?'+':'')+yen(n);
 export function OperatingBasis26DataPage(){
- const c=useData(),data=c.data!,snapshot=useMemo(()=>calculateV2PropertyResults(data,Object.values(c.invalid).some(Boolean)),[data,c.invalid]),r=snapshot.result,facts=data.portfolio.properties.find(x=>x.id===data.portfolio.selectedId)!.facts,company=selectedManagementCompany(data.portfolio);
+ const c=useData(),data=c.data!,snapshot=useMemo(()=>calculateV2PropertyResults(data,Object.values(c.invalid).some(Boolean),c.resultForecast),[data,c.invalid,c.resultForecast]),r=snapshot.result,facts=data.portfolio.properties.find(x=>x.id===data.portfolio.selectedId)!.facts,company=selectedManagementCompany(data.portfolio);
  const costs=r?.current.costs,first=r?.holding[0]?.months[0];
  const labels:[string,string,string,string][]=[['management','管理組合の管理費','現金支出・経費','物件情報'],['reserve','管理組合の修繕積立金',r?.property.reserveDeductible?'現金支出・経費':'現金支出・必要経費に含めない設定','物件情報の税務条件'],['agency','管理委託費','現金支出・経費',company?`${company.name}：${company.managementMode==='percent'?`登録家賃の${company.managementRate}%`:`固定${yen(company.managementMonthly)}／月`}`:'物件情報・共通概算'],['accountant','税理士費用','現金支出・経費',company?`${company.name}の年額を月割り`:'物件情報・共通概算'],['tax','固定資産税','現金支出・経費','年額を12分割した月額目安'],['insurance','保険料','現金支出・経費','保険設定を月額換算'],['warranty','設備故障の保証料','現金支出・経費','メンテ・保証設定'],['other','その他費用','現金支出・内容別に確認','物件情報']];
  const rows=costs?labels.map(([key,label,tax,source])=>[label,yen(costs[key as keyof typeof costs]),yen(costs[key as keyof typeof costs]*12),tax,source]):[];

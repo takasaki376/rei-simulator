@@ -1,6 +1,6 @@
 # 現在の残課題・次の開発対象
 
-更新：2026-12-08。過去の画面別Figma依頼一覧は[old](old/v2-input-connection-priorities.md)へ移動。完了済み画面の再依頼書として使わない。新規セッションは[README](README.md)→[現行画面](current-screen-specification.md)→本表の順で読む。
+更新：2026-12-22。過去の画面別Figma依頼一覧は[old](old/v2-input-connection-priorities.md)へ移動。完了済み画面の再依頼書として使わない。新規セッションは[README](README.md)→[現行画面](current-screen-specification.md)→本表の順で読む。
 
 | ID | 現在の残課題 | 状態・次に決めること | 根拠 |
 |---|---|---|---|
@@ -9,7 +9,7 @@
 | D04 | 建物規模の手動比較区分 | 自動／指定UIと通常モードの保存・算出を区別。旧scaleを破棄しない | [buildingScale](../src/buildingScale.ts)、比較JSON |
 | D05/N01 | 旧④の表面利回り独立ツール | 新URL・配置が未定。参考売却価格で代替しない | [依頼候補](figma-n01-gross-yield-tool-prompt.md) |
 | N02 | 旧⑤のローン・売却価格比較 | 新URL・配置が未定。28/43の一部表示と同等扱いにしない | [依頼候補](figma-n02-loan-sale-comparison-prompt.md) |
-| D06/A01 | 標準予測 | 現行ForecastKeyはoptimistic/pessimisticのみ。UIは維持、保存・計算未接続。登録条件を据え置く標準の方式を定義して接続 | [forecasts](../src/forecasts.ts)、[v2結果](../src/v2PropertyResults.ts) |
+| D06/A01 | 標準予測 | V2個別物件結果と47の標準サマリー／Excelは据え置き派生計算を接続済み。V1のForecastKeyは2予測のまま。残る範囲は購入計画の標準・標準の保存編集・標準PDF。表示選択は物件別の一時状態で画面間引継ぎ | [forecasts](../src/forecasts.ts)、[v2結果](../src/v2PropertyResults.ts) |
 | D07/A15 | 購入住戸の所在階 | 新規保存キー未実装。groundFloorsは建物の地上階数で代用不可 | 比較JSON、[新規項目](v2-new-features-and-fields.md) |
 | D09/A03〜05 | 書類実ファイル・個別確認日／メモ | 保存先・容量・種別と物件の関連を先に決める。評価全体の確認日・メモを流用しない | [49依頼候補](figma-49-screen-prompt.md) |
 | D10/A11〜12 | プラン更新日時・変更履歴 | 現在データなし。今後の変更から記録する仕様を決める。バックアップ時刻で過去履歴を作らない | [新規項目](v2-new-features-and-fields.md)、画面46 |

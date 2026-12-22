@@ -4,7 +4,8 @@ import {forecastLabels,type ForecastKey} from './forecasts';
 import {integratedForecast,integratedAxes} from './integratedForecast';
 
 const money=(n:number)=>Math.round(n).toLocaleString('ja-JP')+'円';
-export function IntegratedForecastChart({rows,holding,forecast}:{rows:AnnualProjectionRow[];holding:AnnualProjectionRow[];forecast:ForecastKey}){
+export function IntegratedForecastChart({rows,holding,forecast}:{rows:AnnualProjectionRow[];holding:AnnualProjectionRow[];forecast:ForecastKey|'standard'}){
+ const label=forecast==='standard'?'標準予測':forecastLabels[forecast];
  const data=useMemo(()=>integratedForecast(rows,holding),[rows,holding]);
  const [hover,setHover]=useState<number|null>(null);
  const shown=data.find(row=>row.year===hover);
@@ -15,11 +16,11 @@ export function IntegratedForecastChart({rows,holding,forecast}:{rows:AnnualProj
  const leftSeries=[['annualCashFlow','年間CF'],['income','年間賃貸収入（家賃・更新料）'],['expenses','年間支出額']] as const;
  const points=(key:typeof leftSeries[number][0])=>data.map((r,i)=>`${x(i)},${axes.left.y(r[key])}`).join(' ');
  const zero=axes.right.y(0);
- return <section className="integrated-forecast" data-forecast={forecast}><h3>統合グラフ：{forecastLabels[forecast]}（本業の税効果なし）</h3>
+ return <section className="integrated-forecast" data-forecast={forecast}><h3>統合グラフ：{label}（本業の税効果なし）</h3>
  <div className="integrated-forecast-legend">{leftSeries.map(([key,label])=><span key={key}><i style={{background:colors[key]}}/>{label}（左軸）</span>)}<span><i style={{background:'#d4a4df'}}/>累計CF（右軸）</span><span><i style={{background:'#94bbdf'}}/>各年末に売却した場合の累計（右軸）</span></div>
  <p className="fine-print">年間・累計CFは設定した売却年月を反映します。「各年末に売却した場合」は、その年末まで保有を続けて売却した場合の比較で、売却費用・残債・譲渡所得税・未払固定資産税を差し引いています。初期自己負担は購入年の年間CFと累計CFへ含めます。年間支出は購入時自己負担・運営費・通常返済・内部メンテ積立・積立不足分・売却費用・残債精算・譲渡所得税を含み、売却時の残積立を戻します。本業の所得税・住民税の増減は含めません。</p>
  <div className="integrated-forecast-scroll"><div className="integrated-forecast-plot" style={{width:`max(100%, ${width}px)`}} onMouseLeave={()=>setHover(null)}>
- <svg viewBox={`0 0 ${width} 375`} role="img" aria-label={`${forecastLabels[forecast]}の累計CF・各年末売却の累計の棒グラフと年間CF・家賃収入・支出の折れ線グラフ`}>
+ <svg viewBox={`0 0 ${width} 375`} role="img" aria-label={`${label}の累計CF・各年末売却の累計の棒グラフと年間CF・家賃収入・支出の折れ線グラフ`}>
   <text x="6" y="16">年間：万円</text><text x={width-6} y="16" textAnchor="end">累計：万円</text>
   {axes.left.ticks.map((value,i)=><g key={i}><line x1="80" x2={width-80} y1={axes.left.y(value)} y2={axes.left.y(value)} stroke="#e1e8e3"/><text x="72" y={axes.left.y(value)+4} textAnchor="end">{Math.round(value/10000).toLocaleString('ja-JP')}</text><text x={width-72} y={axes.right.y(axes.right.ticks[i])+4}>{Math.round(axes.right.ticks[i]/10000).toLocaleString('ja-JP')}</text></g>)}
   {data.map((r,i)=><g key={r.year}><rect data-series="cumulative-cf" x={x(i)-step*.35} width={step*.7} y={Math.min(zero,axes.right.y(r.cumulative))} height={Math.abs(zero-axes.right.y(r.cumulative))} fill="#d4a4df"><title>{r.year}年：累計CF {money(r.cumulative)}</title></rect>{r.saleCumulative!==null&&<rect data-series="sale-cumulative" x={x(i)-step*.18} width={step*.36} y={Math.min(zero,axes.right.y(r.saleCumulative))} height={Math.abs(zero-axes.right.y(r.saleCumulative))} fill="#94bbdf"><title>{r.year}年：各年末売却の累計 {money(r.saleCumulative)}</title></rect>}{i%5===0&&<text x={x(i)} y="356" textAnchor="middle">{r.year}年</text>}</g>)}

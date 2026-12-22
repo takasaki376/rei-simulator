@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/annual`。原本：[1440](../../ui/18-通常-1440.svg)、[480](../../ui/18-通常-480.svg)。実装：`src/v2/screens/18-annual/Annual18Page.tsx`。データ：`src/annual18Data.ts`。
+確認日：2026-12-06。URL：`/v2/annual`。原本：[1440](../../ui/finish/18-通常-1440.svg)、[480](../../ui/finish/18-通常-480.svg)。実装：`src/v2/screens/18-annual/Annual18Page.tsx`。データ：`src/annual18Data.ts`。
 
 通常1440／480の全体を目視比較。実画面：[1440](../../tmp/audit18/live-32.png)、[480](../../tmp/audit18/live-33.png)。分離した保存データによる通常画面で、デザインpreviewではない。サンプル物件名・金額・期間の違いだけを表示欠落にしない。
 

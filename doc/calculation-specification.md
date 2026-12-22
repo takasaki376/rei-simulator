@@ -1,6 +1,14 @@
 # 現在の計算仕様
 
-最終更新：2026-12-21（画面17の共通年末値参照・保存非変更を同期）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
+最終更新：2026-12-22（V2専用標準と画面18の単位表示）。その他の確認日：2026-12-08。現行コードの挙動を説明する。税制・価格予測の妥当性を新たに外部検証した文書ではない。詳細な係数・控除表・既定値はリンク先のコードを確認する。
+
+## V2標準シナリオと画面18の表示（2026-12-22）
+
+calculateV2PropertyResultsの任意第3引数にstandard／optimistic／pessimisticを受ける。未指定は従来の保存予測を使う。standardProjectionは物件の現行projection（なければ共通projection）の開始年・期間・売却時期・諸費用を保持し、rentGrowth／rentGrowthAmount／rateStep／managementInflation／reserveInflationを0、rentPeriods／ratePeriods／inflationPeriodsを空配列、salePriceRatioを100にする。standardPropertyは空室・管理費上昇・修繕積立金上昇リスクをfalseにする。確定済み費用計画と修繕、返済、償却、購入売却・税の時系列は保持する。標準でも未確定の概算費用が3区分のシミュレーション側に残ることがある。元データを変更しない。V1の2予測・共通計算式と保存値は維持する。
+
+画面18はannual18Dataの円スナップショットを表示し、単位は列定義を正本とする。万円列は円÷10000の後に表示時小数1桁、円列は表示時整数四捨五入。負の0.0は表示しない。主CF・累計・売却／譲渡税の時期と本業税効果の参考表示を維持する。47の標準TSVも同じ標準soldをannualProjectionTsv／monthlyBreakdownTsvへ渡す。PDF・購入計画に標準計算を追加していない。
+
+実装：src/v2ResultForecast.ts、src/v2PropertyResults.ts、src/v2Export47.ts、Annual18Page.tsx。検証：src/v2ResultForecast.test.ts（V1不変、年次/月次一致、標準コピー）、scripts/check-v2-18-alignment.mjs、468単体テスト・本番ビルド。
 
 ## 画面17の表示アダプタ（2026-12-21）
 
