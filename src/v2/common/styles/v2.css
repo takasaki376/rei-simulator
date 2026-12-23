@@ -721,3 +721,28 @@
 }
 
 .rei-v2 .v2-monthly19-scroll th{font-size:13px;font-weight:700;color:var(--ink)}
+
+/* Screen 20: BS controls and maintenance detail. */
+.rei-v2 .v2-bs20-state-select{display:none}
+.rei-v2 .v2-bs20 .v2-statement-table{border:0;border-radius:0;overflow-x:scroll}
+.rei-v2 .v2-bs20 .v2-statement-table :is(th,td){border:0;border-bottom:1px solid var(--line);font-size:13px}
+.rei-v2 .v2-bs20 .v2-statement-fold>summary{font-size:16px;list-style:none}
+.rei-v2 .v2-bs20 .v2-statement-fold>summary::-webkit-details-marker{display:none}
+.rei-v2 .v2-bs20 .v2-statement-fold>summary:before{content:'▸';margin-right:10px;color:var(--green)}
+.rei-v2 .v2-bs20 .v2-statement-fold[open]>summary:before{content:'▾'}
+@media(max-width:800px){
+.rei-v2 .v2-bs20 .v2-statement-states{display:none}
+.rei-v2 .v2-bs20-state-select{display:flex;align-items:center;gap:8px;background:white;padding:16px 18px;margin:24px 0}
+.rei-v2 .v2-bs20-state-select select{min-width:0;max-width:100%;border:0;background:transparent;font:inherit;color:var(--green)}
+.rei-v2 .v2-bs20 .v2-statement-table th:first-child{min-width:440px;width:440px}
+}
+
+
+.rei-v2 .v2-bs20-state-select{white-space:nowrap}
+.rei-v2 .v2-bs20 .v2-statement-table::-webkit-scrollbar{height:7px}
+.rei-v2 .v2-bs20 .v2-statement-table::-webkit-scrollbar-track{background:#f3f6f4}
+.rei-v2 .v2-bs20 .v2-statement-table::-webkit-scrollbar-thumb{background:#b8cbc0}
+.rei-v2 .v2-bs20 .v2-statement-fold .v2-statement-open-label,.rei-v2 .v2-bs20 .v2-statement-fold .v2-statement-closed-label{font:inherit;color:inherit;font-weight:700}
+
+.rei-v2 .v2-bs20-scrollbar{display:none}
+@media(max-width:800px){.rei-v2 .v2-bs20-scrollbar{display:block;appearance:none;width:100%;height:7px;padding:0;border:0;border-radius:0;margin:16px 0;background:#f3f6f4;cursor:pointer}.rei-v2 .v2-bs20-scrollbar::-webkit-slider-thumb{appearance:none;width:40%;height:7px;border:0;border-radius:0;background:#b8cbc0}.rei-v2 .v2-bs20-scrollbar::-moz-range-thumb{width:40%;height:7px;border:0;border-radius:0;background:#b8cbc0}}

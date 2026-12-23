@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "task": "tasks/finish/v2-svg-align-20-bs_new.md",
+  "basis": "7 task-scope reviewed SVGs; 7 excluded/unmatched retained. No pixel equality claim.",
+  "moves": [
+    {
+      "from": "ui/20-積立からメンテ支払-1440.svg",
+      "to": "ui/finish/20-積立からメンテ支払-1440.svg",
+      "sha256": "acb8565c15fb87e9003d2f63d549ce164a59bd0cb8faa56dd7f6a567fcd6dcd8",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-積立からメンテ支払-480.svg",
+      "to": "ui/finish/20-積立からメンテ支払-480.svg",
+      "sha256": "5d48a907d7041412d3caede198764beacb89a48dfc4e772ff92be8e68a8256ad",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-積立・取崩し-1440.svg",
+      "to": "ui/finish/20-積立・取崩し-1440.svg",
+      "sha256": "72939cacd434259bf2c71bdfcb833a3ea30e73c20c221ceb7f29c5ac81d8fdc1",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-通常-1440.svg",
+      "to": "ui/finish/20-通常-1440.svg",
+      "sha256": "9caa320f981c2d4497d38eaa7bc04795751b62888610b460bfe4485299a9f331",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-通常-480.svg",
+      "to": "ui/finish/20-通常-480.svg",
+      "sha256": "203a5e66a5befdd45e4a29e21fbd508ef45e01411174d3817cd8a051c3423276",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-３区分内訳展開-1440.svg",
+      "to": "ui/finish/20-３区分内訳展開-1440.svg",
+      "sha256": "42e439f29ca9a903fa924328cb35832f8118dea63b7f2d2f049942b4c0926dbf",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/20-３区分内訳展開-480.svg",
+      "to": "ui/finish/20-３区分内訳展開-480.svg",
+      "sha256": "2534b6eddad16a2cad2a1cf525a09b03c8f94ea273e5dfb49e92cd9470186be9",
+      "kind": "implemented-and-reviewed"
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/finish/20-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-480.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-売却年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-売却後の納税年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-算定不可-1440.svg",
+      "reason": "Actual failure verified; same SVG input/context not reproduced."
+    },
+    {
+      "file": "ui/finish/20-購入初年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-赤字・預金マイナス-1440.svg",
+      "reason": "Excluded by task."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+const storage=JSON.parse(fs.readFileSync('docs/svg-finish-moves-20-storage-2026-12-24.json','utf8'));
+const manifest=JSON.parse(fs.readFileSync('docs/svg-finish-moves-20-2026-12-24.json','utf8')),review=JSON.parse(fs.readFileSync('docs/bs20-svg-review-2026-12-24.json','utf8')),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+assert.equal(manifest.moves.length,7);assert.equal(manifest.retained.length,7);assert.equal(review.records.length,7);
+for(const m of manifest.moves){assert.ok(!fs.existsSync(m.from),m.from);assert.ok(m.to.startsWith('ui/finish/'));assert.equal(hash(m.to),m.sha256);if(m.preservedOriginal)assert.equal(hash(m.preservedOriginal),m.preservedOriginalSha256);const r=review.records.find(r=>r.file===m.to);assert.ok(r);for(const f of [r.live,r.svg])assert.ok(fs.existsSync(f),f);assert.equal(r.status,'task-scope-reviewed');}
+assert.equal(storage.moves.length,7);for(const m of storage.moves){assert.ok(!fs.existsSync(m.from));assert.equal(hash(m.to),m.sha256);assert.equal(m.kind,'storage-only-user-requested');if(m.preservedOriginal)assert.equal(hash(m.preservedOriginal),m.preservedOriginalSha256);}
+for(const r of manifest.retained)assert.ok(fs.existsSync(r.file),r.file);assert.equal(fs.readdirSync('ui').filter(n=>/^20-.*\.svg$/.test(n)).length,0);
+assert.ok(fs.existsSync(manifest.task));assert.ok(!fs.existsSync('tasks/v2-svg-align-20-bs_new.md'));const task=fs.readFileSync(manifest.task,'utf8');for(let i=1;i<=4;i++)assert.ok(task.includes(`[x] **N0${i}`));assert.ok(task.includes('[x] **F01'));
+const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);let links=0;
+for(const file of ['doc','docs','tasks'].flatMap(walk).filter(f=>f.endsWith('.md')))for(const m of fs.readFileSync(file,'utf8').matchAll(/\]\((<[^>]+>|[^)\s]+)\)/g)){const link=m[1].replace(/^<|>$/g,'').split(/[?#]/)[0];if(!/(?:20-[^/]+\.svg|v2-svg-align-20-bs_new\.md)$/.test(link))continue;assert.ok(fs.existsSync(path.resolve(path.dirname(file),decodeURIComponent(link))),file+' -> '+link);links++;}
+assert.ok(fs.readFileSync('tasks/v2-svg-alignment-index.md','utf8').includes('(finish/v2-svg-align-20-bs_new.md)'));
+console.log(`PASS screen20: 7 reviewed moves, preserved originals and hashes, 7 storage-only moves, evidence and task checks, ${links} document links.`);

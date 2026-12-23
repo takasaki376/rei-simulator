@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "basis": "User requested storage relocation of all seven remaining screen20 SVGs. Excluded/unmatched review statuses unchanged.",
+  "moves": [
+    {
+      "from": "ui/20-1440.svg",
+      "to": "ui/finish/20-1440.svg",
+      "sha256": "b2adb931f3cc57946e4c4ce382aaa339563ed27f85641d1a8c873792e0e1ffd0",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-480.svg",
+      "to": "ui/finish/20-480.svg",
+      "sha256": "d205397f7166e08a713f285eeee0c35729cfe662c43b97c3d06970d8af7ecc7c",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-売却年-1440.svg",
+      "to": "ui/finish/20-売却年-1440.svg",
+      "sha256": "05892b430527bcb3460403e57906bf1784e3c1066fbe3742343e27f44e83d30e",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-売却後の納税年-1440.svg",
+      "to": "ui/finish/20-売却後の納税年-1440.svg",
+      "sha256": "7ea103e94557b26bf956944fc33c0b4c3a34fe644938619044b1ae98fd9cc587",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-算定不可-1440.svg",
+      "to": "ui/finish/20-算定不可-1440.svg",
+      "sha256": "037e3ff7856ed4438c4529a1fc3a6d83591f0c86f4414017c114f83efb483abd",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-購入初年-1440.svg",
+      "to": "ui/finish/20-購入初年-1440.svg",
+      "sha256": "e301dd7bbbc298c36b632ff52e23c756ce29bf69f443008bc15a8bdfbb4ac8b1",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/20-赤字・預金マイナス-1440.svg",
+      "to": "ui/finish/20-赤字・預金マイナス-1440.svg",
+      "sha256": "85c79fb9f1dee044935cc67d32f31ab0e0c9726d6323b9c71e1fff0f882e2fa6",
+      "kind": "storage-only-user-requested"
+    }
+  ]
+}

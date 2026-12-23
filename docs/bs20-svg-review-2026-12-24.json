@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-24",
+  "records": [
+    {
+      "file": "ui/finish/20-積立からメンテ支払-1440.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/maintenance-payment-1440.png",
+      "svg": "tmp/bs20-alignment/20-積立からメンテ支払-1440.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-積立からメンテ支払-480.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/maintenance-payment-480.png",
+      "svg": "tmp/bs20-alignment/20-積立からメンテ支払-480.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-積立・取崩し-1440.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/maintenance-1440.png",
+      "svg": "tmp/bs20-alignment/20-積立・取崩し-1440.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-通常-1440.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/holding-1440.png",
+      "svg": "tmp/bs20-alignment/20-通常-1440.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-通常-480.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/holding-480.png",
+      "svg": "tmp/bs20-alignment/20-通常-480.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-３区分内訳展開-1440.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/breakdown-1440.png",
+      "svg": "tmp/bs20-alignment/20-３区分内訳展開-1440.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    },
+    {
+      "file": "ui/finish/20-３区分内訳展開-480.svg",
+      "status": "task-scope-reviewed",
+      "live": "tmp/bs20-alignment/breakdown-480.png",
+      "svg": "tmp/bs20-alignment/20-３区分内訳展開-480.svg.png",
+      "notes": "N01-N04/F01 layout checked; preserve real values, selectors, help, auto-save and existing features. Not pixel equality."
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/finish/20-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-480.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-売却年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-売却後の納税年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-算定不可-1440.svg",
+      "reason": "Actual failure verified; same SVG input/context not reproduced."
+    },
+    {
+      "file": "ui/finish/20-購入初年-1440.svg",
+      "reason": "Excluded by task."
+    },
+    {
+      "file": "ui/finish/20-赤字・預金マイナス-1440.svg",
+      "reason": "Excluded by task."
+    }
+  ]
+}

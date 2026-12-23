@@ -1,6 +1,6 @@
 # データ構造・論理テーブル定義
 
-最終更新：2026-12-22（画面19の表示状態と保存非変更を追記）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
+最終更新：2026-12-24（画面20の表示変更を追記、画面19の表示状態と保存非変更を追記）。その他の確認日：2026-12-08。サーバーDB／SQLテーブルはなく、ブラウザlocalStorageのJSONが保存先。以下の「テーブル」はJSON内の論理的なレコード集合を指す。DDLを新設したものではない。
 
 ## 画面19の表示状態（2026-12-22）
 
@@ -119,3 +119,6 @@ moneyRowsは計算時の表示用データで保存しない。localStorageキ�
 保存型・保存キー・旧データの読み込み、共通計算式・CF/PL/BS・Excel/PDFは変更しない。画面13の削除・旧URLの307転送は先行対応を維持し、13専用カードは復活させない。比較用preview=designの方式選択や費用編集は通常画面の仕様と区別する。
 
 検証入口：scripts/check-v2-15-alignment.mjs（通常1440/480・会社有無／固定額／0・自動／手動／未判定／旧50年・共有・入力エラー・保存中／失敗／競合・保持と再読込・SVG描画）、scripts/check-v2-financing-redirect.mjs、scripts/run-unit-tests.mjs、npm run build。ブラウザPDF出力・PDF保存／レンダリングの検証は今回行わない。
+
+
+2026-12-24 画面20：BS表示はannualStatementsとrepairFund、コピーはbsStatementTsvを維持。3指標の万円表示だけ小数1桁（末尾0あり）にし、円本表・Excelの整数値は変えない。表示の対象年・状態・0円・開閉・コピーで保存しない。保存型・キー・共有範囲・旧互換・計算式・PDFの変更なし。実装：src/v2/screens/20-bs/Bs20Page.tsx。検証：scripts/check-v2-20-alignment.mjs、check-v2-20-data.mjs。最終更新：2026-12-24。
