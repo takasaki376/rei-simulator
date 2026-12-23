@@ -717,7 +717,7 @@
       ],
       "newer": [
         {
-          "file": "ui/19-通常-1440.svg",
+          "file": "ui/finish/19-通常-1440.svg",
           "number": "19",
           "route": "/v2/monthly",
           "width": 1440,
@@ -728,7 +728,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/19-通常-480.svg",
+          "file": "ui/finish/19-通常-480.svg",
           "number": "19",
           "route": "/v2/monthly",
           "width": 480,

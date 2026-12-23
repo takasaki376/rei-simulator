@@ -1,5 +1,9 @@
 # 開発再開時の入口
 
+2026-12-23：利用者指定により、ui直下に残っていた画面18の11件・画面19の12件、計23 SVGをui/finishへ保管移動。同名旧原本は保持し、受領日付き名称で衝突を回避した。関連リンク・台帳・検証参照を同期。除外／同一状態未再現の判定を実装済み・検証済みへ変更するものではない。アプリ・画面・計算・保存仕様の変更はないため、それらの仕様改訂やビルドは不要。[移動台帳](../docs/svg-finish-moves-18-19-storage-2026-12-23.json)。
+
+2026-12-22：画面19のN01〜N05・決定済みF01を通常画面へ反映。共通3＋2カード・5操作の配置・説明とリンク・42候補と財務明細・3区分の初期横位置を整備。標準と画面間選択は既存共通実装を使用し、V1・保存型・共通計算を維持。通常1440/480・実額・操作・保存非変更を検証。反映確認済み26 SVGと指定タスクをfinishへ移動、除外／同一状態未再現12件は保持。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-19-monthly_new.md)／[移動台帳](../docs/svg-finish-moves-19-2026-12-22.json)。検証入口：scripts/check-v2-19-alignment.mjs、check-v2-19-completion.mjs、check-current-docs.mjs。
+
 2026-12-22：画面13の34 SVGは本人が過去にui/finishへ移動済みと確認。照合台帳・関連参照を実在パスへ同期し、全34件の存在と記録済みハッシュ一致を確認した。今回のSVG移動、アプリ・画面・計算・保存仕様の変更はない。監査の集計元は参照同期台帳 docs/svg-finish-moves-13-user-relocated-2026-12-22.json。検証入口：scripts/check-svg-recheck-records.mjs 13、check-current-docs.mjs、check-screen-list.mjs。
 
 2026-12-22：画面18のN01〜N05・決定済みF01〜F03を通常画面へ反映。3＋2カード・単位・狭幅操作・詳細を整備し、V2専用標準計算と物件別の画面間選択引継ぎを追加。V1の2予測と保存型を維持。反映確認済み22 SVGと今回タスクをfinishへ移動し、本人の追加指示で旧版2 SVGも保管移動。除外／同一状態未再現11件は保持。完全ピクセル一致ではない。 [実施記録](../tasks/finish/v2-svg-align-18-annual_new.md)／[移動台帳](../docs/svg-finish-moves-18-2026-12-22.json)。検証入口：scripts/check-v2-18-alignment.mjs、check-v2-18-completion.mjs、check-current-docs.mjs。

@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/monthly`。原本：[1440](../../ui/19-通常-1440.svg)、[480](../../ui/19-通常-480.svg)。実装：`src/v2/screens/19-monthly/Monthly19Page.tsx`、データ`src/monthly19Data.ts`。
+確認日：2026-12-06。URL：`/v2/monthly`。原本：[1440](../../ui/finish/19-通常-1440.svg)、[480](../../ui/finish/19-通常-480.svg)。実装：`src/v2/screens/19-monthly/Monthly19Page.tsx`、データ`src/monthly19Data.ts`。
 
 通常1440／480の全体を通常モードと目視比較。実画面：[1440](../../tmp/audit19/live-33.png)、[480](../../tmp/audit19/live-34.png)。サンプルの年月・金額と分離データの差を欠落としない。アプリ変更なし。
 

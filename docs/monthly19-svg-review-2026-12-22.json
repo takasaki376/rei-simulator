@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-22",
+  "mode": "normal",
+  "route": "/v2/monthly",
+  "scope": "N01-N05 and decided F01; chapter/state visual review under approved exceptions, not complete pixel equality.",
+  "exceptions": [
+    "Native month picker retained; desktop five controls follow task N02 even where expanded-period SVG stacks them.",
+    "All 42 candidates, full rent and vacancy separation, current help/navigation/autosave and tax-before-settlement wording retained.",
+    "Sample amounts/dates and old per-file horizontal scroll offsets are not copied.",
+    "Summary follows selected year and current common calculation, not stale 2027 sample year on sale-year SVGs.",
+    "Financial detail after totals uses real year/forecast; no synthetic unavailable calendar rows.",
+    "Physical devices, other browsers, PDF file save/render and pixel equality not certified."
+  ],
+  "records": [
+    {
+      "file": "ui/finish/19-保険・固定資産税・メンテ実費-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "column-tax",
+      "live": "tmp/monthly19-alignment/column-tax-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-保険・固定資産税・メンテ実費-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-保険・固定資産税・メンテ実費-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "column-tax",
+      "live": "tmp/monthly19-alignment/column-tax-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-保険・固定資産税・メンテ実費-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-内部振替・参考残高-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "group-2",
+      "live": "tmp/monthly19-alignment/group-2-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-内部振替・参考残高-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-内部振替・参考残高-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "group-2",
+      "live": "tmp/monthly19-alignment/group-2-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-内部振替・参考残高-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-売却手取りを表示-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "column-saleNet",
+      "live": "tmp/monthly19-alignment/column-saleNet-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-売却手取りを表示-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-売却月・該当年の詳細-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "sale-month",
+      "live": "tmp/monthly19-alignment/sale-month-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-売却月・該当年の詳細-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-売却月・該当年の詳細-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "sale-month",
+      "live": "tmp/monthly19-alignment/sale-month-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-売却月・該当年の詳細-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-期間・年月選択を展開-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "period",
+      "live": "tmp/monthly19-alignment/period-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-期間・年月選択を展開-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-期間・年月選択を展開-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "period",
+      "live": "tmp/monthly19-alignment/period-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-期間・年月選択を展開-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-本業税・残債-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "group-4",
+      "live": "tmp/monthly19-alignment/group-4-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-本業税・残債-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-本業税・残債-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "group-4",
+      "live": "tmp/monthly19-alignment/group-4-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-本業税・残債-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-積立金残高を表示-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "column-fundBalance",
+      "live": "tmp/monthly19-alignment/column-fundBalance-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-積立金残高を表示-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-表示列を一部非表示-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "some-hidden",
+      "live": "tmp/monthly19-alignment/some-hidden-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-表示列を一部非表示-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-表示列を一部非表示-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "some-hidden",
+      "live": "tmp/monthly19-alignment/some-hidden-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-表示列を一部非表示-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-表示列設定を展開-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "columns",
+      "live": "tmp/monthly19-alignment/columns-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-表示列設定を展開-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-表示列設定を展開-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "columns",
+      "live": "tmp/monthly19-alignment/columns-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-表示列設定を展開-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-該当年の詳細を展開-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "detail",
+      "live": "tmp/monthly19-alignment/detail-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-該当年の詳細を展開-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-該当年の詳細を展開-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "detail",
+      "live": "tmp/monthly19-alignment/detail-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-該当年の詳細を展開-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-資産・収支-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "group-3",
+      "live": "tmp/monthly19-alignment/group-3-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-資産・収支-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-資産・収支-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "group-3",
+      "live": "tmp/monthly19-alignment/group-3-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-資産・収支-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-通常-1440.svg",
+      "width": 1440,
+      "state": "normal",
+      "live": "tmp/monthly19-alignment/normal-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-通常-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-通常-480.svg",
+      "width": 480,
+      "state": "normal",
+      "live": "tmp/monthly19-alignment/normal-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-通常-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-運営費の内訳-received-2026-12-22-1440.svg",
+      "width": 1440,
+      "state": "group-1",
+      "live": "tmp/monthly19-alignment/group-1-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-運営費の内訳-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-運営費の内訳-received-2026-12-22-480.svg",
+      "width": 480,
+      "state": "group-1",
+      "live": "tmp/monthly19-alignment/group-1-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-運営費の内訳-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-３区分内訳展開-1440.svg",
+      "width": 1440,
+      "state": "breakdown",
+      "live": "tmp/monthly19-alignment/breakdown-1440.png",
+      "svg": "tmp/monthly19-alignment/svg-19-３区分内訳展開-1440.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    },
+    {
+      "file": "ui/finish/19-３区分内訳展開-480.svg",
+      "width": 480,
+      "state": "breakdown",
+      "live": "tmp/monthly19-alignment/breakdown-480.png",
+      "svg": "tmp/monthly19-alignment/svg-19-３区分内訳展開-480.png",
+      "status": "task-scope-reviewed",
+      "note": "N/Fの該当部位を通常画面と章別・状態別に照合。現行42列・実額・例外を維持。旧スクロール位置とサンプル値の完全一致判定ではない。"
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/finish/19-1440.svg",
+      "reason": "除外済みの旧版。家賃と空室リスクの分離を維持。"
+    },
+    {
+      "file": "ui/finish/19-480.svg",
+      "reason": "除外済みの旧版。家賃と空室リスクの分離を維持。"
+    },
+    {
+      "file": "ui/finish/19-入力不足-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-入力不足-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-更新中-received-2026-12-23-1440.svg",
+      "reason": "同期計算のため専用更新中枠を追加しない（除外済み）。"
+    },
+    {
+      "file": "ui/finish/19-更新中-received-2026-12-23-480.svg",
+      "reason": "同期計算のため専用更新中枠を追加しない（除外済み）。"
+    },
+    {
+      "file": "ui/finish/19-未登録-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未登録-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-計算エラー-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-計算エラー-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    }
+  ]
+}

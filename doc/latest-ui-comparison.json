@@ -185,7 +185,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/19-1440.svg",
+      "file": "ui/finish/19-1440.svg",
       "screen": "19",
       "route": "/v2/monthly",
       "width": 1440,
@@ -194,7 +194,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/19-480.svg",
+      "file": "ui/finish/19-480.svg",
       "screen": "19",
       "route": "/v2/monthly",
       "width": 480,

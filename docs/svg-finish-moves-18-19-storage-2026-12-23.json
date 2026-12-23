@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-23",
+  "basis": "User explicitly requested all remaining screen18/19 SVGs moved to finish. Storage only; previous exclusion and unmatched-state assessments remain unchanged.",
+  "moves": [
+    {
+      "from": "ui/18-入力不足-1440.svg",
+      "to": "ui/finish/18-入力不足-received-2026-12-23-1440.svg",
+      "sha256": "e0b17c342836fba9aca60fa6582a369a6c4487d8182b75747039772656c82892",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-入力不足-1440.svg",
+      "preservedOriginalSha256": "15e6273624c64b8917c7d24ebf93a9b29a7894530aa2c0eca12d8594810e89a7"
+    },
+    {
+      "from": "ui/18-入力不足-480.svg",
+      "to": "ui/finish/18-入力不足-received-2026-12-23-480.svg",
+      "sha256": "59ab4dfa27c9ae3b025dd6787053c8e8fd5418a60b8d055736de0f7952d1d9b4",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-入力不足-480.svg",
+      "preservedOriginalSha256": "3ee68a3c49f473c4dd5a444016fd1723a9242ef5f1f5de259260414e639f576d"
+    },
+    {
+      "from": "ui/18-属性の未算出・対象外-480.svg",
+      "to": "ui/finish/18-属性の未算出・対象外-received-2026-12-23-480.svg",
+      "sha256": "ce11a9b3a3d0e2992c52f5f39ed5c641a308ecb31374450a9afe4c3e05cad8f2",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-属性の未算出・対象外-480.svg",
+      "preservedOriginalSha256": "3e6924d0253e3579dae1aa7bfd9ff550bdf8c65c026bcfb2e49906994f41535a"
+    },
+    {
+      "from": "ui/18-更新中-1440.svg",
+      "to": "ui/finish/18-更新中-received-2026-12-23-1440.svg",
+      "sha256": "2ac3c471988c55a186beb1093905438f8df37372d3904b1dc1130233dce62c3e",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-更新中-1440.svg",
+      "preservedOriginalSha256": "7b6c3fe55ded0fc350577f35db566e4fe6ddafe7e241f8faf9c1f099411fe4e4"
+    },
+    {
+      "from": "ui/18-更新中-480.svg",
+      "to": "ui/finish/18-更新中-received-2026-12-23-480.svg",
+      "sha256": "00ceb0c3da9e068713176d90e600335a73cfa6f4291aa97c77fbcb6292355c6e",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-更新中-480.svg",
+      "preservedOriginalSha256": "7ee4966a6b3a1c35bab194f9cf40148453bf0196e499aa0d7a658ec986a92691"
+    },
+    {
+      "from": "ui/18-未登録-1440.svg",
+      "to": "ui/finish/18-未登録-received-2026-12-23-1440.svg",
+      "sha256": "d2fb38d895a3c5c7c3f76567588cd75546b742ece1678fee996e0e7381dc287b",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-未登録-1440.svg",
+      "preservedOriginalSha256": "ca44c5f8559aba5300f0136b227ded6083f612eaa814bd84c672b0481ff0aa59"
+    },
+    {
+      "from": "ui/18-未登録-480.svg",
+      "to": "ui/finish/18-未登録-received-2026-12-23-480.svg",
+      "sha256": "05f6fba9ddc64b5d001b99cd2a2c5555ca4796e6c008ef8cd75ab8fac5773458",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-未登録-480.svg",
+      "preservedOriginalSha256": "f31631e2238e58c2f398ced9af938b61802b85c525c55c85fffea60f09e4bf09"
+    },
+    {
+      "from": "ui/18-未算出・0円・対象外-1440.svg",
+      "to": "ui/finish/18-未算出・0円・対象外-received-2026-12-23-1440.svg",
+      "sha256": "5a43884fb65e7950d4155055928d82145636cd09cdfdd908d61394dd2fe779a2",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-未算出・0円・対象外-1440.svg",
+      "preservedOriginalSha256": "a3ae9c6517d8675e0435328aabdc8e6e552c5df5ba48110b502d4ac6c384c9e7"
+    },
+    {
+      "from": "ui/18-未算出・0円・対象外-480.svg",
+      "to": "ui/finish/18-未算出・0円・対象外-received-2026-12-23-480.svg",
+      "sha256": "6c9e2d1bb2975984b7d2f414b59c1dd5e3f170d00d76dddc19ef87d8da4f04dc",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-未算出・0円・対象外-480.svg",
+      "preservedOriginalSha256": "00b987e2f14c613af8f4dbdff89e663a426cfc1aa307a0ed981b28bf19c93150"
+    },
+    {
+      "from": "ui/18-計算エラー-1440.svg",
+      "to": "ui/finish/18-計算エラー-received-2026-12-23-1440.svg",
+      "sha256": "cd85b5884d7049670d12594f063e0dc50ebdeeb508ecf29deebf27925ebce23d",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-計算エラー-1440.svg",
+      "preservedOriginalSha256": "a2c869cabea7ad15fc24e566780558a2dad06adcd68503c21c9d6539d5466b6b"
+    },
+    {
+      "from": "ui/18-計算エラー-480.svg",
+      "to": "ui/finish/18-計算エラー-received-2026-12-23-480.svg",
+      "sha256": "e3e9e9f1819b6500987a7a2f62b81f792570dfb8c10540597e583250faa0d5ee",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/18-計算エラー-480.svg",
+      "preservedOriginalSha256": "f0b237d33ff7d6701b42fab24b0eec8e7df19c1a454f0766c914178d56cb243f"
+    },
+    {
+      "from": "ui/19-1440.svg",
+      "to": "ui/finish/19-1440.svg",
+      "sha256": "371f20b8727ba7ebfa021dde6c49c70a6531fed948582c22cd39365019e22f71",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/19-480.svg",
+      "to": "ui/finish/19-480.svg",
+      "sha256": "45a1af25a6d106823e57d74dd24c05603961659bbb6cacf6d8df8895180cd987",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/19-入力不足-1440.svg",
+      "to": "ui/finish/19-入力不足-received-2026-12-23-1440.svg",
+      "sha256": "ea26f6f4e46ae180679af62f8b9f45a40b0185d66b85b45c84ed0ceab49d0363",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-入力不足-1440.svg",
+      "preservedOriginalSha256": "bb4e2d46076d5cfcd3e89ae35d69ccc833516fcd281255dce07b733895659f20"
+    },
+    {
+      "from": "ui/19-入力不足-480.svg",
+      "to": "ui/finish/19-入力不足-received-2026-12-23-480.svg",
+      "sha256": "833dd17713cc166dfc9c745ce5bf7872762d1e919fe82aef5fca3115d89d0a6f",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-入力不足-480.svg",
+      "preservedOriginalSha256": "d876665e26ee87ffbf284230a083f25628b0334a84523e8fd0e92acf1ca57acf"
+    },
+    {
+      "from": "ui/19-更新中-1440.svg",
+      "to": "ui/finish/19-更新中-received-2026-12-23-1440.svg",
+      "sha256": "ffd031eb1efd47eea64158b07c4b6bdb3016c3f80602b80557e0aecac697465f",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-更新中-1440.svg",
+      "preservedOriginalSha256": "df134c5ebd4430531683f58f71a086980e4015f3207fd22c43155c6b871a50a0"
+    },
+    {
+      "from": "ui/19-更新中-480.svg",
+      "to": "ui/finish/19-更新中-received-2026-12-23-480.svg",
+      "sha256": "d7a26218f8b18738f53c5328635ae5d24db435f1029cd0cdc45a33f1fcc1129f",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-更新中-480.svg",
+      "preservedOriginalSha256": "d96c8969701efd3203fc57e7df8c79650f1fac7ac1ef67ea876eebeda14b2a7d"
+    },
+    {
+      "from": "ui/19-未登録-1440.svg",
+      "to": "ui/finish/19-未登録-received-2026-12-23-1440.svg",
+      "sha256": "7e9e5727b687c2b668c38226881d4a77178bc23392044f86a8c49d5da67394de",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-未登録-1440.svg",
+      "preservedOriginalSha256": "75debc998cc7f000615663769002fb0aaa7e0a8a5c0327e43e5371e9981ce3e3"
+    },
+    {
+      "from": "ui/19-未登録-480.svg",
+      "to": "ui/finish/19-未登録-received-2026-12-23-480.svg",
+      "sha256": "3cadd8c0a1d3c5d24e4b13d7f2aa9fa39ada19dd2a3520c31ca06d47e23225e1",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-未登録-480.svg",
+      "preservedOriginalSha256": "840e6491ebe886ad5bf207670e2aa8488c7fb0b4b7752886c8092149cfebbe4d"
+    },
+    {
+      "from": "ui/19-未算出・0円・対象外-1440.svg",
+      "to": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-1440.svg",
+      "sha256": "46dd2f0849c63cd57f7e3e2ce0523bcd0b268caea4a89b83a42157564dc6feeb",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-未算出・0円・対象外-1440.svg",
+      "preservedOriginalSha256": "4a694faec3cffcaeb8c704723634c517ea01e5b8bc6a0c4ffad19e6b91f66a11"
+    },
+    {
+      "from": "ui/19-未算出・0円・対象外-480.svg",
+      "to": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-480.svg",
+      "sha256": "ccf9f11d1fee171803c3d195a79775d4f1eb5aa74df0c6cf8343c40ab9447988",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-未算出・0円・対象外-480.svg",
+      "preservedOriginalSha256": "f0e63814e3e13e31225f2ba597f6c755e30694d6c00ae617747fc5b96c0f4d76"
+    },
+    {
+      "from": "ui/19-計算エラー-1440.svg",
+      "to": "ui/finish/19-計算エラー-received-2026-12-23-1440.svg",
+      "sha256": "a0fb09e4f32f925e1c8d8271b942893649ee0186eab71ff3f3923a72c9b3a440",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-計算エラー-1440.svg",
+      "preservedOriginalSha256": "faa86c02020a249a545489ae67ca438806ef0527689b3486a87dd08a7e5fe03f"
+    },
+    {
+      "from": "ui/19-計算エラー-480.svg",
+      "to": "ui/finish/19-計算エラー-received-2026-12-23-480.svg",
+      "sha256": "2ef62d02f8c1b544e908a8e38f6360fd4dbb787461be4b7e8181778e8edac2d8",
+      "kind": "storage-only-user-requested",
+      "preservedOriginal": "ui/finish/19-計算エラー-480.svg",
+      "preservedOriginalSha256": "a566adb28f19a093f419b2c550aaf840332a4f91f0749fa4a035fd8cdbb3cd76"
+    }
+  ]
+}

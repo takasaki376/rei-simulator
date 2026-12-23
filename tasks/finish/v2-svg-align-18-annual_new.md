@@ -93,3 +93,7 @@
 - 更新文書：doc/current-screen-specification.md、doc/calculation-specification.md、doc/data-specification.md、docs/requirements-and-specification.md、残課題・新規機能表。保存型変更なしのため辞書再生成は不要。PDFファイルの保存・レンダリングと全SVGの完全一致は未検証。
 - 完了整合性検証：check-v2-18-completion、check-current-docs、check-screen-list、check-v2-file-layout、git diff --checkは成功。check-svg-recheck-records.mjsは移動済みMarkdownをtasks/oldからも読むよう参照を補正し、18指定の35記録・画像・リンク検証は成功。当時の全画面一括実行は画面13のcoverage（記録34／集計0）で停止した。その後、本人の指示で移動済み34 SVGの参照をui/finishへ補正した。画面18対応当時の全体成功とは扱わない。
 - [移動台帳](../../docs/svg-finish-moves-18-2026-12-22.json)、[通常モード検証](../../scripts/check-v2-18-alignment.mjs)、[完了整合性検証](../../scripts/check-v2-18-completion.mjs)。今回依頼された1件のみ完了し、次タスクへ進まない。
+
+## 2026-12-23 保管場所の追加整理
+
+本人の指示により、残存していた11 SVGもui/finishへ保管移動。上記の「保持」「ui直下」は2026-12-22時点の記録であり、現在の保管先は移動台帳を参照する。除外・同一状態未再現の判定は維持する。実装・計算・保存仕様に変更なし。

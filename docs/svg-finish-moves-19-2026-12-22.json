@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-22",
+  "task": "tasks/finish/v2-svg-align-19-monthly_new.md",
+  "basis": "26 N01-N05/F01 reviewed moves with explicit preserved exceptions; 12 excluded or unmatched SVG states retained. Not pixel equality.",
+  "moves": [
+    {
+      "from": "ui/19-保険・固定資産税・メンテ実費-1440.svg",
+      "to": "ui/finish/19-保険・固定資産税・メンテ実費-received-2026-12-22-1440.svg",
+      "sha256": "9aa03a03d4bdc57389f6a4274c6813963bc5aee86f0cfa06df53f7e31bf02b39",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-保険・固定資産税・メンテ実費-1440.svg",
+      "preservedOriginalSha256": "4d82e551dea0557df2aeac8ac1465cc02256b48a920e0a9f05aac732a20036dd"
+    },
+    {
+      "from": "ui/19-保険・固定資産税・メンテ実費-480.svg",
+      "to": "ui/finish/19-保険・固定資産税・メンテ実費-received-2026-12-22-480.svg",
+      "sha256": "e987baffb756c406b9c93efc9b29b57ce58eff05a174d4eb4c8fb6f25f40c63e",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-保険・固定資産税・メンテ実費-480.svg",
+      "preservedOriginalSha256": "c55d6cfac29251a9597000ed98be475cf78bea135b21ec3a103225a53103729a"
+    },
+    {
+      "from": "ui/19-内部振替・参考残高-1440.svg",
+      "to": "ui/finish/19-内部振替・参考残高-received-2026-12-22-1440.svg",
+      "sha256": "2ed27c83fec42ac6c84721f8a702335b3e00ce7a8fb91cb75142372957a3c89c",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-内部振替・参考残高-1440.svg",
+      "preservedOriginalSha256": "e70bdefea7b613e7bd51d904dd07f1ce36cfd67939f3124d1004970c40dee0ec"
+    },
+    {
+      "from": "ui/19-内部振替・参考残高-480.svg",
+      "to": "ui/finish/19-内部振替・参考残高-received-2026-12-22-480.svg",
+      "sha256": "48f2d4c4a526b2c0bb7425cb43ffef1fc75b5e132d747dfab15c4e52e6806cdf",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-内部振替・参考残高-480.svg",
+      "preservedOriginalSha256": "c3644b980f179c58e88d9505a87c39dddf215364d85ca3a9848a592abbe5053a"
+    },
+    {
+      "from": "ui/19-売却手取りを表示-480.svg",
+      "to": "ui/finish/19-売却手取りを表示-received-2026-12-22-480.svg",
+      "sha256": "3aa450420e801cec3fafb187cd7b8479a0de190483dc7c6d5e5cbf2bac7921a9",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-売却手取りを表示-480.svg",
+      "preservedOriginalSha256": "38c7982249d9b48cedc0ea406e589cae3821830e283390994c17e61567a92d9f"
+    },
+    {
+      "from": "ui/19-売却月・該当年の詳細-1440.svg",
+      "to": "ui/finish/19-売却月・該当年の詳細-received-2026-12-22-1440.svg",
+      "sha256": "a138a6ad963871fbaa0968ae3a9f263f75b3e74558b7984fa856559337331b53",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-売却月・該当年の詳細-1440.svg",
+      "preservedOriginalSha256": "c89d84c3867042468159caeb847be239b38991a3046af2706b4490f121523021"
+    },
+    {
+      "from": "ui/19-売却月・該当年の詳細-480.svg",
+      "to": "ui/finish/19-売却月・該当年の詳細-received-2026-12-22-480.svg",
+      "sha256": "06663f1b62c18d3766e7669ef0f5f1f13cc562420565d7702ee11be9b09859c2",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-売却月・該当年の詳細-480.svg",
+      "preservedOriginalSha256": "71b4a383a4f8ea24082d181444978e42b8721c5295141d0db927f5625111042a"
+    },
+    {
+      "from": "ui/19-期間・年月選択を展開-1440.svg",
+      "to": "ui/finish/19-期間・年月選択を展開-received-2026-12-22-1440.svg",
+      "sha256": "4eb3653d0a97a8a1d6ad525cd2f2851b3be7f64b30f9f9fc38af17c91fc15575",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-期間・年月選択を展開-1440.svg",
+      "preservedOriginalSha256": "362061ea64b8ccb70c07b1c26ab5096737e753b3e04f707d7eb9d5d9bb0ce5f4"
+    },
+    {
+      "from": "ui/19-期間・年月選択を展開-480.svg",
+      "to": "ui/finish/19-期間・年月選択を展開-received-2026-12-22-480.svg",
+      "sha256": "d2c3a67814ec42f03559acb5edc9fcafd19b03129cda6afcb9e8bd52a29abb30",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-期間・年月選択を展開-480.svg",
+      "preservedOriginalSha256": "d95e11ef70d4878ea57740e74e6d211058ce267e23ca17b48fd1a388cfd48f72"
+    },
+    {
+      "from": "ui/19-本業税・残債-1440.svg",
+      "to": "ui/finish/19-本業税・残債-received-2026-12-22-1440.svg",
+      "sha256": "f458195beaab8fa972f635127807eab23adf2339ea9f11a23c2333f418a91b82",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-本業税・残債-1440.svg",
+      "preservedOriginalSha256": "8b331a97b9c2aee630ad2241f543f935f0f4881e98c5e418dc93b87392204289"
+    },
+    {
+      "from": "ui/19-本業税・残債-480.svg",
+      "to": "ui/finish/19-本業税・残債-received-2026-12-22-480.svg",
+      "sha256": "246b55ba86bc0168a882fccfe646ed0f7fc38621783588a778ca5ad1b0aa4aa1",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-本業税・残債-480.svg",
+      "preservedOriginalSha256": "c2e3274e3f6d3812837f3fcb7dfb5f26336a6f8d741075257fff091f4d32ca2e"
+    },
+    {
+      "from": "ui/19-積立金残高を表示-480.svg",
+      "to": "ui/finish/19-積立金残高を表示-received-2026-12-22-480.svg",
+      "sha256": "3b50b6cc3015895eacafe405c882857a9d0ad3a0aacc9c53101e5325d148d79f",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-積立金残高を表示-480.svg",
+      "preservedOriginalSha256": "2fef8e0542f6a4a207120532273da668973aaf02901a89df0db10c155d170640"
+    },
+    {
+      "from": "ui/19-表示列を一部非表示-1440.svg",
+      "to": "ui/finish/19-表示列を一部非表示-received-2026-12-22-1440.svg",
+      "sha256": "08da89e3d5b1963442e0d6377be7b42ddb7f59fde9495dc182e5f90186f45096",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-表示列を一部非表示-1440.svg",
+      "preservedOriginalSha256": "392821352fe8eb40dd31790939381f092b2eec88222c71c0476782ee677eeca1"
+    },
+    {
+      "from": "ui/19-表示列を一部非表示-480.svg",
+      "to": "ui/finish/19-表示列を一部非表示-received-2026-12-22-480.svg",
+      "sha256": "b220e411dc005efb592bed7b32d9dd5762949a196b5b9ea7bc3daad550e6e3c8",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-表示列を一部非表示-480.svg",
+      "preservedOriginalSha256": "f2f3c6de28e6fd8c5d298bd3853b63698dfc3dc28eb27402366fa80da88dbfb9"
+    },
+    {
+      "from": "ui/19-表示列設定を展開-1440.svg",
+      "to": "ui/finish/19-表示列設定を展開-received-2026-12-22-1440.svg",
+      "sha256": "516a805f8a2e295709e2d8dfb31cd5b694fa1ecca633660062a2f06b82ba43df",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-表示列設定を展開-1440.svg",
+      "preservedOriginalSha256": "27df8c261c5aa137abec623d54fd53443998e02dac5456ad9818c68afe3f7132"
+    },
+    {
+      "from": "ui/19-表示列設定を展開-480.svg",
+      "to": "ui/finish/19-表示列設定を展開-received-2026-12-22-480.svg",
+      "sha256": "53e2dc3d11194f8413ade9172d5eb67d899ce7a10b2b266668772a63212d461a",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-表示列設定を展開-480.svg",
+      "preservedOriginalSha256": "0dbdc7810c082e8014092696da66e0b31959049a702d4aaa5742643d0302d555"
+    },
+    {
+      "from": "ui/19-該当年の詳細を展開-1440.svg",
+      "to": "ui/finish/19-該当年の詳細を展開-received-2026-12-22-1440.svg",
+      "sha256": "28f7e07d8a2611c59c9768ea7ddb9a6c320218617b0edfcffed20e7ca5737cd4",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-該当年の詳細を展開-1440.svg",
+      "preservedOriginalSha256": "05d42130835b20427eac064935ab4d8ef9eed4118a03fa6c6a39eac6161ebba1"
+    },
+    {
+      "from": "ui/19-該当年の詳細を展開-480.svg",
+      "to": "ui/finish/19-該当年の詳細を展開-received-2026-12-22-480.svg",
+      "sha256": "dc0cba936d5e7ba457b7308bc63884915362bec0b9ecf2f0e3375d42065012f0",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-該当年の詳細を展開-480.svg",
+      "preservedOriginalSha256": "f0fbd38f3ff6d938d276f1323d5c8c41f485866fca805d678744c69cf945db7b"
+    },
+    {
+      "from": "ui/19-資産・収支-1440.svg",
+      "to": "ui/finish/19-資産・収支-received-2026-12-22-1440.svg",
+      "sha256": "b39169b917189e3f7a1224dc69bc219c7fe037adb6a1613e12f37c7daa75b516",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-資産・収支-1440.svg",
+      "preservedOriginalSha256": "6d4e9853cd71e46303320c55570dd2cace7f2dfbaab779408e89ec2f4ad7ceda"
+    },
+    {
+      "from": "ui/19-資産・収支-480.svg",
+      "to": "ui/finish/19-資産・収支-received-2026-12-22-480.svg",
+      "sha256": "6a58df9c49ef5ce2f155bc38aafea88a5cb1278c8383a9fb5a694a8a33c3badd",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-資産・収支-480.svg",
+      "preservedOriginalSha256": "6e533ab845d46f976ed11b0a3519ab24f5cc6ae68634743ef1b8c289ac1b04fa"
+    },
+    {
+      "from": "ui/19-通常-1440.svg",
+      "to": "ui/finish/19-通常-1440.svg",
+      "sha256": "bf7eb3b6316805fba16e18cf3e3938aa1d08d65c70558afd3edca64786777879",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/19-通常-480.svg",
+      "to": "ui/finish/19-通常-480.svg",
+      "sha256": "1ae1660dd021fbe288ea8fc2f1fe280d35b6c9f30392f654f423940aaedd7017",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/19-運営費の内訳-1440.svg",
+      "to": "ui/finish/19-運営費の内訳-received-2026-12-22-1440.svg",
+      "sha256": "b8611e43629db98fd3243f7f4baec47b5410f32dff0869c20f18ce46f5e2706a",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-運営費の内訳-1440.svg",
+      "preservedOriginalSha256": "394791dd79b6ce6e3bcf5f40105fc52083ff42ef43d140d6d2b868e2b3b134c7"
+    },
+    {
+      "from": "ui/19-運営費の内訳-480.svg",
+      "to": "ui/finish/19-運営費の内訳-received-2026-12-22-480.svg",
+      "sha256": "48ab9e787e9b02f242d226946258226236f8e0e006e912bc52d0b32b0a943616",
+      "kind": "implemented-and-reviewed",
+      "preservedOriginal": "ui/finish/19-運営費の内訳-480.svg",
+      "preservedOriginalSha256": "5d8a3cf34890a548f4fd44593e63cb67d1467627072fa4e7c4061d79597655f4"
+    },
+    {
+      "from": "ui/19-３区分内訳展開-1440.svg",
+      "to": "ui/finish/19-３区分内訳展開-1440.svg",
+      "sha256": "a01343d8041cd575b429a08d5b7f8be4a5834c074e46ccb578977955174ca098",
+      "kind": "implemented-and-reviewed"
+    },
+    {
+      "from": "ui/19-３区分内訳展開-480.svg",
+      "to": "ui/finish/19-３区分内訳展開-480.svg",
+      "sha256": "6463a7e9abdc6a720e86886ae82ded85b8f980a708d0f1db6fb41d830448d80a",
+      "kind": "implemented-and-reviewed"
+    }
+  ],
+  "retained": [
+    {
+      "file": "ui/finish/19-1440.svg",
+      "reason": "除外済みの旧版。家賃と空室リスクの分離を維持。"
+    },
+    {
+      "file": "ui/finish/19-480.svg",
+      "reason": "除外済みの旧版。家賃と空室リスクの分離を維持。"
+    },
+    {
+      "file": "ui/finish/19-入力不足-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-入力不足-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-更新中-received-2026-12-23-1440.svg",
+      "reason": "同期計算のため専用更新中枠を追加しない（除外済み）。"
+    },
+    {
+      "file": "ui/finish/19-更新中-received-2026-12-23-480.svg",
+      "reason": "同期計算のため専用更新中枠を追加しない（除外済み）。"
+    },
+    {
+      "file": "ui/finish/19-未登録-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未登録-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-未算出・0円・対象外-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-計算エラー-received-2026-12-23-1440.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    },
+    {
+      "file": "ui/finish/19-計算エラー-received-2026-12-23-480.svg",
+      "reason": "通常の読込拒否／計算エラー／0円・対象外は確認したが、年月行を残す等のSVGと同一の状態は未再現。"
+    }
+  ]
+}

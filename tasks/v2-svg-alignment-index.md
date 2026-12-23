@@ -43,7 +43,7 @@
 | 16         | [メンテ計画](finish/v2-svg-align-16-maintenance_new.md)                            | /v2/maintenance                                   | 30    |
 | 17         | [運用と売却のタイミング](finish/v2-svg-align-17-timeline_new.md)                   | /v2/timeline                                      | 40    |
 | 18         | [年次の資産・収支一覧](finish/v2-svg-align-18-annual_new.md)                       | /v2/annual                                        | 35    |
-| 19         | [月次の資産・収支一覧](v2-svg-align-19-monthly_new.md)                      | /v2/monthly                                       | 38    |
+| 19         | [月次の資産・収支一覧](finish/v2-svg-align-19-monthly_new.md)                      | /v2/monthly                                       | 38    |
 | 20         | [BS 貸借対照表](v2-svg-align-20-bs_new.md)                                  | /v2/bs                                            | 14    |
 | 21         | [PL 損益計算書](v2-svg-align-21-pl_new.md)                                  | /v2/pl                                            | 12    |
 | 22         | [CF キャッシュフロー計算書](v2-svg-align-22-cf_new.md)                      | /v2/cf                                            | 12    |
