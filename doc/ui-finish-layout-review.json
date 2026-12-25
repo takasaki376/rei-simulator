@@ -107,7 +107,7 @@
     {
       "number": "21",
       "route": "/v2/pl",
-      "file": "ui/21-通常-1440.svg",
+      "file": "ui/finish/21-通常-1440.svg",
       "status": "layout-difference",
       "reason": "３区分サマリーと、年状態の切替・PL本文の構成が異なる。",
       "reference": "tmp/finish-review/svg-21.png",
@@ -3417,7 +3417,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-1440.svg",
+      "file": "ui/finish/21-1440.svg",
       "sha256": "6df8e79dcb23705663a61a63893aa4784e674420477e44d7dfceaf1b64720dce",
       "number": "21",
       "route": "/v2/pl",
@@ -3425,7 +3425,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-480.svg",
+      "file": "ui/finish/21-480.svg",
       "sha256": "3571bfbf010c51a4818bad59d135213f7aa19f762aab494bf2b92c742ca63898",
       "number": "21",
       "route": "/v2/pl",
@@ -3433,7 +3433,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-売却年-1440.svg",
+      "file": "ui/finish/21-売却年-1440.svg",
       "sha256": "4c65294607c680b13a415ebc29e7055dac6b8e5f3f427ff131d6a4fe74ccdce1",
       "number": "21",
       "route": "/v2/pl",
@@ -3441,7 +3441,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-売却後の納税年-1440.svg",
+      "file": "ui/finish/21-売却後の納税年-1440.svg",
       "sha256": "f255ca85ae19bb71bed05073e1aa82afd76bbcf57f587a6cf9c0b2a408530f29",
       "number": "21",
       "route": "/v2/pl",
@@ -3449,7 +3449,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-積立・取崩し-1440.svg",
+      "file": "ui/finish/21-積立・取崩し-1440.svg",
       "sha256": "0fe9f12f6087992bf4803bd93ee26a51a98704670b0c0f01e075da3f5b64d245",
       "number": "21",
       "route": "/v2/pl",
@@ -3457,7 +3457,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-算定不可-1440.svg",
+      "file": "ui/finish/21-算定不可-1440.svg",
       "sha256": "14e8bfea1c760873dc23e47caf50c66d0022a10959d7fbdfc727e611a5c47527",
       "number": "21",
       "route": "/v2/pl",
@@ -3465,7 +3465,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-購入初年-1440.svg",
+      "file": "ui/finish/21-購入初年-1440.svg",
       "sha256": "b5319d756750c1f39f215daae3c8997c21333c0ae5380d9a497fbb9992600162",
       "number": "21",
       "route": "/v2/pl",
@@ -3473,7 +3473,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-赤字・預金マイナス-1440.svg",
+      "file": "ui/finish/21-赤字・預金マイナス-1440.svg",
       "sha256": "3d84ab0c038897735420b5fc09ea0a94ef180059a58ba4ecbaa8259e830f6fe5",
       "number": "21",
       "route": "/v2/pl",
@@ -3481,7 +3481,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-通常-1440.svg",
+      "file": "ui/finish/21-通常-1440.svg",
       "sha256": "eba72975912a4a32dae03585f1a60a999fbf2d16c3608d69664acbe1d4f9bfb0",
       "number": "21",
       "route": "/v2/pl",
@@ -3489,7 +3489,7 @@
       "reason": "３区分サマリーと、年状態の切替・PL本文の構成が異なる。"
     },
     {
-      "file": "ui/21-通常-480.svg",
+      "file": "ui/finish/21-通常-480.svg",
       "sha256": "10690568b4f3299e5a3aaa75ac4677741df7b138a9c717016b78c2aafe0fa080",
       "number": "21",
       "route": "/v2/pl",
@@ -3497,7 +3497,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-３区分内訳展開-1440.svg",
+      "file": "ui/finish/21-３区分内訳展開-1440.svg",
       "sha256": "87cc61ba9bbad6511805d5a5f13e3b1342da3e062e49c4965b7504681af0c792",
       "number": "21",
       "route": "/v2/pl",
@@ -3505,7 +3505,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/21-３区分内訳展開-480.svg",
+      "file": "ui/finish/21-３区分内訳展開-480.svg",
       "sha256": "b9c99e9ab24bbfe545634c021ecc330c5aec5dff3712a5f2f274b520a1867748",
       "number": "21",
       "route": "/v2/pl",
@@ -5755,5 +5755,6 @@
     "implementationMoves": 26,
     "retained": 12,
     "notes": "Older observations remain historical. Current N01-N05/F01 review preserves approved differences; no claim of identical error rows or pixel equality."
-  }
+  },
+  "screen21ImplementationReview": "docs/pl21-svg-review-2026-12-24.json"
 }

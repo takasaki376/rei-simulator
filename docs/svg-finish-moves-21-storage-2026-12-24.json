@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "basis": "Explicit user request: storage-only move of remaining screen21 SVGs. Exclusion/unmatched status unchanged; not implementation or visual-agreement certification.",
+  "moves": [
+    {
+      "from": "ui/21-1440.svg",
+      "to": "ui/finish/21-1440.svg",
+      "sha256": "6df8e79dcb23705663a61a63893aa4784e674420477e44d7dfceaf1b64720dce",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/21-480.svg",
+      "to": "ui/finish/21-480.svg",
+      "sha256": "3571bfbf010c51a4818bad59d135213f7aa19f762aab494bf2b92c742ca63898",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/21-算定不可-1440.svg",
+      "to": "ui/finish/21-算定不可-1440.svg",
+      "sha256": "14e8bfea1c760873dc23e47caf50c66d0022a10959d7fbdfc727e611a5c47527",
+      "kind": "storage-only-user-requested"
+    }
+  ]
+}

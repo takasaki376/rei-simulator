@@ -723,6 +723,42 @@
 .rei-v2 .v2-monthly19-scroll th{font-size:13px;font-weight:700;color:var(--ink)}
 
 /* Screen 20: BS controls and maintenance detail. */
+/* Screen 21 uses the existing statement hierarchy and shared summary cards. */
+.rei-v2 .v2-pl21-state-select{display:none}
+.rei-v2 .v2-money-details-scroll{overflow-x:auto;max-width:100%}
+.rei-v2 .v2-pl21 .v2-money-details-scroll table{min-width:760px}
+.rei-v2 .v2-pl21 .v2-money-details-scroll th:first-child{width:220px}
+.rei-v2 .v2-pl21 .v2-money-details-scroll th:nth-child(2){width:360px}
+.rei-v2 .v2-pl21 .v2-property-result-tabs{margin-top:12px}
+.rei-v2 .v2-pl21 .v2-statement-fold .v2-statement-open-label,.rei-v2 .v2-pl21 .v2-statement-fold .v2-statement-closed-label{font:inherit;color:inherit;font-weight:700}
+.rei-v2 .v2-pl21 .v2-statement-states{border:0;border-radius:0;padding:18px;gap:20px}
+.rei-v2 .v2-pl21 .v2-statement-states button{padding:0;font-size:13px}
+.rei-v2 .v2-pl21 .v2-statement-states button.active{background:transparent;color:var(--green);font-weight:700}
+.rei-v2 .v2-pl21 .v2-statement-context{border:0;border-radius:0;gap:18px;padding:18px;margin:24px 0}
+.rei-v2 .v2-pl21 .v2-statement-context select{max-width:100%;font:inherit;color:var(--green);border:0;background:transparent}
+.rei-v2 .v2-pl21 .v2-statement-states button:disabled{opacity:.45;cursor:default}
+.rei-v2 .v2-pl21 .v2-statement-fold>summary{font-size:16px;list-style:none}
+.rei-v2 .v2-pl21 .v2-statement-fold>summary::-webkit-details-marker{display:none}
+.rei-v2 .v2-pl21 .v2-statement-fold>summary:before{content:'▸';margin-right:10px;color:var(--green)}
+.rei-v2 .v2-pl21 .v2-statement-fold[open]>summary:before{content:'▾'}
+.rei-v2 .v2-pl21 .v2-statement-table{border:0;border-radius:0;overflow-x:auto}
+.rei-v2 .v2-pl21 .v2-statement-table th:first-child{width:40%;min-width:360px}
+.rei-v2 .v2-pl21 .v2-statement-table td:nth-child(2){min-width:150px;white-space:nowrap;text-align:right}
+.rei-v2 .v2-pl21 .v2-statement-table td:nth-child(3){min-width:180px}
+.rei-v2 .v2-pl21 .v2-statement-table td:nth-child(4){min-width:240px}
+.rei-v2 .v2-pl21 .v2-statement-table :is(th,td){font-size:13px}
+.rei-v2 .v2-pl21 .v2-statement-table tr.subtotal{background:#f5f7f5;font-weight:700}
+.rei-v2 .v2-pl21 .v2-statement-table tr.total{background:#eaf3ed;font-weight:700}
+.rei-v2 .v2-pl21 .v2-statement-table tr:is(.subtotal,.total) :is(th,td){font-weight:700}
+@media(max-width:800px){
+.rei-v2 .v2-pl21 .v2-statement-states{display:none}
+.rei-v2 .v2-pl21-state-select{display:flex;align-items:center;gap:8px;padding:16px 18px;margin:24px 0;background:white;white-space:nowrap}
+.rei-v2 .v2-pl21-state-select select{max-width:100%;min-width:0;font:inherit;border:0;background:transparent;color:var(--green)}
+.rei-v2 .v2-pl21 .v2-statement-summary{grid-template-columns:1fr}
+.rei-v2 .v2-pl21 .v2-statement-context{align-items:flex-start;flex-direction:column}
+.rei-v2 .v2-pl21 .v2-statement-context label{max-width:100%}
+.rei-v2 .v2-pl21 .v2-actions{flex-direction:column;align-items:stretch}
+}
 .rei-v2 .v2-bs20-state-select{display:none}
 .rei-v2 .v2-bs20 .v2-statement-table{border:0;border-radius:0;overflow-x:scroll}
 .rei-v2 .v2-bs20 .v2-statement-table :is(th,td){border:0;border-bottom:1px solid var(--line);font-size:13px}

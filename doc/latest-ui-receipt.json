@@ -3874,7 +3874,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-1440.svg",
+      "file": "ui/finish/21-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3884,7 +3884,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-480.svg",
+      "file": "ui/finish/21-480.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 480,
@@ -3894,7 +3894,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-売却年-1440.svg",
+      "file": "ui/finish/21-売却年-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3904,7 +3904,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-売却後の納税年-1440.svg",
+      "file": "ui/finish/21-売却後の納税年-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3914,7 +3914,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-積立・取崩し-1440.svg",
+      "file": "ui/finish/21-積立・取崩し-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3924,7 +3924,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-算定不可-1440.svg",
+      "file": "ui/finish/21-算定不可-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3934,7 +3934,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-購入初年-1440.svg",
+      "file": "ui/finish/21-購入初年-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3944,7 +3944,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-赤字・預金マイナス-1440.svg",
+      "file": "ui/finish/21-赤字・預金マイナス-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3954,7 +3954,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-通常-1440.svg",
+      "file": "ui/finish/21-通常-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3964,7 +3964,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-通常-480.svg",
+      "file": "ui/finish/21-通常-480.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 480,
@@ -3974,7 +3974,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-３区分内訳展開-1440.svg",
+      "file": "ui/finish/21-３区分内訳展開-1440.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -3984,7 +3984,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/21-３区分内訳展開-480.svg",
+      "file": "ui/finish/21-３区分内訳展開-480.svg",
       "number": "21",
       "route": "/v2/pl",
       "width": 480,
@@ -6825,7 +6825,7 @@
       "number": "21",
       "count": 12,
       "route": "/v2/pl",
-      "primary": "ui/21-通常-1440.svg"
+      "primary": "ui/finish/21-通常-1440.svg"
     },
     {
       "number": "22",

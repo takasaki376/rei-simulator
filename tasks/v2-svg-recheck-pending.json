@@ -1045,7 +1045,7 @@
       "section": "R008"
     },
     {
-      "file": "ui/21-算定不可-1440.svg",
+      "file": "ui/finish/21-算定不可-1440.svg",
       "svgDelta": "３指標と４表の全金額を算定不可にし、結果未取得・0と区別する説明。項目・年は残す。",
       "currentObservation": "今回は正常データで未再現。現行は結果なしならタイトル・タブ・エラーで早期returnし、４表の金額だけを算定不可にする構成ではない。",
       "status": "additional-verification-required",

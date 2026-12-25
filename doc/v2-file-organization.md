@@ -1,6 +1,6 @@
 # v2 画面とファイルの対応表
 
-更新：2026-12-21。画面13は廃止し、旧URL入口は画面15へのリダイレクトのみです。既存画面の配置と、新設した画面48（購入時の条件）の入口を記載します。旧パスからの対応は [移動台帳](../docs/v2-file-moves.json) を参照してください。
+更新：2026-12-24。画面13は廃止し、旧URL入口は画面15へのリダイレクトのみです。既存画面の配置と、新設した画面48（購入時の条件）の入口を記載します。旧パスからの対応は [移動台帳](../docs/v2-file-moves.json) を参照してください。
 
 ## 分類
 
@@ -28,7 +28,7 @@
 | 18 | [/v2/annual](../src/app/v2/annual/page.tsx) | [src/v2/screens/18-annual/Annual18Page.tsx](../src/v2/screens/18-annual/Annual18Page.tsx)：`Annual18Page` | [src/v2/screens/18-annual/Annual18Preview.tsx](../src/v2/screens/18-annual/Annual18Preview.tsx) |
 | 19 | [/v2/monthly](../src/app/v2/monthly/page.tsx) | [src/v2/screens/19-monthly/Monthly19Page.tsx](../src/v2/screens/19-monthly/Monthly19Page.tsx)：`Monthly19Page` | [src/v2/common/route-entries/DetailPages.tsx](../src/v2/common/route-entries/DetailPages.tsx) |
 | 20 | [/v2/bs](../src/app/v2/bs/page.tsx) | [src/v2/screens/20-bs/Bs20Page.tsx](../src/v2/screens/20-bs/Bs20Page.tsx)：`Bs20Page` | [src/app/v2/bs/page.tsx](../src/app/v2/bs/page.tsx) |
-| 21 | [/v2/pl](../src/app/v2/pl/page.tsx) | [src/v2/common/financial/PropertyFinancialDataPages.tsx](../src/v2/common/financial/PropertyFinancialDataPages.tsx)：`PropertyStatementDataPage` | [src/app/v2/pl/page.tsx](../src/app/v2/pl/page.tsx) |
+| 21 | [/v2/pl](../src/app/v2/pl/page.tsx) | [src/v2/screens/21-pl/Pl21Page.tsx](../src/v2/screens/21-pl/Pl21Page.tsx)：`Pl21Page` | [src/app/v2/pl/page.tsx](../src/app/v2/pl/page.tsx) |
 | 22 | [/v2/cf](../src/app/v2/cf/page.tsx) | [src/v2/common/financial/PropertyFinancialDataPages.tsx](../src/v2/common/financial/PropertyFinancialDataPages.tsx)：`PropertyStatementDataPage` | [src/app/v2/cf/page.tsx](../src/app/v2/cf/page.tsx) |
 | 25 | [/v2/nisa](../src/app/v2/nisa/page.tsx) | [src/v2/common/financial/PropertyFinancialDataPages.tsx](../src/v2/common/financial/PropertyFinancialDataPages.tsx)：`NisaComparisonDataPage` | [src/v2/common/route-entries/DetailPages.tsx](../src/v2/common/route-entries/DetailPages.tsx) |
 | 23 | [/v2/income-details](../src/app/v2/income-details/page.tsx) | [src/v2/screens/23-income-details/Income23Page.tsx](../src/v2/screens/23-income-details/Income23Page.tsx)：`Income23Page` | [src/v2/common/route-entries/CalculationPages.tsx](../src/v2/common/route-entries/CalculationPages.tsx) |
@@ -69,7 +69,7 @@
 | common/data | 保存コンテキスト、通常表示の切替、複数画面の仮表示 |
 | common/layout・styles | v2全体の枠と共通CSS |
 | common/forms | 複数の設定画面で共用する入力とデータ編集 |
-| common/finance・financial | 15の融資UI、21/22/25等の財務表示 |
+| common/finance・financial | 15の融資UI、22/25等の共通財務表示（21の通常表示はscreens/21-pl） |
 | common/maintenance | 16/34等で共用するメンテ入力・サンプル |
 | common/comparison | 03/35～38等の比較・検索 |
 | common/purchase-plan | 39～46等の購入計画の共通部分 |

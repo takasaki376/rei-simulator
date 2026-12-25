@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "source": "docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2",
   "screens": [
     {
@@ -803,7 +803,7 @@
       ],
       "newer": [
         {
-          "file": "ui/21-通常-1440.svg",
+          "file": "ui/finish/21-通常-1440.svg",
           "number": "21",
           "route": "/v2/pl",
           "width": 1440,
@@ -814,7 +814,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/21-通常-480.svg",
+          "file": "ui/finish/21-通常-480.svg",
           "number": "21",
           "route": "/v2/pl",
           "width": 480,
@@ -825,10 +825,10 @@
           "variant": "screen"
         }
       ],
-      "summary": "指定年の収益・必要経費・不動産所得を表示・コピー。",
+      "summary": "指定年の賃貸PLを4列・開閉3表で表示・コピー。売却取引と譲渡税は別表。",
       "scope": "物件／選択年",
-      "note": "通常モードの明細配置はSVG展開配置と完全一致ではない。",
-      "normal": "[src/v2/common/financial/PropertyFinancialDataPages.tsx](../src/v2/common/financial/PropertyFinancialDataPages.tsx)：`PropertyStatementDataPage`",
+      "note": "通常1440/480で開閉3表と売却別表・年状態を検証。除外旧版・算定不可SVGは未一致。",
+      "normal": "[src/v2/screens/21-pl/Pl21Page.tsx](../src/v2/screens/21-pl/Pl21Page.tsx)：`Pl21Page`",
       "preview": "[src/app/v2/pl/page.tsx](../src/app/v2/pl/page.tsx)"
     },
     {

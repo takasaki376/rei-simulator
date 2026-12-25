@@ -221,7 +221,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/21-1440.svg",
+      "file": "ui/finish/21-1440.svg",
       "screen": "21",
       "route": "/v2/pl",
       "width": 1440,
@@ -230,7 +230,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/21-480.svg",
+      "file": "ui/finish/21-480.svg",
       "screen": "21",
       "route": "/v2/pl",
       "width": 480,

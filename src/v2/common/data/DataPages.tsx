@@ -11,6 +11,7 @@ import { OperatingBasis26DataPage } from "../../screens/26-operating-basis/Opera
 import { Companies31DataPage } from "../../screens/31-companies/Companies31DataPage";
 import { Income23Page } from "../../screens/23-income-details/Income23Page";
 import { Bs20Page } from "../../screens/20-bs/Bs20Page";
+import { Pl21Page } from "../../screens/21-pl/Pl21Page";
 import { Monthly19Page } from "../../screens/19-monthly/Monthly19Page";
 import { Annual18Page } from "../../screens/18-annual/Annual18Page";
 import { History46DataPage } from "../../screens/46-history/History46DataPage";
@@ -63,7 +64,8 @@ export function DataPages({
     else if (path === "/v2/monthly") page = <Monthly19Page />;
     else if (path === "/v2/annual") page = <Annual18Page />;
     else if (path === "/v2/bs") page = <Bs20Page />;
-    else if (path === "/v2/pl" || path === "/v2/cf")
+    else if (path === "/v2/pl") page = <Pl21Page />;
+    else if (path === "/v2/cf")
       page = (
         <PropertyStatementDataPage kind={path.slice(4) as "bs" | "pl" | "cf"} />
       );

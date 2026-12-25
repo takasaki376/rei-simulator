@@ -14,12 +14,12 @@
 | D09/A03〜05 | 書類実ファイル・個別確認日／メモ | 保存先・容量・種別と物件の関連を先に決める。評価全体の確認日・メモを流用しない | [49依頼候補](figma-49-screen-prompt.md) |
 | D10/A11〜12 | プラン更新日時・変更履歴 | 現在データなし。今後の変更から記録する仕様を決める。バックアップ時刻で過去履歴を作らない | [新規項目](v2-new-features-and-fields.md)、画面46 |
 | D11 | 旧propertySource=scheduled | 読込・保持はあり、指定年月／上限額の専用編集は保留。売却・家賃方式へ変換しない | [prepaymentTypes](../src/prepaymentTypes.ts) |
-| UI | 21/22の原本展開配置 | データ接続用の表と原本の展開レイアウトは別。保存・分類の実装完了だけで配置一致を完了にしない | [現行画面](current-screen-specification.md)、[過去差分](old/v2-react-added-ui-audit.md) |
+| UI | 22の原本展開配置と21の算定不可SVG同一条件 | 21はN01〜N05・F01/F02を通常1440/480へ反映済み。算定不可は実失敗を検証したが、項目・対象年を保持するSVGとの同一条件一致は未確認。22はデータ接続表と原本展開レイアウトが別 | [現行画面](current-screen-specification.md)、[過去差分](old/v2-react-added-ui-audit.md) |
 | UI | 49/51等の専用表示 | 仮の保存情報・未接続表示が残る。全画面一括で接続完了としない | [DataPages](../src/v2/common/data/DataPages.tsx)、[PropertyListDataPage](../src/v2/common/data/PropertyListDataPage.tsx) |
 | B09 | PDF/Excelの将来拡張 | 税務入力値・NISA収録選択、追加章選択等は旧出力の移植とは別。無効UIを有効扱いにしない | [新規項目](v2-new-features-and-fields.md)、[Export47](../src/v2/screens/47-export/Export47Page.tsx) |
 | 同期A | 11/29依頼の最新SVG受領 | 上下タブ・物件操作・削除ダイアログは最新SVGにも存在。Figma未対応として再依頼しない。Reactの全配置一致とは別 | [最新比較](latest-ui-comparison.md) |
 | 同期B | 11/29以降のReact変更 | 修正版SVGを追加受領済み（ui直下675件）。01の緑の月額カードだけ部分反映済み。購入条件・３区分・保証分離等の全体一致は未完了として状態ごとに確認する | [依頼本文](old/figma-post-2026-11-29-ui-prompt.md)、[対象と根拠](old/figma-post-2026-11-29-ui-scope.md) |
-| UI-C | 最新SVGとReactの差 | 02上部カード、狭幅メニュー、21/22の展開配置、51専用表示等。42はSVG短縮型／現行軽減型の意味の差。比較のみ、UI・計算未変更 | [画面別比較](latest-ui-comparison.md) |
+| UI-C | 最新SVGとReactの差 | 02上部カード等の残差、22の展開配置、21の算定不可同一条件、51専用表示等。42はSVG短縮型／現行軽減型の意味の差。比較のみ、UI・計算未変更 | [画面別比較](latest-ui-comparison.md) |
 
 D02（個別売却条件）、D08（建物割合モード）、16/14/33の既存データ接続、01/18/19/23等の結果・出力接続は実装済みとして扱う。過去表の「次工程」という表現だけで再着手しない。
 
@@ -46,3 +46,5 @@ B01とD02の上部物件選択・再読込パネル、B03とD03の同一リス�
 実装入口：[PropertyDataPage](../src/v2/common/forms/PropertyDataPage.tsx)、[ConditionEditors](../src/v2/screens/02-property-conditions/ConditionEditors.tsx)。検証先：[通常モード検証](../scripts/check-v2-02-alignment.mjs)。SVG全75件の各状態の全要素一致・全体目視照合は未完了。撮影や代表ケースの合格で全件完了にしない。
 
 2026-12-21：画面15の上部保存カード・２列・会社料金・共通算出年数は通常モードへ反映。F01/F02の決定による非追加UIを未実装課題へ戻さない。検証：scripts/check-v2-15-alignment.mjs。
+
+2026-12-24：画面21のN01〜N05・決定済みF01/F02を通常画面へ反映。3＋2サマリー、年帯、年状態、万円小数1桁、開閉3表と売却別表を実装。表示操作の保存非変更と従来TSV一致を検証。除外旧2件と算定不可SVG1件の同一条件未一致を通常実装未完了と混同しない。検証：scripts/check-v2-21-alignment.mjs。

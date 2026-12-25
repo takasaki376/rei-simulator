@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/pl`。原本：[1440](../../ui/21-通常-1440.svg)、[480](../../ui/21-通常-480.svg)。実装：`src/v2/common/financial/PropertyFinancialDataPages.tsx`の`PropertyStatementDataPage(kind='pl')`。デザイン専用`StatementPages.tsx`と通常実装を混同しない。
+確認日：2026-12-06。URL：`/v2/pl`。原本：[1440](../../ui/finish/21-通常-1440.svg)、[480](../../ui/finish/21-通常-480.svg)。実装：`src/v2/common/financial/PropertyFinancialDataPages.tsx`の`PropertyStatementDataPage(kind='pl')`。デザイン専用`StatementPages.tsx`と通常実装を混同しない。
 
 通常1440／480の全体を目視比較。実画面：[1440](../../tmp/audit21/live-09.png)、[480](../../tmp/audit21/live-10.png)。分離データで2027年を選択、previewは使用していない。
 
