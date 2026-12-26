@@ -1730,9 +1730,15 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/styles/v2.css。検証：scripts/check-v2-40-alignment.mjs（通常1440/480・上部余白・480全幅ボタン・4列と更新日なし・480プラン名列と常時スクロール・共通条件帯・名称変更／複製／新規／再読込／削除／切替・閲覧非更新）、scripts/check-v2-40-completion.mjs、scripts/check-v2-40-design-data.mjs。対象SVG4件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。
 
-## 画面41：購入計画の物件条件（2026-12-02）
+## 画面41：購入計画の物件条件（2026-12-26）
 
-通常/v2/purchase-plan/propertyと比較用プレビューは「ui/finish/【1440】41 購入計画の物件条件.svg」を基に同じPlanProperty41Frameを使用する。戻るリンクに購入プラン名、説明・最初のカードに対象物件名を表示する。本文は購入年月／売却年月、購入時／売却時の築年数、金利優遇／初期自己負担の２列３行カード、自己負担変更の注意、建物参照方法／登録建築年月の２列カード、個別結果・プランから外す・保存の３操作とする。狭幅は１列。汎用の全物件一覧・プラン管理操作を41の本文にしない。
+通常/v2/purchase-plan/propertyと比較用プレビューは「ui/finish/【1440】41 購入計画の物件条件.svg」を基に同じPlanProperty41Frameを使用する。戻るリンクに購入プラン名、説明・最初のカードに対象物件名を表示する。本文は購入年月／売却年月、購入時／売却時の築年数、金利優遇／初期自己負担の２列３行カード、自己負担変更の注意、建物参照方法／登録建築年月の２列カード、個別結果・プランから外す・保存の３操作とする。狭幅は１列で、480pxでは下部３操作を縦に各全幅で配置する（480原本は未受領のため1440と共通部品の流儀で配置）。汎用の全物件一覧・プラン管理操作を41の本文にしない。使い方ヘルプは維持する。
+
+「登録済みの売却条件に戻す」「登録値に戻す」は機能を残したまま各欄のラベル行右側に置き、入力下の補足行による行間の広がりをなくす。購入／売却年月はブラウザ標準のmonth入力とする。初期自己負担は万円入力で3桁区切り表示し、カンマ付き入力も受け付ける（不正な区切りは保存しない、保存値は円のまま）。
+
+現金支出の注意帯には、登録値の内訳を実データで表示する。内訳は共通initialCashの構成（頭金、購入諸費用、不動産取得税。購入諸費用を借入に組み込む設定では諸費用を初期自己負担に含めない旨）であり、表示先で再計算しない。購入確定値（purchaseTerms.initialCash）で合計だけが登録されている場合は「合計のみで内訳は登録されていません」と表示し、架空の内訳を作らない。初期自己負担を変えても個別物件のローン頭金・借入元本は変わらない旨を併記する。
+
+下部３操作の下に「この購入計画だけの設定／個別物件の入力値は参照し、計画固有の変更は分けて保存します。変更は自動保存されます。」を表示し、その下の自動保存案内と保存データ操作は削除しない。
 
 04の各物件からのリンクはpropertyIdをクエリで渡し、現在の購入プランの該当物件だけを編集する。指定がなければ選択物件が計画に含まれるときはその物件、含まれなければ計画の先頭物件を表示する。明示指定が計画内にない場合や空プランは対象なしの説明と04への戻るリンクを表示し、別物件へ黙って置き換えない。
 
@@ -1742,7 +1748,7 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 有効な入力の自動保存を継続し「この計画に保存」でも同じ保存処理を呼ぶ。未入力や刻み違いは保存を止める。「個別シミュレーションを確認」は対象物件を選択・保存して01へ移る。「プランから外す」は確認後に当該計画のitemsからだけ除き、登録物件自体は残す。既存purchasePlan旧形式と選択中の名前付きプランを同期保存する。Excel・PDFの計算・出力内容は変更しない。
 
-実装：src/v2/screens/41-plan-property/PlanProperty41Page.tsx、screens/04-purchase-plan/PurchasePlan04Page.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、src/purchasePlan.ts・multiInvestment.ts、common/styles/v2.css。検証：npm run build、435単体テスト（purchasePlanDates.test.tsを含む）、scripts/check-v2-41-design-data.mjs（通常／比較用1440/480px・物件指定・保存再読込・０円・登録値参照復帰・元物件保持・計画からのみ削除）、scripts/check-v2-purchase-plan-tabs.mjs、scripts/check-v2-file-layout.mjs。
+実装：src/v2/screens/41-plan-property/PlanProperty41Page.tsx、screens/04-purchase-plan/PurchasePlan04Page.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、src/purchasePlan.ts・multiInvestment.ts、common/styles/v2.css。検証：bun run build、bun run test:node（468件）、scripts/check-v2-41-alignment.mjs（通常1440/480・ラベル行の戻すリンク・month入力・3桁区切り・実内訳と合計のみ表示・末尾説明・480全幅操作・登録値復帰・再読込・購入確定後readonly・計画からのみ削除・閲覧非更新）、scripts/check-v2-41-completion.mjs、scripts/check-v2-41-design-data.mjs（通常／比較用1440/480px・物件指定・保存再読込・０円・登録値参照復帰・元物件保持・計画からのみ削除）、scripts/check-v2-file-layout.mjs。対象SVG1件のui/finish移動は未実施（sparse checkoutでui/除外）、480原本は未受領。完全ピクセル一致ではない。
 
 ## 画面42：繰上返済・資金充当のSVG反映（2026-12-02）
 

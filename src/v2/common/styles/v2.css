@@ -518,7 +518,12 @@
 .rei-v2 .v2-plan-property41>.v2-note{margin-bottom:24px}
 .rei-v2 .v2-plan-property41 .v2-card>.v2-muted{margin:14px 0 0;font-size:13px}
 .rei-v2 .v2-plan-property41>.v2-actions{gap:12px}
-@media(max-width:800px){.rei-v2 .v2-plan-property41 .v2-grid.two{grid-template-columns:minmax(0,1fr)}.rei-v2 .v2-plan-property41 .v2-card{padding:18px}.rei-v2 .v2-plan-property41>.v2-page-heading{min-height:0}}
+/* 41 N01: reset links share the label row so grid rows stay aligned; N03 scope line. */
+.rei-v2 .v2-plan-property41 .v2-plan41-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px}
+.rei-v2 .v2-plan-property41 .v2-plan41-label-row .v2-textlink{font-size:11px;line-height:1.5;font-weight:400;white-space:nowrap}
+.rei-v2 .v2-plan-property41 .v2-plan41-scope{display:flex;flex-wrap:wrap;gap:4px 12px;margin:16px 0 0;font-size:13px;color:var(--muted)}
+.rei-v2 .v2-plan-property41 .v2-plan41-scope b{color:inherit}
+@media(max-width:800px){.rei-v2 .v2-plan-property41 .v2-grid.two{grid-template-columns:minmax(0,1fr)}.rei-v2 .v2-plan-property41 .v2-card{padding:18px}.rei-v2 .v2-plan-property41>.v2-page-heading{min-height:0}.rei-v2 .v2-plan-property41>.v2-actions{flex-direction:column;align-items:stretch}.rei-v2 .v2-plan-property41>.v2-actions .v2-button{width:100%}}
 /* 42 source cards; keep repayment calculation type from the current application. */
 .rei-v2 .v2-prepayment-page>.v2-page-heading{margin:22px 0 24px;min-height:84px}
 .rei-v2 .v2-prepayment-page .v2-page-heading h1{font-size:28px;line-height:42px;margin:0}
