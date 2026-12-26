@@ -63,7 +63,7 @@
 | 43         | [繰上返済あり・なし比較](finish/v2-svg-align-43-repayment-comparison_new.md)       | /v2/purchase-plan/repayment-comparison            | 4     |
 | 44         | [購入計画の年次・財務明細](finish/v2-svg-align-44-statements_new.md)               | /v2/purchase-plan/statements                      | 11    |
 | 45         | [オーナー拠出内訳](finish/v2-svg-align-45-contributions_new.md)                    | /v2/purchase-plan/contributions                   | 38    |
-| 46         | [購入計画の変更履歴](v2-svg-align-46-history_new.md)                        | /v2/purchase-plan/history                         | 1     |
+| 46         | [購入計画の変更履歴](finish/v2-svg-align-46-history_new.md)                        | /v2/purchase-plan/history                         | 1     |
 | 47         | [Excelコピー・PDF出力](v2-svg-align-47-export_new.md)                       | /v2/export                                        | 1     |
 | 48（新設） | [購入時の条件](v2-svg-align-48-purchase-conditions_new.md)                  | /v2/purchase-conditions                           | 32    |
 | 51         | [参考価格の反映後](v2-svg-align-51-sale-applied_new.md)                     | /v2/sale-applied                                  | 2     |

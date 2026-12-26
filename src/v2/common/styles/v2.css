@@ -998,3 +998,21 @@
  .rei-v2 .v2-owner45-detail-table tr.v2-owner45-table-empty td{display:block}
  .rei-v2 .v2-owner45-detail-table tr.v2-owner45-table-empty td::before{content:none}
 }
+/* Screen 46 alignment (2026-12-27): spacing/table width/empty row; history recording itself is not implemented. */
+.rei-v2 .v2-history46>.v2-textlink+.v2-page-heading{margin-top:24px;margin-bottom:0;min-height:0}
+.rei-v2 .v2-history46 .v2-detail-nav{align-items:center;gap:24px;padding:14px 18px;margin:18px 0 24px;flex-wrap:nowrap;overflow-x:auto;background:#fff}
+.rei-v2 .v2-history46 .v2-detail-nav :is(a,.v2-button,select){white-space:nowrap;flex:0 0 auto}
+.rei-v2 .v2-history46 .v2-detail-nav [aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.rei-v2 .v2-history46>.v2-note{margin:0 0 24px}
+.rei-v2 .v2-history46>.v2-card{padding:24px;margin-bottom:24px}
+.rei-v2 .v2-history46 .v2-detail-table table{min-width:860px;width:100%;table-layout:fixed}
+.rei-v2 .v2-history46 .v2-detail-table th{font-size:13px;padding:14px 12px}
+.rei-v2 .v2-history46 .v2-history46-empty{height:auto;padding:28px 12px;text-align:center;white-space:normal;color:var(--muted);font-size:14px;line-height:1.8}
+.rei-v2 .v2-history46>.v2-muted{margin:0}
+@media(max-width:700px){
+ .rei-v2 .v2-history46{margin-inline:8px}
+ .rei-v2 .v2-history46>.v2-card{padding:18px}
+ .rei-v2 .v2-history46 .v2-actions{flex-direction:column;align-items:stretch}
+ .rei-v2 .v2-history46 .v2-actions .v2-button{width:100%}
+ .rei-v2 .v2-history46 .v2-history46-empty{text-align:left;padding-left:24px}
+}

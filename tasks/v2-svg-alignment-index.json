@@ -903,7 +903,7 @@
       "number": "46",
       "title": "購入計画の変更履歴",
       "route": "/v2/purchase-plan/history",
-      "file": "tasks/v2-svg-align-46-history_new.md",
+      "file": "tasks/finish/v2-svg-align-46-history_new.md",
       "svgFiles": [
         "ui/46-参照先-1440.svg"
       ],
