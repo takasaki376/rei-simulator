@@ -60,7 +60,7 @@
 | 40         | [購入プランを管理](finish/v2-svg-align-40-plans_new.md)                            | /v2/purchase-plan/plans                           | 4     |
 | 41         | [購入計画の物件条件](finish/v2-svg-align-41-property_new.md)                       | /v2/purchase-plan/property                        | 1     |
 | 42         | [繰上返済・物件間の資金充当](finish/v2-svg-align-42-transfers_new.md)              | /v2/purchase-plan/transfers                       | 4     |
-| 43         | [繰上返済あり・なし比較](v2-svg-align-43-repayment-comparison_new.md)       | /v2/purchase-plan/repayment-comparison            | 4     |
+| 43         | [繰上返済あり・なし比較](finish/v2-svg-align-43-repayment-comparison_new.md)       | /v2/purchase-plan/repayment-comparison            | 4     |
 | 44         | [購入計画の年次・財務明細](v2-svg-align-44-statements_new.md)               | /v2/purchase-plan/statements                      | 11    |
 | 45         | [オーナー拠出内訳](v2-svg-align-45-contributions_new.md)                    | /v2/purchase-plan/contributions                   | 38    |
 | 46         | [購入計画の変更履歴](v2-svg-align-46-history_new.md)                        | /v2/purchase-plan/history                         | 1     |

@@ -4,9 +4,9 @@ import {mergeClassifiedLines} from '../../../classifiedCashFlows';
 import {Card} from '../../common/ui/components';
 
 const amount=(value:number|undefined)=>{if(value===undefined)return '—';const rounded=Math.round(value)||0;return `${rounded>0?'+':''}${rounded.toLocaleString('ja-JP')} 円`;};
-export function PlanMoneySummary({row,year,open=false}:{row?:MultiInvestment['rows'][number];year?:number;open?:boolean}){
+export function PlanMoneySummary({row,year,open=false,hideZeroLines=false}:{row?:MultiInvestment['rows'][number];year?:number;open?:boolean;hideZeroLines?:boolean}){
  const money=row?.money;
- const lines=row?mergeClassifiedLines([],row.parts.flatMap(part=>part.moneyLines)):[];
+ const lines=(row?mergeClassifiedLines([],row.parts.flatMap(part=>part.moneyLines)):[]).filter(line=>!hideZeroLines||Math.round(line.value)!==0);
  return <Card title="収支３区分サマリー" className="v2-plan-money" >
   <div data-money-classification data-period="year">
   <h3>{year===undefined?'選択年':`${year}年`}の収支：確定分・内部積立・シミュレーション増減</h3><p className="v2-positive">この購入計画の全物件合計</p>

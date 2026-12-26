@@ -137,16 +137,21 @@
 .rei-v2 .v2-model12>.v2-textlink+.v2-page-heading{margin-top:24px}.rei-v2 .v2-model12 .v2-radio-field{margin:20px 0}.rei-v2 .v2-model12 .v2-muted,.rei-v2 .v2-model12 small{font-size:12px;line-height:1.8}
 @media(max-width:800px){.rei-v2 .v2-model12 .reference-layout,.rei-v2 .v2-model12-reference>.v2-grid{grid-template-columns:1fr}.rei-v2 .v2-model12 .reference-layout>.v2-card{padding:20px}.rei-v2 .v2-model12 .v2-radio-field .v2-grid{grid-template-columns:1fr}}
 .rei-v2 .v2-model12 .v2-rows dd{white-space:normal;overflow-wrap:anywhere;max-width:65%}.rei-v2 .v2-model12 .v2-rows dt{flex-shrink:0}.rei-v2 .v2-model12 .v2-button{white-space:normal;text-align:center}.rei-v2 .v2-model12 .v2-radio-field{min-width:0}
-/* Screen 43 follows its original comparison-only composition. */
+/* Screen 43: year select on its own row, white one-line nav, 3+2 money summary before metrics. */
 .rei-v2 .v2-compare43>.v2-textlink+.v2-page-heading{margin-top:24px}
-.rei-v2 .v2-compare43 .v2-detail-nav{align-items:center;gap:24px;padding:6px 18px}
-.rei-v2 .v2-compare43 .v2-detail-nav .v2-field{min-width:110px;max-width:160px}
+.rei-v2 .v2-compare43-year{margin:24px 0 0}
+.rei-v2 .v2-compare43-year .v2-field{display:block;width:100%}
+.rei-v2 .v2-compare43-year select{width:100%}
+.rei-v2 .v2-compare43 .v2-compare43-nav{align-items:center;gap:24px;padding:14px 18px;flex-wrap:nowrap;overflow-x:auto;background:#fff}
+.rei-v2 .v2-compare43 .v2-compare43-nav :is(a,.v2-button){white-space:nowrap;flex:0 0 auto}
+.rei-v2 .v2-compare43 .v2-plan-money{margin:24px 0}
 .rei-v2 .v2-compare43 .v2-detail-table table{min-width:700px}
+.rei-v2 .v2-compare43-bars-scroll{overflow-x:auto;max-width:100%}
 .rei-v2 .v2-compare43 .v2-balance-bars{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:12px 0 0;align-items:end}
 .rei-v2 .v2-compare43 .v2-balance-bars>div{width:100%;display:flex;flex-direction:column;justify-content:end;align-items:stretch}
 .rei-v2 .v2-compare43 .v2-balance-bars i{display:block;width:100%;border-radius:5px 5px 0 0}
 .rei-v2 .v2-compare43 .v2-balance-bars strong{font-size:28px;overflow-wrap:anywhere}
-@media(max-width:700px){.rei-v2 .v2-compare43 .v2-balance-bars{gap:16px}.rei-v2 .v2-compare43 .v2-balance-bars strong{font-size:19px}}
+@media(max-width:700px){.rei-v2 .v2-compare43 .v2-balance-bars{gap:16px;min-width:806px}.rei-v2 .v2-compare43 .v2-balance-bars strong{font-size:19px}.rei-v2 .v2-compare43 .v2-compare43-table table{min-width:860px}.rei-v2 .v2-compare43 .v2-compare43-table :is(th,td):first-child{min-width:200px}.rei-v2 .v2-compare43 .v2-compare43-table :is(th,td):nth-child(2){min-width:230px}}
 /* Screen 45 expanded disclosures follow the archived SVGs. */
 .rei-v2 .v2-owner45-detail summary{display:flex;align-items:center;list-style:none;font-size:16px;gap:8px;color:#233b32}
 .rei-v2 .v2-owner45-detail summary::-webkit-details-marker{display:none}

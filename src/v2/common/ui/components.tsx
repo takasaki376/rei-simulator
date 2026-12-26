@@ -51,14 +51,16 @@ export function TextLink({
   children,
   href,
   onClick,
+  ariaCurrent,
 }: {
   children: ReactNode;
   href?: string;
   onClick?: () => void;
+  ariaCurrent?: "page";
 }) {
   const { notify } = usePreview();
   return href ? (
-    <Link className="v2-textlink" href={href}>
+    <Link className="v2-textlink" href={href} aria-current={ariaCurrent}>
       {children}
     </Link>
   ) : (

@@ -823,7 +823,7 @@
       "number": "43",
       "title": "繰上返済あり・なし比較",
       "route": "/v2/purchase-plan/repayment-comparison",
-      "file": "tasks/v2-svg-align-43-repayment-comparison_new.md",
+      "file": "tasks/finish/v2-svg-align-43-repayment-comparison_new.md",
       "svgFiles": [
         "ui/43-通常-1440.svg",
         "ui/43-通常-480.svg",
