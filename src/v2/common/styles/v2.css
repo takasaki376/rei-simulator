@@ -942,3 +942,59 @@
  .rei-v2 .v2-plan44 .v2-plan44-filters{grid-template-columns:1fr}
  .rei-v2 .v2-plan44 .v2-plan44-target-copy{margin-left:0}
 }
+
+/* 画面45 (2026-12-26): 累計3区分5カード、集計年カード内出力、閉状態表示、480行カード。 */
+.rei-v2 .v2-owner45>.v2-textlink+.v2-page-heading{margin-top:24px}
+.rei-v2 .v2-owner45 .v2-owner45-nav{align-items:center;gap:24px;padding:14px 18px;flex-wrap:nowrap;overflow-x:auto;background:#fff}
+.rei-v2 .v2-owner45 .v2-owner45-nav :is(nav,a,.v2-owner45-nav-year){white-space:nowrap;flex:0 0 auto}
+.rei-v2 .v2-owner45 .v2-owner45-nav nav{display:flex;gap:24px;flex-wrap:nowrap}
+.rei-v2 .v2-owner45 .v2-owner45-nav [aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.rei-v2 .v2-owner45 .v2-plan-money{margin:24px 0}
+.rei-v2 .v2-owner45-plan-card{margin:24px 0}
+.rei-v2 .v2-owner45-year{display:block;margin:18px 0}
+.rei-v2 .v2-owner45-year-control{display:flex;align-items:center;gap:10px;margin-top:8px}
+.rei-v2 .v2-owner45-year-control select{flex:1;width:auto;min-height:44px;min-width:180px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:8px 12px;font:inherit;color:var(--ink)}
+.rei-v2 .v2-owner45-year-unit{flex:0 0 auto;white-space:nowrap;font-weight:700;color:var(--green)}
+.rei-v2 .v2-owner45-output{margin-top:18px}
+.rei-v2 .v2-owner45-output-menu{margin-top:14px;padding:18px;background:#f4f7f5;border:1px solid var(--line);border-radius:8px}
+.rei-v2 .v2-owner45-output-menu .v2-button{margin-top:12px}
+.rei-v2 .v2-owner45-output-menu .multi-investment-details-copy .outline-button{min-height:44px;border:1px solid var(--line);border-radius:7px;padding:10px 20px;background:#fff;color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.rei-v2 .v2-owner45-list button{padding:10px 6px;line-height:1.5}
+.rei-v2 .v2-owner45-source-legend p{margin:8px 0;line-height:1.6}
+.rei-v2 .v2-owner45-selected{grid-column:1/-1;width:100%;box-sizing:border-box;background:#eaf4ee;border:1px solid #cfe2d6;border-radius:8px;padding:18px;color:#233b32}
+.rei-v2 .v2-owner45-selected p{color:#49665a}
+.rei-v2 .v2-owner45-selected .v2-button{width:100%;justify-content:center;margin-top:12px}
+.rei-v2 .v2-owner45-detail summary::before{font-size:20px;line-height:1}
+.rei-v2 .v2-owner45-closed-label{color:#6c7e76;font-size:13px;font-weight:400}
+.rei-v2 .v2-owner45-detail details[open]>summary .v2-owner45-closed-label{display:none}
+.rei-v2 .v2-owner45-explanation{color:var(--green)}
+.rei-v2 .v2-owner45-explanation>p{color:var(--green);margin:8px 0}
+.rei-v2 .v2-owner45-explanation details{margin-top:10px}
+.rei-v2 .v2-owner45-explanation summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;font-size:13px;font-weight:700;color:var(--green)}
+.rei-v2 .v2-owner45-explanation summary::-webkit-details-marker{display:none}
+.rei-v2 .v2-owner45-explanation summary::before{content:'⌄';font-size:18px;line-height:1}
+.rei-v2 .v2-owner45-explanation details[open]>summary::before{content:'⌃'}
+.rei-v2 .v2-owner45-explanation details[open]>summary .v2-owner45-closed-label{display:none}
+.rei-v2 .v2-owner45-explanation .v2-owner45-open-label{display:none}
+.rei-v2 .v2-owner45-explanation details[open]>summary .v2-owner45-open-label{display:inline}
+.rei-v2 .v2-owner45-explanation-body p{color:var(--green)}
+@media(max-width:700px){
+ .rei-v2 .v2-owner45{margin-inline:8px}
+ .rei-v2 .v2-owner45 .v2-owner45-nav{align-items:center;flex-direction:row;gap:24px}
+ .rei-v2 .v2-owner45 .v2-owner45-nav nav{flex-direction:row;gap:24px}
+ .rei-v2 .v2-owner45-year-control select{flex:1;min-width:0}
+ .rei-v2 .v2-owner45-output>.v2-button,.rei-v2 .v2-owner45-output-menu .v2-button,.rei-v2 .v2-owner45-output-menu .multi-investment-details-copy .outline-button{width:100%}
+ .rei-v2 .v2-owner45-list button{grid-template-columns:minmax(0,1fr) auto auto;gap:10px;padding:8px 6px}
+ .rei-v2 .v2-owner45-list button>span{grid-column:auto;overflow-wrap:anywhere}
+ .rei-v2 .v2-owner45-detail-table{overflow:visible}
+ .rei-v2 .v2-owner45-detail-table table{min-width:0;width:100%;display:block}
+ .rei-v2 .v2-owner45-detail-table thead{display:none}
+ .rei-v2 .v2-owner45-detail-table tbody,.rei-v2 .v2-owner45-detail-table tfoot{display:grid;gap:14px}
+ .rei-v2 .v2-owner45-detail-table tr{display:block;background:#f8faf8;border:1px solid #d7e1dc;border-radius:8px;padding:14px 16px}
+ .rei-v2 .v2-owner45-detail-table tfoot tr{background:#eaf4ee}
+ .rei-v2 .v2-owner45-detail-table td{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid #e2eae5;overflow-wrap:anywhere}
+ .rei-v2 .v2-owner45-detail-table td:last-child{border-bottom:0}
+ .rei-v2 .v2-owner45-detail-table td::before{content:attr(data-label);color:#195c49;font-weight:700}
+ .rei-v2 .v2-owner45-detail-table tr.v2-owner45-table-empty td{display:block}
+ .rei-v2 .v2-owner45-detail-table tr.v2-owner45-table-empty td::before{content:none}
+}

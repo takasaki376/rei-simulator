@@ -856,7 +856,7 @@
       "number": "45",
       "title": "オーナー拠出内訳",
       "route": "/v2/purchase-plan/contributions",
-      "file": "tasks/v2-svg-align-45-contributions_new.md",
+      "file": "tasks/finish/v2-svg-align-45-contributions_new.md",
       "svgFiles": [
         "ui/45-2045年末までの累計を選択-1440.svg",
         "ui/45-2045年末までの累計を選択-480.svg",
