@@ -5590,7 +5590,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/23-1440.svg",
+        "file": "ui/finish/23-1440.svg",
         "screen": "23",
         "route": "/v2/income-details",
         "width": 1440,
@@ -5599,7 +5599,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/23-480.svg",
+        "file": "ui/finish/23-480.svg",
         "screen": "23",
         "route": "/v2/income-details",
         "width": 480,

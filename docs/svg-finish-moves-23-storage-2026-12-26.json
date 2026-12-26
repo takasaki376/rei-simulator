@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-26",
+  "basis": "Explicit user request after implementation by another AI. Storage-only; existing exclusion/unverified judgments unchanged. No new visual-agreement claim.",
+  "moves": [
+    {
+      "from": "ui/23-1440.svg",
+      "to": "ui/finish/23-1440.svg",
+      "sha256": "84c92a3583858c13c69c9d0a23b9b259d4f1cf323917e7b7706047cf33ee09c2",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/23-480.svg",
+      "to": "ui/finish/23-480.svg",
+      "sha256": "334b235673e0eefe930e0af777d16632e68226443de66646869a6af07f979eed",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/23-通常-1440.svg",
+      "to": "ui/finish/23-通常-1440.svg",
+      "sha256": "90dbb48d2521294abf62dde291103cdc72db73dff919a5c18750e601237f151d",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/23-通常-480.svg",
+      "to": "ui/finish/23-通常-480.svg",
+      "sha256": "1897e74bf10b797c1f43944ba15f33d490c143409bc8d30afa728e2c194b3570",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/23-３区分内訳展開-1440.svg",
+      "to": "ui/finish/23-３区分内訳展開-1440.svg",
+      "sha256": "357458c925f78d327beb0e62ed3d2bcbe04bc2425a6f45948e39f29972548cfc",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/23-３区分内訳展開-480.svg",
+      "to": "ui/finish/23-３区分内訳展開-480.svg",
+      "sha256": "4acb1def8e750af8d30ade9832d2855fe9739fa5cc39d0e3b623ad71cb8a474e",
+      "kind": "storage-only-user-requested"
+    }
+  ],
+  "previouslyArchived": [
+    {
+      "file": "ui/finish/23-全期間の月別内訳コピー-1440.svg",
+      "sha256": "a00ddb62e3e6adcd898db03213a8ff02be574cdd938b031183667490651d1e0e"
+    },
+    {
+      "file": "ui/finish/23-全期間の月別内訳コピー-480.svg",
+      "sha256": "5e4285b18e40de5e1e31e7ecfcc77c0b59a67d575e8c0fcaee774493afd7ef53"
+    }
+  ]
+}

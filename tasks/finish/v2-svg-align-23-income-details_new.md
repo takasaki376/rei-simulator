@@ -62,4 +62,8 @@ N01〜N04を通常画面へ反映した。共通MoneyClassificationPanelの3＋2
 
 検証：bun run build、bun run test:node、scripts/check-v2-23-alignment.mjs（通常1440/480、3＋2カード・余白・11＋5区切りと全明細保持・従来TSV一致とコピー拒否時の代替・表示切替・表内横スクロール・保存非変更）、scripts/check-v2-23-completion.mjs。
 
-対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外のため）。完全ピクセル一致は認定していない。
+他AIによる実装時点では、対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外のため）。完全ピクセル一致は認定していない。
+
+## 2026-12-26 追加指定によるSVG保管移動
+
+利用者指定により、ui直下の画面23 SVG全6件をui/finishへ移動。既存のコピー状態SVG2件は移動せず保持し、関連参照・一覧・台帳を同期した。上記の未移動記録は追加指定前の状態。除外・未確認の判定と他AIの検証記録は維持する。今回のアプリ再検証・目視一致の追加認定は行っていない。保存場所の整理だけのため、アプリ仕様改訂とビルドは不要。SHA-256、移動先、文書リンクを確認する。[保管移動台帳](../../docs/svg-finish-moves-23-storage-2026-12-26.json)。

@@ -125,7 +125,7 @@
     {
       "number": "23",
       "route": "/v2/income-details",
-      "file": "ui/23-通常-1440.svg",
+      "file": "ui/finish/23-通常-1440.svg",
       "status": "layout-difference",
       "reason": "３区分サマリーと、本文の区分列・金額列構成が異なる。",
       "reference": "tmp/finish-review/svg-23.png",
@@ -3609,7 +3609,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/23-1440.svg",
+      "file": "ui/finish/23-1440.svg",
       "sha256": "84c92a3583858c13c69c9d0a23b9b259d4f1cf323917e7b7706047cf33ee09c2",
       "number": "23",
       "route": "/v2/income-details",
@@ -3617,7 +3617,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/23-480.svg",
+      "file": "ui/finish/23-480.svg",
       "sha256": "334b235673e0eefe930e0af777d16632e68226443de66646869a6af07f979eed",
       "number": "23",
       "route": "/v2/income-details",
@@ -3625,7 +3625,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/23-通常-1440.svg",
+      "file": "ui/finish/23-通常-1440.svg",
       "sha256": "90dbb48d2521294abf62dde291103cdc72db73dff919a5c18750e601237f151d",
       "number": "23",
       "route": "/v2/income-details",
@@ -3633,7 +3633,7 @@
       "reason": "３区分サマリーと、本文の区分列・金額列構成が異なる。"
     },
     {
-      "file": "ui/23-通常-480.svg",
+      "file": "ui/finish/23-通常-480.svg",
       "sha256": "1897e74bf10b797c1f43944ba15f33d490c143409bc8d30afa728e2c194b3570",
       "number": "23",
       "route": "/v2/income-details",
@@ -3641,7 +3641,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/23-３区分内訳展開-1440.svg",
+      "file": "ui/finish/23-３区分内訳展開-1440.svg",
       "sha256": "357458c925f78d327beb0e62ed3d2bcbe04bc2425a6f45948e39f29972548cfc",
       "number": "23",
       "route": "/v2/income-details",
@@ -3649,7 +3649,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/23-３区分内訳展開-480.svg",
+      "file": "ui/finish/23-３区分内訳展開-480.svg",
       "sha256": "4acb1def8e750af8d30ade9832d2855fe9739fa5cc39d0e3b623ad71cb8a474e",
       "number": "23",
       "route": "/v2/income-details",
