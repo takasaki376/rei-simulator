@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/purchase-plan/property`。原本：[今回受領1440](../../ui/41-参照先-1440.svg)／[finishの1440](../../ui/finish/【1440】41%20購入計画の物件条件.svg)。実装：`src/v2/screens/41-plan-property/PlanProperty41Page.tsx`。今回ui直下は１件、480原本なし。1440の全体を通常モードで目視。アプリ変更なし。
+確認日：2026-12-06。URL：`/v2/purchase-plan/property`。原本：[今回受領1440](../../ui/finish/41-参照先-1440.svg)／[finishの1440](../../ui/finish/【1440】41%20購入計画の物件条件.svg)。実装：`src/v2/screens/41-plan-property/PlanProperty41Page.tsx`。今回ui直下は１件、480原本なし。1440の全体を通常モードで目視。アプリ変更なし。
 
 ## B01 見出し・主カード
 - [ ] 対応不要（チェックでこの変更を省略）

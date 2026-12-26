@@ -56,3 +56,7 @@
 - 仕様書：`doc/README.md`、`doc/current-screen-specification.md`（画面41行を追加）、`docs/requirements-and-specification.md`（画面41節を更新）、索引md/jsonを同期。
 - 検証：`bun run build` 成功、`bun run test:node` 468件成功、`scripts/check-v2-41-alignment.mjs` PASS（通常1440/480・ラベル行リンク位置・month入力・3桁区切りとblur整形・実内訳300+150+30=480万円・合計のみ表示・末尾説明・480全幅操作・年月/金額の自動保存・登録値へ戻す・再読込・購入確定後readonly・プランから外す・閲覧非更新、証跡 `tmp/property41-alignment/`、スクリーンショット目視済み）、`scripts/check-v2-41-design-data.mjs` PASS、`scripts/check-v2-file-layout.mjs` PASS。
 - 未実施：対象SVG1件の `ui/finish/` 移動（sparse checkoutでui/除外）。480原本は未受領のため原本照合は未実施。完全ピクセル一致は認定していない。
+
+## 2026-12-26 追加指定によるSVG保管移動
+
+利用者の画面26〜41一括指定により、ui直下の画面41 SVG1件をui/finishへ移動。同名旧原本を保持し、衝突分は受領日付き名称で保存した。関連参照・一覧・台帳を同期し、本文の未移動記録は追加指定前の状態として読む。廃止・対応不要・未確認の判定と他AIの実装／検証記録は維持し、今回のアプリ再検証・目視一致を追加認定しない。保存場所だけの整理のため、仕様改訂とビルドは不要。SHA-256、移動先、既存原本保持、リンクを確認する。[保管移動台帳](../../docs/svg-finish-moves-26-41-storage-2026-12-26.json)。

@@ -311,7 +311,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/26-1440.svg",
+      "file": "ui/finish/26-1440.svg",
       "screen": "26",
       "route": "/v2/operating-basis",
       "width": 1440,
@@ -320,7 +320,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/26-480.svg",
+      "file": "ui/finish/26-480.svg",
       "screen": "26",
       "route": "/v2/operating-basis",
       "width": 480,
@@ -329,7 +329,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/28-1440.svg",
+      "file": "ui/finish/28-1440.svg",
       "screen": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -338,7 +338,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/28-480.svg",
+      "file": "ui/finish/28-480.svg",
       "screen": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -347,7 +347,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/29-1440.svg",
+      "file": "ui/finish/29-1440.svg",
       "screen": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -356,7 +356,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/29-480.svg",
+      "file": "ui/finish/29-480.svg",
       "screen": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -365,7 +365,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/30-1440.svg",
+      "file": "ui/finish/30-1440.svg",
       "screen": "30",
       "route": "/v2/renewal-costs",
       "width": 1440,
@@ -374,7 +374,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/30-480.svg",
+      "file": "ui/finish/30-480.svg",
       "screen": "30",
       "route": "/v2/renewal-costs",
       "width": 480,
@@ -383,7 +383,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/40-1440.svg",
+      "file": "ui/finish/40-1440.svg",
       "screen": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 1440,
@@ -392,7 +392,7 @@
       "variant": "screen"
     },
     {
-      "file": "ui/40-480.svg",
+      "file": "ui/finish/40-480.svg",
       "screen": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 480,

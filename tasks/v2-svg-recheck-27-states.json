@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/27-参照先-1440.svg",
+      "file": "ui/finish/27-参照先-1440.svg",
       "svgDelta": "finishの通常・２年比較の同幅版と差分行帯0。２年比較・９組の所得内訳・税額比較・還付説明という同じ描画。",
       "currentObservation": "1440／480の通常URL全体を目視しB01〜B04へ記録。年入力から日付表示への既存変更、設定リンクの全幅／内容幅、合計の太字、税増減段落の枠内外などを区別。finishの別状態をこの取得で確認済みとしない。",
       "status": "difference-recorded",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "file": "ui/27-参照先-480.svg",
+      "file": "ui/finish/27-参照先-480.svg",
       "svgDelta": "finishの通常・２年比較の同幅版と差分行帯0。２年比較・９組の所得内訳・税額比較・還付説明という同じ描画。",
       "currentObservation": "1440／480の通常URL全体を目視しB01〜B04へ記録。年入力から日付表示への既存変更、設定リンクの全幅／内容幅、合計の太字、税増減段落の枠内外などを区別。finishの別状態をこの取得で確認済みとしない。",
       "status": "difference-recorded",

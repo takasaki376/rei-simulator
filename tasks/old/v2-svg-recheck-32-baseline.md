@@ -11,7 +11,7 @@
 
 確認日：2026-12-06。URL：`/v2/companies/edit`。実装：`src/v2/screens/32-company-conditions/Company32DataPage.tsx`・`Company32Frame.tsx`・`src/CompanyEquipmentWarrantyEditor.tsx`。調査のみ。
 
-- SVG：[通常1440](../../ui/32-通常-1440.svg)、[通常480](../../ui/32-通常-480.svg)の全体を目視。
+- SVG：[通常1440](../../ui/finish/32-通常-1440.svg)、[通常480](../../ui/finish/32-通常-480.svg)の全体を目視。
 - 実画面：[1440](../../tmp/audit32/live-12.png)、[480](../../tmp/audit32/live-13.png)。通常URL、独立データ。
 
 ## B01 ヘッダ・保存状態

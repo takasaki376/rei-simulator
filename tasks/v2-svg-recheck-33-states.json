@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/33-入力エラー-1440.svg",
+      "file": "ui/finish/33-入力エラー-1440.svg",
       "svgDelta": "路線タブ。追加路線JR中央線の重複と空欄駅名の２欄に赤枠・個別エラー。",
       "currentObservation": "追加する路線名にJR中央線を入力して追加を押し再取得。現行は重複を追加せず欄を空にし、SVGの重複エラーを出さない。空欄駅の追加はdisabledで、SVGの空欄エラーは通常操作では表示されない。",
       "status": "difference-recorded",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "file": "ui/33-入力エラー-480.svg",
+      "file": "ui/finish/33-入力エラー-480.svg",
       "svgDelta": "路線タブ。追加路線JR中央線の重複と空欄駅名の２欄に赤枠・個別エラー。",
       "currentObservation": "追加する路線名にJR中央線を入力して追加を押し再取得。現行は重複を追加せず欄を空にし、SVGの重複エラーを出さない。空欄駅の追加はdisabledで、SVGの空欄エラーは通常操作では表示されない。",
       "status": "difference-recorded",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "file": "ui/33-削除確認-1440.svg",
+      "file": "ui/finish/33-削除確認-1440.svg",
       "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
       "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
       "status": "additional-verification-required",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "file": "ui/33-削除確認-480.svg",
+      "file": "ui/finish/33-削除確認-480.svg",
       "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
       "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
       "status": "additional-verification-required",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "file": "ui/33-未登録-1440.svg",
+      "file": "ui/finish/33-未登録-1440.svg",
       "svgDelta": "路線０件。路線未登録の文、駅選択・駅追加をdisabled、駅登録の前提説明。",
       "currentObservation": "カタログ空配列の両幅を全体目視。駅入力・追加はdisabled、選択欄は「先に路線を登録してください」。SVGの２つの白カード・路線未登録説明・駅追加前提文はない。空の表見出しは残る。",
       "status": "difference-recorded",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "file": "ui/33-未登録-480.svg",
+      "file": "ui/finish/33-未登録-480.svg",
       "svgDelta": "路線０件。路線未登録の文、駅選択・駅追加をdisabled、駅登録の前提説明。",
       "currentObservation": "カタログ空配列の両幅を全体目視。駅入力・追加はdisabled、選択欄は「先に路線を登録してください」。SVGの２つの白カード・路線未登録説明・駅追加前提文はない。空の表見出しは残る。",
       "status": "difference-recorded",
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "file": "ui/33-費用の複数期間-1440.svg",
+      "file": "ui/finish/33-費用の複数期間-received-2026-12-26-1440.svg",
       "svgDelta": "期間1は2026〜2035年で展開、期間2は2036〜終了なし・管理3年5%／修繕6年12%で折りたたみ。",
       "currentObservation": "SVGと同じ2026〜2035／2036〜終了なし、管理3年5%・修繕6年12%へ修正して再取得。２件目を閉じた画像も目視。現行は閉じると「費用期間2」だけになり、SVGの年範囲・改定条件要約・閉時の削除と適用確認ボタンがない。",
       "status": "difference-recorded",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "file": "ui/33-路線・駅-1440.svg",
+      "file": "ui/finish/33-路線・駅-1440.svg",
       "svgDelta": "収入タブに代えて路線２件、JR中央線の駅３件を表示。",
       "currentObservation": "両幅の路線・駅を目視。B06のカード・縦積み・移動ボタン・更新範囲の差を確認。",
       "status": "difference-recorded",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "file": "ui/33-路線・駅-480.svg",
+      "file": "ui/finish/33-路線・駅-480.svg",
       "svgDelta": "収入タブに代えて路線２件、JR中央線の駅３件を表示。",
       "currentObservation": "両幅の路線・駅を目視。B06のカード・縦積み・移動ボタン・更新範囲の差を確認。",
       "status": "difference-recorded",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "file": "ui/33-通常-1440.svg",
+      "file": "ui/finish/33-通常-1440.svg",
       "svgDelta": "通常の収入・控除・改定１期間・NISA・保存確認。",
       "currentObservation": "通常1440／480全体を目視しB01〜B05へ記録。例示金額の相違とレイアウト差を区別。",
       "status": "difference-recorded",
@@ -225,7 +225,7 @@
       ]
     },
     {
-      "file": "ui/33-通常-480.svg",
+      "file": "ui/finish/33-通常-480.svg",
       "svgDelta": "通常の収入・控除・改定１期間・NISA・保存確認。",
       "currentObservation": "通常1440／480全体を目視しB01〜B05へ記録。例示金額の相違とレイアウト差を区別。",
       "status": "difference-recorded",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "file": "ui/33-関連状態-480-SLp1U.svg",
+      "file": "ui/finish/33-関連状態-480-SLp1U.svg",
       "svgDelta": "480の複数エラー。副業経費−10000・所得税控除−1・abc、期間重複と終了年逆転、合計未算出・保存disabled。",
       "currentObservation": "副業経費−1万円（SVGの−10000円相当）・社会保険料所得税−1円・生命保険料所得税abcを入力し目視。各欄は赤枠、負数は共通範囲エラー、abcは「数値を入力してください。」を表示する。SVGの上部エラー帯・副業所得—の欄・控除合計停止・保存disabledは現行にない。期間の重複と終了年逆転を同時入力する部分は未再現のため、このSVG全体の追加確認を残す。",
       "status": "additional-verification-required",
@@ -273,7 +273,7 @@
       ]
     },
     {
-      "file": "ui/33-関連状態-480-xRIiJ.svg",
+      "file": "ui/finish/33-関連状態-480-xRIiJ.svg",
       "svgDelta": "480の旧設定引継ぎ。未分類所得税100万円・住民税未入力、合計確認待ち、年率2%を１年期間として表示。",
       "currentObservation": "旧の控除合計100万円・住民税0、旧管理費／修繕年率2％を設定して再取得・目視。未分類の所得税欄1000000・住民税欄0と旧単一年率２欄の2を表示する。SVGの引継ぎ額ありの警告帯、住民税を未入力・確認待ちとする表現、旧年率を１年期間へ変換した表示はない。現行の住民税0を未入力扱いへ無断変換しない。",
       "status": "difference-recorded",
@@ -286,7 +286,7 @@
       ]
     },
     {
-      "file": "ui/33-関連状態-480.svg",
+      "file": "ui/finish/33-関連状態-480.svg",
       "svgDelta": "480の初期状態。給与と生まれ年未入力、他は0、費用期間0件の据え置き案内。",
       "currentObservation": "給与を空欄、生まれ年なし、副業・源泉徴収・全控除0、期間配列０件を設定して480全体を目視。給与空欄は赤枠と「入力してください。」になる。SVGの初期状態の薄緑案内、期間０件の据え置き説明はなく、現行は旧単一年率0の２欄と費用期間を追加／旧単一設定を使うボタンを残す。未分類控除欄も0で常時表示する。",
       "status": "difference-recorded",
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "file": "ui/33-駅の並べ替え-1440.svg",
+      "file": "ui/finish/33-駅の並べ替え-1440.svg",
       "svgDelta": "JR中央線の駅順が中野駅、新宿駅、高円寺駅へ変わる。",
       "currentObservation": "中野駅を上へ操作後、両幅を全体目視。中野→新宿→高円寺に更新される。480はSVGの行内縦積みでなく３列表のまま、操作は上移動／下移動でなく矢印。",
       "status": "difference-recorded",
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "file": "ui/33-駅の並べ替え-480.svg",
+      "file": "ui/finish/33-駅の並べ替え-480.svg",
       "svgDelta": "JR中央線の駅順が中野駅、新宿駅、高円寺駅へ変わる。",
       "currentObservation": "中野駅を上へ操作後、両幅を全体目視。中野→新宿→高円寺に更新される。480はSVGの行内縦積みでなく３列表のまま、操作は上移動／下移動でなく矢印。",
       "status": "difference-recorded",

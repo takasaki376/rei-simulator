@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/26-1440.svg",
+      "file": "ui/finish/26-1440.svg",
       "svgDelta": "通常新版の３区分カード、２表の確定・内部積立説明、未確定増減５行表がない旧版。",
       "currentObservation": "両幅の固有箇所を目視。現行に年額・月額３区分はあるが、SVGの５カード／緑説明／未確定５行表はない。旧版の欠落へ揃えない。",
       "status": "difference-recorded",
@@ -14,7 +14,7 @@
       "alerts": []
     },
     {
-      "file": "ui/26-480.svg",
+      "file": "ui/finish/26-480.svg",
       "svgDelta": "通常新版の３区分カード、２表の確定・内部積立説明、未確定増減５行表がない旧版。",
       "currentObservation": "両幅の固有箇所を目視。現行に年額・月額３区分はあるが、SVGの５カード／緑説明／未確定５行表はない。旧版の欠落へ揃えない。",
       "status": "difference-recorded",
@@ -25,7 +25,7 @@
       "alerts": []
     },
     {
-      "file": "ui/26-通常-1440.svg",
+      "file": "ui/finish/26-通常-1440.svg",
       "svgDelta": "通常版。５カード年額サマリー、３指標、確定費用表、内部積立等４行と未確定５行表。",
       "currentObservation": "両幅の全体をB01〜B05へ記録。年額・月額の２つの５行サマリー、増減内訳表なし。費用の予測込みの意味やFooterの未接続表記も差として区別。",
       "status": "difference-recorded",
@@ -36,7 +36,7 @@
       "alerts": []
     },
     {
-      "file": "ui/26-通常-480.svg",
+      "file": "ui/finish/26-通常-480.svg",
       "svgDelta": "通常版。５カード年額サマリー、３指標、確定費用表、内部積立等４行と未確定５行表。",
       "currentObservation": "両幅の全体をB01〜B05へ記録。年額・月額の２つの５行サマリー、増減内訳表なし。費用の予測込みの意味やFooterの未接続表記も差として区別。",
       "status": "difference-recorded",
@@ -47,7 +47,7 @@
       "alerts": []
     },
     {
-      "file": "ui/26-３区分内訳展開-1440.svg",
+      "file": "ui/finish/26-３区分内訳展開-1440.svg",
       "svgDelta": "サマリー内年額11行表を開く。480はこの表だけ横スクロール。",
       "currentObservation": "通常details展開を取得し両幅を目視。現行は別枠・データ依存行で、月額未確定５行表の代わりではない。SVGの固定11行とは行と順が異なる。",
       "status": "difference-recorded",
@@ -64,7 +64,7 @@
       "alerts": []
     },
     {
-      "file": "ui/26-３区分内訳展開-480.svg",
+      "file": "ui/finish/26-３区分内訳展開-480.svg",
       "svgDelta": "サマリー内年額11行表を開く。480はこの表だけ横スクロール。",
       "currentObservation": "通常details展開を取得し両幅を目視。現行は別枠・データ依存行で、月額未確定５行表の代わりではない。SVGの固定11行とは行と順が異なる。",
       "status": "difference-recorded",

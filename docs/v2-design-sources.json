@@ -4155,169 +4155,169 @@
       "status": "implemented-and-reviewed",
       "variants": [
         {
-          "source": "ui/28-CCRの分子・追加持ち出し・自己投資額を展開-1440.svg",
+          "source": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-1440.svg",
           "sha256": "12e36b85113bfa2c0dc2f1de65915c2ba5285f56fc262f8bcd191f35aaeba081",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-CCRの分子・追加持ち出し・自己投資額を展開-480.svg",
+          "source": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-480.svg",
           "sha256": "de9114077be65b1ec7c83c8cab7065d382d27f1fc6f92dc60e89cc756116ca96",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-ROIの投資総額を展開-1440.svg",
+          "source": "ui/finish/28-ROIの投資総額を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-ROIの投資総額を展開-1440.svg",
           "sha256": "878a72f7b7a4a43bb2798af8c4495c2b7b33bd5f66ddd47b2d0e757b76cbb6b5",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-ROIの投資総額を展開-480.svg",
+          "source": "ui/finish/28-ROIの投資総額を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-ROIの投資総額を展開-480.svg",
           "sha256": "aabd39d94037909b87beb81e18ff1b43fe321ad59f8151a3771a2ede04e3465b",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-すべての内訳を展開-1440.svg",
+          "source": "ui/finish/28-すべての内訳を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-すべての内訳を展開-1440.svg",
           "sha256": "be9900fcc47463b9d689b66a2466a1edcdb0d9f45b60c2601477a0caf34f0908",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-すべての内訳を展開-480.svg",
+          "source": "ui/finish/28-すべての内訳を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-すべての内訳を展開-480.svg",
           "sha256": "5f7c57f05c2de3e1b1656c80361abdca28479eb61595c2065e38c589733c78bf",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-入力不足・残債と償却明細の参照待ち-1440.svg",
+          "source": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-入力不足・残債と償却明細の参照待ち-1440.svg",
           "sha256": "e8378dd8796b142a003b2b2ced6fc1bbfd231e5cf251b8dd0497ee7b56473176",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-入力不足・残債と償却明細の参照待ち-480.svg",
+          "source": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-入力不足・残債と償却明細の参照待ち-480.svg",
           "sha256": "112c629597ae3e43ec598afad4da983e88c96cc9f74c8c00a7e2e5e81bb61e3f",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-初期自己負担の内訳を展開-1440.svg",
+          "source": "ui/finish/28-初期自己負担の内訳を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-初期自己負担の内訳を展開-1440.svg",
           "sha256": "fc23e34b8efd3450ba92cf4a003ccb22b4f0d7cd8a9311d3fc2370868ffaa14b",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-初期自己負担の内訳を展開-480.svg",
+          "source": "ui/finish/28-初期自己負担の内訳を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-初期自己負担の内訳を展開-480.svg",
           "sha256": "bca7a756e60f16b5264794ba4404ad9b1f285587b7d2d4786fd51af82251f4a5",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却条件未登録-1440.svg",
+          "source": "ui/finish/28-売却条件未登録-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-売却条件未登録-1440.svg",
           "sha256": "97dd13440e82659428e3a051c16ac437d76eecde1a8f83e8e7e5bab61a003624",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却条件未登録-480.svg",
+          "source": "ui/finish/28-売却条件未登録-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-売却条件未登録-480.svg",
           "sha256": "39533b2cff3d941e25130ff7d600310529518d3af5d5d6ca87c82d78e85b8bfd",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却根拠未算出-1440.svg",
+          "source": "ui/finish/28-売却根拠未算出-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-売却根拠未算出-1440.svg",
           "sha256": "aeb7a315949b51342615d65cb0ef24e41c75a89a0c8e111483e0ba711fd7da8e",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却根拠未算出-480.svg",
+          "source": "ui/finish/28-売却根拠未算出-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-売却根拠未算出-480.svg",
           "sha256": "279cb45728425e27b7ee45003f67fe84ce3b457dc7fed5863de34149b2a4a223",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却結果が試算対象外-1440.svg",
+          "source": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-売却結果が試算対象外-1440.svg",
           "sha256": "134f145bc464c85edcb322d0c6d12935ba8035ac9e24eaa24680bca324265451",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却結果が試算対象外-480.svg",
+          "source": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-売却結果が試算対象外-480.svg",
           "sha256": "8215c834b392b436064624b36b2063cea6fbfce04e93378e5c4d33924653a2c6",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却結果更新中-1440.svg",
+          "source": "ui/finish/28-売却結果更新中-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-売却結果更新中-1440.svg",
           "sha256": "66b8540497da4bde699b1665a5e195d23691ec8c2de501913a4de0ef99df7cbd",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-売却結果更新中-480.svg",
+          "source": "ui/finish/28-売却結果更新中-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-売却結果更新中-480.svg",
           "sha256": "e89edc1330b0cef7c52bb09d67a10582e768087e975b115a6c65297e556b51de",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-登録売却年月の入力エラー-1440.svg",
+          "source": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-登録売却年月の入力エラー-1440.svg",
           "sha256": "19ca5d8bcdd56eed5c54c1eb2cf760c9cd06aaea75edae0dd203161adbec1cbb",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-登録売却年月の入力エラー-480.svg",
+          "source": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-登録売却年月の入力エラー-480.svg",
           "sha256": "bd7672170b8c32107820311aba88995103edf136ddc65a7b7b0981db830f0838",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-総損益・月次収支0円・比率0パーセント-1440.svg",
+          "source": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-総損益・月次収支0円・比率0パーセント-1440.svg",
           "sha256": "2763ef84652276f1affa9fcf733b0beb33a97ff0490d00437dda498348d7905e",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-総損益・月次収支0円・比率0パーセント-480.svg",
+          "source": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-総損益・月次収支0円・比率0パーセント-480.svg",
           "sha256": "2e5c8257e3a5e0d7cc49d6a46471b11d198ca668e54628313cc69b2187cabc4d",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-計算結果の取得エラー-1440.svg",
+          "source": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-計算結果の取得エラー-1440.svg",
           "sha256": "7ab6db8ea3b45df9d3d6ede42d8a0910a06ef135ae8902b45c4e5e90b9950411",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-計算結果の取得エラー-480.svg",
+          "source": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-計算結果の取得エラー-480.svg",
           "sha256": "45a1952e238f32a25d9394a589a1d8a473a3cfe20ee33233cb93923377a85aae",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-譲渡所得税の３税目を展開-1440.svg",
+          "source": "ui/finish/28-譲渡所得税の３税目を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-譲渡所得税の３税目を展開-1440.svg",
           "sha256": "fff70eebe02c88d2452004f9b7dc032d2eb5aaacd07bb5d9795827ca34ac096f",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-譲渡所得税の３税目を展開-480.svg",
+          "source": "ui/finish/28-譲渡所得税の３税目を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-譲渡所得税の３税目を展開-480.svg",
           "sha256": "4f5ce87676aa2b956b10c6be0f747133292244155a4d902f487dd488d07b77d5",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-費目別の保有累計を展開-1440.svg",
+          "source": "ui/finish/28-費目別の保有累計を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-費目別の保有累計を展開-1440.svg",
           "sha256": "5a238dc31a6a071537c5becd9a7bb4132c1328b1a2be16e7be849205e14de059",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-費目別の保有累計を展開-480.svg",
+          "source": "ui/finish/28-費目別の保有累計を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-費目別の保有累計を展開-480.svg",
           "sha256": "2bcbdb4c8d086296f562b6acb598c105aa0ee7e2372a231e103fa959db7a7362",
           "status": "implemented-and-reviewed"
@@ -4329,13 +4329,13 @@
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-金額0円・分母0で比率対象外-1440.svg",
+          "source": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-1440.svg",
           "archive": "ui/finish/28-金額0円・分母0で比率対象外-1440.svg",
           "sha256": "d8b62e658a115dbbc14928de8b85ed7bae0762622f42ae922d5e37333f082374",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/28-金額0円・分母0で比率対象外-480.svg",
+          "source": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-480.svg",
           "archive": "ui/finish/28-金額0円・分母0で比率対象外-480.svg",
           "sha256": "5cef38e1e36ca051eddbf6ae6cff0fc44dfc61991ecf60ce754b121d64e33175",
           "status": "implemented-and-reviewed"
@@ -4389,21 +4389,21 @@
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/29-償却手入力・経費要件OFF-1440.svg",
+          "source": "ui/finish/29-償却手入力・経費要件OFF-received-2026-12-26-1440.svg",
           "archive": "ui/finish/29-償却手入力・経費要件OFF-1440.svg",
           "previewUrl": "/v2/depreciation?state=29-%E5%84%9F%E5%8D%B4%E6%89%8B%E5%85%A5%E5%8A%9B%E3%83%BB%E7%B5%8C%E8%B2%BB%E8%A6%81%E4%BB%B6OFF-1440.svg",
           "sha256": "b820a6763964f2e5b2492aa94b2952ed8840ee8a4f9b445d41e156b34c0d1306",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/29-償却手入力・経費要件OFF-480.svg",
+          "source": "ui/finish/29-償却手入力・経費要件OFF-received-2026-12-26-480.svg",
           "archive": "ui/finish/29-償却手入力・経費要件OFF-480.svg",
           "previewUrl": "/v2/depreciation?state=29-%E5%84%9F%E5%8D%B4%E6%89%8B%E5%85%A5%E5%8A%9B%E3%83%BB%E7%B5%8C%E8%B2%BB%E8%A6%81%E4%BB%B6OFF-480.svg",
           "sha256": "a5e611aa2fab4faf685bc0a0778b8d98d0cb167b7a5159fb416d10b048b201a9",
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/29-取得年未登録・試算開始年参照-1440.svg",
+          "source": "ui/finish/29-取得年未登録・試算開始年参照-received-2026-12-26-1440.svg",
           "archive": "ui/finish/29-取得年未登録・試算開始年参照-1440.svg",
           "previewUrl": "/v2/depreciation?state=29-%E5%8F%96%E5%BE%97%E5%B9%B4%E6%9C%AA%E7%99%BB%E9%8C%B2%E3%83%BB%E8%A9%A6%E7%AE%97%E9%96%8B%E5%A7%8B%E5%B9%B4%E5%8F%82%E7%85%A7-1440.svg",
           "sha256": "fb8cefaf1fae219f02f107a3a3e90f92de92ad7a80e77c7bda454a7ff48e2437",
@@ -4417,7 +4417,7 @@
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/29-構造情報不足・自動償却未算定-1440.svg",
+          "source": "ui/finish/29-構造情報不足・自動償却未算定-received-2026-12-26-1440.svg",
           "archive": "ui/finish/29-構造情報不足・自動償却未算定-1440.svg",
           "previewUrl": "/v2/depreciation?state=29-%E6%A7%8B%E9%80%A0%E6%83%85%E5%A0%B1%E4%B8%8D%E8%B6%B3%E3%83%BB%E8%87%AA%E5%8B%95%E5%84%9F%E5%8D%B4%E6%9C%AA%E7%AE%97%E5%AE%9A-1440.svg",
           "sha256": "0b08a256accf2a7e8b1d3d4aa36a57a39744a0d444522537c2d4204d0d1c1e15",
@@ -4654,7 +4654,7 @@
           "status": "implemented-and-reviewed"
         },
         {
-          "source": "ui/33-費用の複数期間-1440.svg",
+          "source": "ui/finish/33-費用の複数期間-received-2026-12-26-1440.svg",
           "archive": "ui/finish/33-費用の複数期間-1440.svg",
           "previewUrl": "/v2/settings?schedule=multiple",
           "sha256": "90c2f18edea7e4a725e26e5867a0834333d7ba1b826fba86211924ba94ac25b4",
@@ -5644,7 +5644,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/26-1440.svg",
+        "file": "ui/finish/26-1440.svg",
         "screen": "26",
         "route": "/v2/operating-basis",
         "width": 1440,
@@ -5653,7 +5653,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/26-480.svg",
+        "file": "ui/finish/26-480.svg",
         "screen": "26",
         "route": "/v2/operating-basis",
         "width": 480,
@@ -5662,7 +5662,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/28-1440.svg",
+        "file": "ui/finish/28-1440.svg",
         "screen": "28",
         "route": "/v2/sale-basis",
         "width": 1440,
@@ -5671,7 +5671,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/28-480.svg",
+        "file": "ui/finish/28-480.svg",
         "screen": "28",
         "route": "/v2/sale-basis",
         "width": 480,
@@ -5680,7 +5680,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/29-1440.svg",
+        "file": "ui/finish/29-1440.svg",
         "screen": "29",
         "route": "/v2/depreciation",
         "width": 1440,
@@ -5689,7 +5689,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/29-480.svg",
+        "file": "ui/finish/29-480.svg",
         "screen": "29",
         "route": "/v2/depreciation",
         "width": 480,
@@ -5698,7 +5698,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/30-1440.svg",
+        "file": "ui/finish/30-1440.svg",
         "screen": "30",
         "route": "/v2/renewal-costs",
         "width": 1440,
@@ -5707,7 +5707,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/30-480.svg",
+        "file": "ui/finish/30-480.svg",
         "screen": "30",
         "route": "/v2/renewal-costs",
         "width": 480,
@@ -5716,7 +5716,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/40-1440.svg",
+        "file": "ui/finish/40-1440.svg",
         "screen": "40",
         "route": "/v2/purchase-plan/plans",
         "width": 1440,
@@ -5725,7 +5725,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/40-480.svg",
+        "file": "ui/finish/40-480.svg",
         "screen": "40",
         "route": "/v2/purchase-plan/plans",
         "width": 480,

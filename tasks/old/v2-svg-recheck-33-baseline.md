@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/settings`。原本：[1440](../../ui/33-通常-1440.svg)／[480](../../ui/33-通常-480.svg)。通常モードを分離データで撮影。実装は`src/v2/common/forms/SharedDataPages.tsx`のCommonDataPage／CommonInflationFields、路線は`src/v2/screens/33-common-settings/RailwaySettings.tsx`。アプリ変更は行わない。
+確認日：2026-12-06。URL：`/v2/settings`。原本：[1440](../../ui/finish/33-通常-1440.svg)／[480](../../ui/finish/33-通常-480.svg)。通常モードを分離データで撮影。実装は`src/v2/common/forms/SharedDataPages.tsx`のCommonDataPage／CommonInflationFields、路線は`src/v2/screens/33-common-settings/RailwaySettings.tsx`。アプリ変更は行わない。
 
 ## B01 ヘッダー・タブ・共通範囲
 - [ ] 対応不要（チェックでこの変更を省略）

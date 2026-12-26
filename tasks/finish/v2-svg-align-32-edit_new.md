@@ -82,3 +82,7 @@
 - 仕様書（doc/current-screen-specification.mdの画面32行を分離、docs/requirements-and-specification.mdに画面32節、doc/README.md冒頭記録）とタスク索引を更新した。
 - 検証：`bun run build`、`bun run test:node`、`node scripts/check-v2-32-alignment.mjs`（通常1440/480、余白24px・実状態・3桁区切り小数・readonly薄緑・固定額方式の欄順序入替・入れ子白カードとチェック方式・全額時対象外表示・旧値短文・480影響表縦表示とボタン全幅2行・接続済みFooter・方式切替／保証提供切替／個別エラー／自動保存・再読込・閲覧時保存非変更）、`node scripts/check-v2-32-completion.mjs`、`node scripts/check-v2-32-data.mjs`、`node scripts/check-company-equipment-warranty.mjs`、`node scripts/check-v2-file-layout.mjs`。証跡は`tmp/company32-alignment/`（git管理外）。
 - 対象SVG13件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致は認定していない。
+
+## 2026-12-26 追加指定によるSVG保管移動
+
+利用者の画面26〜41一括指定により、ui直下の画面32 SVG13件をui/finishへ移動。同名旧原本を保持し、衝突分は受領日付き名称で保存した。関連参照・一覧・台帳を同期し、本文の未移動記録は追加指定前の状態として読む。廃止・対応不要・未確認の判定と他AIの実装／検証記録は維持し、今回のアプリ再検証・目視一致を追加認定しない。保存場所だけの整理のため、仕様改訂とビルドは不要。SHA-256、移動先、既存原本保持、リンクを確認する。[保管移動台帳](../../docs/svg-finish-moves-26-41-storage-2026-12-26.json)。

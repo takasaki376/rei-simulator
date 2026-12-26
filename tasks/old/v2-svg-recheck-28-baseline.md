@@ -11,7 +11,7 @@
 
 確認日：2026-12-06。URL：`/v2/sale-basis`。実装：`src/v2/screens/28-sale-basis/SaleBasis28Page.tsx`。調査のみ、アプリの変更なし。
 
-- SVG：[通常1440](../../ui/28-通常-1440.svg)、[通常480](../../ui/28-通常-480.svg)。全体目視。
+- SVG：[通常1440](../../ui/finish/28-通常-1440.svg)、[通常480](../../ui/finish/28-通常-480.svg)。全体目視。
 - 実画面：[1440](../../tmp/audit28/live-31.png)、[480](../../tmp/audit28/live-32.png)。通常URL、分離したデータ、全体目視。
 - SVGの金額サンプルとfixtureの金額差を未接続や配置不一致とみなさない。
 

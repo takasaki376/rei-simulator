@@ -11,7 +11,7 @@
 
 確認日：2026-12-06。URL：`/v2/operating-basis`。実装：`src/v2/screens/26-operating-basis/OperatingBasis26DataPage.tsx`。調査のみ。
 
-- SVG：[通常1440](../../ui/26-通常-1440.svg)、[通常480](../../ui/26-通常-480.svg)を全体目視。
+- SVG：[通常1440](../../ui/finish/26-通常-1440.svg)、[通常480](../../ui/finish/26-通常-480.svg)を全体目視。
 - 実画面：[1440](../../tmp/audit26/live-03.png)、[480](../../tmp/audit26/live-04.png)。通常URL、独立データ。
 
 ## B01 ヘッダ・年額３区分

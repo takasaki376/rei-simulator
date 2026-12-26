@@ -12,7 +12,7 @@
 
 カード順は費用改定→NISA（共通の投資比較条件）→共通メンテ対象（説明付き）→保存前確認帯とし、古い「計算結果は次の工程で接続します」案内は置かない。保存は自動保存のままとし、「変更を破棄」ボタンは追加しない。
 
-路線・駅タブは路線と駅を別々の白カードで表示し、480は路線名・駅編集・削除や順番・駅名・上移動・下移動・削除を行ごとに縦積みする。重複する路線・駅の追加はエラー表示し入力欄を空にしない。削除は確認ダイアログ（window.confirm）の後に候補だけから除き、物件の登録値は残す。未登録時は白カード内に未登録の案内を表示し、駅の追加は路線登録まで無効とする。路線・駅名の更新は該当物件の登録値にも反映する現行仕様を維持する（2026-12-21本人決定）。保存先・共有範囲（全物件共通／個人税務）・計算は変更しない。実装：src/v2/screens/33-common-settings/CommonSettingsDataPage.tsx（SharedDataPagesから再export）、RailwaySettings.tsx、v2.css。検証：scripts/check-v2-33-alignment.mjs（通常1440/480、タブ、期間追加削除、路線駅追加並替削除、エラー、自動保存再読込、閲覧時保存非変更）、check-v2-33-completion.mjs、check-v2-33-data.mjs、check-v2-railways.mjs。対象SVG16件のui/finish移動は未実施（sparse checkoutでui/除外）。
+路線・駅タブは路線と駅を別々の白カードで表示し、480は路線名・駅編集・削除や順番・駅名・上移動・下移動・削除を行ごとに縦積みする。重複する路線・駅の追加はエラー表示し入力欄を空にしない。削除は確認ダイアログ（window.confirm）の後に候補だけから除き、物件の登録値は残す。未登録時は白カード内に未登録の案内を表示し、駅の追加は路線登録まで無効とする。路線・駅名の更新は該当物件の登録値にも反映する現行仕様を維持する（2026-12-21本人決定）。保存先・共有範囲（全物件共通／個人税務）・計算は変更しない。実装：src/v2/screens/33-common-settings/CommonSettingsDataPage.tsx（SharedDataPagesから再export）、RailwaySettings.tsx、v2.css。検証：scripts/check-v2-33-alignment.mjs（通常1440/480、タブ、期間追加削除、路線駅追加並替削除、エラー、自動保存再読込、閲覧時保存非変更）、check-v2-33-completion.mjs、check-v2-33-data.mjs、check-v2-railways.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。
 
 ## 画面32：管理会社の費用・保証条件（最終更新：2026-12-26）
 
@@ -20,7 +20,7 @@
 
 設備保証は費目別会社共通費用の薄灰パネル内に白いカードとして入れ子表示し、「会社共通」ラベルを置く。補償対象の指定は全カタログ設備ごとのチェック方式を維持し、対象設備select・行追加リンクは追加しない（2026-12-21本人決定）。全額補償のとき上限欄は非表示にせず「対象外（全額補償）」の読み取り専用欄を表示する。保証料の月額換算と月額／年額切替時の換算説明は削除しない。提供OFFでも登録済みの保証料・補償内容は保持する。旧物件別値は「以前の物件別登録値（参照のみ）」の開閉内に物件名・保証料・補償内容・加入状態／加入日を短文で表示し、計算に使用せず自動移行しない。受取割合の新規初期値0％と登録済み値の保持、会社メモは維持する。
 
-対象物件と変更の影響表は480幅で各ラベルと値を縦に並べる（横スクロールしない）。下部ボタンは「管理会社一覧へ戻る」と既存の保存確認ボタンで、480幅は全幅2行。自動保存を維持し、「変更を破棄して戻る」と緑の保存ボタンは追加しない（2026-12-21本人決定）。Footerは通常画面では接続済み・自動保存である旨を表示し、比較用プレビューは従来の未接続文言を維持する。保存先・共有範囲（管理委託先共通）・計算は変更しない。実装：src/v2/screens/32-company-conditions/Company32DataPage.tsx、Company32Frame.tsx、src/CompanyEquipmentWarrantyEditor.tsx（画面32用の短文旧値表示はcompactLegacy、旧画面は従来表示）、src/v2/common/ui/Inputs.tsx（fractionDigits）、v2.css。検証：scripts/check-v2-32-alignment.mjs（通常1440/480、方式切替と欄順序、保証提供切替、個別エラー、自動保存・再読込、閲覧時保存非変更）、check-v2-32-completion.mjs、check-v2-32-data.mjs、check-company-equipment-warranty.mjs。対象SVG13件のui/finish移動は未実施（sparse checkoutでui/除外）。
+対象物件と変更の影響表は480幅で各ラベルと値を縦に並べる（横スクロールしない）。下部ボタンは「管理会社一覧へ戻る」と既存の保存確認ボタンで、480幅は全幅2行。自動保存を維持し、「変更を破棄して戻る」と緑の保存ボタンは追加しない（2026-12-21本人決定）。Footerは通常画面では接続済み・自動保存である旨を表示し、比較用プレビューは従来の未接続文言を維持する。保存先・共有範囲（管理委託先共通）・計算は変更しない。実装：src/v2/screens/32-company-conditions/Company32DataPage.tsx、Company32Frame.tsx、src/CompanyEquipmentWarrantyEditor.tsx（画面32用の短文旧値表示はcompactLegacy、旧画面は従来表示）、src/v2/common/ui/Inputs.tsx（fractionDigits）、v2.css。検証：scripts/check-v2-32-alignment.mjs（通常1440/480、方式切替と欄順序、保証提供切替、個別エラー、自動保存・再読込、閲覧時保存非変更）、check-v2-32-completion.mjs、check-v2-32-data.mjs、check-company-equipment-warranty.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。
 
 ## 画面30の廃止：更新料入力は画面02へ統一（最終更新：2026-12-26）
 
@@ -28,7 +28,7 @@
 
 更新料の指定方法（固定金額／新家賃の月数）・金額・更新間隔（1〜600か月、18か月等の登録値を保持）は画面02の「更新料・募集・退去費用」カードで表示・編集し、同じ `facts.renewalTerms.mode／amount／intervalMonths` へ自動保存する。オーナー受取割合と募集・退去の会社共通費用は画面32で編集し、02のカードから会社共通条件へリンクする。保存型・共有範囲・更新料収入の共通計算（renewalIncome）は変更しない。N01〜N03のレイアウト対応は実施しない。
 
-実装：next.config.ts、src/app/v2/renewal-costs/page.tsx（転送入口）、src/v2/common/data/DataPages.tsx（振り分け削除）、src/v2/common/forms/PropertyDataPage.tsx（part=renewal削除、02の更新料カードは維持）、src/v2/common/preview/CostDesignPages.tsx（比較用専用表示を削除）。検証入口：scripts/check-v2-30-redirect.mjs（通常／比較用の307転送とクエリ保持、1440/480、02での指定方法切替・金額・間隔の自動保存と旧URL経由の再読込、旧URLへのリンクなし、保存データの他項目不変）、scripts/check-v2-30-completion.mjs。対象SVG2件のui/finish移動は未実施（sparse checkoutでui/除外）。過去の画面30に関する記述（53節の比較モード表、画面30への重複導線の削除など）は当時の記録として残し、現行仕様は本節を優先する。
+実装：next.config.ts、src/app/v2/renewal-costs/page.tsx（転送入口）、src/v2/common/data/DataPages.tsx（振り分け削除）、src/v2/common/forms/PropertyDataPage.tsx（part=renewal削除、02の更新料カードは維持）、src/v2/common/preview/CostDesignPages.tsx（比較用専用表示を削除）。検証入口：scripts/check-v2-30-redirect.mjs（通常／比較用の307転送とクエリ保持、1440/480、02での指定方法切替・金額・間隔の自動保存と旧URL経由の再読込、旧URLへのリンクなし、保存データの他項目不変）、scripts/check-v2-30-completion.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。過去の画面30に関する記述（53節の比較モード表、画面30への重複導線の削除など）は当時の記録として残し、現行仕様は本節を優先する。
 
 ## 画面29：土地・建物評価・減価償却（最終更新：2026-12-26）
 
@@ -36,7 +36,7 @@
 
 土地・建物評価（画面02と共用のConnectedLandAllocationEditor）は、専有面積と区別する説明を敷地・延床の各欄直下、分子・分母の「任意・小数も入力できます」、土地単価の小数保持、消費税額の未入力と0円の区別を各欄直下に置く。共有持分が1を超える場合は共有枠と両欄を赤くし枠内にエラー文を表示する。数値入力は3桁区切り表示（2026-12-21決定）で小数を保持し、保存値は従来どおり数値で持つ。登録済み範囲外値（安全整数範囲外を含む）は保持して説明し、閲覧で書き換えない。割合のreadonlyは薄緑背景で算出結果であることを示し、持分換算面積・土地評価・建物評価の3列（480px縦）を共通buildingAllocationの結果で表示する。
 
-減価償却の設定は見出し開閉（初期は開く）と共有範囲「この物件だけ」を持ち、方式3候補（自動計算／手入力／償却なし）の補足と各欄説明、480pxで全幅の編集先リンクを表示する。自動・償却なしでも登録済み年間手入力額を保持中の額として表示する。修繕積立金の経費算入は新規ONと既存値保持、管理規約確認とON／OFFの意味、内部積立と別であることの3段落、480px全幅の戻るボタン、自動保存と税務確認の脚注を表示する。計算式・保存型・共有範囲は変更しない。検証入口：scripts/check-v2-29-alignment.mjs、check-v2-29-completion.mjs。対象SVG27件のui/finish移動は未実施（sparse checkoutでui/除外）。
+減価償却の設定は見出し開閉（初期は開く）と共有範囲「この物件だけ」を持ち、方式3候補（自動計算／手入力／償却なし）の補足と各欄説明、480pxで全幅の編集先リンクを表示する。自動・償却なしでも登録済み年間手入力額を保持中の額として表示する。修繕積立金の経費算入は新規ONと既存値保持、管理規約確認とON／OFFの意味、内部積立と別であることの3段落、480px全幅の戻るボタン、自動保存と税務確認の脚注を表示する。計算式・保存型・共有範囲は変更しない。検証入口：scripts/check-v2-29-alignment.mjs、check-v2-29-completion.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。
 
 ## 画面25：NISAとの比較（最終更新：2026-12-26）
 
@@ -1292,7 +1292,7 @@ doc/v2-design-presence-review.jsonに51行のUI存在訂正を保持し、script
 通常の/v2/tax-effectsはcalculateV2PropertyResultsから選択物件・選択予測・管理会社共通融資・共通プロフィールを参照し、acquisitionTaxEstimatesの取得初年度と翌年を表示する。取得年未登録は試算開始年を基準とし、家賃・金利は取得時の登録値、本業収入・控除・源泉徴収は両年共通の参考計算を維持する。将来の家賃/金利スケジュールをこの参考２年に独自適用しない。
 calculateが返すannualIncome、税務上の運営費（修繕積立金の経費要件・保険等の期間按分反映）、当期不動産取得税、利息・減価償却、不動産所得、土地利息内数と損益通算調整額を利用する。購入諸費用の一律経費化や元金/内部積立の費用化を追加しない。赤字の損益通算対象額はtaxablePropertyの負部分であり、黒字の課税対象を０へ変更する処理ではない。
 incomeTaxDetailsは既存incomeTaxの税率表と1000円未満切捨て・復興税込合計の切捨てを共有し、所得税・復興税・合計を返す。既存incomeTaxはその合計を返し計算結果を維持。calculateの償却なし比較noDepTaxと通常の税額から、所得税/復興税/住民税/合計の償却比較・不動産有無比較を表示する。税額差の丸め済み表示値から差を再計算しない。還付は従来通り不動産による還付増加分で、住民税軽減と別。
-金額は不動産所得明細を万円（小数１桁、千円単位。表示時のみ四捨五入し、-0.0万円は0.0万円と表示する。計算値そのものは変えない）、税額を円で表示。2026-12-26に画面27のN01〜N06を反映し、税務設定リンクのカード内全幅、税負担の増減の灰色枠内配置（details閉状態でも表示）、還付説明の二重details枠解消、償却比較合計3欄と還付見込みの太字、余白調整を行った。検証入口はscripts/check-v2-27-alignment.mjs、check-v2-27-completion.mjs。対象SVG2件のui/finish移動は未実施。源泉０・償却なしは実際の０、入力エラー・計算失敗は—と理由を表示。標準はV2派生計算を使用する。原本カード構造・開閉・参照リンクを維持し、比較用28状態と実データを混在させない。読み取りで保存値を変更しない。
+金額は不動産所得明細を万円（小数１桁、千円単位。表示時のみ四捨五入し、-0.0万円は0.0万円と表示する。計算値そのものは変えない）、税額を円で表示。2026-12-26に画面27のN01〜N06を反映し、税務設定リンクのカード内全幅、税負担の増減の灰色枠内配置（details閉状態でも表示）、還付説明の二重details枠解消、償却比較合計3欄と還付見込みの太字、余白調整を行った。検証入口はscripts/check-v2-27-alignment.mjs、check-v2-27-completion.mjs。対象SVG2件は2026-12-26の追加指定でui/finishへ保管移動済み。源泉０・償却なしは実際の０、入力エラー・計算失敗は—と理由を表示。標準はV2派生計算を使用する。原本カード構造・開閉・参照リンクを維持し、比較用28状態と実データを混在させない。読み取りで保存値を変更しない。
 検証：npm run build、389単体テスト（taxDetails.test.ts含む）、check-v2-27-data.mjs（2027/2028年・共通結果/費用/土地利息との一致、源泉０、償却なし、標準保留、1440/480px、保存非変更）、check-v2-27-revision.mjs（既存28デザイン状態の回帰）。
 
 #### 画面01の５系列統合グラフ（2026-11-28）
@@ -1491,7 +1491,7 @@ Excelコピーはその年の従来のBS６行をpropertyStatementTsv.tsで生�
 
 Footerは「保存済みの入力条件に基づく概算です」とし、計算接続を維持する。金額は途中で丸め直さず表示時に円丸め。端数差の可能性と月額目安の対象を注記する。計算不可は理由と「—」を出し、サンプル金額や別予測で代用しない。読み取り専用で入力欄は追加せず、保存形式・旧画面・Excel・PDFの計算は変更しない。
 
-実装入口は `src/v2/common/data/DataPages.tsx`、`OperatingBasis26DataPage.tsx`、`src/v2/common/styles/v2.css`。検証は `bun run build`、`bun run test:node`、`scripts/check-v2-26-alignment.mjs`（通常1440/480、3＋2カード・月額枠・緑説明・8費目保持・5行合計一致・480初期表示2列と表内横スクロール・内訳開閉・保存非変更）と `scripts/check-v2-26-completion.mjs`。対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。
+実装入口は `src/v2/common/data/DataPages.tsx`、`OperatingBasis26DataPage.tsx`、`src/v2/common/styles/v2.css`。検証は `bun run build`、`bun run test:node`、`scripts/check-v2-26-alignment.mjs`（通常1440/480、3＋2カード・月額枠・緑説明・8費目保持・5行合計一致・480初期表示2列と表内横スクロール・内訳開閉・保存非変更）と `scripts/check-v2-26-completion.mjs`。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。完全ピクセル一致ではない。
 
 ## 物件結果の２段タブ：共通コンポーネント・12画面（2026-11-28）
 
@@ -1728,7 +1728,7 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 新規作成・複製カードはプラン名と開始方法（480px縦積み）、複製対象の説明、「別プランとして保存」を置く。その下に「プランを切り替えても、物件の基本条件は共通です」の帯を表示し、自動保存案内と保存データ操作はその下に維持する。保存・選択・削除・上限100プラン等の既存動作と保存型・計算は変更しない。
 
-実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/styles/v2.css。検証：scripts/check-v2-40-alignment.mjs（通常1440/480・上部余白・480全幅ボタン・4列と更新日なし・480プラン名列と常時スクロール・共通条件帯・名称変更／複製／新規／再読込／削除／切替・閲覧非更新）、scripts/check-v2-40-completion.mjs、scripts/check-v2-40-design-data.mjs。対象SVG4件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。
+実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/styles/v2.css。検証：scripts/check-v2-40-alignment.mjs（通常1440/480・上部余白・480全幅ボタン・4列と更新日なし・480プラン名列と常時スクロール・共通条件帯・名称変更／複製／新規／再読込／削除／切替・閲覧非更新）、scripts/check-v2-40-completion.mjs、scripts/check-v2-40-design-data.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み。完全ピクセル一致ではない。
 
 ## 画面41：購入計画の物件条件（2026-12-26）
 
@@ -1748,7 +1748,7 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 有効な入力の自動保存を継続し「この計画に保存」でも同じ保存処理を呼ぶ。未入力や刻み違いは保存を止める。「個別シミュレーションを確認」は対象物件を選択・保存して01へ移る。「プランから外す」は確認後に当該計画のitemsからだけ除き、登録物件自体は残す。既存purchasePlan旧形式と選択中の名前付きプランを同期保存する。Excel・PDFの計算・出力内容は変更しない。
 
-実装：src/v2/screens/41-plan-property/PlanProperty41Page.tsx、screens/04-purchase-plan/PurchasePlan04Page.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、src/purchasePlan.ts・multiInvestment.ts、common/styles/v2.css。検証：bun run build、bun run test:node（468件）、scripts/check-v2-41-alignment.mjs（通常1440/480・ラベル行の戻すリンク・month入力・3桁区切り・実内訳と合計のみ表示・末尾説明・480全幅操作・登録値復帰・再読込・購入確定後readonly・計画からのみ削除・閲覧非更新）、scripts/check-v2-41-completion.mjs、scripts/check-v2-41-design-data.mjs（通常／比較用1440/480px・物件指定・保存再読込・０円・登録値参照復帰・元物件保持・計画からのみ削除）、scripts/check-v2-file-layout.mjs。対象SVG1件のui/finish移動は未実施（sparse checkoutでui/除外）、480原本は未受領。完全ピクセル一致ではない。
+実装：src/v2/screens/41-plan-property/PlanProperty41Page.tsx、screens/04-purchase-plan/PurchasePlan04Page.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、src/purchasePlan.ts・multiInvestment.ts、common/styles/v2.css。検証：bun run build、bun run test:node（468件）、scripts/check-v2-41-alignment.mjs（通常1440/480・ラベル行の戻すリンク・month入力・3桁区切り・実内訳と合計のみ表示・末尾説明・480全幅操作・登録値復帰・再読込・購入確定後readonly・計画からのみ削除・閲覧非更新）、scripts/check-v2-41-completion.mjs、scripts/check-v2-41-design-data.mjs（通常／比較用1440/480px・物件指定・保存再読込・０円・登録値参照復帰・元物件保持・計画からのみ削除）、scripts/check-v2-file-layout.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み、480原本は未受領。完全ピクセル一致ではない。
 
 ## 画面42：繰上返済・資金充当のSVG反映（2026-12-02）
 

@@ -94,3 +94,7 @@
 - 仕様書：`doc/current-screen-specification.md` の画面33行を分離、`docs/requirements-and-specification.md` に画面33節を新設、`doc/README.md` 冒頭に記録。索引（md/json）とファイル対応表を同期。
 - 検証：`bun run build` 成功、`bun run test:node` 成功。`scripts/check-v2-33-alignment.mjs` PASS（通常1440/480、ヘッダー順と実物件数、3桁区切りと副業所得、3列控除と合計、スケジュール開閉・終了なし・適用結果・追加削除・旧設定切替、カード順、路線駅の重複エラー・追加・並べ替え・名称反映・削除、エラー非保存、自動保存・再読込、閲覧時保存非変更。証跡 `tmp/settings33-alignment/`、git管理外。スクリーンショット目視済み）。`check-v2-33-data.mjs`、`check-v2-railways.mjs`、`check-v2-33-completion.mjs`、`check-v2-file-layout.mjs` PASS。
 - SVG16件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致は認定していない。
+
+## 2026-12-26 追加指定によるSVG保管移動
+
+利用者の画面26〜41一括指定により、ui直下の画面33 SVG16件をui/finishへ移動。同名旧原本を保持し、衝突分は受領日付き名称で保存した。関連参照・一覧・台帳を同期し、本文の未移動記録は追加指定前の状態として読む。廃止・対応不要・未確認の判定と他AIの実装／検証記録は維持し、今回のアプリ再検証・目視一致を追加認定しない。保存場所だけの整理のため、仕様改訂とビルドは不要。SHA-256、移動先、既存原本保持、リンクを確認する。[保管移動台帳](../../docs/svg-finish-moves-26-41-storage-2026-12-26.json)。

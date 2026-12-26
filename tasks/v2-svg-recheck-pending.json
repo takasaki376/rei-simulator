@@ -1193,7 +1193,7 @@
       "section": "R030"
     },
     {
-      "file": "ui/28-入力不足・残債と償却明細の参照待ち-1440.svg",
+      "file": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-1440.svg",
       "svgDelta": "計算に必要な参照情報が不足しています。売却時残債・償却明細を元条件で確認する案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1208,7 +1208,7 @@
       "section": "R009"
     },
     {
-      "file": "ui/28-入力不足・残債と償却明細の参照待ち-480.svg",
+      "file": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-480.svg",
       "svgDelta": "計算に必要な参照情報が不足しています。売却時残債・償却明細を元条件で確認する案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1223,7 +1223,7 @@
       "section": "R010"
     },
     {
-      "file": "ui/28-売却条件未登録-1440.svg",
+      "file": "ui/finish/28-売却条件未登録-received-2026-12-26-1440.svg",
       "svgDelta": "売却時点を未登録、売却条件が未登録です。0円と扱わない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1238,7 +1238,7 @@
       "section": "R013"
     },
     {
-      "file": "ui/28-売却条件未登録-480.svg",
+      "file": "ui/finish/28-売却条件未登録-received-2026-12-26-480.svg",
       "svgDelta": "売却時点を未登録、売却条件が未登録です。0円と扱わない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1253,7 +1253,7 @@
       "section": "R014"
     },
     {
-      "file": "ui/28-売却根拠未算出-1440.svg",
+      "file": "ui/finish/28-売却根拠未算出-received-2026-12-26-1440.svg",
       "svgDelta": "売却時点を保持、未算出と接続前の説明、全額は—。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1268,7 +1268,7 @@
       "section": "R015"
     },
     {
-      "file": "ui/28-売却根拠未算出-480.svg",
+      "file": "ui/finish/28-売却根拠未算出-received-2026-12-26-480.svg",
       "svgDelta": "売却時点を保持、未算出と接続前の説明、全額は—。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1283,7 +1283,7 @@
       "section": "R016"
     },
     {
-      "file": "ui/28-売却結果が試算対象外-1440.svg",
+      "file": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-1440.svg",
       "svgDelta": "売却時点2070年12月末を保持し指定試算期間外の注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1298,7 +1298,7 @@
       "section": "R017"
     },
     {
-      "file": "ui/28-売却結果が試算対象外-480.svg",
+      "file": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-480.svg",
       "svgDelta": "売却時点2070年12月末を保持し指定試算期間外の注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1313,7 +1313,7 @@
       "section": "R018"
     },
     {
-      "file": "ui/28-売却結果更新中-1440.svg",
+      "file": "ui/finish/28-売却結果更新中-received-2026-12-26-1440.svg",
       "svgDelta": "売却結果を更新しています、古い手取り・総損益・ROI・CCRを表示しない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1328,7 +1328,7 @@
       "section": "R019"
     },
     {
-      "file": "ui/28-売却結果更新中-480.svg",
+      "file": "ui/finish/28-売却結果更新中-received-2026-12-26-480.svg",
       "svgDelta": "売却結果を更新しています、古い手取り・総損益・ROI・CCRを表示しない注意。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1343,7 +1343,7 @@
       "section": "R020"
     },
     {
-      "file": "ui/28-登録売却年月の入力エラー-1440.svg",
+      "file": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-1440.svg",
       "svgDelta": "売却時点2036/13（登録値）を赤枠、月1〜12の文と元入力画面への修正案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1358,7 +1358,7 @@
       "section": "R021"
     },
     {
-      "file": "ui/28-登録売却年月の入力エラー-480.svg",
+      "file": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-480.svg",
       "svgDelta": "売却時点2036/13（登録値）を赤枠、月1〜12の文と元入力画面への修正案内。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1373,7 +1373,7 @@
       "section": "R022"
     },
     {
-      "file": "ui/28-総損益・月次収支0円・比率0パーセント-1440.svg",
+      "file": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-1440.svg",
       "svgDelta": "売却手取り580万円を維持し、保有累計−140万円と初期負担440万円により総損益0。月次収支0・分母ありでROI／CCRは0%。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。",
       "status": "additional-verification-required",
@@ -1388,7 +1388,7 @@
       "section": "R023"
     },
     {
-      "file": "ui/28-総損益・月次収支0円・比率0パーセント-480.svg",
+      "file": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-480.svg",
       "svgDelta": "売却手取り580万円を維持し、保有累計−140万円と初期負担440万円により総損益0。月次収支0・分母ありでROI／CCRは0%。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値のままで総損益・月次同時0は未再現。全金額0や未算出とは別の状態として記録。正常画像をこの状態の確認済み根拠にしない。",
       "status": "additional-verification-required",
@@ -1403,7 +1403,7 @@
       "section": "R024"
     },
     {
-      "file": "ui/28-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-1440.svg",
       "svgDelta": "売却結果を取得できませんでした、入力条件・計算状態を確認する赤字。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1418,7 +1418,7 @@
       "section": "R025"
     },
     {
-      "file": "ui/28-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-480.svg",
       "svgDelta": "売却結果を取得できませんでした、入力条件・計算状態を確認する赤字。３指標と内訳は未算出の—として保持。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値の撮影のみでこのエラー／未算出状態は未再現。現行の同状態はpreviewのstateに依存する分岐と、通常のsnapshot.error経路を分けて確認する必要がある。通常URLでの同時状態を追加検証する。",
       "status": "additional-verification-required",
@@ -1433,7 +1433,7 @@
       "section": "R026"
     },
     {
-      "file": "ui/28-金額0円・分母0で比率対象外-1440.svg",
+      "file": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-1440.svg",
       "svgDelta": "算定済みの金額は0、ROI／CCRは分母0のため対象外で、0%と区別。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。",
       "status": "additional-verification-required",
@@ -1448,7 +1448,7 @@
       "section": "R033"
     },
     {
-      "file": "ui/28-金額0円・分母0で比率対象外-480.svg",
+      "file": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-480.svg",
       "svgDelta": "算定済みの金額は0、ROI／CCRは分母0のため対象外で、0%と区別。通常以外の多くのSVGでは上段／下段タブ・物件操作も省いている。局所の開閉・エラーと混同してナビを削除しない。",
       "currentObservation": "今回は正常値のままで分母0は未再現。現行はdataのroi/ccrがnullなら対象外表示する分岐があるが、その同時入力での描画は未確認。",
       "status": "additional-verification-required",
@@ -1463,7 +1463,7 @@
       "section": "R034"
     },
     {
-      "file": "ui/29-日付カレンダー-1440.svg",
+      "file": "ui/finish/29-日付カレンダー-1440.svg",
       "svgDelta": "取得日2026/01/01の下へ2027年6月の日付カレンダーをインライン表示。通常以外の多くは上下タブと操作アイコンを省くが、局所入力状態の差と混同してナビを削除しない。",
       "currentObservation": "native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。",
       "status": "additional-verification-required",
@@ -1487,7 +1487,7 @@
       "section": "R017"
     },
     {
-      "file": "ui/29-日付カレンダー-480.svg",
+      "file": "ui/finish/29-日付カレンダー-480.svg",
       "svgDelta": "取得日2026/01/01の下へ2027年6月の日付カレンダーをインライン表示。通常以外の多くは上下タブと操作アイコンを省くが、局所入力状態の差と混同してナビを削除しない。",
       "currentObservation": "native dateのカレンダーボタンをクリックした取得。React内のインラインパネルはなく、native popupの撮影・日付選択の目視は未確認。",
       "status": "additional-verification-required",
@@ -1511,7 +1511,7 @@
       "section": "R018"
     },
     {
-      "file": "ui/33-削除確認-1440.svg",
+      "file": "ui/finish/33-削除確認-1440.svg",
       "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
       "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
       "status": "additional-verification-required",
@@ -1540,7 +1540,7 @@
       "section": "R003"
     },
     {
-      "file": "ui/33-削除確認-480.svg",
+      "file": "ui/finish/33-削除確認-480.svg",
       "svgDelta": "路線と駅の下へ「候補の削除確認」カード、キャンセル／候補を削除を追加。",
       "currentObservation": "削除クリックからwindow.confirmが「この路線と配下の駅を候補から削除しますか？ 物件の登録値は残ります。」で呼ばれることを代替confirmで確認。キャンセルしてデータを維持。SVGのページ内確認カードはない。ネイティブダイアログの見た目は未確認。",
       "status": "additional-verification-required",
@@ -1569,7 +1569,7 @@
       "section": "R004"
     },
     {
-      "file": "ui/33-関連状態-480-SLp1U.svg",
+      "file": "ui/finish/33-関連状態-480-SLp1U.svg",
       "svgDelta": "480の複数エラー。副業経費−10000・所得税控除−1・abc、期間重複と終了年逆転、合計未算出・保存disabled。",
       "currentObservation": "副業経費−1万円（SVGの−10000円相当）・社会保険料所得税−1円・生命保険料所得税abcを入力し目視。各欄は赤枠、負数は共通範囲エラー、abcは「数値を入力してください。」を表示する。SVGの上部エラー帯・副業所得—の欄・控除合計停止・保存disabledは現行にない。期間の重複と終了年逆転を同時入力する部分は未再現のため、このSVG全体の追加確認を残す。",
       "status": "additional-verification-required",
@@ -1606,7 +1606,7 @@
       "section": "R012"
     },
     {
-      "file": "ui/40-1440.svg",
+      "file": "ui/finish/40-1440.svg",
       "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
       "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
       "status": "additional-verification-required",
@@ -1621,7 +1621,7 @@
       "section": "R001"
     },
     {
-      "file": "ui/40-480.svg",
+      "file": "ui/finish/40-480.svg",
       "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
       "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
       "status": "additional-verification-required",
@@ -1636,7 +1636,7 @@
       "section": "R002"
     },
     {
-      "file": "ui/40-参照先-1440.svg",
+      "file": "ui/finish/40-参照先-1440.svg",
       "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
       "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
       "status": "additional-verification-required",
@@ -1651,7 +1651,7 @@
       "section": "R003"
     },
     {
-      "file": "ui/40-参照先-480.svg",
+      "file": "ui/finish/40-参照先-480.svg",
       "svgDelta": "同幅の40-1440／480を基準とする。参照先版も描画差0で、別の入力・開閉状態ではない。",
       "currentObservation": "通常両幅の全体を目視。B01〜B03にボタン配置・列幅・未記録日時・末尾案内を記録。保存・削除操作は未確認。",
       "status": "additional-verification-required",

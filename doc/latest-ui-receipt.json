@@ -4694,7 +4694,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-1440.svg",
+      "file": "ui/finish/26-1440.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 1440,
@@ -4704,7 +4704,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-480.svg",
+      "file": "ui/finish/26-480.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 480,
@@ -4714,7 +4714,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-通常-1440.svg",
+      "file": "ui/finish/26-通常-1440.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 1440,
@@ -4724,7 +4724,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-通常-480.svg",
+      "file": "ui/finish/26-通常-480.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 480,
@@ -4734,7 +4734,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-３区分内訳展開-1440.svg",
+      "file": "ui/finish/26-３区分内訳展開-1440.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 1440,
@@ -4744,7 +4744,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/26-３区分内訳展開-480.svg",
+      "file": "ui/finish/26-３区分内訳展開-480.svg",
       "number": "26",
       "route": "/v2/operating-basis",
       "width": 480,
@@ -4754,7 +4754,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/27-参照先-1440.svg",
+      "file": "ui/finish/27-参照先-1440.svg",
       "number": "27",
       "route": "/v2/tax-effects",
       "width": 1440,
@@ -4764,7 +4764,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/27-参照先-480.svg",
+      "file": "ui/finish/27-参照先-480.svg",
       "number": "27",
       "route": "/v2/tax-effects",
       "width": 480,
@@ -4774,7 +4774,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-1440.svg",
+      "file": "ui/finish/28-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4784,7 +4784,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-480.svg",
+      "file": "ui/finish/28-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4794,7 +4794,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-CCRの分子・追加持ち出し・自己投資額を展開-1440.svg",
+      "file": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4804,7 +4804,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-CCRの分子・追加持ち出し・自己投資額を展開-480.svg",
+      "file": "ui/finish/28-CCRの分子・追加持ち出し・自己投資額を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4814,7 +4814,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-ROIの投資総額を展開-1440.svg",
+      "file": "ui/finish/28-ROIの投資総額を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4824,7 +4824,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-ROIの投資総額を展開-480.svg",
+      "file": "ui/finish/28-ROIの投資総額を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4834,7 +4834,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-すべての内訳を展開-1440.svg",
+      "file": "ui/finish/28-すべての内訳を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4844,7 +4844,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-すべての内訳を展開-480.svg",
+      "file": "ui/finish/28-すべての内訳を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4854,7 +4854,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-入力不足・残債と償却明細の参照待ち-1440.svg",
+      "file": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4864,7 +4864,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-入力不足・残債と償却明細の参照待ち-480.svg",
+      "file": "ui/finish/28-入力不足・残債と償却明細の参照待ち-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4874,7 +4874,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-初期自己負担の内訳を展開-1440.svg",
+      "file": "ui/finish/28-初期自己負担の内訳を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4884,7 +4884,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-初期自己負担の内訳を展開-480.svg",
+      "file": "ui/finish/28-初期自己負担の内訳を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4894,7 +4894,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却条件未登録-1440.svg",
+      "file": "ui/finish/28-売却条件未登録-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4904,7 +4904,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却条件未登録-480.svg",
+      "file": "ui/finish/28-売却条件未登録-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4914,7 +4914,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却根拠未算出-1440.svg",
+      "file": "ui/finish/28-売却根拠未算出-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4924,7 +4924,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却根拠未算出-480.svg",
+      "file": "ui/finish/28-売却根拠未算出-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4934,7 +4934,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却結果が試算対象外-1440.svg",
+      "file": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4944,7 +4944,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却結果が試算対象外-480.svg",
+      "file": "ui/finish/28-売却結果が試算対象外-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4954,7 +4954,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却結果更新中-1440.svg",
+      "file": "ui/finish/28-売却結果更新中-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4964,7 +4964,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-売却結果更新中-480.svg",
+      "file": "ui/finish/28-売却結果更新中-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4974,7 +4974,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-登録売却年月の入力エラー-1440.svg",
+      "file": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -4984,7 +4984,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-登録売却年月の入力エラー-480.svg",
+      "file": "ui/finish/28-登録売却年月の入力エラー-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -4994,7 +4994,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-総損益・月次収支0円・比率0パーセント-1440.svg",
+      "file": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5004,7 +5004,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-総損益・月次収支0円・比率0パーセント-480.svg",
+      "file": "ui/finish/28-総損益・月次収支0円・比率0パーセント-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5014,7 +5014,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5024,7 +5024,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/28-計算結果の取得エラー-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5034,7 +5034,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-譲渡所得税の３税目を展開-1440.svg",
+      "file": "ui/finish/28-譲渡所得税の３税目を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5044,7 +5044,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-譲渡所得税の３税目を展開-480.svg",
+      "file": "ui/finish/28-譲渡所得税の３税目を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5054,7 +5054,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-費目別の保有累計を展開-1440.svg",
+      "file": "ui/finish/28-費目別の保有累計を展開-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5064,7 +5064,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-費目別の保有累計を展開-480.svg",
+      "file": "ui/finish/28-費目別の保有累計を展開-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5074,7 +5074,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-通常-1440.svg",
+      "file": "ui/finish/28-通常-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5084,7 +5084,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-通常-480.svg",
+      "file": "ui/finish/28-通常-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5094,7 +5094,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-金額0円・分母0で比率対象外-1440.svg",
+      "file": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5104,7 +5104,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-金額0円・分母0で比率対象外-480.svg",
+      "file": "ui/finish/28-金額0円・分母0で比率対象外-received-2026-12-26-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5114,7 +5114,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-３区分内訳展開-1440.svg",
+      "file": "ui/finish/28-３区分内訳展開-1440.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 1440,
@@ -5124,7 +5124,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/28-３区分内訳展開-480.svg",
+      "file": "ui/finish/28-３区分内訳展開-480.svg",
       "number": "28",
       "route": "/v2/sale-basis",
       "width": 480,
@@ -5134,7 +5134,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-1440.svg",
+      "file": "ui/finish/29-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5144,7 +5144,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-480.svg",
+      "file": "ui/finish/29-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5154,7 +5154,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-その他構造・耐用年数参照-1440.svg",
+      "file": "ui/finish/29-その他構造・耐用年数参照-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5164,7 +5164,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-償却なし・手入力額を保持-1440.svg",
+      "file": "ui/finish/29-償却なし・手入力額を保持-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5174,7 +5174,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-償却手入力・経費要件OFF-1440.svg",
+      "file": "ui/finish/29-償却手入力・経費要件OFF-received-2026-12-26-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5184,7 +5184,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-償却手入力・経費要件OFF-480.svg",
+      "file": "ui/finish/29-償却手入力・経費要件OFF-received-2026-12-26-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5194,7 +5194,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分が1を超える-1440.svg",
+      "file": "ui/finish/29-共有持分が1を超える-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5204,7 +5204,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分が1を超える-480.svg",
+      "file": "ui/finish/29-共有持分が1を超える-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5214,7 +5214,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分と金額の小数入力-1440.svg",
+      "file": "ui/finish/29-共有持分と金額の小数入力-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5224,7 +5224,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分の分子0-1440.svg",
+      "file": "ui/finish/29-共有持分の分子0-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5234,7 +5234,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分の分母0-1440.svg",
+      "file": "ui/finish/29-共有持分の分母0-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5244,7 +5244,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-共有持分の分母0-480.svg",
+      "file": "ui/finish/29-共有持分の分母0-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5254,7 +5254,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-取得年未登録・試算開始年参照-1440.svg",
+      "file": "ui/finish/29-取得年未登録・試算開始年参照-received-2026-12-26-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5264,7 +5264,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-土地の平均単価0円-1440.svg",
+      "file": "ui/finish/29-土地の平均単価0円-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5274,7 +5274,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-建物割合を手入力-1440.svg",
+      "file": "ui/finish/29-建物割合を手入力-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5284,7 +5284,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-建物消費税額0円-1440.svg",
+      "file": "ui/finish/29-建物消費税額0円-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5294,7 +5294,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-日付カレンダー-1440.svg",
+      "file": "ui/finish/29-日付カレンダー-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5304,7 +5304,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-日付カレンダー-480.svg",
+      "file": "ui/finish/29-日付カレンダー-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5314,7 +5314,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-未登録-1440.svg",
+      "file": "ui/finish/29-未登録-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5324,7 +5324,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-構造不足・年間手入力額を使用-1440.svg",
+      "file": "ui/finish/29-構造不足・年間手入力額を使用-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5334,7 +5334,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-構造情報不足・自動償却未算定-1440.svg",
+      "file": "ui/finish/29-構造情報不足・自動償却未算定-received-2026-12-26-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5344,7 +5344,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-登録済み範囲外値を保持-1440.svg",
+      "file": "ui/finish/29-登録済み範囲外値を保持-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5354,7 +5354,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-購入日確定-1440.svg",
+      "file": "ui/finish/29-購入日確定-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5364,7 +5364,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-購入日確定-480.svg",
+      "file": "ui/finish/29-購入日確定-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5374,7 +5374,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-通常-1440.svg",
+      "file": "ui/finish/29-通常-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5384,7 +5384,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-通常-480.svg",
+      "file": "ui/finish/29-通常-480.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 480,
@@ -5394,7 +5394,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/29-金額が負数-1440.svg",
+      "file": "ui/finish/29-金額が負数-1440.svg",
       "number": "29",
       "route": "/v2/depreciation",
       "width": 1440,
@@ -5404,7 +5404,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/30-1440.svg",
+      "file": "ui/finish/30-1440.svg",
       "number": "30",
       "route": "/v2/renewal-costs",
       "width": 1440,
@@ -5414,7 +5414,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/30-480.svg",
+      "file": "ui/finish/30-480.svg",
       "number": "30",
       "route": "/v2/renewal-costs",
       "width": 480,
@@ -5424,7 +5424,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-以前の物件別登録値-1440.svg",
+      "file": "ui/finish/32-以前の物件別登録値-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5434,7 +5434,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-以前の物件別登録値-480.svg",
+      "file": "ui/finish/32-以前の物件別登録値-480.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 480,
@@ -5444,7 +5444,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-会社費用の範囲外値を保持-1440.svg",
+      "file": "ui/finish/32-会社費用の範囲外値を保持-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5454,7 +5454,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-会社費用全項目・月額固定額-1440.svg",
+      "file": "ui/finish/32-会社費用全項目・月額固定額-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5464,7 +5464,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-対象未登録-1440.svg",
+      "file": "ui/finish/32-対象未登録-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5474,7 +5474,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-対象未登録-480.svg",
+      "file": "ui/finish/32-対象未登録-480.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 480,
@@ -5484,7 +5484,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-年額-1440.svg",
+      "file": "ui/finish/32-年額-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5494,7 +5494,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-年額-480.svg",
+      "file": "ui/finish/32-年額-480.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 480,
@@ -5504,7 +5504,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-提供なし-1440.svg",
+      "file": "ui/finish/32-提供なし-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5514,7 +5514,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-提供なし-480.svg",
+      "file": "ui/finish/32-提供なし-480.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 480,
@@ -5524,7 +5524,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-新規受取割合0％-1440.svg",
+      "file": "ui/finish/32-新規受取割合0％-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5534,7 +5534,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-通常-1440.svg",
+      "file": "ui/finish/32-通常-1440.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 1440,
@@ -5544,7 +5544,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/32-通常-480.svg",
+      "file": "ui/finish/32-通常-480.svg",
       "number": "32",
       "route": "/v2/companies/edit",
       "width": 480,
@@ -5554,7 +5554,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-入力エラー-1440.svg",
+      "file": "ui/finish/33-入力エラー-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5564,7 +5564,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-入力エラー-480.svg",
+      "file": "ui/finish/33-入力エラー-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5574,7 +5574,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-削除確認-1440.svg",
+      "file": "ui/finish/33-削除確認-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5584,7 +5584,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-削除確認-480.svg",
+      "file": "ui/finish/33-削除確認-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5594,7 +5594,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-未登録-1440.svg",
+      "file": "ui/finish/33-未登録-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5604,7 +5604,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-未登録-480.svg",
+      "file": "ui/finish/33-未登録-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5614,7 +5614,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-費用の複数期間-1440.svg",
+      "file": "ui/finish/33-費用の複数期間-received-2026-12-26-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5624,7 +5624,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-路線・駅-1440.svg",
+      "file": "ui/finish/33-路線・駅-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5634,7 +5634,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-路線・駅-480.svg",
+      "file": "ui/finish/33-路線・駅-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5644,7 +5644,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-通常-1440.svg",
+      "file": "ui/finish/33-通常-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5654,7 +5654,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-通常-480.svg",
+      "file": "ui/finish/33-通常-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5664,7 +5664,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-関連状態-480-SLp1U.svg",
+      "file": "ui/finish/33-関連状態-480-SLp1U.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5674,7 +5674,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-関連状態-480-xRIiJ.svg",
+      "file": "ui/finish/33-関連状態-480-xRIiJ.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5684,7 +5684,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-関連状態-480.svg",
+      "file": "ui/finish/33-関連状態-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5694,7 +5694,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-駅の並べ替え-1440.svg",
+      "file": "ui/finish/33-駅の並べ替え-1440.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 1440,
@@ -5704,7 +5704,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/33-駅の並べ替え-480.svg",
+      "file": "ui/finish/33-駅の並べ替え-480.svg",
       "number": "33",
       "route": "/v2/settings",
       "width": 480,
@@ -5714,7 +5714,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/40-1440.svg",
+      "file": "ui/finish/40-1440.svg",
       "number": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 1440,
@@ -5724,7 +5724,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/40-480.svg",
+      "file": "ui/finish/40-480.svg",
       "number": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 480,
@@ -5734,7 +5734,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/40-参照先-1440.svg",
+      "file": "ui/finish/40-参照先-1440.svg",
       "number": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 1440,
@@ -5744,7 +5744,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/40-参照先-480.svg",
+      "file": "ui/finish/40-参照先-480.svg",
       "number": "40",
       "route": "/v2/purchase-plan/plans",
       "width": 480,
@@ -5754,7 +5754,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/41-参照先-1440.svg",
+      "file": "ui/finish/41-参照先-1440.svg",
       "number": "41",
       "route": "/v2/purchase-plan/property",
       "width": 1440,
@@ -6855,55 +6855,55 @@
       "number": "26",
       "count": 6,
       "route": "/v2/operating-basis",
-      "primary": "ui/26-通常-1440.svg"
+      "primary": "ui/finish/26-通常-1440.svg"
     },
     {
       "number": "27",
       "count": 2,
       "route": "/v2/tax-effects",
-      "primary": "ui/27-参照先-1440.svg"
+      "primary": "ui/finish/27-参照先-1440.svg"
     },
     {
       "number": "28",
       "count": 36,
       "route": "/v2/sale-basis",
-      "primary": "ui/28-通常-1440.svg"
+      "primary": "ui/finish/28-通常-1440.svg"
     },
     {
       "number": "29",
       "count": 27,
       "route": "/v2/depreciation",
-      "primary": "ui/29-通常-1440.svg"
+      "primary": "ui/finish/29-通常-1440.svg"
     },
     {
       "number": "30",
       "count": 2,
       "route": "/v2/renewal-costs",
-      "primary": "ui/30-1440.svg"
+      "primary": "ui/finish/30-1440.svg"
     },
     {
       "number": "32",
       "count": 13,
       "route": "/v2/companies/edit",
-      "primary": "ui/32-通常-1440.svg"
+      "primary": "ui/finish/32-通常-1440.svg"
     },
     {
       "number": "33",
       "count": 16,
       "route": "/v2/settings",
-      "primary": "ui/33-通常-1440.svg"
+      "primary": "ui/finish/33-通常-1440.svg"
     },
     {
       "number": "40",
       "count": 4,
       "route": "/v2/purchase-plan/plans",
-      "primary": "ui/40-1440.svg"
+      "primary": "ui/finish/40-1440.svg"
     },
     {
       "number": "41",
       "count": 1,
       "route": "/v2/purchase-plan/property",
-      "primary": "ui/41-参照先-1440.svg"
+      "primary": "ui/finish/41-参照先-1440.svg"
     },
     {
       "number": "42",

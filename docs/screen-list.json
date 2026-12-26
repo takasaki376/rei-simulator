@@ -1044,7 +1044,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/26-通常-1440.svg",
+          "file": "ui/finish/26-通常-1440.svg",
           "number": "26",
           "route": "/v2/operating-basis",
           "width": 1440,
@@ -1055,7 +1055,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/26-通常-480.svg",
+          "file": "ui/finish/26-通常-480.svg",
           "number": "26",
           "route": "/v2/operating-basis",
           "width": 480,
@@ -1155,7 +1155,7 @@
       ],
       "newer": [
         {
-          "file": "ui/28-通常-1440.svg",
+          "file": "ui/finish/28-通常-1440.svg",
           "number": "28",
           "route": "/v2/sale-basis",
           "width": 1440,
@@ -1166,7 +1166,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/28-通常-480.svg",
+          "file": "ui/finish/28-通常-480.svg",
           "number": "28",
           "route": "/v2/sale-basis",
           "width": 480,
@@ -1214,7 +1214,7 @@
       ],
       "newer": [
         {
-          "file": "ui/29-通常-1440.svg",
+          "file": "ui/finish/29-通常-1440.svg",
           "number": "29",
           "route": "/v2/depreciation",
           "width": 1440,
@@ -1225,7 +1225,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/29-通常-480.svg",
+          "file": "ui/finish/29-通常-480.svg",
           "number": "29",
           "route": "/v2/depreciation",
           "width": 480,
@@ -1254,7 +1254,7 @@
       ],
       "newer": [
         {
-          "file": "ui/30-1440.svg",
+          "file": "ui/finish/30-1440.svg",
           "screen": "30",
           "route": "/v2/renewal-costs",
           "width": 1440,
@@ -1263,7 +1263,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/30-480.svg",
+          "file": "ui/finish/30-480.svg",
           "screen": "30",
           "route": "/v2/renewal-costs",
           "width": 480,
@@ -1272,9 +1272,9 @@
           "variant": "screen"
         }
       ],
-      "summary": "旧URLは画面02へリダイレクト。更新料入力は02で完結し、専用画面は廃止。",
+      "summary": "旧URLは画面02へ転送。更新料等の入力は画面02へ統一。",
       "scope": "画面02を参照",
-      "note": "専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。",
+      "note": "専用画面は廃止。旧URLは画面02への転送入口だけを維持。",
       "normal": "[src/app/v2/renewal-costs/page.tsx](../src/app/v2/renewal-costs/page.tsx)",
       "preview": "[src/app/v2/renewal-costs/page.tsx](../src/app/v2/renewal-costs/page.tsx)"
     },
@@ -1306,7 +1306,7 @@
       ],
       "newer": [
         {
-          "file": "ui/32-通常-1440.svg",
+          "file": "ui/finish/32-通常-1440.svg",
           "number": "32",
           "route": "/v2/companies/edit",
           "width": 1440,
@@ -1317,7 +1317,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/32-通常-480.svg",
+          "file": "ui/finish/32-通常-480.svg",
           "number": "32",
           "route": "/v2/companies/edit",
           "width": 480,
@@ -1357,7 +1357,7 @@
       ],
       "newer": [
         {
-          "file": "ui/33-通常-1440.svg",
+          "file": "ui/finish/33-通常-1440.svg",
           "number": "33",
           "route": "/v2/settings",
           "width": 1440,
@@ -1368,7 +1368,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/33-通常-480.svg",
+          "file": "ui/finish/33-通常-480.svg",
           "number": "33",
           "route": "/v2/settings",
           "width": 480,
@@ -1382,7 +1382,7 @@
       "summary": "税務入力、費用改定、路線・駅候補など全体設定を表示・更新。",
       "scope": "全物件共通／個人税務",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/common/forms/SharedDataPages.tsx](../src/v2/common/forms/SharedDataPages.tsx)：`CommonDataPage`",
+      "normal": "[src/v2/screens/33-common-settings/CommonSettingsDataPage.tsx](../src/v2/screens/33-common-settings/CommonSettingsDataPage.tsx)：`CommonDataPage`",
       "preview": "[src/v2/screens/33-common-settings/CommonSettingsPage.tsx](../src/v2/screens/33-common-settings/CommonSettingsPage.tsx)"
     },
     {
@@ -1464,7 +1464,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/40-1440.svg",
+          "file": "ui/finish/40-1440.svg",
           "screen": "40",
           "route": "/v2/purchase-plan/plans",
           "width": 1440,
@@ -1473,7 +1473,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/40-480.svg",
+          "file": "ui/finish/40-480.svg",
           "screen": "40",
           "route": "/v2/purchase-plan/plans",
           "width": 480,
