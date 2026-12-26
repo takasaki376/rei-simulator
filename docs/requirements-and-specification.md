@@ -1712,13 +1712,23 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 ## 画面40：購入プラン管理のSVG反映（2026-12-02）
 
-通常/v2/purchase-plan/plansと比較用プレビューは「ui/finish/【1440】40 購入プランの管理.svg」を基に共通のPlanManagement40Frameを使用する。前節の04と同じヘッダ余白、戻るリンク、04/40上段タブを維持し、見出しは原本の「購入プランを管理」と説明文を使用する。本文は上部の新規／現在プラン複製ボタン、保存したプランの５列表（プラン名・物件数・試算期間・更新日・操作）、新規作成・複製カード、物件基本情報の共有についての注意を順に表示する。以前の汎用プラン詳細入力を画面40の本文として表示しない。購入条件の編集先は画面04。
+通常/v2/purchase-plan/plansと比較用プレビューは「ui/finish/【1440】40 購入プランの管理.svg」を基に共通のPlanManagement40Frameを使用する。前節の04と同じヘッダ余白、戻るリンク、04/40上段タブを維持し、見出しは原本の「購入プランを管理」と説明文を使用する。本文は上部の新規／現在プラン複製ボタン、保存したプランの表（2026-12-26に更新日列を落として4列：プラン名・物件数・試算期間・操作）、新規作成・複製カード、物件基本情報の共有についての注意を順に表示する。以前の汎用プラン詳細入力を画面40の本文として表示しない。購入条件の編集先は画面04。
 
-表は選択中のプランに●を付け、既存の名称編集を表の名前欄で維持する。物件数はplan.itemsの件数、試算期間は既存calculateV2PurchaseResultsのstartYear／endYearをそのまま参照する。空プランは—、計算不可のプランは「計算条件を確認」とする。更新日時は保存データに存在しないため通常表示では「未記録」、プレビューの固定日時を流用しない。更新日時の新規記録は未実装で別機能A11。
+表は選択中のプランに●を付け、既存の名称編集を表の名前欄で維持する。物件数はplan.itemsの件数、試算期間は既存calculateV2PurchaseResultsのstartYear／endYearをそのまま参照する。空プランは—、計算不可のプランは「計算条件を確認」とする。更新日時は保存データに存在せず、2026-12-21の決定で更新日の列自体を落とし、更新日時の記録も追加しない（2026-12-26反映）。プレビューの固定日時も表示しない。
 
 新規／複製ボタンは下部のフォームへ移動して名称と開始方法を設定する。この時点では保存しない。「別プランとして保存」で200文字以内・空白のみ不可の名前を確認し、新IDで保存・選択する。空のプランは既存と同じ楽観・items空配列、複製は指定元のplanをそのまま複製する。物件自体や会社条件は変更しない。既存の上限100プランを維持する。「開く」は選択と保存に成功してから04へ遷移する。「削除」は確認後に対象プランを削除し、選択中なら残るプランへ切り替える。最後のプランを消した場合は選択IDと旧形式purchasePlanも除く。既存自動保存、旧形式との同期を利用する。
 
-デスクトップでは新規フォームを２列、狭幅は１列。表は５列を保ち表内横スクロール、長い一覧は表内縦スクロールと固定見出しを使用する。計算式、物件データ、Excel・PDFの出力内容は変更しない。実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、common/styles/v2.css。検証：npm run build、scripts/check-v2-40-design-data.mjs（通常／比較用1440/480px・閲覧非更新・複製内容一致・物件保持・新規・削除・選択・保存再読込）、scripts/check-v2-purchase-plan-tabs.mjs、scripts/check-v2-file-layout.mjs。
+デスクトップでは新規フォームを２列、狭幅は１列。表は4列を保ち表内横スクロール、長い一覧は表内縦スクロールと固定見出しを使用する。計算式、物件データ、Excel・PDFの出力内容は変更しない。実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、common/styles/v2.css。検証：npm run build、scripts/check-v2-40-design-data.mjs（通常／比較用1440/480px・閲覧非更新・複製内容一致・物件保持・新規・削除・選択・保存再読込）、scripts/check-v2-purchase-plan-tabs.mjs、scripts/check-v2-file-layout.mjs。
+
+## 画面40：購入プランを管理（2026-12-26）
+
+通常/v2/purchase-plan/plansと比較用プレビューは共通のPlanManagement40Frameを使う。戻るリンク、タイトル「購入プランを管理」、説明、04/40上段タブ（下段なし）、新規・複製ボタンの順で、上部余白は28px。480pxでは新規と複製を縦に各全幅で配置する。使い方ヘルプは維持する。
+
+保存したプランはプラン名／物件数／試算期間／操作の4列で、選択中には●を付ける。更新日の列は置かず、更新日時の記録も追加しない（2026-12-21本人決定）。プラン名は表内の入力で編集でき、自動保存する（空白のみは保存しない）。物件数はplan.itemsの件数、試算期間は共通calculateV2PurchaseResultsのstartYear／endYearを参照し、空プランは—、計算不可は「計算条件を確認」とする。480pxではプラン名だけが見える広い列幅（396px）の表を表内横スクロールし、スクロールバーは常時表示する。長い一覧は表内縦スクロールと固定見出しを維持する。
+
+新規作成・複製カードはプラン名と開始方法（480px縦積み）、複製対象の説明、「別プランとして保存」を置く。その下に「プランを切り替えても、物件の基本条件は共通です」の帯を表示し、自動保存案内と保存データ操作はその下に維持する。保存・選択・削除・上限100プラン等の既存動作と保存型・計算は変更しない。
+
+実装：src/v2/screens/40-plan-management/PlanManagement40Page.tsx・PlanManagementHeader.tsx、common/styles/v2.css。検証：scripts/check-v2-40-alignment.mjs（通常1440/480・上部余白・480全幅ボタン・4列と更新日なし・480プラン名列と常時スクロール・共通条件帯・名称変更／複製／新規／再読込／削除／切替・閲覧非更新）、scripts/check-v2-40-completion.mjs、scripts/check-v2-40-design-data.mjs。対象SVG4件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。
 
 ## 画面41：購入計画の物件条件（2026-12-02）
 

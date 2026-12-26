@@ -787,7 +787,7 @@
       "number": "40",
       "title": "購入プランを管理",
       "route": "/v2/purchase-plan/plans",
-      "file": "tasks/v2-svg-align-40-plans_new.md",
+      "file": "tasks/finish/v2-svg-align-40-plans_new.md",
       "svgFiles": [
         "ui/40-1440.svg",
         "ui/40-480.svg",
