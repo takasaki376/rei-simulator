@@ -313,6 +313,9 @@
 .rei-v2 .v2-operating26 .v2-detail-table th:nth-child(2){width:13.2%}
 .rei-v2 .v2-operating26 .v2-detail-table td{padding-top:25px;padding-bottom:25px}
 .rei-v2 .v2-operating26-caption{font-size:12px}
+.rei-v2 .v2-operating26 :is(.v2-operating26-costs,.v2-operating26-separate) .v2-note{margin:0 0 16px}
+.rei-v2 .v2-operating26-sim-heading{margin:24px 0 12px}
+.rei-v2 .v2-operating26-separate .v2-detail-table:last-of-type tbody tr:last-child{font-weight:700;background:#edf5ef}
 @media(max-width:700px){.rei-v2 .v2-operating26 .v2-detail-table table{min-width:950px}.rei-v2 .v2-operating26>.v2-grid.three{grid-template-columns:1fr}}
 /* Explicitly opted-in property result pages: two navigation tiers stay together. */
 .rei-v2 .v2-property-result-tabs{position:sticky;top:0;z-index:40;background:#f5f7f5;margin:24px 0;isolation:isolate}

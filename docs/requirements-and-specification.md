@@ -1443,15 +1443,17 @@ Excelコピーはその年の従来のBS６行をpropertyStatementTsv.tsで生�
 
 既存計算、Excel・PDF、保存スキーマは変更しない。実装入口は `src/v2/common/data/DataPages.tsx`、`Companies31DataPage.tsx`、`src/v2/common/styles/v2.css`。検証先は `scripts/check-v2-31-data.mjs`（実データ表示・検索・会社登録と再読込・既存値保持・編集リンク・1440/480px）と `npm run build`。
 
-## 画面26：毎月CF・運営費用の根拠（2026-11-28）
+## 画面26：毎月CF・運営費用の根拠（最終更新：2026-12-26）
 
-`/v2/operating-basis` の通常表示は `OperatingBasis26DataPage.tsx` で `ui/finish/【1440】26 毎月CF・運営費用の根拠.svg` の戻るリンク・見出し・３サマリー・根拠２表を再現する。共通の仮表示と下部の物件選択・再読込は使用しない。狭幅はサマリーを１列、表を横スクロールにする。
+`/v2/operating-basis` の通常表示は `OperatingBasis26DataPage.tsx` を使う。共通MoneyClassificationPanelの3＋2カードと同枠の開閉式内訳を「収支3区分サマリー」白カードにまとめ、使い方ヘルプを維持する。月額3指標の下の「毎月の収支の３区分」枠は残し、試算開始時点の月額目安という対象期間は維持する。狭幅はサマリーを１列、表を表内横スクロールにする。
 
-画面01と同じ calculateV2PropertyResults の選択物件・保存済み予測を参照し、積立前は current.cf、内部積立は flow.repairSaving、積立後は flow.available。独自のCF計算は追加しない。運営費は current.costs の管理費・管理組合修繕積立金・委託費・税理士費用・固定資産税・保険・保証料・その他の８費目を表示し、合計は current.totalCosts を使う。年額欄は開始時点の月額の12倍の年換算目安で、年間実支払や年次PLではない。保険・固定資産税の実支払月、更新料、臨時メンテ費、本業税効果は含まない。経費扱いの修繕積立金は既存 reserveDeductible に従って説明する。委託費の割合は既存 companyMonthlyFee と同じ登録家賃基準で説明し、SVGサンプルの空室反映後家賃基準へ計算を変えない。
+画面01と同じ calculateV2PropertyResults の選択物件・保存済み予測を参照し、積立前は current.cf、内部積立は flow.repairSaving、積立後は flow.available。独自のCF計算は追加しない。運営費は current.costs の管理費・管理組合修繕積立金・委託費・税理士費用・固定資産税・保険・保証料・その他の８費目（0円行も表示）と合計 current.totalCosts を使う。見出し直下の緑説明は「管理組合への支払い・会社費用・保険・税金等。金額は予測込みの月額目安」と現行値の意味に整合させ、確定支払とは改名しない。480pxは費目・月額平均の2列が初期表示。年額欄は開始時点の月額の12倍の年換算目安で、年間実支払や年次PLではない。保険・固定資産税の実支払月、更新料、臨時メンテ費、本業税効果は含まない。経費扱いの修繕積立金は既存 reserveDeductible に従って説明する。委託費の割合は既存 companyMonthlyFee と同じ登録家賃基準で説明し、SVGサンプルの空室反映後家賃基準へ計算を変えない。
 
-別表の元金・利息は画面01と同じ開始年最初の月の既存明細、内部積立は共通 flow、減価償却は current.depreciation の12分の1。金額は途中で丸め直さず表示時に円丸め。端数差の可能性と月額目安の対象を注記する。計算不可は理由と「—」を出し、サンプル金額や別予測で代用しない。読み取り専用で入力欄は追加せず、保存形式・旧画面・Excel・PDFの計算は変更しない。
+「運営費と分ける支払・資金確保」は空室リスク行を先頭に維持し、緑説明で内部積立が支払いとは別の資金確保であること、購入時の一時負担を通常月へ含めないことを示す。別表の元金・利息は画面01と同じ開始年最初の月の既存明細、内部積立は共通 flow、減価償却は current.depreciation の12分の1。同じカード内に「シミュレーション増減（未確定）」の5行表（家賃変動／空室／管理費／修繕積立金／金利変動、月額）を置き、金額は共通moneyRowsのsimulation列を参照する。管理費には管理組合・委託・税理士・保証・その他の概算分を含むため、5行合計は月額3区分のシミュレーション増減合計と一致する。表示先で再計算せず、二重計上しない。480pxはその表だけ横スクロールする。
 
-実装入口は `src/v2/common/data/DataPages.tsx`、`OperatingBasis26DataPage.tsx`、`src/v2/common/styles/v2.css`。検証は `npm run build` と `scripts/check-v2-26-data.mjs`（８費目・合計・元利返済・償却の共通値、家賃丸め、戻るリンク、1440/480px、閲覧で保存しないこと、未対応予測の理由表示）。
+Footerは「保存済みの入力条件に基づく概算です」とし、計算接続を維持する。金額は途中で丸め直さず表示時に円丸め。端数差の可能性と月額目安の対象を注記する。計算不可は理由と「—」を出し、サンプル金額や別予測で代用しない。読み取り専用で入力欄は追加せず、保存形式・旧画面・Excel・PDFの計算は変更しない。
+
+実装入口は `src/v2/common/data/DataPages.tsx`、`OperatingBasis26DataPage.tsx`、`src/v2/common/styles/v2.css`。検証は `bun run build`、`bun run test:node`、`scripts/check-v2-26-alignment.mjs`（通常1440/480、3＋2カード・月額枠・緑説明・8費目保持・5行合計一致・480初期表示2列と表内横スクロール・内訳開閉・保存非変更）と `scripts/check-v2-26-completion.mjs`。対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。
 
 ## 物件結果の２段タブ：共通コンポーネント・12画面（2026-11-28）
 

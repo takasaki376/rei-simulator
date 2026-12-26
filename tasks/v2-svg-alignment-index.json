@@ -622,7 +622,7 @@
       "number": "26",
       "title": "毎月CF・運営費用の根拠",
       "route": "/v2/operating-basis",
-      "file": "tasks/v2-svg-align-26-operating-basis_new.md",
+      "file": "tasks/finish/v2-svg-align-26-operating-basis_new.md",
       "svgFiles": [
         "ui/26-1440.svg",
         "ui/26-480.svg",

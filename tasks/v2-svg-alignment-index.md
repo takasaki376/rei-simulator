@@ -50,7 +50,7 @@
 | 23         | [家賃収入と支出の明細](finish/v2-svg-align-23-income-details_new.md)               | /v2/income-details                                | 6     |
 | 24         | [計算前提・シナリオ設定](finish/v2-svg-align-24-scenario-settings_new.md)          | /v2/scenario-settings                             | 46    |
 | 25         | [NISAとの比較](finish/v2-svg-align-25-nisa_new.md)                                 | /v2/nisa                                          | 6     |
-| 26         | [毎月CF・運営費用の根拠](v2-svg-align-26-operating-basis_new.md)            | /v2/operating-basis                               | 6     |
+| 26         | [毎月CF・運営費用の根拠](finish/v2-svg-align-26-operating-basis_new.md)            | /v2/operating-basis                               | 6     |
 | 27         | [税金の還付・軽減の根拠](v2-svg-align-27-tax-effects_new.md)                | /v2/tax-effects                                   | 2     |
 | 28         | [売却手取り・総損益の根拠](v2-svg-align-28-sale-basis_new.md)               | /v2/sale-basis                                    | 36    |
 | 29         | [土地・建物評価・減価償却](v2-svg-align-29-depreciation_new.md)             | /v2/depreciation                                  | 27    |
