@@ -5752,7 +5752,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/44-1440.svg",
+        "file": "ui/finish/44-1440.svg",
         "screen": "44",
         "route": "/v2/purchase-plan/statements",
         "width": 1440,
@@ -5761,7 +5761,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/44-480.svg",
+        "file": "ui/finish/44-480.svg",
         "screen": "44",
         "route": "/v2/purchase-plan/statements",
         "width": 480,

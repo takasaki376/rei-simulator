@@ -1607,7 +1607,7 @@
       ],
       "newer": [
         {
-          "file": "ui/44-通常-1440.svg",
+          "file": "ui/finish/44-通常-1440.svg",
           "number": "44",
           "route": "/v2/purchase-plan/statements",
           "width": 1440,
@@ -1618,7 +1618,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/44-通常-480.svg",
+          "file": "ui/finish/44-通常-480.svg",
           "number": "44",
           "route": "/v2/purchase-plan/statements",
           "width": 480,

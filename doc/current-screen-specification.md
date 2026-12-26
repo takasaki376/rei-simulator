@@ -1,3 +1,5 @@
+2026-12-26：利用者の画面43・44対応完了の連絡に基づき、画面44のSVG11件をui/finishへ移動。画面43の4件は移動済みのため再移動なし。参照・台帳を同期し、移動先のSHA-256一致を確認。台帳：docs/svg-finish-moves-44-2026-12-26.json。実装・計算・保存・出力に変更はないため、動作仕様・保存辞書の改訂とビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-44-svgs.mjs、check-svg-recheck-records.mjs、check-current-docs.mjs。
+
 2026-12-26：利用者の画面42・43対応完了の連絡に基づき、対象SVG各4件（計8件）をui/finishへ移動。参照と台帳を同期し、8件のSHA-256一致を確認。移動台帳：docs/svg-finish-moves-42-43-2026-12-26.json。実装・計算・保存・出力に変更はなく、新たな画面仕様・データ辞書の改訂やビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-42-43-svgs.mjs、check-v2-42-completion.mjs、check-v2-43-completion.mjs。
 
 # 現在の画面仕様・最新SVGとの差分

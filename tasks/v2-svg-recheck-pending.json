@@ -1666,7 +1666,7 @@
       "section": "R004"
     },
     {
-      "file": "ui/44-算定不可-1440.svg",
+      "file": "ui/finish/44-算定不可-1440.svg",
       "svgDelta": "2031年。サマリー—、指標と各表の算定不可、未取得理由の警告。0円へ置換しない。",
       "currentObservation": "2031年を選択した正常計算の取得。未取得・算定不可は未再現。ソースは結果なしでヘッダーと警告だけ返し、表の枠と算定不可セルを残す構造ではない。",
       "status": "additional-verification-required",
@@ -1688,7 +1688,7 @@
       "section": "R006"
     },
     {
-      "file": "ui/44-通常-1440.svg",
+      "file": "ui/finish/44-通常-1440.svg",
       "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
       "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
       "status": "additional-verification-required",
@@ -1710,7 +1710,7 @@
       "section": "R008"
     },
     {
-      "file": "ui/44-通常-480.svg",
+      "file": "ui/finish/44-通常-480.svg",
       "svgDelta": "通常1440は2026購入初年、480本文は2031通常保有年（上部年は2026のまま）。５カード３区分とBS・PL・CFの表を配置。",
       "currentObservation": "2026年で取得。SVG両幅全体と実画面1440全体を目視。B01〜B05に具体差を記録。480実画面の長い全表の最終目視は未完了。",
       "status": "additional-verification-required",

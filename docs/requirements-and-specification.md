@@ -12,7 +12,7 @@
 
 BSの預金（メンテ積立への振替後）が負数の場合は赤色で表示する。PLの賃貸収入の明細は満室家賃・空室減・更新料・賃貸収入合計を収入表に表示し、分類接頭辞付き明細を必要経費表へ入れない。家賃と空室リスクの分離、通常／一時集計の2行（毎月の運用収支・定期・一時的な収支）は維持する。計算式は変更せず表示所属だけを直す。
 
-CF見出し下に通常の運用収支と購入・売却などの一時的な収支の補足を表示する。コピーボタン文言は対象帯・出力カードとも「Excel用にコピー」とし、出力範囲は表示年・表示区分・折りたたみに関係なく全期間・全物件の既存TSVのまま。実装：src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx、画面04のPlanMoneySummary（hideZeroLines）、src/MultiInvestmentDetailsCopyButton.tsx（label・showNote）、v2.css。検証：scripts/check-v2-44-alignment.mjs（通常1440/480、表示年・年の状態・合計／物件別・0円・物件開閉・コピー内容・共通計算一致・算定不可・閲覧時保存非変更）、check-v2-44-completion.mjs、check-v2-44-layout.mjs、check-v2-43-44-results.mjs。対象SVG11件のui/finish移動は未実施（sparse checkoutでui/除外）。
+CF見出し下に通常の運用収支と購入・売却などの一時的な収支の補足を表示する。コピーボタン文言は対象帯・出力カードとも「Excel用にコピー」とし、出力範囲は表示年・表示区分・折りたたみに関係なく全期間・全物件の既存TSVのまま。実装：src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx、画面04のPlanMoneySummary（hideZeroLines）、src/MultiInvestmentDetailsCopyButton.tsx（label・showNote）、v2.css。検証：scripts/check-v2-44-alignment.mjs（通常1440/480、表示年・年の状態・合計／物件別・0円・物件開閉・コピー内容・共通計算一致・算定不可・閲覧時保存非変更）、check-v2-44-completion.mjs、check-v2-44-layout.mjs、check-v2-43-44-results.mjs。対象SVG11件は2026-12-26にui/finishへ移動済み（移動台帳：docs/svg-finish-moves-44-2026-12-26.json）。
 
 ## 画面43：繰上返済あり・なし比較（最終更新：2026-12-26）
 

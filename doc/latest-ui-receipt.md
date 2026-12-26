@@ -33,7 +33,7 @@ SVG 675件、番号・共通状態の分類 34群。以前の比較記録とハ�
 | 41 | /v2/purchase-plan/property | 1 | [41-参照先-1440.svg](<../ui/finish/41-参照先-1440.svg>) |
 | 42 | /v2/purchase-plan/transfers | 4 | [42-通常-1440.svg](<../ui/finish/42-通常-1440.svg>) |
 | 43 | /v2/purchase-plan/repayment-comparison | 4 | [43-通常-1440.svg](<../ui/finish/43-通常-1440.svg>) |
-| 44 | /v2/purchase-plan/statements | 11 | [44-通常-1440.svg](<../ui/44-通常-1440.svg>) |
+| 44 | /v2/purchase-plan/statements | 11 | [44-通常-1440.svg](<../ui/finish/44-通常-1440.svg>) |
 | 45 | /v2/purchase-plan/contributions | 38 | [45-通常-1440.svg](<../ui/45-通常-1440.svg>) |
 | 46 | /v2/purchase-plan/history | 1 | [46-参照先-1440.svg](<../ui/46-参照先-1440.svg>) |
 | 47 | /v2/export | 1 | [47-参照先-1440.svg](<../ui/47-参照先-1440.svg>) |
