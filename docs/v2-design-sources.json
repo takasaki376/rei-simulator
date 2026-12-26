@@ -5734,7 +5734,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/42-1440.svg",
+        "file": "ui/finish/42-1440.svg",
         "screen": "42",
         "route": "/v2/purchase-plan/transfers",
         "width": 1440,
@@ -5743,7 +5743,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/42-480.svg",
+        "file": "ui/finish/42-480.svg",
         "screen": "42",
         "route": "/v2/purchase-plan/transfers",
         "width": 480,

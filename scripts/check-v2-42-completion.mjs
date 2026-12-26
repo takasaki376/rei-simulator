@@ -5,7 +5,7 @@ const task='tasks/finish/v2-svg-align-42-transfers_new.md';
 assert.ok(fs.existsSync(task),'task moved to finish');
 assert.ok(!fs.existsSync('tasks/v2-svg-align-42-transfers_new.md'),'task no longer at root');
 const body=fs.readFileSync(task,'utf8');
-for(const s of ['- [x] **N01','- [x] **N02','- [x] **N03','実施記録','ui/finish','未実施'])assert.ok(body.includes(s),'task record: '+s);
+for(const s of ['- [x] **N01','- [x] **N02','- [x] **N03','実施記録','ui/finish','移動済み'])assert.ok(body.includes(s),'task record: '+s);
 const index=fs.readFileSync('tasks/v2-svg-alignment-index.md','utf8');
 assert.ok(index.includes('(finish/v2-svg-align-42-transfers_new.md)'),'index points to finish');
 assert.ok(JSON.parse(fs.readFileSync('tasks/v2-svg-alignment-index.json','utf8')).screens?.some?.(x=>x.file==='tasks/finish/v2-svg-align-42-transfers_new.md')??fs.readFileSync('tasks/v2-svg-alignment-index.json','utf8').includes('"file": "tasks/finish/v2-svg-align-42-transfers_new.md"'),'index json points to finish');

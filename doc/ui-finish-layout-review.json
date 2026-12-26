@@ -233,7 +233,7 @@
     {
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
-      "file": "ui/42-通常-1440.svg",
+      "file": "ui/finish/42-通常-1440.svg",
       "status": "not-certified-state-or-detail-incomplete",
       "reason": "初期データは設定なしのためSVG通常の設定あり状態とは未比較。下部操作欄等にも差があるため一致とは判定しない。",
       "reference": "tmp/finish-review/svg-42.png",
@@ -242,7 +242,7 @@
     {
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
-      "file": "ui/43-通常-1440.svg",
+      "file": "ui/finish/43-通常-1440.svg",
       "status": "layout-difference",
       "reason": "年選択がSVGは独立行、通常画面は詳細ナビ内。サマリーの順序・行形式も異なる。",
       "reference": "tmp/finish-review/svg-43.png",
@@ -4929,7 +4929,7 @@
       "reason": "購入売却年月の入力・参照補足、カード間隔、下部の保存データ操作欄の有無が異なる。"
     },
     {
-      "file": "ui/42-1440.svg",
+      "file": "ui/finish/42-1440.svg",
       "sha256": "7f35e9b9d0fe9d6c97420c2dd4149c3b11cf34de4fedc7335a93d254d10c47b6",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
@@ -4937,7 +4937,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/42-480.svg",
+      "file": "ui/finish/42-480.svg",
       "sha256": "bee0c2d08b4a6ec462ee7771ead482fc8e7e1e6655daada1cf68fabf6d6f061b",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
@@ -4945,7 +4945,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/42-通常-1440.svg",
+      "file": "ui/finish/42-通常-1440.svg",
       "sha256": "e5696bfb72608bd850abc18986df4b34f378c17cced347aed7bd29e703facbe7",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
@@ -4953,7 +4953,7 @@
       "reason": "初期データは設定なしのためSVG通常の設定あり状態とは未比較。下部操作欄等にも差があるため一致とは判定しない。"
     },
     {
-      "file": "ui/42-通常-480.svg",
+      "file": "ui/finish/42-通常-480.svg",
       "sha256": "94573d42be91129a28e9a68880be9b6ae5b28418fe470c7ae20440cb21a5780f",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
@@ -4961,7 +4961,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/43-通常-1440.svg",
+      "file": "ui/finish/43-通常-1440.svg",
       "sha256": "6af9077dea4bda0112aa73ebc9cb372512edf8b9fbed25e2a6f6fb23dab079db",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
@@ -4969,7 +4969,7 @@
       "reason": "年選択がSVGは独立行、通常画面は詳細ナビ内。サマリーの順序・行形式も異なる。"
     },
     {
-      "file": "ui/43-通常-480.svg",
+      "file": "ui/finish/43-通常-480.svg",
       "sha256": "7dccfc5379be152029901e12e4f9ed4767591d9307f525e2a70f4e8289887e9a",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
@@ -4977,7 +4977,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/43-３区分内訳展開-1440.svg",
+      "file": "ui/finish/43-３区分内訳展開-1440.svg",
       "sha256": "19c77d88ef9bb5d27427b53c33e34e3b866cfe6c957190aab5bab8b4f53b8f43",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
@@ -4985,7 +4985,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/43-３区分内訳展開-480.svg",
+      "file": "ui/finish/43-３区分内訳展開-480.svg",
       "sha256": "8e593969f99f8cfd08d93b46472e8d67b5c97ea8e2ab903fb602686843a6b313",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",

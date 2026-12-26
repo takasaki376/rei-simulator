@@ -1527,7 +1527,7 @@
       ],
       "newer": [
         {
-          "file": "ui/42-通常-1440.svg",
+          "file": "ui/finish/42-通常-1440.svg",
           "number": "42",
           "route": "/v2/purchase-plan/transfers",
           "width": 1440,
@@ -1538,7 +1538,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/42-通常-480.svg",
+          "file": "ui/finish/42-通常-480.svg",
           "number": "42",
           "route": "/v2/purchase-plan/transfers",
           "width": 480,
@@ -1564,7 +1564,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/43-通常-1440.svg",
+          "file": "ui/finish/43-通常-1440.svg",
           "number": "43",
           "route": "/v2/purchase-plan/repayment-comparison",
           "width": 1440,
@@ -1575,7 +1575,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/43-通常-480.svg",
+          "file": "ui/finish/43-通常-480.svg",
           "number": "43",
           "route": "/v2/purchase-plan/repayment-comparison",
           "width": 480,

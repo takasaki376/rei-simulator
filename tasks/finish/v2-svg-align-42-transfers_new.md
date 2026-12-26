@@ -12,7 +12,7 @@
 
 - URLパス：`/v2/purchase-plan/transfers`（通常モードで検証する）
 - 実装入口：画面一覧と現行ソースで確認する（`src/app/v2/purchase-plan/transfers/page.tsx`）
-- 対象SVG：`ui/42-*.svg` 4件
+- 対象SVG：`ui/finish/42-*.svg` 4件
 - 保存・共有の範囲：購入計画。現行は返済額軽減型。
 - 制約：計算は共通計算の結果を参照し、表示先で再計算しない。計算済み金額を空欄へ戻さない。候補一覧は登録物件を参照し、サンプル物件名を固定しない。
 
@@ -57,4 +57,4 @@
 - 展開状態と他原資の状態は、通常モードで売却手取り（内訳展開含む）・完済後家賃・オーナー追加資金・旧scheduledの各カードと、原資種類の切替（売却↔家賃）で確認した。
 - 仕様書（doc/current-screen-specification.md の画面42行、docs/requirements-and-specification.md の画面42節、doc/README.md）と索引（tasks/v2-svg-alignment-index.md/.json）を更新した。
 - 検証：bun run build 成功、bun run test:node 成功、scripts/check-v2-42-alignment.mjs PASS（通常1440/480・480左右24px・返済額軽減型の説明・候補補足と登録物件候補・薄緑参照欄・欄間余白・480下向き矢印縦積み・内訳右端マークの開閉・追加と保存操作の余白・480内容幅ボタン・自動保存／キャンセル／ヘルプ維持・原資種類切替・金額編集の自動保存・追加削除・再読込・旧scheduled保持・元物件不変・閲覧非更新。証跡 tmp/prepayment42-alignment/、git管理外。スクリーンショット目視済み）、scripts/check-v2-42-completion.mjs、scripts/check-v2-42-design-data.mjs、scripts/check-v2-file-layout.mjs。
-- 対象SVG4件の ui/finish/ 移動は未実施（sparse checkoutで ui/ を除外しているため）。完全ピクセル一致は認定していない。
+- 対象SVG4件は2026-12-26に ui/finish/ へ移動済み。移動元不在・移動先存在・SHA-256一致を確認。完全ピクセル一致は認定していない。

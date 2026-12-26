@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/purchase-plan/transfers`。原本：[通常1440](../../ui/42-通常-1440.svg)／[通常480](../../ui/42-通常-480.svg)。実装：`src/v2/screens/42-prepayment/Prepayment42DataPage.tsx`／`PrepaymentDesignPage.tsx`。３物件・売却手取り１件を分離データで設定し、通常の両幅全体を目視。アプリ変更なし。
+確認日：2026-12-06。URL：`/v2/purchase-plan/transfers`。原本：[通常1440](../../ui/finish/42-通常-1440.svg)／[通常480](../../ui/finish/42-通常-480.svg)。実装：`src/v2/screens/42-prepayment/Prepayment42DataPage.tsx`／`PrepaymentDesignPage.tsx`。３物件・売却手取り１件を分離データで設定し、通常の両幅全体を目視。アプリ変更なし。
 
 ## B01 ヘッダー・返済方式
 - [ ] 対応不要（チェックでこの変更を省略）

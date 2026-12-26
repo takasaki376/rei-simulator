@@ -8,7 +8,7 @@
 
 残債棒は繰上返済なし／ありの2本を残し、比較表は指標／充当なし／充当あり／差・見方の4列・5指標とする。万円表示は小数1桁（千円単位、表示時のみ四捨五入し、-0.0万円は0.0万円）で、計算値・丸め位置は変えない。480は棒グラフに最低幅806px（初期表示はなし1本が見え、ありは横スクロールで確認）、比較表に最低幅860px（初期表示は指標と充当なし付近、指標列は固定）を設定し、ページ全体は横にはみ出させない。
 
-説明は返済額軽減型（翌月から通常返済額が減り毎月CFに反映）を維持し、SVGの期間短縮型の古い説明へ戻さない。末尾は「試算は将来の収益を保証しません。保存済みの入力条件に基づく概算です。」とし、実データ表示と矛盾する未接続文言は置かない。実装：src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx（PlanResultsDataPagesから再export）、画面04のPlanMoneySummary（hideZeroLines）、v2.css。検証：scripts/check-v2-43-alignment.mjs（通常1440/480、表示年切替、内訳開閉と共通計算一致、ナビ遷移、閲覧時保存非変更）、check-v2-43-completion.mjs、check-v2-43-44-results.mjs。対象SVG4件のui/finish移動は未実施（sparse checkoutでui/除外）。
+説明は返済額軽減型（翌月から通常返済額が減り毎月CFに反映）を維持し、SVGの期間短縮型の古い説明へ戻さない。末尾は「試算は将来の収益を保証しません。保存済みの入力条件に基づく概算です。」とし、実データ表示と矛盾する未接続文言は置かない。実装：src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx（PlanResultsDataPagesから再export）、画面04のPlanMoneySummary（hideZeroLines）、v2.css。検証：scripts/check-v2-43-alignment.mjs（通常1440/480、表示年切替、内訳開閉と共通計算一致、ナビ遷移、閲覧時保存非変更）、check-v2-43-completion.mjs、check-v2-43-44-results.mjs。対象SVG4件は2026-12-26にui/finishへ移動済み（移動台帳：docs/svg-finish-moves-42-43-2026-12-26.json）。
 
 ## 画面33：共通設定（最終更新：2026-12-26）
 

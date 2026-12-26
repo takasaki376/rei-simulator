@@ -5764,7 +5764,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/42-1440.svg",
+      "file": "ui/finish/42-1440.svg",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
       "width": 1440,
@@ -5774,7 +5774,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/42-480.svg",
+      "file": "ui/finish/42-480.svg",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
       "width": 480,
@@ -5784,7 +5784,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/42-通常-1440.svg",
+      "file": "ui/finish/42-通常-1440.svg",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
       "width": 1440,
@@ -5794,7 +5794,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/42-通常-480.svg",
+      "file": "ui/finish/42-通常-480.svg",
       "number": "42",
       "route": "/v2/purchase-plan/transfers",
       "width": 480,
@@ -5804,7 +5804,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/43-通常-1440.svg",
+      "file": "ui/finish/43-通常-1440.svg",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
       "width": 1440,
@@ -5814,7 +5814,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/43-通常-480.svg",
+      "file": "ui/finish/43-通常-480.svg",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
       "width": 480,
@@ -5824,7 +5824,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/43-３区分内訳展開-1440.svg",
+      "file": "ui/finish/43-３区分内訳展開-1440.svg",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
       "width": 1440,
@@ -5834,7 +5834,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/43-３区分内訳展開-480.svg",
+      "file": "ui/finish/43-３区分内訳展開-480.svg",
       "number": "43",
       "route": "/v2/purchase-plan/repayment-comparison",
       "width": 480,
@@ -6909,13 +6909,13 @@
       "number": "42",
       "count": 4,
       "route": "/v2/purchase-plan/transfers",
-      "primary": "ui/42-通常-1440.svg"
+      "primary": "ui/finish/42-通常-1440.svg"
     },
     {
       "number": "43",
       "count": 4,
       "route": "/v2/purchase-plan/repayment-comparison",
-      "primary": "ui/43-通常-1440.svg"
+      "primary": "ui/finish/43-通常-1440.svg"
     },
     {
       "number": "44",

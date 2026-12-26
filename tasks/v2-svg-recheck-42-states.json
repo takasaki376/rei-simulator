@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/42-1440.svg",
+      "file": "ui/finish/42-1440.svg",
       "svgDelta": "通常版から返済方式を「返済期間短縮型」へ変更し、末尾の軽減型の説明を省く。",
       "currentObservation": "両幅全体を目視。現行は返済額軽減型のみで、計算済み参照額を表示。B01〜B03の候補補足・開閉マーク・余白差を記録。旧方式への変更指示ではない。",
       "status": "difference-recorded",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "file": "ui/42-480.svg",
+      "file": "ui/finish/42-480.svg",
       "svgDelta": "通常版から返済方式を「返済期間短縮型」へ変更し、末尾の軽減型の説明を省く。",
       "currentObservation": "両幅全体を目視。現行は返済額軽減型のみで、計算済み参照額を表示。B01〜B03の候補補足・開閉マーク・余白差を記録。旧方式への変更指示ではない。",
       "status": "difference-recorded",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "file": "ui/42-通常-1440.svg",
+      "file": "ui/finish/42-通常-1440.svg",
       "svgDelta": "返済額軽減型の通常状態。売却手取り１件、結果は—。",
       "currentObservation": "両幅全体を目視。現行は返済額軽減型のみで、計算済み参照額を表示。B01〜B03の候補補足・開閉マーク・余白差を記録。旧方式への変更指示ではない。",
       "status": "difference-recorded",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "file": "ui/42-通常-480.svg",
+      "file": "ui/finish/42-通常-480.svg",
       "svgDelta": "返済額軽減型の通常状態。売却手取り１件、結果は—。",
       "currentObservation": "両幅全体を目視。現行は返済額軽減型のみで、計算済み参照額を表示。B01〜B03の候補補足・開閉マーク・余白差を記録。旧方式への変更指示ではない。",
       "status": "difference-recorded",

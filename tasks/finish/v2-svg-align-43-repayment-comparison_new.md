@@ -12,7 +12,7 @@
 
 - URLパス：`/v2/purchase-plan/repayment-comparison`（通常モードで検証する）
 - 実装入口：[src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx](../src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx)（`src/app/v2/purchase-plan/repayment-comparison/page.tsx`、PlanResultsDataPagesから再export）
-- 対象SVG：`ui/43-*.svg` 4件
+- 対象SVG：`ui/finish/43-*.svg` 4件
 - 保存・共有の範囲：購入計画。
 - 制約：計算は共通計算の結果を参照し、表示先で再計算しない。2本目の棒の値自体を削除しない。サンプル値との差は修正理由にしない。
 
@@ -61,4 +61,4 @@
 - N04：返済額軽減型の説明を維持し期間短縮型へ戻していない。末尾は「保存済みの入力条件に基づく概算です」に変更し、未接続文言を除去。
 - 仕様書：doc/README.md、doc/current-screen-specification.md（43行を分離）、docs/requirements-and-specification.md（画面43節を新設し旧記述の小数4桁等を修正）、doc/v2-file-organization.mdを再生成。索引md/jsonをfinishへ同期。
 - 検証：bun run build成功、bun run test:node、scripts/check-v2-43-alignment.mjs（通常1440/480、表示年切替、内訳開閉と共通計算一致、ナビ遷移、480の棒・表スクロール、閲覧時保存非変更、証跡tmp/repayment43-alignment/）、check-v2-43-completion.mjs、check-v2-43-44-results.mjs（43部分は通過。44のCF表示で「購入月の初期自己負担」が見つからない失敗は、変更前のHEADでも再現する既存状態で今回の変更とは無関係）、check-v2-file-layout.mjs、check-v2-04-results.mjs。スクリーンショットを目視確認。
-- 未実施：対象SVG4件のui/finish/移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致は認定していない。比較用プレビュー（preview=design）のサンプル表示は通常画面の対象外として未変更。
+- 対象SVG4件は2026-12-26にui/finish/へ移動済み。移動元不在・移動先存在・SHA-256一致を確認。完全ピクセル一致は認定していない。比較用プレビュー（preview=design）のサンプル表示は通常画面の対象外として未変更。

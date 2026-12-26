@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/purchase-plan/repayment-comparison`。原本：[1440](../../ui/43-通常-1440.svg)／[480](../../ui/43-通常-480.svg)。実装：`src/v2/common/purchase-plan/PlanResultsDataPages.tsx`。３物件・繰上返済１件で2037年を選択し両幅全体を目視。４SVGを個別に画像化。アプリ変更なし。
+確認日：2026-12-06。URL：`/v2/purchase-plan/repayment-comparison`。原本：[1440](../../ui/finish/43-通常-1440.svg)／[480](../../ui/finish/43-通常-480.svg)。実装：`src/v2/common/purchase-plan/PlanResultsDataPages.tsx`。３物件・繰上返済１件で2037年を選択し両幅全体を目視。４SVGを個別に画像化。アプリ変更なし。
 
 ## B01 表示年とナビゲーション
 - [ ] 対応不要（チェックでこの変更を省略）

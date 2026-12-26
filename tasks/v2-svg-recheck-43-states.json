@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/43-通常-1440.svg",
+      "file": "ui/finish/43-通常-1440.svg",
       "svgDelta": "通常版。表示年を独立selectにし、その下にナビ・５カードの３区分サマリー・３指標・残債棒・比較表。",
       "currentObservation": "2037年に切替えて通常両幅の全体を目視。表示年のナビ統合、サマリー順序・形式、480棒と表幅の差をB01〜B04へ記録。",
       "status": "difference-recorded",
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "file": "ui/43-通常-480.svg",
+      "file": "ui/finish/43-通常-480.svg",
       "svgDelta": "通常版。表示年を独立selectにし、その下にナビ・５カードの３区分サマリー・３指標・残債棒・比較表。",
       "currentObservation": "2037年に切替えて通常両幅の全体を目視。表示年のナビ統合、サマリー順序・形式、480棒と表幅の差をB01〜B04へ記録。",
       "status": "difference-recorded",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "file": "ui/43-３区分内訳展開-1440.svg",
+      "file": "ui/finish/43-３区分内訳展開-1440.svg",
       "svgDelta": "通常のサマリー内で金額区分／項目／金額（円）の11行表を展開。480は表内横スクロール。",
       "currentObservation": "対象detailsを探す操作はfalse。現行は５行のMoneySummaryのみで独立の費目表・開閉がない。SVG両幅の展開表を目視。",
       "status": "difference-recorded",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "file": "ui/43-３区分内訳展開-480.svg",
+      "file": "ui/finish/43-３区分内訳展開-480.svg",
       "svgDelta": "通常のサマリー内で金額区分／項目／金額（円）の11行表を展開。480は表内横スクロール。",
       "currentObservation": "対象detailsを探す操作はfalse。現行は５行のMoneySummaryのみで独立の費目表・開閉がない。SVG両幅の展開表を目視。",
       "status": "difference-recorded",
