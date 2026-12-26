@@ -516,7 +516,7 @@
       "number": "22",
       "title": "CF キャッシュフロー計算書",
       "route": "/v2/cf",
-      "file": "tasks/v2-svg-align-22-cf_new.md",
+      "file": "tasks/finish/v2-svg-align-22-cf_new.md",
       "svgFiles": [
         "ui/22-1440.svg",
         "ui/22-480.svg",

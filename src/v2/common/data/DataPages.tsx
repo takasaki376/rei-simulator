@@ -12,6 +12,7 @@ import { Companies31DataPage } from "../../screens/31-companies/Companies31DataP
 import { Income23Page } from "../../screens/23-income-details/Income23Page";
 import { Bs20Page } from "../../screens/20-bs/Bs20Page";
 import { Pl21Page } from "../../screens/21-pl/Pl21Page";
+import { Cf22Page } from "../../screens/22-cf/Cf22Page";
 import { Monthly19Page } from "../../screens/19-monthly/Monthly19Page";
 import { Annual18Page } from "../../screens/18-annual/Annual18Page";
 import { History46DataPage } from "../../screens/46-history/History46DataPage";
@@ -19,10 +20,7 @@ import { CompareCashflow35DataPage } from "../../screens/35-cashflow-comparison/
 import { Export47Page } from "../../screens/47-export/Export47Page";
 import { SaleBasis28Page } from "../../screens/28-sale-basis/SaleBasis28Page";
 import { PropertySearchDataPage } from "../comparison/PropertySearchDataPage";
-import {
-  PropertyStatementDataPage,
-  NisaComparisonDataPage,
-} from "../financial/PropertyFinancialDataPages";
+import { NisaComparisonDataPage } from "../financial/PropertyFinancialDataPages";
 import {
   RepaymentComparisonDataPage,
   PlanStatementsDataPage,
@@ -65,10 +63,7 @@ export function DataPages({
     else if (path === "/v2/annual") page = <Annual18Page />;
     else if (path === "/v2/bs") page = <Bs20Page />;
     else if (path === "/v2/pl") page = <Pl21Page />;
-    else if (path === "/v2/cf")
-      page = (
-        <PropertyStatementDataPage kind={path.slice(4) as "bs" | "pl" | "cf"} />
-      );
+    else if (path === "/v2/cf") page = <Cf22Page />;
     else if (path === "/v2/nisa") page = <NisaComparisonDataPage />;
     else if (path === "/v2/compare/financing") page = <CompareFinancing36DataPage />;
     else if (path === "/v2/compare/settings" || path === "/v2/compare")
