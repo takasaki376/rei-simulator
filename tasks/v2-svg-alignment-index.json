@@ -836,7 +836,7 @@
       "number": "44",
       "title": "購入計画の年次・財務明細",
       "route": "/v2/purchase-plan/statements",
-      "file": "tasks/v2-svg-align-44-statements_new.md",
+      "file": "tasks/finish/v2-svg-align-44-statements_new.md",
       "svgFiles": [
         "ui/44-1440.svg",
         "ui/44-480.svg",

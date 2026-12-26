@@ -906,3 +906,39 @@
  .rei-v2 .v2-prepayment-page>.v2-actions{flex-direction:row;flex-wrap:wrap;align-items:center}
  .rei-v2 .v2-prepayment-page>.v2-actions .v2-button{width:auto}
 }
+
+/* 画面44 (2026-12-26): 戻る・5リンクナビ・対象帯・年状態・年次一覧の表内縦スクロール。 */
+.rei-v2 .v2-plan44>.v2-textlink+.v2-page-heading{margin-top:24px}
+.rei-v2 .v2-plan44 .v2-plan44-nav{align-items:center;gap:24px;padding:14px 18px;flex-wrap:nowrap;overflow-x:auto;background:#fff}
+.rei-v2 .v2-plan44 .v2-plan44-nav :is(a,.v2-button){white-space:nowrap;flex:0 0 auto}
+.rei-v2 .v2-plan44 .v2-plan44-filters{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0}
+.rei-v2 .v2-plan44 .v2-plan44-filters .v2-field{display:block;width:100%}
+.rei-v2 .v2-plan44 .v2-plan44-filters select{width:100%}
+.rei-v2 .v2-plan44 .v2-plan-money{margin:24px 0}
+.rei-v2 .v2-plan44 .v2-plan44-target{background:#fff}
+.rei-v2 .v2-plan44 .v2-plan44-target p{flex-basis:100%;margin:0}
+.rei-v2 .v2-plan44 .v2-plan44-target-copy{margin-left:auto}
+.rei-v2 .v2-plan44 .v2-plan44-target-copy .fine-print{display:none}
+.rei-v2 .v2-plan44-state-select{display:none}
+.rei-v2 .v2-plan44 .v2-plan44-states{border:0;border-radius:0;padding:18px;gap:20px;background:#fff}
+.rei-v2 .v2-plan44 .v2-plan44-states button{padding:0;font-size:13px}
+.rei-v2 .v2-plan44 .v2-plan44-states button.active{background:transparent;color:var(--green);font-weight:700}
+.rei-v2 .v2-plan44 .v2-plan44-states button:disabled{opacity:.45;cursor:default}
+.rei-v2 .v2-plan44 .v2-plan44-controls{align-items:center}
+.rei-v2 .v2-plan44 .v2-plan44-controls [data-expanded-properties]{color:var(--muted);font-size:13px}
+.rei-v2 .v2-plan44 .v2-statement-table{border:1px solid #dce5e2;border-radius:6px;overflow:auto}
+.rei-v2 .v2-plan44 .v2-statement-table table{min-width:860px}
+.rei-v2 .v2-plan44 .v2-plan44-annual-table{max-height:420px;overflow:auto}
+.rei-v2 .v2-plan44 .v2-plan44-annual-table table{min-width:1000px}
+.rei-v2 .v2-plan44 .v2-plan44-annual-table thead th{position:sticky;top:0;z-index:1}
+.rei-v2 .v2-plan44 .v2-statement-property>summary{display:block}
+.rei-v2 .v2-plan44 .v2-plan44-property-meta{display:block;margin-top:8px;color:#7b8d86;font-size:13px;font-weight:400}
+.rei-v2 .v2-plan44 .v2-plan44-negative{color:#b52d24}
+.rei-v2 .v2-plan44 .v2-plan44-cf-note{color:#396d60;font-size:13px;line-height:1.8}
+@media(max-width:800px){
+ .rei-v2 .v2-plan44 .v2-plan44-states{display:none}
+ .rei-v2 .v2-plan44-state-select{display:flex;align-items:center;gap:8px;padding:16px 18px;margin:24px 0;background:white;white-space:nowrap}
+ .rei-v2 .v2-plan44-state-select select{max-width:100%;min-width:0;font:inherit;border:0;background:transparent;color:var(--green)}
+ .rei-v2 .v2-plan44 .v2-plan44-filters{grid-template-columns:1fr}
+ .rei-v2 .v2-plan44 .v2-plan44-target-copy{margin-left:0}
+}

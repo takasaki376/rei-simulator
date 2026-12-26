@@ -22,7 +22,7 @@ try{
  for(const [route,id] of [['/v2/purchase-plan/repayment-comparison','43'],['/v2/purchase-plan/statements','44']]){await go(route,id);if(id==='43')await select('表示年',2030);for(const width of [1440,960,480]){await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert.ok(await b.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'overflow '+id+'/'+width);if(id==='43'&&width!==960){const shot=await b.cdp('Page.captureScreenshot',{format:'png'});fs.mkdirSync('tmp/compare43',{recursive:true});fs.writeFileSync(`tmp/compare43/${width}.png`,Buffer.from(shot.data,'base64'));}}}
  await select('表示年',2030);await select('表示区分','PL');
  const labels=await b.evaluate(`Array.from(document.querySelectorAll('[data-plan-results="44"] [data-statement-property] tbody tr')).map(r=>r.dataset.category)`);assert.ok(labels.length);assert.ok(labels.every(t=>t==='PL'));
- await select('表示区分','CF');assert.match(await b.evaluate(`document.querySelector('[data-plan-results="44"]').innerText`),/購入月の初期自己負担/);
+ await select('表示区分','CF');await select('表示年',2027);assert.match(await b.evaluate(`document.querySelector('[data-plan-results="44"]').innerText`),/購入時の初期自己負担/);
  assert.equal(await b.evaluate(`localStorage.getItem('rei-portfolio-v2')`),JSON.stringify(p));
  assert.deepEqual(await b.evaluate('window.__errors'),[]);
  console.log('PASS 43 calculated prepayment difference/graphs; 44 year and BS/PL/CF filters; 3 widths; no storage writes');
