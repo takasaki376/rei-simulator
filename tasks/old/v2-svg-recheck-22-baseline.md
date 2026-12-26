@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/cf`。原本：[1440](../../ui/22-通常-1440.svg)、[480](../../ui/22-通常-480.svg)。実装：`src/v2/common/financial/PropertyFinancialDataPages.tsx`の`PropertyStatementDataPage(kind='cf')`。デザイン専用の`StatementPages.tsx`を通常画面と扱わない。
+確認日：2026-12-06。URL：`/v2/cf`。原本：[1440](../../ui/finish/22-通常-1440.svg)、[480](../../ui/finish/22-通常-480.svg)。実装：`src/v2/common/financial/PropertyFinancialDataPages.tsx`の`PropertyStatementDataPage(kind='cf')`。デザイン専用の`StatementPages.tsx`を通常画面と扱わない。
 
 通常1440／480の全体を目視比較。実画面：[1440](../../tmp/audit22/live-09.png)、[480](../../tmp/audit22/live-10.png)。2027年の分離データによる通常モード。今回計算・出力を変更しない。
 

@@ -5572,7 +5572,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/22-1440.svg",
+        "file": "ui/finish/22-1440.svg",
         "screen": "22",
         "route": "/v2/cf",
         "width": 1440,
@@ -5581,7 +5581,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/22-480.svg",
+        "file": "ui/finish/22-480.svg",
         "screen": "22",
         "route": "/v2/cf",
         "width": 480,

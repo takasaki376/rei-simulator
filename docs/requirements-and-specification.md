@@ -10,7 +10,7 @@
 
 算定不可時も戻るリンク・タブ・説明・3区分の未取得表示・3指標を残し、実際の0円へ置換しない。対象年・状態選択とコピーを無効にし、明細は空欄でエラーを示す。
 
-実装：Cf22Page.tsx、cf22Model.ts、DataPages.tsx、MoneyClassificationPanel.tsx、共通v2.css。計算入口：annualCashFlows／classifiedCashFlows。検証入口：scripts/check-v2-22-alignment.mjs（通常1440/480、共通CF値・住民税分離・税ON/OFFと徴収方法・従来TSV一致・状態と年・開閉・0円・コピー拒否・保存非変更・算定不可）。計算式・丸め順序・保存型・共有範囲は変更しない。対象SVGのui/finish移動は未実施（sparse checkoutのため）。
+実装：Cf22Page.tsx、cf22Model.ts、DataPages.tsx、MoneyClassificationPanel.tsx、共通v2.css。計算入口：annualCashFlows／classifiedCashFlows。検証入口：scripts/check-v2-22-alignment.mjs（通常1440/480、共通CF値・住民税分離・税ON/OFFと徴収方法・従来TSV一致・状態と年・開閉・0円・コピー拒否・保存非変更・算定不可）。計算式・丸め順序・保存型・共有範囲は変更しない。対象SVG12件は2026-12-26の追加指定でui/finishへ保管移動済み。移動による除外・未確認判定の変更や新たな目視一致の認定はない。
 
 ## 画面21：PL（最終更新：2026-12-24）
 

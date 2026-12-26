@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-26",
+  "basis": "Explicit user request after implementation by another AI. Storage-only; existing exclusion/unverified judgments unchanged. No new visual-agreement claim.",
+  "moves": [
+    {
+      "from": "ui/22-1440.svg",
+      "to": "ui/finish/22-1440.svg",
+      "sha256": "b872ff624fcd2c38b5ec04f3e34da5448c60ad9421c9c90b97ab3da999eb8b5e",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-480.svg",
+      "to": "ui/finish/22-480.svg",
+      "sha256": "4b56a82d14922c592345e2d0953f66d914eae3c8c63a7843dc0a200578a96771",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-売却年-1440.svg",
+      "to": "ui/finish/22-売却年-1440.svg",
+      "sha256": "ccc5c73d8a06a475e86776bf8821348e1af17825750b46f288fa53cadb10530a",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-売却後の納税年-1440.svg",
+      "to": "ui/finish/22-売却後の納税年-1440.svg",
+      "sha256": "1862fc27048ff36e2917a816fa3c48efd63b668e90138116b0523e7ec303e2c5",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-積立・取崩し-1440.svg",
+      "to": "ui/finish/22-積立・取崩し-1440.svg",
+      "sha256": "ca70982d349eae15c723f61804105be7d27d445590516fbd6d0c79b35780b24c",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-算定不可-1440.svg",
+      "to": "ui/finish/22-算定不可-1440.svg",
+      "sha256": "4da32615da5d62d670f4f9e575f886402b6626fb0829fee74be34662039941c9",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-購入初年-1440.svg",
+      "to": "ui/finish/22-購入初年-1440.svg",
+      "sha256": "08833330f2df53b6fe91dab2bc2f0c43f91e3aba7b39724ca91b13a9efd6f25b",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-赤字・預金マイナス-1440.svg",
+      "to": "ui/finish/22-赤字・預金マイナス-1440.svg",
+      "sha256": "0d850af392d8e4c042375ba249d07566246c20488885b8f6a66bd5073d7ca866",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-通常-1440.svg",
+      "to": "ui/finish/22-通常-1440.svg",
+      "sha256": "76b3330bdfbe6a4a9a1615bcd06b8643f843eb7f7cc476a86f29ac4722fc06de",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-通常-480.svg",
+      "to": "ui/finish/22-通常-480.svg",
+      "sha256": "af0151a0ade74e959d501afeba01469fe845e1f32b4f85f08a4bd4353e48adfe",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-３区分内訳展開-1440.svg",
+      "to": "ui/finish/22-３区分内訳展開-1440.svg",
+      "sha256": "92790a0c479c8cd9625cc0b0260b693aa06bb109bc64d8a7a97d584265ffd18d",
+      "kind": "storage-only-user-requested"
+    },
+    {
+      "from": "ui/22-３区分内訳展開-480.svg",
+      "to": "ui/finish/22-３区分内訳展開-480.svg",
+      "sha256": "3411057d88a86e4f04892a461627129e76a0a57921d4a298e1ba4aae959924c2",
+      "kind": "storage-only-user-requested"
+    }
+  ]
+}

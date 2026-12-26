@@ -846,7 +846,7 @@
       ],
       "newer": [
         {
-          "file": "ui/22-通常-1440.svg",
+          "file": "ui/finish/22-通常-1440.svg",
           "number": "22",
           "route": "/v2/cf",
           "width": 1440,
@@ -857,7 +857,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/22-通常-480.svg",
+          "file": "ui/finish/22-通常-480.svg",
           "number": "22",
           "route": "/v2/cf",
           "width": 480,
@@ -870,8 +870,8 @@
       ],
       "summary": "実支払月基準の通常収支と購入・売却等の一時収支を表示・コピー。",
       "scope": "物件／選択年",
-      "note": "通常1440/480で開閉5表・年状態・税表示条件を検証。SVGのui/finish移動は未実施。",
-      "normal": "[src/v2/screens/22-cf/Cf22Page.tsx](../src/v2/screens/22-cf/Cf22Page.tsx)：`Cf22Page`",
+      "note": "通常モードの明細配置はSVG展開配置と完全一致ではない。",
+      "normal": "[src/app/v2/cf/page.tsx](../src/app/v2/cf/page.tsx)：`PropertyStatementDataPage`",
       "preview": "[src/app/v2/cf/page.tsx](../src/app/v2/cf/page.tsx)"
     },
     {
