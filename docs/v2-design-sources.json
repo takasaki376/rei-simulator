@@ -5626,7 +5626,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/25-1440.svg",
+        "file": "ui/finish/25-1440.svg",
         "screen": "25",
         "route": "/v2/nisa",
         "width": 1440,
@@ -5635,7 +5635,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/25-480.svg",
+        "file": "ui/finish/25-480.svg",
         "screen": "25",
         "route": "/v2/nisa",
         "width": 480,

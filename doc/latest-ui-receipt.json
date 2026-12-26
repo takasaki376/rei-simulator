@@ -4634,7 +4634,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-1440.svg",
+      "file": "ui/finish/25-1440.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 1440,
@@ -4644,7 +4644,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-480.svg",
+      "file": "ui/finish/25-480.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 480,
@@ -4654,7 +4654,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-通常-1440.svg",
+      "file": "ui/finish/25-通常-1440.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 1440,
@@ -4664,7 +4664,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-通常-480.svg",
+      "file": "ui/finish/25-通常-480.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 480,
@@ -4674,7 +4674,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-３区分内訳展開-1440.svg",
+      "file": "ui/finish/25-３区分内訳展開-1440.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 1440,
@@ -4684,7 +4684,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/25-３区分内訳展開-480.svg",
+      "file": "ui/finish/25-３区分内訳展開-480.svg",
       "number": "25",
       "route": "/v2/nisa",
       "width": 480,
@@ -6849,7 +6849,7 @@
       "number": "25",
       "count": 6,
       "route": "/v2/nisa",
-      "primary": "ui/25-通常-1440.svg"
+      "primary": "ui/finish/25-通常-1440.svg"
     },
     {
       "number": "26",

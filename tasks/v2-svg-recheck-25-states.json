@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/25-1440.svg",
+      "file": "ui/finish/25-1440.svg",
       "svgDelta": "通常新版の収支３区分カード・開閉内訳がない旧版。比較３指標と条件・７行表は同構成。",
       "currentObservation": "両幅の固有箇所を目視。現行には３区分５行・別枠内訳がある。旧版にないことを理由に削除しない。",
       "status": "difference-recorded",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "file": "ui/25-480.svg",
+      "file": "ui/finish/25-480.svg",
       "svgDelta": "通常新版の収支３区分カード・開閉内訳がない旧版。比較３指標と条件・７行表は同構成。",
       "currentObservation": "両幅の固有箇所を目視。現行には３区分５行・別枠内訳がある。旧版にないことを理由に削除しない。",
       "status": "difference-recorded",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "file": "ui/25-通常-1440.svg",
+      "file": "ui/finish/25-通常-1440.svg",
       "svgDelta": "通常版。５枚３区分カード、最終手元資金とNISA評価額の比較。",
       "currentObservation": "両幅の全体をB01〜B05へ記録。５行サマリー、利益ベース指標、10行表、追加グラフdetails。SVGの７行表と比較指標は異なり計算の改名だけでは不可。",
       "status": "difference-recorded",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "file": "ui/25-通常-480.svg",
+      "file": "ui/finish/25-通常-480.svg",
       "svgDelta": "通常版。５枚３区分カード、最終手元資金とNISA評価額の比較。",
       "currentObservation": "両幅の全体をB01〜B05へ記録。５行サマリー、利益ベース指標、10行表、追加グラフdetails。SVGの７行表と比較指標は異なり計算の改名だけでは不可。",
       "status": "difference-recorded",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "file": "ui/25-３区分内訳展開-1440.svg",
+      "file": "ui/finish/25-３区分内訳展開-1440.svg",
       "svgDelta": "同じサマリーカード内で年額11行表を展開。480は表内横スクロール。",
       "currentObservation": "通常details展開を取得、両幅の表を目視。現行は別枠で非0の年額行、購入自己負担等もあり、11固定行ではない。確定費用／リスクの列名をデータ内容を確認せず入れ替えない。",
       "status": "difference-recorded",
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "file": "ui/25-３区分内訳展開-480.svg",
+      "file": "ui/finish/25-３区分内訳展開-480.svg",
       "svgDelta": "同じサマリーカード内で年額11行表を展開。480は表内横スクロール。",
       "currentObservation": "通常details展開を取得、両幅の表を目視。現行は別枠で非0の年額行、購入自己負担等もあり、11固定行ではない。確定費用／リスクの列名をデータ内容を確認せず入れ替えない。",
       "status": "difference-recorded",

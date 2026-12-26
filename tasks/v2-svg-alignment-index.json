@@ -609,12 +609,12 @@
       "route": "/v2/nisa",
       "file": "tasks/finish/v2-svg-align-25-nisa_new.md",
       "svgFiles": [
-        "ui/25-1440.svg",
-        "ui/25-480.svg",
-        "ui/25-通常-1440.svg",
-        "ui/25-通常-480.svg",
-        "ui/25-３区分内訳展開-1440.svg",
-        "ui/25-３区分内訳展開-480.svg"
+        "ui/finish/25-1440.svg",
+        "ui/finish/25-480.svg",
+        "ui/finish/25-通常-1440.svg",
+        "ui/finish/25-通常-480.svg",
+        "ui/finish/25-３区分内訳展開-1440.svg",
+        "ui/finish/25-３区分内訳展開-480.svg"
       ],
       "svgCount": 6
     },

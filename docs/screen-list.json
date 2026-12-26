@@ -1007,7 +1007,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/25-通常-1440.svg",
+          "file": "ui/finish/25-通常-1440.svg",
           "number": "25",
           "route": "/v2/nisa",
           "width": 1440,
@@ -1018,7 +1018,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/25-通常-480.svg",
+          "file": "ui/finish/25-通常-480.svg",
           "number": "25",
           "route": "/v2/nisa",
           "width": 480,

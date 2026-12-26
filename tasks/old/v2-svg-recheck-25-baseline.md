@@ -11,7 +11,7 @@
 
 確認日：2026-12-06。URL：`/v2/nisa`。実装：`src/v2/common/financial/PropertyFinancialDataPages.tsx`のNisaComparisonDataPage。調査のみ、計算変更なし。
 
-- SVG：[通常1440](../../ui/25-通常-1440.svg)、[通常480](../../ui/25-通常-480.svg)の全体を目視。
+- SVG：[通常1440](../../ui/finish/25-通常-1440.svg)、[通常480](../../ui/finish/25-通常-480.svg)の全体を目視。
 - 実画面：[1440](../../tmp/audit25/live-03.png)、[480](../../tmp/audit25/live-04.png)。通常URL、独立データで取得。
 
 ## B01 ヘッダ・３区分

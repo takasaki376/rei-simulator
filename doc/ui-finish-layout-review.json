@@ -143,7 +143,7 @@
     {
       "number": "25",
       "route": "/v2/nisa",
-      "file": "ui/25-通常-1440.svg",
+      "file": "ui/finish/25-通常-1440.svg",
       "status": "layout-difference",
       "reason": "３区分サマリーと、比較条件の入力配置が異なる。",
       "reference": "tmp/finish-review/svg-25.png",
@@ -4025,7 +4025,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/25-1440.svg",
+      "file": "ui/finish/25-1440.svg",
       "sha256": "74bdc810b8400371f277854bf2e6c83675423b1911e2ac3bee19fe26b0be8f23",
       "number": "25",
       "route": "/v2/nisa",
@@ -4033,7 +4033,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/25-480.svg",
+      "file": "ui/finish/25-480.svg",
       "sha256": "d706233490bdcdf85097507aa6893321d80f2bc7d00fad4ac589b38281235274",
       "number": "25",
       "route": "/v2/nisa",
@@ -4041,7 +4041,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/25-通常-1440.svg",
+      "file": "ui/finish/25-通常-1440.svg",
       "sha256": "5875db26aa548e0646e34b31b02fbcac76628a62e340ad62073c3f9d8a88ba1f",
       "number": "25",
       "route": "/v2/nisa",
@@ -4049,7 +4049,7 @@
       "reason": "３区分サマリーと、比較条件の入力配置が異なる。"
     },
     {
-      "file": "ui/25-通常-480.svg",
+      "file": "ui/finish/25-通常-480.svg",
       "sha256": "07cde73e7efe9074bd8bcf812665b7dcb859da5486f8b67856b69ff5e8a9068c",
       "number": "25",
       "route": "/v2/nisa",
@@ -4057,7 +4057,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/25-３区分内訳展開-1440.svg",
+      "file": "ui/finish/25-３区分内訳展開-1440.svg",
       "sha256": "9a9d0d08ee2adf3cd55447f5cc050fdc63289d90fe46e183dae4abbbbe1aeb0f",
       "number": "25",
       "route": "/v2/nisa",
@@ -4065,7 +4065,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/25-３区分内訳展開-480.svg",
+      "file": "ui/finish/25-３区分内訳展開-480.svg",
       "sha256": "2261e2d456666f348739960f5821804145ac69f4f38f2fa7f4d8b7e69fd25ed9",
       "number": "25",
       "route": "/v2/nisa",
