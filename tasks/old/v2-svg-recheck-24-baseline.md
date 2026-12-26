@@ -11,7 +11,7 @@
 
 確認日：2026-12-06。URL：`/v2/scenario-settings`。調査のみ。入力・計算・保存を変更しない。
 
-- SVG：[通常1440](../../ui/24-通常-1440.svg)、[通常480](../../ui/24-通常-480.svg)。両幅の全体を目視。
+- SVG：[通常1440](../../ui/finish/24-通常-1440.svg)、[通常480](../../ui/finish/24-通常-480.svg)。両幅の全体を目視。
 - 実画面：[1440](../../tmp/audit24/live-37.png)、[480](../../tmp/audit24/live-38.png)。通常URL、分離した保存データ、悲観選択。
 - 実装：`src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx`、`Scenario24Frame.tsx`、共通`PeriodFields`。previewのサンプルを通常の実装としない。
 

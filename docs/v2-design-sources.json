@@ -3440,28 +3440,28 @@
               "status": "implemented-and-reviewed"
             },
             {
-              "source": "ui/24-家賃金額指定・終了なし・上限あり-1440.svg",
+              "source": "ui/finish/24-家賃金額指定・終了なし・上限あり-received-2026-12-26-1440.svg",
               "archive": "ui/finish/revisions/24-家賃金額指定・終了なし・上限あり-1440（画面24修正前-826cc946）.svg",
               "previewUrl": "/v2/scenario-settings?schedule=amount",
               "sha256": "826cc946c7872697f74814ac9c0fcfdd946ca0c6380c10a7e147dd14540f5906",
               "status": "implemented-and-reviewed"
             },
             {
-              "source": "ui/24-期間なし-1440.svg",
+              "source": "ui/finish/24-期間なし-received-2026-12-26-1440.svg",
               "archive": "ui/finish/revisions/24-期間なし-1440（画面24修正前-10e36780）.svg",
               "previewUrl": "/v2/scenario-settings?schedule=empty",
               "sha256": "10e36780c00c9b9fdd94b0c9a57eed8774efe2b0544e1482d436fa6bd35e8f53",
               "status": "implemented-and-reviewed"
             },
             {
-              "source": "ui/24-金利の期間重複-1440.svg",
+              "source": "ui/finish/24-金利の期間重複-received-2026-12-26-1440.svg",
               "archive": "ui/finish/revisions/24-金利の期間重複-1440（画面24修正前-29b04ce4）.svg",
               "previewUrl": "/v2/scenario-settings?schedule=rate-error",
               "sha256": "29b04ce485cebe0b23b7869a61727a9abc5133447eb163251df7eddf8ed581fc",
               "status": "implemented-and-reviewed"
             },
             {
-              "source": "ui/24-金利の登録値と複数期間-1440.svg",
+              "source": "ui/finish/24-金利の登録値と複数期間-received-2026-12-26-1440.svg",
               "archive": "ui/finish/revisions/24-金利の登録値と複数期間-1440（画面24修正前-e820bfb6）.svg",
               "previewUrl": "/v2/scenario-settings?schedule=rate-multiple",
               "sha256": "e820bfb69c4e28176dabcf67be6b5312f32fb4462881015a6c9f697909511e08",
@@ -3529,7 +3529,7 @@
       "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E9%80%9A%E5%B8%B8-1440.svg",
       "variants": [
         {
-          "source": "ui/24-予測切替時・保存失敗の表示-1440.svg",
+          "source": "ui/finish/24-予測切替時・保存失敗の表示-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-予測切替時・保存失敗の表示-1440.svg",
           "sha256": "25d6dcbadb6e27692af94ec821346b8d91e990deef8342f979095c44b23a0db0",
           "route": "/v2/scenario-settings",
@@ -3537,7 +3537,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E4%BA%88%E6%B8%AC%E5%88%87%E6%9B%BF%E6%99%82%E3%83%BB%E4%BF%9D%E5%AD%98%E5%A4%B1%E6%95%97%E3%81%AE%E8%A1%A8%E7%A4%BA-1440.svg"
         },
         {
-          "source": "ui/24-予測切替時・保存失敗の表示-480.svg",
+          "source": "ui/finish/24-予測切替時・保存失敗の表示-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-予測切替時・保存失敗の表示-480.svg",
           "sha256": "f2ad4f8626adbfe1c171cc573b986c54c0f097033e0c1be4e6d137de7f8c3a20",
           "route": "/v2/scenario-settings",
@@ -3545,7 +3545,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E4%BA%88%E6%B8%AC%E5%88%87%E6%9B%BF%E6%99%82%E3%83%BB%E4%BF%9D%E5%AD%98%E5%A4%B1%E6%95%97%E3%81%AE%E8%A1%A8%E7%A4%BA-480.svg"
         },
         {
-          "source": "ui/24-入力保存済み・結果未算出-1440.svg",
+          "source": "ui/finish/24-入力保存済み・結果未算出-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-入力保存済み・結果未算出-1440.svg",
           "sha256": "3947b3a0877ccbe99495281d0875fd2fb40cbd5ca672d9dc9efa4e3bc5088126",
           "route": "/v2/scenario-settings",
@@ -3553,7 +3553,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%85%A5%E5%8A%9B%E4%BF%9D%E5%AD%98%E6%B8%88%E3%81%BF%E3%83%BB%E7%B5%90%E6%9E%9C%E6%9C%AA%E7%AE%97%E5%87%BA-1440.svg"
         },
         {
-          "source": "ui/24-入力保存済み・結果未算出-480.svg",
+          "source": "ui/finish/24-入力保存済み・結果未算出-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-入力保存済み・結果未算出-480.svg",
           "sha256": "dd7f78328a0b181c4b7ea10616804566775f52d8a73d1ca1097a9f78055753be",
           "route": "/v2/scenario-settings",
@@ -3561,7 +3561,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%85%A5%E5%8A%9B%E4%BF%9D%E5%AD%98%E6%B8%88%E3%81%BF%E3%83%BB%E7%B5%90%E6%9E%9C%E6%9C%AA%E7%AE%97%E5%87%BA-480.svg"
         },
         {
-          "source": "ui/24-参照情報不足・結果未算出-1440.svg",
+          "source": "ui/finish/24-参照情報不足・結果未算出-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-参照情報不足・結果未算出-1440.svg",
           "sha256": "a625e9c362ccb86b4a9aa71114852ccd3ed232075926900b3e5e0779e2ce50df",
           "route": "/v2/scenario-settings",
@@ -3569,7 +3569,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%8F%82%E7%85%A7%E6%83%85%E5%A0%B1%E4%B8%8D%E8%B6%B3%E3%83%BB%E7%B5%90%E6%9E%9C%E6%9C%AA%E7%AE%97%E5%87%BA-1440.svg"
         },
         {
-          "source": "ui/24-参照情報不足・結果未算出-480.svg",
+          "source": "ui/finish/24-参照情報不足・結果未算出-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-参照情報不足・結果未算出-480.svg",
           "sha256": "d38480caf096838f66fc9c0b995266573b3b88f4ffb7678ddcec4f772221c241",
           "route": "/v2/scenario-settings",
@@ -3577,7 +3577,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%8F%82%E7%85%A7%E6%83%85%E5%A0%B1%E4%B8%8D%E8%B6%B3%E3%83%BB%E7%B5%90%E6%9E%9C%E6%9C%AA%E7%AE%97%E5%87%BA-480.svg"
         },
         {
-          "source": "ui/24-売却年月が試算期間外-1440.svg",
+          "source": "ui/finish/24-売却年月が試算期間外-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-売却年月が試算期間外-1440.svg",
           "sha256": "2907e12c3e9f5972eff27faf4460f027545fec770ecd290c21fff4bf6a535205",
           "route": "/v2/scenario-settings",
@@ -3585,7 +3585,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%81%8C%E8%A9%A6%E7%AE%97%E6%9C%9F%E9%96%93%E5%A4%96-1440.svg"
         },
         {
-          "source": "ui/24-売却年月が試算期間外-480.svg",
+          "source": "ui/finish/24-売却年月が試算期間外-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-売却年月が試算期間外-480.svg",
           "sha256": "e77a7da577eac086b4c7053b163b065e19e8b5af6f2fb9f3366a08aeb5e683cf",
           "route": "/v2/scenario-settings",
@@ -3593,7 +3593,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%81%8C%E8%A9%A6%E7%AE%97%E6%9C%9F%E9%96%93%E5%A4%96-480.svg"
         },
         {
-          "source": "ui/24-売却年月の年・月カレンダー展開-1440.svg",
+          "source": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-売却年月の年・月カレンダー展開-1440.svg",
           "sha256": "dda8c1f4941ba9d5210c292dd985792241b6885aac63b7a872fc94bda78f75f2",
           "route": "/v2/scenario-settings",
@@ -3601,7 +3601,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%81%AE%E5%B9%B4%E3%83%BB%E6%9C%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/24-売却年月の年・月カレンダー展開-480.svg",
+          "source": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-売却年月の年・月カレンダー展開-480.svg",
           "sha256": "7a6208607145980e37f113a095765b3a556ff83f1b6f9a8700da95c95766317e",
           "route": "/v2/scenario-settings",
@@ -3609,7 +3609,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%81%AE%E5%B9%B4%E3%83%BB%E6%9C%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/24-売却年月・諸費用が未登録-1440.svg",
+          "source": "ui/finish/24-売却年月・諸費用が未登録-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-売却年月・諸費用が未登録-1440.svg",
           "sha256": "ba4114b094316790c4c9ac6d3664e04f88eb7ba73186c649eba81b46c8756132",
           "route": "/v2/scenario-settings",
@@ -3617,7 +3617,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%83%BB%E8%AB%B8%E8%B2%BB%E7%94%A8%E3%81%8C%E6%9C%AA%E7%99%BB%E9%8C%B2-1440.svg"
         },
         {
-          "source": "ui/24-売却年月・諸費用が未登録-480.svg",
+          "source": "ui/finish/24-売却年月・諸費用が未登録-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-売却年月・諸費用が未登録-480.svg",
           "sha256": "b2f4d26066454be9e747d227bbcc7d934ffce33cbd8f9fd27fb7613c900e2e4a",
           "route": "/v2/scenario-settings",
@@ -3625,7 +3625,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%83%BB%E8%AB%B8%E8%B2%BB%E7%94%A8%E3%81%8C%E6%9C%AA%E7%99%BB%E9%8C%B2-480.svg"
         },
         {
-          "source": "ui/24-売却年月・諸費用の入力エラー-1440.svg",
+          "source": "ui/finish/24-売却年月・諸費用の入力エラー-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-売却年月・諸費用の入力エラー-1440.svg",
           "sha256": "54a5c4aa19f42e1eb59e72c5f47d0ce9a9fa0514a399173fd50e26093ead98e3",
           "route": "/v2/scenario-settings",
@@ -3633,7 +3633,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%83%BB%E8%AB%B8%E8%B2%BB%E7%94%A8%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-1440.svg"
         },
         {
-          "source": "ui/24-売却年月・諸費用の入力エラー-480.svg",
+          "source": "ui/finish/24-売却年月・諸費用の入力エラー-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-売却年月・諸費用の入力エラー-480.svg",
           "sha256": "7f9171f253462239d6997bc86a36d22c43341b9669677e0fd2b2915b132b2e6e",
           "route": "/v2/scenario-settings",
@@ -3641,7 +3641,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E5%B9%B4%E6%9C%88%E3%83%BB%E8%AB%B8%E8%B2%BB%E7%94%A8%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-480.svg"
         },
         {
-          "source": "ui/24-売却諸費用0万円-1440.svg",
+          "source": "ui/finish/24-売却諸費用0万円-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-売却諸費用0万円-1440.svg",
           "sha256": "ee74af6b72d14093fc85617a1e6e4036fb27f81f34081358bddeea29919162ff",
           "route": "/v2/scenario-settings",
@@ -3649,7 +3649,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%A3%B2%E5%8D%B4%E8%AB%B8%E8%B2%BB%E7%94%A80%E4%B8%87%E5%86%86-1440.svg"
         },
         {
-          "source": "ui/24-売却諸費用0万円-480.svg",
+          "source": "ui/finish/24-売却諸費用0万円-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-売却諸費用0万円-480.svg",
           "sha256": "716e4d5cb230a43cefbc44ab18941bb9e71948b91c510ad7a5e6bba7e8b1ae22",
           "route": "/v2/scenario-settings",
@@ -3689,7 +3689,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%AE%B6%E8%B3%83%E3%81%AE%E9%81%A9%E7%94%A8%E7%B5%90%E6%9E%9C%E3%83%BB%E9%81%A9%E7%94%A8%E6%9C%9F%E9%96%93%E5%A4%96-850.svg"
         },
         {
-          "source": "ui/24-家賃・金利を折りたたみ-1440.svg",
+          "source": "ui/finish/24-家賃・金利を折りたたみ-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-家賃・金利を折りたたみ-1440.svg",
           "sha256": "5c55cf06b34e0cc268093d05b9e7604f2e2c30d58fb6d07be25b668254f9ec4c",
           "route": "/v2/scenario-settings",
@@ -3697,7 +3697,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%AE%B6%E8%B3%83%E3%83%BB%E9%87%91%E5%88%A9%E3%82%92%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF-1440.svg"
         },
         {
-          "source": "ui/24-家賃・金利を折りたたみ-480.svg",
+          "source": "ui/finish/24-家賃・金利を折りたたみ-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-家賃・金利を折りたたみ-480.svg",
           "sha256": "2b0e4800d9d61435cebc1b806249122a93df26e784e560661fe755de31ff8d9b",
           "route": "/v2/scenario-settings",
@@ -3705,7 +3705,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%AE%B6%E8%B3%83%E3%83%BB%E9%87%91%E5%88%A9%E3%82%92%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF-480.svg"
         },
         {
-          "source": "ui/24-家賃金額指定・終了なし・上限あり-1440.svg",
+          "source": "ui/finish/24-家賃金額指定・終了なし・上限あり-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-家賃金額指定・終了なし・上限あり-1440.svg",
           "sha256": "ebed90dafbccc76ef9966f5c97d0b31fb518a08280f619be05b93cd22b662b7d",
           "route": "/v2/scenario-settings",
@@ -3713,7 +3713,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%AE%B6%E8%B3%83%E9%87%91%E9%A1%8D%E6%8C%87%E5%AE%9A%E3%83%BB%E7%B5%82%E4%BA%86%E3%81%AA%E3%81%97%E3%83%BB%E4%B8%8A%E9%99%90%E3%81%82%E3%82%8A-1440.svg"
         },
         {
-          "source": "ui/24-家賃金額指定・終了なし・上限あり-480.svg",
+          "source": "ui/finish/24-家賃金額指定・終了なし・上限あり-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-家賃金額指定・終了なし・上限あり-480.svg",
           "sha256": "1fe94d697ab97bdbc0745bb36513689b3949f63ef747be2bb1b3bbc133dffe3b",
           "route": "/v2/scenario-settings",
@@ -3721,7 +3721,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E5%AE%B6%E8%B3%83%E9%87%91%E9%A1%8D%E6%8C%87%E5%AE%9A%E3%83%BB%E7%B5%82%E4%BA%86%E3%81%AA%E3%81%97%E3%83%BB%E4%B8%8A%E9%99%90%E3%81%82%E3%82%8A-480.svg"
         },
         {
-          "source": "ui/24-期間なし-1440.svg",
+          "source": "ui/finish/24-期間なし-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-期間なし-1440.svg",
           "sha256": "264803300f4e41d162c244526b162a8cac8f8fc02e4e37edf0c81b0dd57d7e1f",
           "route": "/v2/scenario-settings",
@@ -3729,7 +3729,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E6%9C%9F%E9%96%93%E3%81%AA%E3%81%97-1440.svg"
         },
         {
-          "source": "ui/24-期間なし-480.svg",
+          "source": "ui/finish/24-期間なし-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-期間なし-480.svg",
           "sha256": "1a0e69d0ad97588e56a809c9281b91df35ca33c9445667bd9e0eb38bbb1cd959",
           "route": "/v2/scenario-settings",
@@ -3737,7 +3737,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E6%9C%9F%E9%96%93%E3%81%AA%E3%81%97-480.svg"
         },
         {
-          "source": "ui/24-期間入力エラー-480.svg",
+          "source": "ui/finish/24-期間入力エラー-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-期間入力エラー-480.svg",
           "sha256": "c9d9fb418a62b042c0ebf3ba57c270046ef31d103b1857befd8da63c4ad1ce0b",
           "route": "/v2/scenario-settings",
@@ -3745,7 +3745,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E6%9C%9F%E9%96%93%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-480.svg"
         },
         {
-          "source": "ui/24-期間重複・入力エラー-1440.svg",
+          "source": "ui/finish/24-期間重複・入力エラー-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-期間重複・入力エラー-1440.svg",
           "sha256": "788302e4145a7c227b7c946c8958c5e9fa5ee2435ddbebd09e4358dab7e0484e",
           "route": "/v2/scenario-settings",
@@ -3753,7 +3753,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E6%9C%9F%E9%96%93%E9%87%8D%E8%A4%87%E3%83%BB%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-1440.svg"
         },
         {
-          "source": "ui/24-結果を更新中・入力は保存済み-1440.svg",
+          "source": "ui/finish/24-結果を更新中・入力は保存済み-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-結果を更新中・入力は保存済み-1440.svg",
           "sha256": "f1e29a0eca5d2959a280b777c1d1ba67fea47113754cb4f19d5f6824558e3f6b",
           "route": "/v2/scenario-settings",
@@ -3761,7 +3761,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E7%B5%90%E6%9E%9C%E3%82%92%E6%9B%B4%E6%96%B0%E4%B8%AD%E3%83%BB%E5%85%A5%E5%8A%9B%E3%81%AF%E4%BF%9D%E5%AD%98%E6%B8%88%E3%81%BF-1440.svg"
         },
         {
-          "source": "ui/24-結果を更新中・入力は保存済み-480.svg",
+          "source": "ui/finish/24-結果を更新中・入力は保存済み-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-結果を更新中・入力は保存済み-480.svg",
           "sha256": "7e2bd8db5035653decd95b9706e3be4d84176d2b2a60e25b93d0c02d557f986c",
           "route": "/v2/scenario-settings",
@@ -3769,7 +3769,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E7%B5%90%E6%9E%9C%E3%82%92%E6%9B%B4%E6%96%B0%E4%B8%AD%E3%83%BB%E5%85%A5%E5%8A%9B%E3%81%AF%E4%BF%9D%E5%AD%98%E6%B8%88%E3%81%BF-480.svg"
         },
         {
-          "source": "ui/24-編集中の３予測の候補を展開-1440.svg",
+          "source": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-編集中の３予測の候補を展開-1440.svg",
           "sha256": "4349943ef42b67d16e034be7bd7fd6e77a441bf7bc85bb4adfb9c96ba5b99ed4",
           "route": "/v2/scenario-settings",
@@ -3777,7 +3777,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E7%B7%A8%E9%9B%86%E4%B8%AD%E3%81%AE%EF%BC%93%E4%BA%88%E6%B8%AC%E3%81%AE%E5%80%99%E8%A3%9C%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/24-編集中の３予測の候補を展開-480.svg",
+          "source": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-編集中の３予測の候補を展開-480.svg",
           "sha256": "05622bc29b47c6ebd641118d71e6c3fb7d1ed28068168cdf4cf1b7a6bcf2db21",
           "route": "/v2/scenario-settings",
@@ -3785,7 +3785,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E7%B7%A8%E9%9B%86%E4%B8%AD%E3%81%AE%EF%BC%93%E4%BA%88%E6%B8%AC%E3%81%AE%E5%80%99%E8%A3%9C%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/24-自動保存・保存できませんでした-1440.svg",
+          "source": "ui/finish/24-自動保存・保存できませんでした-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-自動保存・保存できませんでした-1440.svg",
           "sha256": "77a8c697a8d2120629362e6450efca7a32a92633da7429f71e102875cfa21c24",
           "route": "/v2/scenario-settings",
@@ -3793,7 +3793,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-1440.svg"
         },
         {
-          "source": "ui/24-自動保存・保存できませんでした-480.svg",
+          "source": "ui/finish/24-自動保存・保存できませんでした-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-自動保存・保存できませんでした-480.svg",
           "sha256": "221228b4b5b5f029246557e532141e9804830bce31a19a27efad5e5ccc8fd650",
           "route": "/v2/scenario-settings",
@@ -3801,7 +3801,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%81%A7%E3%81%97%E3%81%9F-480.svg"
         },
         {
-          "source": "ui/24-自動保存・保存中-1440.svg",
+          "source": "ui/finish/24-自動保存・保存中-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-自動保存・保存中-1440.svg",
           "sha256": "d3f816d5ef1ef9f23dce5e2dcbec5bd2acf3094f48a3572b34bf3a0bbd47ec4d",
           "route": "/v2/scenario-settings",
@@ -3809,7 +3809,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-1440.svg"
         },
         {
-          "source": "ui/24-自動保存・保存中-480.svg",
+          "source": "ui/finish/24-自動保存・保存中-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-自動保存・保存中-480.svg",
           "sha256": "5172ee91ece222f2f49abc305aa9acd72b606570d298196ae4366be56a0685e8",
           "route": "/v2/scenario-settings",
@@ -3817,7 +3817,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E4%BF%9D%E5%AD%98%E4%B8%AD-480.svg"
         },
         {
-          "source": "ui/24-自動保存・別の画面で変更-1440.svg",
+          "source": "ui/finish/24-自動保存・別の画面で変更-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-自動保存・別の画面で変更-1440.svg",
           "sha256": "bf9ac7a5e8e4594abc1a950e3a489a1aa2aab0a6e776fb68d8a7543537eb8fae",
           "route": "/v2/scenario-settings",
@@ -3825,7 +3825,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E5%88%A5%E3%81%AE%E7%94%BB%E9%9D%A2%E3%81%A7%E5%A4%89%E6%9B%B4-1440.svg"
         },
         {
-          "source": "ui/24-自動保存・別の画面で変更-480.svg",
+          "source": "ui/finish/24-自動保存・別の画面で変更-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-自動保存・別の画面で変更-480.svg",
           "sha256": "d7c7673807a882c7cc47152406bb65ace2e2b44e7239b97a16bf1b19c6b88f7d",
           "route": "/v2/scenario-settings",
@@ -3841,7 +3841,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E8%87%AA%E5%8B%95%E4%BF%9D%E5%AD%98%E3%83%BB%E9%80%9A%E5%B8%B8-480.svg"
         },
         {
-          "source": "ui/24-金利の期間重複-1440.svg",
+          "source": "ui/finish/24-金利の期間重複-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-金利の期間重複-1440.svg",
           "sha256": "4765a1ae750c98f0540e22cd9071bb16d24fd07a76c49097607b735514fe9264",
           "route": "/v2/scenario-settings",
@@ -3849,7 +3849,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E9%87%91%E5%88%A9%E3%81%AE%E6%9C%9F%E9%96%93%E9%87%8D%E8%A4%87-1440.svg"
         },
         {
-          "source": "ui/24-金利の登録値と複数期間-1440.svg",
+          "source": "ui/finish/24-金利の登録値と複数期間-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-金利の登録値と複数期間-1440.svg",
           "sha256": "46bd606897eef70473dea9b9bf91b38ec79462e933f2186ec5a13cc1e60d7acf",
           "route": "/v2/scenario-settings",
@@ -3857,7 +3857,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E9%87%91%E5%88%A9%E3%81%AE%E7%99%BB%E9%8C%B2%E5%80%A4%E3%81%A8%E8%A4%87%E6%95%B0%E6%9C%9F%E9%96%93-1440.svg"
         },
         {
-          "source": "ui/24-金利の登録値と複数期間-480.svg",
+          "source": "ui/finish/24-金利の登録値と複数期間-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-金利の登録値と複数期間-480.svg",
           "sha256": "dd4be93eec813b9de330644f5169ccf1f1766d45230930411d5402334a9692ba",
           "route": "/v2/scenario-settings",
@@ -3865,7 +3865,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E9%87%91%E5%88%A9%E3%81%AE%E7%99%BB%E9%8C%B2%E5%80%A4%E3%81%A8%E8%A4%87%E6%95%B0%E6%9C%9F%E9%96%93-480.svg"
         },
         {
-          "source": "ui/24-金利の見直し間隔候補-1440.svg",
+          "source": "ui/finish/24-金利の見直し間隔候補-received-2026-12-26-1440.svg",
           "archive": "ui/finish/24-金利の見直し間隔候補-1440.svg",
           "sha256": "579179088d56a891f3508a23f0e2e0ba47b865678fa3cd228bf0baedd1ceb726",
           "route": "/v2/scenario-settings",
@@ -3873,7 +3873,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E9%87%91%E5%88%A9%E3%81%AE%E8%A6%8B%E7%9B%B4%E3%81%97%E9%96%93%E9%9A%94%E5%80%99%E8%A3%9C-1440.svg"
         },
         {
-          "source": "ui/24-金利の見直し間隔候補-480.svg",
+          "source": "ui/finish/24-金利の見直し間隔候補-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-金利の見直し間隔候補-480.svg",
           "sha256": "78568d9680849d65b8599d2057d8f5d8f70c3c43f0cdeff99a62794b7354221d",
           "route": "/v2/scenario-settings",
@@ -3897,7 +3897,7 @@
           "previewUrl": "/v2/scenario-settings?state=24-%E9%87%91%E5%88%A9%E3%81%AE%E9%81%A9%E7%94%A8%E7%B5%90%E6%9E%9C%E3%83%BB%E9%80%9A%E5%B8%B8-850.svg"
         },
         {
-          "source": "ui/24-金利期間の詳細-480.svg",
+          "source": "ui/finish/24-金利期間の詳細-received-2026-12-26-480.svg",
           "archive": "ui/finish/24-金利期間の詳細-480.svg",
           "sha256": "778f66edf3bc2a0f4a2817d20b9745c5d075d54aa9d0e2780c4dfb613ecc8184",
           "route": "/v2/scenario-settings",
@@ -5608,7 +5608,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/24-1440.svg",
+        "file": "ui/finish/24-1440.svg",
         "screen": "24",
         "route": "/v2/scenario-settings",
         "width": 1440,
@@ -5617,7 +5617,7 @@
         "variant": "screen"
       },
       {
-        "file": "ui/24-480.svg",
+        "file": "ui/finish/24-480.svg",
         "screen": "24",
         "route": "/v2/scenario-settings",
         "width": 480,

@@ -20,7 +20,7 @@ SVG 675件、番号・共通状態の分類 34群。以前の比較記録とハ�
 | 21 | /v2/pl | 12 | [21-通常-1440.svg](<../ui/finish/21-通常-1440.svg>) |
 | 22 | /v2/cf | 12 | [22-通常-1440.svg](<../ui/finish/22-通常-1440.svg>) |
 | 23 | /v2/income-details | 6 | [23-通常-1440.svg](<../ui/finish/23-通常-1440.svg>) |
-| 24 | /v2/scenario-settings | 46 | [24-通常-1440.svg](<../ui/24-通常-1440.svg>) |
+| 24 | /v2/scenario-settings | 46 | [24-通常-1440.svg](<../ui/finish/24-通常-1440.svg>) |
 | 25 | /v2/nisa | 6 | [25-通常-1440.svg](<../ui/25-通常-1440.svg>) |
 | 26 | /v2/operating-basis | 6 | [26-通常-1440.svg](<../ui/26-通常-1440.svg>) |
 | 27 | /v2/tax-effects | 2 | [27-参照先-1440.svg](<../ui/27-参照先-1440.svg>) |

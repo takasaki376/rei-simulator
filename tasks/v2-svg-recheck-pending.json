@@ -1089,7 +1089,7 @@
       "section": "R006"
     },
     {
-      "file": "ui/24-売却年月の年・月カレンダー展開-1440.svg",
+      "file": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-1440.svg",
       "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
       "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
       "status": "additional-verification-required",
@@ -1114,7 +1114,7 @@
       "section": "R011"
     },
     {
-      "file": "ui/24-売却年月の年・月カレンダー展開-480.svg",
+      "file": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-480.svg",
       "svgDelta": "売却年月2032/09の下へ年selectと３列×４行の月ボタンをインライン表示。",
       "currentObservation": "現行はnative month欄。カレンダーボタンへのクリックを試行したがnative popupの画像取得は未確認。React内に年・12月ボタンのパネルはない。",
       "status": "additional-verification-required",
@@ -1139,7 +1139,7 @@
       "section": "R012"
     },
     {
-      "file": "ui/24-編集中の３予測の候補を展開-1440.svg",
+      "file": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-1440.svg",
       "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
       "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
       "status": "additional-verification-required",
@@ -1166,7 +1166,7 @@
       "section": "R029"
     },
     {
-      "file": "ui/24-編集中の３予測の候補を展開-480.svg",
+      "file": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-480.svg",
       "svgDelta": "編集中の予測selectを開き、楽観／標準／悲観の３候補と悲観の選択印。多くの通常以外のSVGは上段タブと物件操作・下段タブも省いている。局所状態の変更と混同して現行ナビを削除しない。",
       "currentObservation": "native selectのクリックを試行。標準はdisabledで保存方式待ちの文言。native候補popupの撮影は未確認。",
       "status": "additional-verification-required",

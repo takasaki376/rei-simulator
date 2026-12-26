@@ -970,7 +970,7 @@
       ],
       "newer": [
         {
-          "file": "ui/24-通常-1440.svg",
+          "file": "ui/finish/24-通常-1440.svg",
           "number": "24",
           "route": "/v2/scenario-settings",
           "width": 1440,
@@ -981,7 +981,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/24-通常-480.svg",
+          "file": "ui/finish/24-通常-480.svg",
           "number": "24",
           "route": "/v2/scenario-settings",
           "width": 480,

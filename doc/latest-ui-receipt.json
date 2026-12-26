@@ -4174,7 +4174,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-1440.svg",
+      "file": "ui/finish/24-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4184,7 +4184,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-480.svg",
+      "file": "ui/finish/24-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4194,7 +4194,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-予測切替時・保存失敗の表示-1440.svg",
+      "file": "ui/finish/24-予測切替時・保存失敗の表示-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4204,7 +4204,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-予測切替時・保存失敗の表示-480.svg",
+      "file": "ui/finish/24-予測切替時・保存失敗の表示-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4214,7 +4214,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-入力保存済み・結果未算出-1440.svg",
+      "file": "ui/finish/24-入力保存済み・結果未算出-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4224,7 +4224,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-入力保存済み・結果未算出-480.svg",
+      "file": "ui/finish/24-入力保存済み・結果未算出-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4234,7 +4234,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-参照情報不足・結果未算出-1440.svg",
+      "file": "ui/finish/24-参照情報不足・結果未算出-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4244,7 +4244,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-参照情報不足・結果未算出-480.svg",
+      "file": "ui/finish/24-参照情報不足・結果未算出-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4254,7 +4254,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月が試算期間外-1440.svg",
+      "file": "ui/finish/24-売却年月が試算期間外-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4264,7 +4264,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月が試算期間外-480.svg",
+      "file": "ui/finish/24-売却年月が試算期間外-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4274,7 +4274,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月の年・月カレンダー展開-1440.svg",
+      "file": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4284,7 +4284,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月の年・月カレンダー展開-480.svg",
+      "file": "ui/finish/24-売却年月の年・月カレンダー展開-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4294,7 +4294,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月・諸費用が未登録-1440.svg",
+      "file": "ui/finish/24-売却年月・諸費用が未登録-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4304,7 +4304,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月・諸費用が未登録-480.svg",
+      "file": "ui/finish/24-売却年月・諸費用が未登録-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4314,7 +4314,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月・諸費用の入力エラー-1440.svg",
+      "file": "ui/finish/24-売却年月・諸費用の入力エラー-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4324,7 +4324,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却年月・諸費用の入力エラー-480.svg",
+      "file": "ui/finish/24-売却年月・諸費用の入力エラー-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4334,7 +4334,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却諸費用0万円-1440.svg",
+      "file": "ui/finish/24-売却諸費用0万円-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4344,7 +4344,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-売却諸費用0万円-480.svg",
+      "file": "ui/finish/24-売却諸費用0万円-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4354,7 +4354,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-家賃・金利を折りたたみ-1440.svg",
+      "file": "ui/finish/24-家賃・金利を折りたたみ-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4364,7 +4364,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-家賃・金利を折りたたみ-480.svg",
+      "file": "ui/finish/24-家賃・金利を折りたたみ-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4374,7 +4374,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-家賃金額指定・終了なし・上限あり-1440.svg",
+      "file": "ui/finish/24-家賃金額指定・終了なし・上限あり-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4384,7 +4384,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-家賃金額指定・終了なし・上限あり-480.svg",
+      "file": "ui/finish/24-家賃金額指定・終了なし・上限あり-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4394,7 +4394,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-期間なし-1440.svg",
+      "file": "ui/finish/24-期間なし-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4404,7 +4404,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-期間なし-480.svg",
+      "file": "ui/finish/24-期間なし-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4414,7 +4414,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-期間入力エラー-480.svg",
+      "file": "ui/finish/24-期間入力エラー-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4424,7 +4424,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-期間重複・入力エラー-1440.svg",
+      "file": "ui/finish/24-期間重複・入力エラー-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4434,7 +4434,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-結果を更新中・入力は保存済み-1440.svg",
+      "file": "ui/finish/24-結果を更新中・入力は保存済み-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4444,7 +4444,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-結果を更新中・入力は保存済み-480.svg",
+      "file": "ui/finish/24-結果を更新中・入力は保存済み-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4454,7 +4454,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-編集中の３予測の候補を展開-1440.svg",
+      "file": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4464,7 +4464,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-編集中の３予測の候補を展開-480.svg",
+      "file": "ui/finish/24-編集中の３予測の候補を展開-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4474,7 +4474,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・保存できませんでした-1440.svg",
+      "file": "ui/finish/24-自動保存・保存できませんでした-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4484,7 +4484,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・保存できませんでした-480.svg",
+      "file": "ui/finish/24-自動保存・保存できませんでした-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4494,7 +4494,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・保存中-1440.svg",
+      "file": "ui/finish/24-自動保存・保存中-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4504,7 +4504,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・保存中-480.svg",
+      "file": "ui/finish/24-自動保存・保存中-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4514,7 +4514,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・別の画面で変更-1440.svg",
+      "file": "ui/finish/24-自動保存・別の画面で変更-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4524,7 +4524,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-自動保存・別の画面で変更-480.svg",
+      "file": "ui/finish/24-自動保存・別の画面で変更-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4534,7 +4534,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-通常-1440.svg",
+      "file": "ui/finish/24-通常-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4544,7 +4544,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-通常-480.svg",
+      "file": "ui/finish/24-通常-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4554,7 +4554,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利の期間重複-1440.svg",
+      "file": "ui/finish/24-金利の期間重複-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4564,7 +4564,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利の登録値と複数期間-1440.svg",
+      "file": "ui/finish/24-金利の登録値と複数期間-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4574,7 +4574,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利の登録値と複数期間-480.svg",
+      "file": "ui/finish/24-金利の登録値と複数期間-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4584,7 +4584,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利の見直し間隔候補-1440.svg",
+      "file": "ui/finish/24-金利の見直し間隔候補-received-2026-12-26-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4594,7 +4594,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利の見直し間隔候補-480.svg",
+      "file": "ui/finish/24-金利の見直し間隔候補-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4604,7 +4604,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-金利期間の詳細-480.svg",
+      "file": "ui/finish/24-金利期間の詳細-received-2026-12-26-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -4614,7 +4614,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-３区分内訳展開-1440.svg",
+      "file": "ui/finish/24-３区分内訳展開-1440.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 1440,
@@ -4624,7 +4624,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/24-３区分内訳展開-480.svg",
+      "file": "ui/finish/24-３区分内訳展開-480.svg",
       "number": "24",
       "route": "/v2/scenario-settings",
       "width": 480,
@@ -6843,7 +6843,7 @@
       "number": "24",
       "count": 46,
       "route": "/v2/scenario-settings",
-      "primary": "ui/24-通常-1440.svg"
+      "primary": "ui/finish/24-通常-1440.svg"
     },
     {
       "number": "25",
