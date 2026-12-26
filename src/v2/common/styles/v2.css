@@ -782,3 +782,9 @@
 
 .rei-v2 .v2-bs20-scrollbar{display:none}
 @media(max-width:800px){.rei-v2 .v2-bs20-scrollbar{display:block;appearance:none;width:100%;height:7px;padding:0;border:0;border-radius:0;margin:16px 0;background:#f3f6f4;cursor:pointer}.rei-v2 .v2-bs20-scrollbar::-webkit-slider-thumb{appearance:none;width:40%;height:7px;border:0;border-radius:0;background:#b8cbc0}.rei-v2 .v2-bs20-scrollbar::-moz-range-thumb{width:40%;height:7px;border:0;border-radius:0;background:#b8cbc0}}
+
+/* Screen 23 alignment: 24px side margin, wrapping classification cells, section rows. */
+.rei-v2 .v2-income23{margin-inline:-8px}
+.rei-v2 .v2-income23-scroll tbody td:first-child,.rei-v2 .v2-income23-scroll tbody th:nth-child(2){white-space:normal;overflow-wrap:anywhere}
+.rei-v2 .v2-income23-scroll tr.v2-income23-section th{background:#eef4f0;color:var(--green);font-weight:700;padding:12px;white-space:normal}
+@media(max-width:800px){.rei-v2 .v2-income23{margin-inline:8px}.rei-v2 .v2-income23-copy{width:100%}}
