@@ -803,3 +803,27 @@
 .rei-v2 .v2-schedule-actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
 .rei-v2 .v2-scenario24-compare .v2-badge{margin-left:8px}
 @media(max-width:700px){.rei-v2 .v2-scenario24{padding:0}.rei-v2 .v2-scenario24-edit{width:100%}.rei-v2 .v2-schedule-actions{flex-direction:column}.rei-v2 .v2-schedule-actions .v2-button{width:100%}}
+
+/* 画面29 (2026-12-26): 24px side margin, land panel error, readonly light green, toggles. */
+.rei-v2 .v2-depreciation29{margin-inline:-8px}
+.rei-v2 .v2-depreciation29>.v2-page-heading{margin-top:24px}
+.rei-v2 .v2-depreciation29 .v2-card{margin-bottom:24px}
+.rei-v2 .v2-depreciation29 .v2-card p{font-size:13px;line-height:1.8}
+.rei-v2 .v2-land-scope{margin:0 0 4px}
+.rei-v2 .v2-land-editor .v2-field>small{font-size:12px;line-height:1.7}
+.rei-v2 .v2-land-panel-error{border:1px solid #b82b23;background:#fff7f5}
+.rei-v2 .v2-land-share-error{color:#b52d24;font-weight:700;font-size:13px;line-height:1.7;margin:10px 0 0}
+.rei-v2 .v2-land-editor .v2-input-wrap.readonly,.rei-v2 .v2-depreciation29 .v2-input-wrap.readonly{background:#eef6f1}
+.rei-v2 .v2-depreciation29-toggle{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;padding:0;cursor:pointer;text-align:left;color:inherit}
+.rei-v2 .v2-depreciation29-toggle h2{margin:0}
+.rei-v2 .v2-depreciation29-toggle span{color:var(--muted);font-size:13px}
+.rei-v2 .v2-depreciation29-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 12px}
+.rei-v2 .v2-depreciation29-footnote{font-size:12px;line-height:1.8}
+@media(max-width:1100px){.rei-v2 .v2-depreciation29{margin-inline:0}}
+@media(max-width:800px){
+ .rei-v2 .v2-depreciation29 .v2-page-heading h1{font-size:28px}
+ .rei-v2 .v2-depreciation29-edit-link{width:100%}
+ .rei-v2 .v2-depreciation29-actions{flex-direction:column}
+ .rei-v2 .v2-depreciation29-actions .v2-button{width:100%}
+}
+@media(max-width:640px){.rei-v2 .v2-depreciation29{margin-inline:8px}}

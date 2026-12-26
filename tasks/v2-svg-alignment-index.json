@@ -693,7 +693,7 @@
       "number": "29",
       "title": "土地・建物評価・減価償却",
       "route": "/v2/depreciation",
-      "file": "tasks/v2-svg-align-29-depreciation_new.md",
+      "file": "tasks/finish/v2-svg-align-29-depreciation_new.md",
       "svgFiles": [
         "ui/29-1440.svg",
         "ui/29-480.svg",

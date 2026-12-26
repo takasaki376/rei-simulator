@@ -20,8 +20,8 @@ try{
  await b.wait(`JSON.parse(localStorage.getItem('rei-portfolio-v2')).properties[0].facts.buildingRatio===60`,'ratio save');
  await choose('償却費の指定方法','manual');await fill('年間減価償却費','720000.25');await b.wait(`JSON.parse(localStorage.getItem('rei-portfolio-v2')).properties[0].facts.depreciation===720000.25`,'manual depreciation save');
  await choose('償却費の指定方法','none');assert.equal(await value('初年度の償却額'),'0');
- await choose('償却費の指定方法','manual');assert.equal(await value('年間減価償却費'),'720000.25');
- await go('conditions');assert.equal(await value('建物割合'),'60');await go('depreciation');assert.equal(await value('年間減価償却費'),'720000.25');
+ await choose('償却費の指定方法','manual');assert.equal(await value('年間減価償却費'),'720,000.25');
+ await go('conditions');assert.equal(await value('建物割合'),'60');await go('depreciation');assert.equal(await value('年間減価償却費'),'720,000.25');
  for(const width of [1440,480]){await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert.ok(await b.evaluate('document.documentElement.scrollWidth<=innerWidth+1'));}
  console.log('PASS: 29 shared first-acquisition-year depreciation, building allocation, mode retention, save/reload, 02 synchronization, 1440/480');
 }finally{b.close();}

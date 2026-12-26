@@ -46,7 +46,7 @@ try{
  await go();await select('建物割合の指定方法','manual');await b.wait(`!!document.querySelector('[data-saved-path="facts.buildingRatio"]')`,'manual ratio field');await type('建物割合','62.5');await b.wait(`document.querySelector('[data-saved-path="facts.buildingRatio"]').value==='62.5'`,'manual ratio');
  await go({landShareNumerator:101});assert.match(await body(),/共有持分は1以下/);
  await go({constructionMonth:undefined,structure:undefined,groundFloors:undefined,grossFloorArea:undefined});assert.equal(await val('建築年（月未登録）'),'2008');assert.match(await val('判定された比較区分'),/未判定/);
- await go({landShareNumerator:3.5,landShareDenominator:100.5,landUnitPrice:800000.25,buildingConsumptionTax:50000.5});assert.equal(await val('共有持分（分子）'),'3.5');assert.equal(await val('土地の平均単価'),'800000.25');
+ await go({landShareNumerator:3.5,landShareDenominator:100.5,landUnitPrice:800000.25,buildingConsumptionTax:50000.5});assert.equal(await val('共有持分（分子）'),'3.5');assert.equal(await val('土地の平均単価'),'800,000.25');
  await go({buildingConsumptionTax:0,landUnitPrice:0});assert.equal(await val('土地の平均単価'),'0');assert.equal(await val('建物の消費税額（地方消費税を含む）'),'0');
  await go({insuranceBilling:{amount:1000000001.25,period:'multiYear',years:5}});assert.equal(await val('保険料'),'1000000001.25');assert.match(await body(),/登録済みの範囲外値/);
  await go({landUnitPrice:9999999999999999});assert.match(await body(),/登録済みの範囲外値/);
