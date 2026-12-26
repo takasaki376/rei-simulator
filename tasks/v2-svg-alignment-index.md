@@ -56,7 +56,7 @@
 | 29         | [土地・建物評価・減価償却](finish/v2-svg-align-29-depreciation_new.md)             | /v2/depreciation                                  | 27    |
 | 30         | [更新料・更新関連費用](finish/v2-svg-align-30-renewal-costs_new.md)         | /v2/renewal-costs → 02（廃止対応完了・SVGは履歴保持） | 2     |
 | 32         | [管理会社の費用・保証条件](finish/v2-svg-align-32-edit_new.md)                     | /v2/companies/edit                                | 13    |
-| 33         | [共通設定](v2-svg-align-33-settings_new.md)                                 | /v2/settings                                      | 16    |
+| 33         | [共通設定](finish/v2-svg-align-33-settings_new.md)                                 | /v2/settings                                      | 16    |
 | 40         | [購入プランを管理](v2-svg-align-40-plans_new.md)                            | /v2/purchase-plan/plans                           | 4     |
 | 41         | [購入計画の物件条件](v2-svg-align-41-property_new.md)                       | /v2/purchase-plan/property                        | 1     |
 | 42         | [繰上返済・物件間の資金充当](v2-svg-align-42-transfers_new.md)              | /v2/purchase-plan/transfers                       | 4     |

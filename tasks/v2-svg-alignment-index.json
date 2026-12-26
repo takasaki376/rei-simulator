@@ -762,7 +762,7 @@
       "number": "33",
       "title": "共通設定",
       "route": "/v2/settings",
-      "file": "tasks/v2-svg-align-33-settings_new.md",
+      "file": "tasks/finish/v2-svg-align-33-settings_new.md",
       "svgFiles": [
         "ui/33-入力エラー-1440.svg",
         "ui/33-入力エラー-480.svg",

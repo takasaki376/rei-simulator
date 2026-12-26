@@ -854,3 +854,21 @@
  .rei-v2 .v2-company32-actions .v2-button{width:100%}
 }
 @media(max-width:640px){.rei-v2 .v2-company32{margin-inline:8px}}
+/* 画面33 共通設定 */
+.rei-v2 .v2-settings33-tabs{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+.rei-v2 .v2-settings33-tabs [aria-selected="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.rei-v2 .v2-settings33 .v2-tax-row .v2-field>span{position:static;width:auto;height:auto;clip-path:none}
+.rei-v2 .v2-settings33 label:has(> .v2-input-wrap.readonly input[aria-label="寄附金控除（住民税）"]) .v2-input-wrap{background:#f4f7f5}
+.rei-v2 .v2-railway-card{background:#fff}
+.rei-v2 .v2-railway-settings .v2-actions{align-items:end;flex-wrap:wrap}
+.rei-v2 .v2-railway-settings .v2-actions .v2-field{flex:1 1 240px}
+@media(max-width:640px){
+ .rei-v2 .v2-settings33{margin-inline:8px}
+ .rei-v2 .v2-settings33-tabs .v2-button{flex:1 1 100%}
+ .rei-v2 .v2-railway-table thead{display:none}
+ .rei-v2 .v2-railway-table,.rei-v2 .v2-railway-table tbody,.rei-v2 .v2-railway-table tr{display:block;width:100%}
+ .rei-v2 .v2-railway-table tr{padding:12px 0;border-bottom:1px solid var(--line)}
+ .rei-v2 .v2-railway-table td{display:flex;flex-direction:column;gap:6px;border:0;padding:6px 0;white-space:normal}
+ .rei-v2 .v2-railway-table td::before{content:attr(data-label);color:var(--muted);font-weight:700;font-size:12px}
+ .rei-v2 .v2-railway-table td .v2-button{width:100%}
+}
