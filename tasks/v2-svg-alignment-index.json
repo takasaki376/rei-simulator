@@ -607,7 +607,7 @@
       "number": "25",
       "title": "NISAとの比較",
       "route": "/v2/nisa",
-      "file": "tasks/v2-svg-align-25-nisa_new.md",
+      "file": "tasks/finish/v2-svg-align-25-nisa_new.md",
       "svgFiles": [
         "ui/25-1440.svg",
         "ui/25-480.svg",

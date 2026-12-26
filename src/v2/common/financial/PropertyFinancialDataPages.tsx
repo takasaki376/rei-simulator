@@ -6,7 +6,8 @@ import {displayedOperatingCosts} from '../../../operatingCash';
 import {PropertyResultBack} from "../navigation/PropertyResultBack";
 
 import {useEffect,useMemo,useState} from 'react';
-import {PropertyResultTabs as ResultTabs} from "../navigation/ResultTabs";
+import {PropertyResultTabs,PropertyResultTabs as ResultTabs} from "../navigation/ResultTabs";
+import {MoneyClassificationPanel} from "./MoneyClassificationPanel";
 import {calculateV2PropertyResults} from "../../../v2PropertyResults";
 import {propertyStatementTsv} from "../../../propertyStatementTsv";
 import {annualStatements,annualCashFlows,type ResidentCollection} from "../../../annualStatements";
@@ -20,13 +21,13 @@ const costNames:Record<string,string>={management:'管理費（管理組合）',
 export function NisaComparisonDataPage(){
  const c=useData(),{result:r,error}=usePropertyResult(),nisa=useMemo(()=>r?nisaComparison(r.property,r.settings,r.holding):null,[r]),n=nisa?.selected;
  const name=c.data!.portfolio.properties.find(p=>p.id===c.data!.portfolio.selectedId)?.facts.name??'選択中の物件';
- const man=(v:number|undefined)=>v===undefined?'—':(v/10000).toLocaleString('ja-JP',{maximumFractionDigits:2})+'万円';
+ const man=(v:number|undefined)=>{if(v===undefined)return '—';const s=(v/10000).toLocaleString('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:1});return (s==='-0.0'?'0.0':s)+'万円';};
  const initial=r?.initial,profit=r?.sale.saleProfitAfterTransferTax;
  return <div className="v2-nisa25" data-financial-kind="nisa"><PropertyResultBack name={name}/><Heading title="NISAと比較" description="オーナーの初期自己負担と毎月の不足分の拠出をそろえ、同じ期間の利益を比較します。"/>
- <ResultTabs active="nisa" forecast={r?.key}/>{error&&<Note warning>{error}</Note>}
+ <PropertyResultTabs active="nisa" forecast={r?.key} hideMoney/><Card title="収支3区分サマリー" className="v2-timeline-money"><MoneyClassificationPanel forecast={r?.key} signed showEmpty unavailable={!r?error||'対象年の計算結果がありません。':undefined}/></Card>{error&&<Note warning>{error}</Note>}
  <div className="v2-grid three v2-detail-gap v2-nisa25-summary"><Metric green label="不動産：売却時の総損益" value={man(profit)} detail="譲渡所得税控除後・本業の税効果除外"/><Metric label="NISA：同期間の運用利益" value={man(n?.profit)} detail="投資評価額＋待機現金−拠出累計"/><Metric label="利益の差" value={man(profit!==undefined&&n?profit-n.profit:undefined)} detail="不動産−NISA／登録した売却月で比較"/></div>
- <Card title="比較条件"><div className="v2-grid three"><Field label="初期投資額（自己負担に連動）" value={initial===undefined?'—':String(initial/10000)} unit="万円" readOnly/><Input id="portfolio.nisaReturn" label="NISAの想定利回り（全物件共通）" value={c.data!.portfolio.nisaReturn??0} numeric min={-99} max={100} unit="％／年" onChange={v=>c.edit('portfolio',p=>{p.nisaReturn=v;})}/><Field label="比較期間" value={r?`${Math.floor(r.sale.elapsedMonths/12)}年${r.sale.elapsedMonths%12}か月`:'—'} readOnly/></div><p className="v2-muted">初期自己負担と、各月の保有収支からメンテ積立を引いた不足額を同額用意します。黒字月の追加投資と売却代金のNISA投入は行いません。投資枠を超えた資金は現金で待機します。</p></Card>
- <Card title="拠出とリターンの比較"><div className="v2-data-table-scroll"><table className="v2-table"><thead><tr><th>比較項目</th><th>不動産</th><th>NISA</th></tr></thead><tbody>{[
+ <Card title="比較条件"><div className="v2-grid three"><Field label="初期投資額（自己負担に連動）" value={initial===undefined?'—':String(initial/10000)} unit="万円" readOnly/><Input id="portfolio.nisaReturn" label="NISAの想定利回り（全物件共通）" value={c.data!.portfolio.nisaReturn??0} numeric min={-99} max={100} unit="％／年" onChange={v=>c.edit('portfolio',p=>{p.nisaReturn=v;})}/><Field label="比較期間" value={r?`${Math.floor(r.sale.elapsedMonths/12)}年${r.sale.elapsedMonths%12}か月`:'—'} readOnly/></div><p className="v2-muted">初期自己負担と、各月の保有収支からメンテ積立を引いた不足額を同額用意します。黒字月の追加投資と売却代金のNISA投入は行いません。投資枠を超えた資金は待機現金として保有し、追加拠出と投資枠の計算は共通計算の結果を参照します。制度の利用枠・対象商品・手数料は別途確認してください。</p></Card>
+ <Card title="拠出とリターンの比較"><div className="v2-data-table-scroll v2-nisa25-table"><table className="v2-table"><thead><tr><th>比較項目</th><th>不動産</th><th>NISA</th></tr></thead><tbody>{[
  ['オーナーの初期拠出',man(initial),man(initial)],
  ['借入元本',man(r?.current.principal),'0円'],
  ['登録売却月の利益',man(profit),man(n?.profit)],
@@ -37,9 +38,9 @@ export function NisaComparisonDataPage(){
  ['評価額＋待機現金','利益は譲渡税・残債精算を反映',man(n?.value)],
  ['流動性・主なリスク','売却まで時間・空室・修繕・金利・借入','価格変動・元本保証なし'],
  ['税の扱い','譲渡税を控除。運用中の本業税効果は別','運用益は非課税と仮定'],
- ].map(([label,a,b])=><tr key={label}><th>{label}</th><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div><p className="v2-muted">画面の配置はSVGへ合わせ、金額は既存の追加拠出・投資枠を含む共通計算を使用しています。想定利回りは将来の運用成果を保証しません。</p></Card>
+ ].map(([label,a,b])=><tr key={label}><th>{label}</th><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div><p className="v2-muted">金額は既存の追加拠出・投資枠を含む共通計算を使用しています。制度の利用枠・対象商品・手数料は別途確認してください。想定利回りは将来の運用成果を保証しません。</p></Card>
  <Note><b>同じ自己資金でもリスクは同じではありません</b><p>不動産には借入・運営・売却のリスクがあります。金額差だけで優劣を決めず、悲観ケースと資金の必要時期を合わせて確認します。</p></Note>
- <div className="v2-actions"><Button href="/v2/settings">共通のNISA利回りを編集</Button><Button href="/v2/scenario-settings">悲観シナリオを確認</Button></div>
+ <div className="v2-actions v2-nisa25-actions"><Button href="/v2/settings">共通のNISA利回りを編集</Button><Button href="/v2/scenario-settings">悲観シナリオを確認</Button></div>
  {r&&nisa&&<details className="v2-nisa25-detail"><summary>各年末の運用利益比較・計算内訳を見る</summary><Card title="各年末の運用利益比較"><ResultLines years={r.holding.map(v=>v.calendarYear)} lines={[{label:'不動産：各年末売却の総損益',values:r.holding.map(v=>v.saleProfitInvestment),color:'#396d60'},{label:'NISA運用利益',values:nisa.years.map(v=>v.profit),color:'#697eb2'}]}/><p>各年末まで保有して売却する仮定です。上のサマリーは登録した売却月の結果です。</p></Card></details>}
  </div>;
 }

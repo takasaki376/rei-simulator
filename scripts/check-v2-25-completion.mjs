@@ -1,0 +1,13 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const task='tasks/finish/v2-svg-align-25-nisa_new.md';
+assert.ok(fs.existsSync(task));assert.ok(!fs.existsSync('tasks/v2-svg-align-25-nisa_new.md'));
+const text=fs.readFileSync(task,'utf8');
+for(let i=1;i<=4;i++)assert.ok(text.includes(`[x] **N0${i}`),'N0'+i);
+assert.ok(text.includes('ui/finish移動は未実施'));
+assert.ok(fs.readFileSync('tasks/v2-svg-alignment-index.md','utf8').includes('(finish/v2-svg-align-25-nisa_new.md)'));
+const page=fs.readFileSync('src/v2/common/financial/PropertyFinancialDataPages.tsx','utf8');
+for(const s of ['MoneyClassificationPanel','minimumFractionDigits:1','v2-nisa25-table','制度の利用枠・対象商品・手数料は別途確認'])assert.ok(page.includes(s),s);
+assert.ok(!page.includes('最終手元資金'));
+const verification=JSON.parse(fs.readFileSync('tmp/nisa25-alignment/verification.json','utf8'));
+for(const width of [1440,480])assert.ok(verification.records.some(v=>v.name==='initial'&&v.width===width&&v.file),'initial'+width);
+console.log('PASS screen25: task finished/indexed, implementation references, screenshot records. SVG ui/finish move not done (sparse checkout).');
