@@ -881,3 +881,23 @@
  .rei-v2 .v2-railway-table td::before{content:attr(data-label);color:var(--muted);font-weight:700;font-size:12px}
  .rei-v2 .v2-railway-table td .v2-button{width:100%}
 }
+
+/* 画面42 (2026-12-26): 480 side margin 24px, candidate hints, lighter readonly, tighter field spacing, right-end breakdown mark, add/actions spacing, 480 content-width actions. */
+.rei-v2 .v2-prepayment-method-note{font-size:12px;line-height:1.8;margin:10px 0 0}
+.rei-v2 .v2-prepayment-candidate-hint{display:block;font-size:11px;line-height:1.7;color:var(--muted);margin-top:6px}
+.rei-v2 .v2-prepayment-card .v2-input-wrap.readonly{background:#eef6f1}
+.rei-v2 .v2-prepayment-card .v2-grid{margin:12px 0}
+.rei-v2 .v2-prepayment-card>.v2-field,.rei-v2 .v2-prepayment-card>div>.v2-field{margin:12px 0}
+.rei-v2 .v2-prepayment-card>.v2-check-row{margin:12px 0}
+.rei-v2 .v2-prepayment-direction{margin:14px 0}
+.rei-v2 .v2-prepayment-breakdown{margin-top:14px}
+.rei-v2 .v2-prepayment-breakdown>summary{list-style:none;position:relative;padding-right:28px}
+.rei-v2 .v2-prepayment-breakdown>summary::-webkit-details-marker{display:none}
+.rei-v2 .v2-prepayment-breakdown>summary::after{content:'⌄';position:absolute;right:4px;top:0;color:var(--green);font-size:18px;line-height:1.4}
+.rei-v2 .v2-prepayment-breakdown[open]>summary::after{content:'⌃'}
+.rei-v2 .v2-prepayment-page>.v2-prepayment-add{margin-bottom:24px}
+@media(max-width:640px){
+ .rei-v2 .v2-prepayment-page{margin-inline:8px}
+ .rei-v2 .v2-prepayment-page>.v2-actions{flex-direction:row;flex-wrap:wrap;align-items:center}
+ .rei-v2 .v2-prepayment-page>.v2-actions .v2-button{width:auto}
+}

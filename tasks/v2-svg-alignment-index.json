@@ -810,7 +810,7 @@
       "number": "42",
       "title": "繰上返済・物件間の資金充当",
       "route": "/v2/purchase-plan/transfers",
-      "file": "tasks/v2-svg-align-42-transfers_new.md",
+      "file": "tasks/finish/v2-svg-align-42-transfers_new.md",
       "svgFiles": [
         "ui/42-1440.svg",
         "ui/42-480.svg",

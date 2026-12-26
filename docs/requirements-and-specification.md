@@ -1750,7 +1750,7 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 実装：src/v2/screens/41-plan-property/PlanProperty41Page.tsx、screens/04-purchase-plan/PurchasePlan04Page.tsx、common/data/DataPages.tsx、common/purchase-plan/PlanDetailPages.tsx、src/purchasePlan.ts・multiInvestment.ts、common/styles/v2.css。検証：bun run build、bun run test:node（468件）、scripts/check-v2-41-alignment.mjs（通常1440/480・ラベル行の戻すリンク・month入力・3桁区切り・実内訳と合計のみ表示・末尾説明・480全幅操作・登録値復帰・再読込・購入確定後readonly・計画からのみ削除・閲覧非更新）、scripts/check-v2-41-completion.mjs、scripts/check-v2-41-design-data.mjs（通常／比較用1440/480px・物件指定・保存再読込・０円・登録値参照復帰・元物件保持・計画からのみ削除）、scripts/check-v2-file-layout.mjs。対象SVGは2026-12-26の追加指定でui/finishへ保管移動済み、480原本は未受領。完全ピクセル一致ではない。
 
-## 画面42：繰上返済・資金充当のSVG反映（2026-12-02）
+## 画面42：繰上返済・資金充当のSVG反映（2026-12-02、2026-12-26レイアウト反映）
 
 通常/v2/purchase-plan/transfersはui/finishの42-他物件の売却手取り-1440.svg・42-完済後の家賃収支-1440.svg・42-オーナー追加資金・指定月に1回-1440.svgと毎月／設定なし／複数／０円／エラー／内訳展開・480pxの各状態を基にする。通常／比較用は同じPrepaymentCardを使い、購入計画カード、原資別の繰上返済カード、追加ボタン、保存／キャンセル／戻るの順に配置する。汎用の購入プラン管理・全物件編集を本文へ挿入しない。原本の返済方式欄は現行実装の「返済額軽減型」だけを表示し、SVGの古い「期間短縮型」へ計算を変えない。
 
@@ -1760,7 +1760,9 @@ URLの入口src/app/v2は維持し、import・再exportの参照だけを新し�
 
 充当額はcalculateV2PurchaseResultsのresult.prepaymentsをeventIdで抽出し、実行額を表示する。売却は資金元の売却年月、充当予定年月、売却手取り、実際の充当額、０円理由、既存saleBreakdownに基づく価格・諸費用／税・残債・他への充当済み額・残額の表を表示する。家賃は既存実行ログに基づく充当期間・総額・月額範囲・実行回数を表示する。計算不可の—と、計算済み０円を区別する。旧画面PrepaymentFundingAmountと新画面はprepaymentTypes.tsのprepaymentSummaryで集計を共用する。売却手取りの資金計算、税、留保、返済残債上限、実行タイミングは変更しない。Excel・PDFの値も変更しない。
 
-実装：src/v2/screens/42-prepayment/Prepayment42DataPage.tsx・PrepaymentDesignPage.tsx、common/data/DataPages.tsx、common/ui/components.tsx・common/styles/v2.css、src/prepaymentTypes.ts・PrepaymentFundingAmount.tsx。検証：npm run build、437単体テスト（prepaymentSummary.test.ts含む）、scripts/check-v2-42-design-data.mjs（通常／比較用1440/480px・計算値一致・閲覧非更新・毎月／終了／小数金額・不正ドラフト／再読込・追加削除・旧scheduled保持・物件非変更）、scripts/check-prepayment-amount-preview.mjs（旧画面充当額・月次明細の回帰）、scripts/check-v2-prepayment-design.mjs（原本の各状態と３幅）。
+2026-12-26に棚卸し済みタスクN01〜N03を反映した。返済方式欄の下に「返済額軽減型：返済期限（完済予定）は変えず、繰上返済の翌月から毎月の返済額を見直します。」を表示し、計算は返済額軽減型のまま旧SVGの期間短縮型へ戻さない。返済先の候補補足「候補はこの購入計画に登録した物件です。」と資金元の候補補足「候補は返済先を除く、この購入計画に登録した物件です。」を表示し、候補は登録物件を参照してサンプル物件名を固定しない（候補ポップアップはネイティブselect標準）。参照欄（資金元→返済先と計算結果）の背景は薄緑（#eef6f1）とし、欄間の縦余白を詰めた。480幅は左右24px、資金元→返済先の方向矢印は下向きで縦積み、下部3ボタン（この購入計画に保存／キャンセル／購入計画へ戻る）は内容幅で表示する。売却手取りの計算内訳の開閉マークは右端に置き、開閉で向きを変える。「＋ 繰上返済を追加」と保存操作の間には余白を置く。自動保存の案内、保存済み再読込としてのキャンセル説明、使い方ヘルプは削除しない。計算・保存・共有範囲は変更しない。
+
+実装：src/v2/screens/42-prepayment/Prepayment42DataPage.tsx・PrepaymentDesignPage.tsx、common/data/DataPages.tsx、common/ui/components.tsx・common/styles/v2.css、src/prepaymentTypes.ts・PrepaymentFundingAmount.tsx。検証：bun run build、bun run test:node、scripts/check-v2-42-alignment.mjs（通常1440/480・480左右24px・返済額軽減型の説明・候補補足と登録物件候補・薄緑参照欄・480下向き矢印縦積み・内訳右端マーク開閉・追加と保存操作の余白・480内容幅ボタン・自動保存／キャンセル／ヘルプ維持・原資種類の切替・追加削除・再読込・旧scheduled保持・閲覧非更新）、scripts/check-v2-42-completion.mjs、scripts/check-v2-42-design-data.mjs（通常／比較用1440/480px・計算値一致・閲覧非更新・毎月／終了／小数金額・不正ドラフト／再読込・追加削除・旧scheduled保持・物件非変更）、scripts/check-prepayment-amount-preview.mjs（旧画面充当額・月次明細の回帰）、scripts/check-v2-prepayment-design.mjs（原本の各状態と３幅）。
 
 ## 空室リスクと満額家賃の分離（2026-12-03）
 
