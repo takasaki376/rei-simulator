@@ -552,7 +552,7 @@
       "number": "24",
       "title": "計算前提・シナリオ設定",
       "route": "/v2/scenario-settings",
-      "file": "tasks/v2-svg-align-24-scenario-settings_new.md",
+      "file": "tasks/finish/v2-svg-align-24-scenario-settings_new.md",
       "svgFiles": [
         "ui/24-1440.svg",
         "ui/24-480.svg",

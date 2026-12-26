@@ -12,18 +12,20 @@ export function Button({
   primary = false,
   href,
   disabled = false,
+  className = "",
 }: {
   children: ReactNode;
   onClick?: () => void;
   primary?: boolean;
   href?: string;
   disabled?: boolean;
+  className?: string;
 }) {
   const { notify } = usePreview();
   const path = usePathname();
   const target =
     href === "/v2/export" ? href + "?from=" + encodeURIComponent(path) : href;
-  const cls = `v2-button ${primary ? "primary" : ""}`;
+  const cls = `v2-button ${primary ? "primary" : ""} ${className}`;
   return target ? (
     <Link className={cls} href={target}>
       {children}
