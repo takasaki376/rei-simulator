@@ -8,7 +8,7 @@ const b=await startBrowserCheck();
 try{
  await b.cdp('Page.enable');
  await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`if(location.protocol==='http:'&&!sessionStorage.getItem('sticky-seed')){localStorage.setItem('rei-portfolio-v2',${JSON.stringify(JSON.stringify(p))});sessionStorage.setItem('sticky-seed','1');}`});
- const routes=['/v2','/v2/conditions','/v2/assessment','/v2/finance-conditions','/v2/maintenance','/v2/depreciation','/v2/renewal-costs','/v2?preview=design','/v2/conditions?preview=design'];
+ const routes=['/v2','/v2/conditions','/v2/assessment','/v2/finance-conditions','/v2/maintenance','/v2/depreciation','/v2?preview=design','/v2/conditions?preview=design'];
  let docked=0,secondary=0;
  for(const width of [1440,480])for(const route of routes){
   await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:800,deviceScaleFactor:1,mobile:false});

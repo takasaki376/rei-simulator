@@ -84,8 +84,6 @@ export function DataPages({
     else if (path === "/v2/conditions") page = <PropertyDataPage />;
     else if (path === "/v2/depreciation")
       page = <Depreciation29DataPage />;
-    else if (path === "/v2/renewal-costs")
-      page = <PropertyDataPage part="renewal" />;
     else if (path === "/v2/finance-conditions") page = <FinanceDataPage />;
     else if (path === "/v2/companies") page = <Companies31DataPage />;
     else if (path === "/v2/companies/edit") page = <Company32DataPage />;

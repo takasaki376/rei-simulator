@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "scope": "v2 design preview; browser anchor/button inventory at 1440px",
   "mode": "design",
   "width": 1440,
@@ -298,57 +298,57 @@
         },
         {
           "text": "運用・売却",
-          "href": "/v2/timeline?preview=design",
+          "href": "/v2/timeline?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "年次一覧",
-          "href": "/v2/annual?preview=design",
+          "href": "/v2/annual?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "月次一覧",
-          "href": "/v2/monthly?preview=design",
+          "href": "/v2/monthly?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "家賃・支出明細",
-          "href": "/v2/income-details?preview=design",
+          "href": "/v2/income-details?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "毎月CF・費用の根拠",
-          "href": "/v2/operating-basis?preview=design",
+          "href": "/v2/operating-basis?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "BS",
-          "href": "/v2/bs?preview=design",
+          "href": "/v2/bs?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "PL",
-          "href": "/v2/pl?preview=design",
+          "href": "/v2/pl?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "CF",
-          "href": "/v2/cf?preview=design",
+          "href": "/v2/cf?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "NISA比較",
-          "href": "/v2/nisa?preview=design",
+          "href": "/v2/nisa?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "計算前提・シナリオ設定",
-          "href": "/v2/scenario-settings?preview=design",
+          "href": "/v2/scenario-settings?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "売却手取り・総損益の根拠",
-          "href": "/v2/sale-basis?preview=design",
+          "href": "/v2/sale-basis?resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
@@ -667,57 +667,57 @@
         },
         {
           "text": "運用・売却",
-          "href": "/v2/timeline?year=2027&preview=design",
+          "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "年次一覧",
-          "href": "/v2/annual?year=2027&preview=design",
+          "href": "/v2/annual?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "月次一覧",
-          "href": "/v2/monthly?year=2027&preview=design",
+          "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "家賃・支出明細",
-          "href": "/v2/income-details?year=2027&preview=design",
+          "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "毎月CF・費用の根拠",
-          "href": "/v2/operating-basis?year=2027&preview=design",
+          "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "BS",
-          "href": "/v2/bs?year=2027&preview=design",
+          "href": "/v2/bs?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "PL",
-          "href": "/v2/pl?year=2027&preview=design",
+          "href": "/v2/pl?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "CF",
-          "href": "/v2/cf?year=2027&preview=design",
+          "href": "/v2/cf?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "NISA比較",
-          "href": "/v2/nisa?year=2027&preview=design",
+          "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "計算前提・シナリオ設定",
-          "href": "/v2/scenario-settings?year=2027&preview=design",
+          "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "売却手取り・総損益の根拠",
-          "href": "/v2/sale-basis?year=2027&preview=design",
+          "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         }
       ],
@@ -2257,57 +2257,57 @@
         },
         {
           "text": "運用・売却",
-          "href": "/v2/timeline?year=2027&preview=design",
+          "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "年次一覧",
-          "href": "/v2/annual?year=2027&preview=design",
+          "href": "/v2/annual?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "月次一覧",
-          "href": "/v2/monthly?year=2027&preview=design",
+          "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "家賃・支出明細",
-          "href": "/v2/income-details?year=2027&preview=design",
+          "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "毎月CF・費用の根拠",
-          "href": "/v2/operating-basis?year=2027&preview=design",
+          "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "BS",
-          "href": "/v2/bs?year=2027&preview=design",
+          "href": "/v2/bs?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "PL",
-          "href": "/v2/pl?year=2027&preview=design",
+          "href": "/v2/pl?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "CF",
-          "href": "/v2/cf?year=2027&preview=design",
+          "href": "/v2/cf?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "NISA比較",
-          "href": "/v2/nisa?year=2027&preview=design",
+          "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "計算前提・シナリオ設定",
-          "href": "/v2/scenario-settings?year=2027&preview=design",
+          "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "売却手取り・総損益の根拠",
-          "href": "/v2/sale-basis?year=2027&preview=design",
+          "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         }
       ],
@@ -2530,57 +2530,57 @@
         },
         {
           "text": "運用・売却",
-          "href": "/v2/timeline?year=2027&preview=design",
+          "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "年次一覧",
-          "href": "/v2/annual?year=2027&preview=design",
+          "href": "/v2/annual?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "月次一覧",
-          "href": "/v2/monthly?year=2027&preview=design",
+          "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "家賃・支出明細",
-          "href": "/v2/income-details?year=2027&preview=design",
+          "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "毎月CF・費用の根拠",
-          "href": "/v2/operating-basis?year=2027&preview=design",
+          "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "BS",
-          "href": "/v2/bs?year=2027&preview=design",
+          "href": "/v2/bs?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "PL",
-          "href": "/v2/pl?year=2027&preview=design",
+          "href": "/v2/pl?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "CF",
-          "href": "/v2/cf?year=2027&preview=design",
+          "href": "/v2/cf?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "NISA比較",
-          "href": "/v2/nisa?year=2027&preview=design",
+          "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "計算前提・シナリオ設定",
-          "href": "/v2/scenario-settings?year=2027&preview=design",
+          "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
           "text": "売却手取り・総損益の根拠",
-          "href": "/v2/sale-basis?year=2027&preview=design",
+          "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design",
           "kind": "content"
         },
         {
@@ -4255,76 +4255,12 @@
       "route": "/v2/renewal-costs",
       "source": "ui/finish/30-共通費用参照・固定更新料・18か月-1440.svg",
       "requestedUrl": "/v2/renewal-costs?preview=design",
-      "httpStatus": 200,
-      "finalRoute": "/v2/renewal-costs",
-      "title": "更新料・募集・退去費用",
-      "links": [
-        {
-          "text": "rei.",
-          "href": "/v2",
-          "kind": "header"
-        },
-        {
-          "text": "使い方・ヘルプ",
-          "href": "/v2/help",
-          "kind": "header"
-        },
-        {
-          "text": "登録物件",
-          "href": "/v2",
-          "kind": "sidebar"
-        },
-        {
-          "text": "物件を比較",
-          "href": "/v2/compare",
-          "kind": "sidebar"
-        },
-        {
-          "text": "購入計画",
-          "href": "/v2/purchase-plan",
-          "kind": "sidebar"
-        },
-        {
-          "text": "管理会社",
-          "href": "/v2/companies",
-          "kind": "sidebar"
-        },
-        {
-          "text": "共通設定",
-          "href": "/v2/settings",
-          "kind": "sidebar"
-        },
-        {
-          "text": "← 中野レジデンスへ戻る",
-          "href": "/v2",
-          "kind": "content"
-        },
-        {
-          "text": "管理会社の共通条件を確認・編集 →",
-          "href": "/v2/companies/edit",
-          "kind": "content"
-        },
-        {
-          "text": "32 管理会社の共通条件で費目を編集 →",
-          "href": "/v2/companies/edit",
-          "kind": "content"
-        },
-        {
-          "text": "物件情報へ戻る",
-          "href": "/v2/conditions",
-          "kind": "content"
-        }
-      ],
-      "buttons": [
-        {
-          "text": "個人ワークスペース⌄",
-          "disabled": false
-        },
-        {
-          "text": "この物件の更新条件を保存",
-          "disabled": false
-        }
-      ]
+      "httpStatus": 307,
+      "finalRoute": "/v2/conditions",
+      "redirectTo": "/v2/conditions?preview=design",
+      "title": null,
+      "links": [],
+      "buttons": []
     },
     {
       "route": "/v2/sale-applied",
@@ -4646,6 +4582,14 @@
         {
           "text": "",
           "disabled": true
+        },
+        {
+          "text": "ROIと投資総額▶（閉じています）",
+          "disabled": false
+        },
+        {
+          "text": "CCRと自己投資額▶（閉じています）",
+          "disabled": false
         }
       ]
     },
@@ -5222,57 +5166,67 @@
         },
         {
           "text": "運用・売却",
-          "href": "/v2/timeline?resultForecast=optimistic&preview=design",
+          "href": "/v2/timeline?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "年次一覧",
-          "href": "/v2/annual?resultForecast=optimistic&preview=design",
+          "href": "/v2/annual?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "月次一覧",
-          "href": "/v2/monthly?resultForecast=optimistic&preview=design",
+          "href": "/v2/monthly?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "家賃・支出明細",
-          "href": "/v2/income-details?resultForecast=optimistic&preview=design",
+          "href": "/v2/income-details?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "毎月CF・費用の根拠",
-          "href": "/v2/operating-basis?resultForecast=optimistic&preview=design",
+          "href": "/v2/operating-basis?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "BS",
-          "href": "/v2/bs?resultForecast=optimistic&preview=design",
+          "href": "/v2/bs?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "PL",
-          "href": "/v2/pl?resultForecast=optimistic&preview=design",
+          "href": "/v2/pl?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "CF",
-          "href": "/v2/cf?resultForecast=optimistic&preview=design",
+          "href": "/v2/cf?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "NISA比較",
-          "href": "/v2/nisa?resultForecast=optimistic&preview=design",
+          "href": "/v2/nisa?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "計算前提・シナリオ設定",
-          "href": "/v2/scenario-settings?resultForecast=optimistic&preview=design",
+          "href": "/v2/scenario-settings?year=2036&resultForecast=optimistic&preview=design",
           "kind": "content"
         },
         {
           "text": "売却手取り・総損益の根拠",
-          "href": "/v2/sale-basis?resultForecast=optimistic&preview=design",
+          "href": "/v2/sale-basis?year=2036&resultForecast=optimistic&preview=design",
+          "kind": "content"
+        },
+        {
+          "text": "計算前提・シナリオ設定で確認 →",
+          "href": "/v2/scenario-settings",
+          "kind": "content"
+        },
+        {
+          "text": "参考売却価格の詳細を見る →",
+          "href": "/v2/sale-reference",
           "kind": "content"
         },
         {
@@ -5332,6 +5286,10 @@
         {
           "text": "",
           "disabled": true
+        },
+        {
+          "text": "標準",
+          "disabled": false
         },
         {
           "text": "楽観",
@@ -5666,77 +5624,77 @@
       "to": "/v2/timeline",
       "label": "運用・売却",
       "kind": "content",
-      "href": "/v2/timeline?preview=design"
+      "href": "/v2/timeline?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/annual",
       "label": "年次一覧",
       "kind": "content",
-      "href": "/v2/annual?preview=design"
+      "href": "/v2/annual?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/monthly",
       "label": "月次一覧",
       "kind": "content",
-      "href": "/v2/monthly?preview=design"
+      "href": "/v2/monthly?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/income-details",
       "label": "家賃・支出明細",
       "kind": "content",
-      "href": "/v2/income-details?preview=design"
+      "href": "/v2/income-details?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/operating-basis",
       "label": "毎月CF・費用の根拠",
       "kind": "content",
-      "href": "/v2/operating-basis?preview=design"
+      "href": "/v2/operating-basis?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/bs",
       "label": "BS",
       "kind": "content",
-      "href": "/v2/bs?preview=design"
+      "href": "/v2/bs?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/pl",
       "label": "PL",
       "kind": "content",
-      "href": "/v2/pl?preview=design"
+      "href": "/v2/pl?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/cf",
       "label": "CF",
       "kind": "content",
-      "href": "/v2/cf?preview=design"
+      "href": "/v2/cf?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/nisa",
       "label": "NISA比較",
       "kind": "content",
-      "href": "/v2/nisa?preview=design"
+      "href": "/v2/nisa?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/scenario-settings",
       "label": "計算前提・シナリオ設定",
       "kind": "content",
-      "href": "/v2/scenario-settings?preview=design"
+      "href": "/v2/scenario-settings?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
       "to": "/v2/sale-basis",
       "label": "売却手取り・総損益の根拠",
       "kind": "content",
-      "href": "/v2/sale-basis?preview=design"
+      "href": "/v2/sale-basis?resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/annual",
@@ -6037,77 +5995,77 @@
       "to": "/v2/timeline",
       "label": "運用・売却",
       "kind": "content",
-      "href": "/v2/timeline?year=2027&preview=design"
+      "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/annual",
       "label": "年次一覧",
       "kind": "content",
-      "href": "/v2/annual?year=2027&preview=design"
+      "href": "/v2/annual?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/monthly",
       "label": "月次一覧",
       "kind": "content",
-      "href": "/v2/monthly?year=2027&preview=design"
+      "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/income-details",
       "label": "家賃・支出明細",
       "kind": "content",
-      "href": "/v2/income-details?year=2027&preview=design"
+      "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/operating-basis",
       "label": "毎月CF・費用の根拠",
       "kind": "content",
-      "href": "/v2/operating-basis?year=2027&preview=design"
+      "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/bs",
       "label": "BS",
       "kind": "content",
-      "href": "/v2/bs?year=2027&preview=design"
+      "href": "/v2/bs?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/pl",
       "label": "PL",
       "kind": "content",
-      "href": "/v2/pl?year=2027&preview=design"
+      "href": "/v2/pl?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/cf",
       "label": "CF",
       "kind": "content",
-      "href": "/v2/cf?year=2027&preview=design"
+      "href": "/v2/cf?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/nisa",
       "label": "NISA比較",
       "kind": "content",
-      "href": "/v2/nisa?year=2027&preview=design"
+      "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/scenario-settings",
       "label": "計算前提・シナリオ設定",
       "kind": "content",
-      "href": "/v2/scenario-settings?year=2027&preview=design"
+      "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/bs",
       "to": "/v2/sale-basis",
       "label": "売却手取り・総損益の根拠",
       "kind": "content",
-      "href": "/v2/sale-basis?year=2027&preview=design"
+      "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/cf",
@@ -7591,77 +7549,77 @@
       "to": "/v2/timeline",
       "label": "運用・売却",
       "kind": "content",
-      "href": "/v2/timeline?year=2027&preview=design"
+      "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/annual",
       "label": "年次一覧",
       "kind": "content",
-      "href": "/v2/annual?year=2027&preview=design"
+      "href": "/v2/annual?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/monthly",
       "label": "月次一覧",
       "kind": "content",
-      "href": "/v2/monthly?year=2027&preview=design"
+      "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/income-details",
       "label": "家賃・支出明細",
       "kind": "content",
-      "href": "/v2/income-details?year=2027&preview=design"
+      "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/operating-basis",
       "label": "毎月CF・費用の根拠",
       "kind": "content",
-      "href": "/v2/operating-basis?year=2027&preview=design"
+      "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/bs",
       "label": "BS",
       "kind": "content",
-      "href": "/v2/bs?year=2027&preview=design"
+      "href": "/v2/bs?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/pl",
       "label": "PL",
       "kind": "content",
-      "href": "/v2/pl?year=2027&preview=design"
+      "href": "/v2/pl?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/cf",
       "label": "CF",
       "kind": "content",
-      "href": "/v2/cf?year=2027&preview=design"
+      "href": "/v2/cf?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/nisa",
       "label": "NISA比較",
       "kind": "content",
-      "href": "/v2/nisa?year=2027&preview=design"
+      "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/scenario-settings",
       "label": "計算前提・シナリオ設定",
       "kind": "content",
-      "href": "/v2/scenario-settings?year=2027&preview=design"
+      "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/income-details",
       "to": "/v2/sale-basis",
       "label": "売却手取り・総損益の根拠",
       "kind": "content",
-      "href": "/v2/sale-basis?year=2027&preview=design"
+      "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/maintenance",
@@ -7878,77 +7836,77 @@
       "to": "/v2/timeline",
       "label": "運用・売却",
       "kind": "content",
-      "href": "/v2/timeline?year=2027&preview=design"
+      "href": "/v2/timeline?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/annual",
       "label": "年次一覧",
       "kind": "content",
-      "href": "/v2/annual?year=2027&preview=design"
+      "href": "/v2/annual?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/monthly",
       "label": "月次一覧",
       "kind": "content",
-      "href": "/v2/monthly?year=2027&preview=design"
+      "href": "/v2/monthly?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/income-details",
       "label": "家賃・支出明細",
       "kind": "content",
-      "href": "/v2/income-details?year=2027&preview=design"
+      "href": "/v2/income-details?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/operating-basis",
       "label": "毎月CF・費用の根拠",
       "kind": "content",
-      "href": "/v2/operating-basis?year=2027&preview=design"
+      "href": "/v2/operating-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/bs",
       "label": "BS",
       "kind": "content",
-      "href": "/v2/bs?year=2027&preview=design"
+      "href": "/v2/bs?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/pl",
       "label": "PL",
       "kind": "content",
-      "href": "/v2/pl?year=2027&preview=design"
+      "href": "/v2/pl?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/cf",
       "label": "CF",
       "kind": "content",
-      "href": "/v2/cf?year=2027&preview=design"
+      "href": "/v2/cf?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/nisa",
       "label": "NISA比較",
       "kind": "content",
-      "href": "/v2/nisa?year=2027&preview=design"
+      "href": "/v2/nisa?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/scenario-settings",
       "label": "計算前提・シナリオ設定",
       "kind": "content",
-      "href": "/v2/scenario-settings?year=2027&preview=design"
+      "href": "/v2/scenario-settings?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
       "to": "/v2/sale-basis",
       "label": "売却手取り・総損益の根拠",
       "kind": "content",
-      "href": "/v2/sale-basis?year=2027&preview=design"
+      "href": "/v2/sale-basis?year=2027&resultForecast=standard&preview=design"
     },
     {
       "from": "/v2/monthly",
@@ -9352,80 +9310,10 @@
     },
     {
       "from": "/v2/renewal-costs",
-      "to": "/v2",
-      "label": "rei.",
-      "kind": "header",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/help",
-      "label": "使い方・ヘルプ",
-      "kind": "header",
-      "href": "/v2/help"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2",
-      "label": "登録物件",
-      "kind": "sidebar",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/compare",
-      "label": "物件を比較",
-      "kind": "sidebar",
-      "href": "/v2/compare"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/purchase-plan",
-      "label": "購入計画",
-      "kind": "sidebar",
-      "href": "/v2/purchase-plan"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/companies",
-      "label": "管理会社",
-      "kind": "sidebar",
-      "href": "/v2/companies"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/settings",
-      "label": "共通設定",
-      "kind": "sidebar",
-      "href": "/v2/settings"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2",
-      "label": "← 中野レジデンスへ戻る",
-      "kind": "content",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/companies/edit",
-      "label": "管理会社の共通条件を確認・編集 →",
-      "kind": "content",
-      "href": "/v2/companies/edit"
-    },
-    {
-      "from": "/v2/renewal-costs",
-      "to": "/v2/companies/edit",
-      "label": "32 管理会社の共通条件で費目を編集 →",
-      "kind": "content",
-      "href": "/v2/companies/edit"
-    },
-    {
-      "from": "/v2/renewal-costs",
       "to": "/v2/conditions",
-      "label": "物件情報へ戻る",
-      "kind": "content",
-      "href": "/v2/conditions"
+      "label": "Redirect",
+      "kind": "redirect",
+      "href": "/v2/conditions?preview=design"
     },
     {
       "from": "/v2/sale-applied",
@@ -10279,77 +10167,91 @@
       "to": "/v2/timeline",
       "label": "運用・売却",
       "kind": "content",
-      "href": "/v2/timeline?resultForecast=optimistic&preview=design"
+      "href": "/v2/timeline?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/annual",
       "label": "年次一覧",
       "kind": "content",
-      "href": "/v2/annual?resultForecast=optimistic&preview=design"
+      "href": "/v2/annual?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/monthly",
       "label": "月次一覧",
       "kind": "content",
-      "href": "/v2/monthly?resultForecast=optimistic&preview=design"
+      "href": "/v2/monthly?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/income-details",
       "label": "家賃・支出明細",
       "kind": "content",
-      "href": "/v2/income-details?resultForecast=optimistic&preview=design"
+      "href": "/v2/income-details?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/operating-basis",
       "label": "毎月CF・費用の根拠",
       "kind": "content",
-      "href": "/v2/operating-basis?resultForecast=optimistic&preview=design"
+      "href": "/v2/operating-basis?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/bs",
       "label": "BS",
       "kind": "content",
-      "href": "/v2/bs?resultForecast=optimistic&preview=design"
+      "href": "/v2/bs?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/pl",
       "label": "PL",
       "kind": "content",
-      "href": "/v2/pl?resultForecast=optimistic&preview=design"
+      "href": "/v2/pl?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/cf",
       "label": "CF",
       "kind": "content",
-      "href": "/v2/cf?resultForecast=optimistic&preview=design"
+      "href": "/v2/cf?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/nisa",
       "label": "NISA比較",
       "kind": "content",
-      "href": "/v2/nisa?resultForecast=optimistic&preview=design"
+      "href": "/v2/nisa?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/scenario-settings",
       "label": "計算前提・シナリオ設定",
       "kind": "content",
-      "href": "/v2/scenario-settings?resultForecast=optimistic&preview=design"
+      "href": "/v2/scenario-settings?year=2036&resultForecast=optimistic&preview=design"
     },
     {
       "from": "/v2/timeline",
       "to": "/v2/sale-basis",
       "label": "売却手取り・総損益の根拠",
       "kind": "content",
-      "href": "/v2/sale-basis?resultForecast=optimistic&preview=design"
+      "href": "/v2/sale-basis?year=2036&resultForecast=optimistic&preview=design"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/scenario-settings",
+      "label": "計算前提・シナリオ設定で確認 →",
+      "kind": "content",
+      "href": "/v2/scenario-settings"
+    },
+    {
+      "from": "/v2/timeline",
+      "to": "/v2/sale-reference",
+      "label": "参考売却価格の詳細を見る →",
+      "kind": "content",
+      "href": "/v2/sale-reference"
     },
     {
       "from": "/v2/timeline",
@@ -10399,6 +10301,6 @@
     "All current App Router v2 entries are included. Preview is explicitly selected with ?preview=design.",
     "Anchor links and visible button labels are browser observations. onClick destinations are not inferred from labels or historical handlers, and are not included in the reachability graph.",
     "Redirect entries have no independent page content. httpStatus is the initial response; finalRoute and redirectTo identify the destination.",
-    "This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs."
+    "This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs. Retired renewal-costs regression: scripts/check-v2-30-redirect.mjs."
   ]
 }

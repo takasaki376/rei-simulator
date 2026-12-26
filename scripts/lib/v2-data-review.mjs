@@ -73,7 +73,7 @@ function propertyTarget(k){
  if(k.startsWith('repairUnits'))return maintenance('対象別の台数・箇所数');
  if(k.startsWith('repairEnrollment.'))return target('/v2/maintenance /v2/purchase-conditions','common/forms/PropertyWarrantyEnrollmentFields',k.endsWith('enabled')?'設備保証への加入':'設備保証の加入年月日');
  if(k.startsWith('repairWarranty'))return preserve('旧物件別保証（保存値のみ）：'+k,'計算と編集は会社equipmentWarranty・物件repairEnrollmentへ分離。新しい加入設定がない場合だけ旧enabled/startDateを読み取る。旧amount/period/coverageは計算に使わず、会社画面の参照表で保持する。');
- if(k.startsWith('renewalTerms'))return target('/v2/renewal-costs','CostDesignPages',({mode:'指定方法',amount:'更新料（固定金額／新家賃の月数）',intervalMonths:'更新間隔（保存する月数）'})[k.split('.').at(-1)]);
+ if(k.startsWith('renewalTerms'))return target('/v2/conditions','PropertyDataPage',({mode:'指定方法',amount:'更新料（固定金額／新家賃の月数）',intervalMonths:'更新間隔（保存する月数）'})[k.split('.').at(-1)]);
  if(k.startsWith('insuranceBilling'))return costs('火災・地震保険：'+k.split('.').at(-1));
  if(['siteArea','landShareNumerator','landShareDenominator','buildingConsumptionTax','landUnitPrice','buildingRatio'].includes(k))return target('/v2/conditions /v2/depreciation','LandAllocationEditor',({siteArea:'敷地面積（建物全体）',landShareNumerator:'共有持分（分子）',landShareDenominator:'共有持分（分母）',buildingConsumptionTax:'建物の消費税額',landUnitPrice:'土地の平均単価',buildingRatio:'販売価格のうち建物割合（手入力時）'})[k]);
  if(['statutoryLife','acquisitionYear','depreciationMode','depreciation','reserveDeductible'].includes(k))return depreciation(({statutoryLife:'法定耐用年数（その他の構造用・物件情報を参照）',acquisitionYear:'取得・賃貸開始日（年）',depreciationMode:'償却費の指定方法',depreciation:'年間減価償却費',reserveDeductible:'修繕積立金の経費算入'})[k]);

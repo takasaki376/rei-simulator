@@ -729,7 +729,7 @@
       "number": "30",
       "title": "更新料・更新関連費用",
       "route": "/v2/renewal-costs",
-      "file": "tasks/v2-svg-align-30-renewal-costs_new.md",
+      "file": "tasks/finish/v2-svg-align-30-renewal-costs_new.md",
       "svgFiles": [
         "ui/30-1440.svg",
         "ui/30-480.svg"

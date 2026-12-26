@@ -105,6 +105,6 @@ export {TaxEffects27Page as TaxEffectsPage} from "../../screens/27-tax-effects/T
 
 export {SaleBasis28Page as SaleBasisPage} from "../../screens/28-sale-basis/SaleBasis28Page";
 
-export {DepreciationDesignPage as DepreciationPage,RenewalCostsDesignPage as RenewalCostsPage} from "../preview/CostDesignPages";
+export {DepreciationDesignPage as DepreciationPage} from "../preview/CostDesignPages";
 
 

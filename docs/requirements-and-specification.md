@@ -1,5 +1,13 @@
 # 不動産投資シミュレーター：現行要件・仕様
 
+## 画面30の廃止：更新料入力は画面02へ統一（最終更新：2026-12-26）
+
+画面30「更新料・更新関連費用」は、画面02と更新料入力が重複するため2026-12-21の本人決定で削除し、2026-12-26に廃止を実施した。旧URL `/v2/renewal-costs` は通常モード・比較用（`?preview=design`）ともHTTP 307で画面02 `/v2/conditions` へ転送し、クエリを保持する（画面13廃止と同じ扱い）。専用画面へのリンクはどの画面にも置かない。
+
+更新料の指定方法（固定金額／新家賃の月数）・金額・更新間隔（1〜600か月、18か月等の登録値を保持）は画面02の「更新料・募集・退去費用」カードで表示・編集し、同じ `facts.renewalTerms.mode／amount／intervalMonths` へ自動保存する。オーナー受取割合と募集・退去の会社共通費用は画面32で編集し、02のカードから会社共通条件へリンクする。保存型・共有範囲・更新料収入の共通計算（renewalIncome）は変更しない。N01〜N03のレイアウト対応は実施しない。
+
+実装：next.config.ts、src/app/v2/renewal-costs/page.tsx（転送入口）、src/v2/common/data/DataPages.tsx（振り分け削除）、src/v2/common/forms/PropertyDataPage.tsx（part=renewal削除、02の更新料カードは維持）、src/v2/common/preview/CostDesignPages.tsx（比較用専用表示を削除）。検証入口：scripts/check-v2-30-redirect.mjs（通常／比較用の307転送とクエリ保持、1440/480、02での指定方法切替・金額・間隔の自動保存と旧URL経由の再読込、旧URLへのリンクなし、保存データの他項目不変）、scripts/check-v2-30-completion.mjs。対象SVG2件のui/finish移動は未実施（sparse checkoutでui/除外）。過去の画面30に関する記述（53節の比較モード表、画面30への重複導線の削除など）は当時の記録として残し、現行仕様は本節を優先する。
+
 ## 画面29：土地・建物評価・減価償却（最終更新：2026-12-26）
 
 通常の /v2/depreciation は Depreciation29DataPage を使う。物件名つき戻るリンク、左右余白24px、480pxタイトル28px、使い方ヘルプと上下タブを維持し、保存は自動保存のままで緑の保存ボタンは追加しない。取得・賃貸開始日は年月日表示を維持する。

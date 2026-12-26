@@ -1244,7 +1244,7 @@
     },
     {
       "number": "30",
-      "title": "更新料・更新関連費用",
+      "title": "廃止：更新料・更新関連費用",
       "route": "/v2/renewal-costs",
       "svg": "ui/finish/30-共通費用参照・固定更新料・18か月-1440.svg",
       "mobile": null,
@@ -1272,11 +1272,11 @@
           "variant": "screen"
         }
       ],
-      "summary": "物件の受取更新料と委託先共通費用の参照・入力。",
-      "scope": "物件／管理委託先参照",
-      "note": "02と重複する更新料リンクは削除済み。URLは維持。",
-      "normal": "[src/v2/common/forms/PropertyDataPage.tsx](../src/v2/common/forms/PropertyDataPage.tsx)：`PropertyDataPage`",
-      "preview": "[src/v2/common/preview/CostDesignPages.tsx](../src/v2/common/preview/CostDesignPages.tsx)"
+      "summary": "旧URLは画面02へリダイレクト。更新料入力は02で完結し、専用画面は廃止。",
+      "scope": "画面02を参照",
+      "note": "専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。",
+      "normal": "[src/app/v2/renewal-costs/page.tsx](../src/app/v2/renewal-costs/page.tsx)",
+      "preview": "[src/app/v2/renewal-costs/page.tsx](../src/app/v2/renewal-costs/page.tsx)"
     },
     {
       "number": "31",

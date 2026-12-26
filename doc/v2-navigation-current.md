@@ -1,8 +1,8 @@
 # 既存の遷移取得記録
 
-2026-12-21：最新の比較用リンク証跡は [v2-navigation-evidence.json](v2-navigation-evidence.json) と [CSV](v2-navigation-links.csv)。`node scripts/audit-v2-navigation.mjs` で現行44経路を1440px・`?preview=design`で再取得し、719件の内部アンカー／転送リンク、存在しない遷移先0件を確認した。旧13は本文リンクのないHTTP 307転送として15へ接続する。PL/CFの融資リンクは15へ変更、16の13への戻りリンクは削除済み。現行BS20には元々そのリンクがなく新設しない。
+2026-12-26：最新の比較用リンク証跡は [v2-navigation-evidence.json](v2-navigation-evidence.json) と [CSV](v2-navigation-links.csv)。`node scripts/audit-v2-navigation.mjs` で現行44経路を1440px・`?preview=design`で再取得し、711件の内部アンカー／転送リンク（転送2件）、存在しない遷移先0件を確認した。旧13は本文リンクのないHTTP 307転送として15へ、旧30は同じく02へ接続する。PL/CFの融資リンクは15へ変更、16の13への戻りリンクは削除済み。現行BS20には元々そのリンクがなく新設しない。
 
-到達性は今回取得したアンカーと転送だけのグラフであり、onClickによる物件操作・画面遷移は未集計。`unreachable`の5経路には廃止済み13と、ボタン等の入口を持つ経路を含み、リンク切れや未実装の認定ではない。通常画面・480px・自動保存の確認は `scripts/check-v2-financing-redirect.mjs` と [13の完了記録](../tasks/finish/v2-svg-align-13-financing_new.md)を参照。2026-11-26の旧JSON／CSVはdoc/oldへ保存し、以下の過去の通常／比較用照合とは区別する。
+到達性は今回取得したアンカーと転送だけのグラフであり、onClickによる物件操作・画面遷移は未集計。`unreachable`の5経路には廃止済み13・30と、ボタン等の入口を持つ経路を含み、リンク切れや未実装の認定ではない。通常画面・480px・自動保存の確認は `scripts/check-v2-financing-redirect.mjs`・`scripts/check-v2-30-redirect.mjs` と [13の完了記録](../tasks/finish/v2-svg-align-13-financing_new.md)・[30の完了記録](../tasks/finish/v2-svg-align-30-renewal-costs_new.md)を参照。2026-11-26の旧JSON／CSVはdoc/oldへ保存し、以下の過去の通常／比較用照合とは区別する。
 
 2026-12-05注記：以下は記載された取得日の証拠であり、今回の全画面再走査ではありません。現行の共通タブ・購入条件追加・ルートの読み方は[画面仕様](current-screen-specification.md)と[実装対応表](v2-file-organization.md)を優先します。
 
@@ -41,7 +41,7 @@
 |/v2/tax-effects|[27-通常・２年比較-1440.svg](../ui/finish/27-通常・２年比較-1440.svg)|本文リンクの欠落なし。購入計画・結果など登録条件による表示と、未接続の本文計算は別管理。|
 |/v2/sale-basis|[28-通常・内訳折りたたみ-1440.svg](../ui/finish/28-通常・内訳折りたたみ-1440.svg)|本文リンクの欠落なし。購入計画・結果など登録条件による表示と、未接続の本文計算は別管理。|
 |/v2/depreciation|[29-土地建物-通常入力-1440.svg](../ui/finish/29-土地建物-通常入力-1440.svg)|本文リンクの欠落なし。購入計画・結果など登録条件による表示と、未接続の本文計算は別管理。|
-|/v2/renewal-costs|[30-共通費用参照・固定更新料・18か月-1440.svg](../ui/finish/30-共通費用参照・固定更新料・18か月-1440.svg)|本文リンクの欠落なし。購入計画・結果など登録条件による表示と、未接続の本文計算は別管理。|
+|/v2/renewal-costs|[30-共通費用参照・固定更新料・18か月-1440.svg](../ui/finish/30-共通費用参照・固定更新料・18か月-1440.svg)|廃止済み（2026-12-26）。旧URLは307で02へ転送し、本文リンクはない。導線証跡は2026-12-26に再取得済み。|
 |/v2/companies|[【1440】31 管理会社一覧.svg](<../ui/finish/【1440】31 管理会社一覧.svg>)|編集リンクは登録された会社ごとにcompany query付きで表示する。会社０件の検証データでは表示なし。|
 |/v2/companies/edit|[32-会社費用全項目・割合方式-1440.svg](../ui/finish/32-会社費用全項目・割合方式-1440.svg)|31へ戻るリンクを復元。「変更を破棄」は自動保存仕様と異なるため、単なる戻るとして表示する。|
 |/v2/settings|[33-費用改定の共有範囲と保存前確認-1440.svg](../ui/finish/33-費用改定の共有範囲と保存前確認-1440.svg)|34への入口を復元。自動保存済み値を破棄する未実装操作は追加しない。|
