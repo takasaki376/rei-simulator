@@ -637,7 +637,7 @@
       "number": "27",
       "title": "税金の還付・軽減の根拠",
       "route": "/v2/tax-effects",
-      "file": "tasks/v2-svg-align-27-tax-effects_new.md",
+      "file": "tasks/finish/v2-svg-align-27-tax-effects_new.md",
       "svgFiles": [
         "ui/27-参照先-1440.svg",
         "ui/27-参照先-480.svg"

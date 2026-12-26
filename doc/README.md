@@ -1,5 +1,7 @@
 # 開発再開時の入口
 
+2026-12-26：画面27のN01〜N06を通常画面へ反映。税務設定リンク全幅・税負担の増減を灰色枠内（閉状態でも表示）・還付説明の二重枠解消・万円小数1桁（-0回避、計算値不変）・償却比較合計と還付見込みの太字・余白調整を整備。通常1440/480・リンク遷移・details開閉・共通計算一致・保存非変更を検証。指定タスクをfinishへ移動。対象SVG2件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-27-tax-effects_new.md)。検証入口：scripts/check-v2-27-alignment.mjs、check-v2-27-completion.mjs。
+
 2026-12-26：画面26のN01〜N04・決定済みF01/F02を通常画面へ反映。3＋2カード・月額3区分枠維持・緑説明（予測込み月額目安に整合）・シミュレーション増減5行表（合計は月額増減合計と一致）・Footer文言修正を整備。通常1440/480・8費目保持・480初期表示2列と表内横スクロール・保存非変更を検証。指定タスクをfinishへ移動。対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-26-operating-basis_new.md)。検証入口：scripts/check-v2-26-alignment.mjs、check-v2-26-completion.mjs。
 
 2026-12-26 追加指定：他AIが対応した画面25のSVG6件をui直下からui/finishへ保管移動し、関連参照・台帳・検証を同期。除外・未確認判定は維持し、新たな目視一致を認定しない。保存場所だけの整理であり、アプリ・画面・計算・保存・出力仕様の改訂とビルドは不要。[保管移動台帳](../docs/svg-finish-moves-25-storage-2026-12-26.json)。
