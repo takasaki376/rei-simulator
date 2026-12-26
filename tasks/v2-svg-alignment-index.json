@@ -648,7 +648,7 @@
       "number": "28",
       "title": "売却手取り・総損益の根拠",
       "route": "/v2/sale-basis",
-      "file": "tasks/v2-svg-align-28-sale-basis_new.md",
+      "file": "tasks/finish/v2-svg-align-28-sale-basis_new.md",
       "svgFiles": [
         "ui/28-1440.svg",
         "ui/28-480.svg",

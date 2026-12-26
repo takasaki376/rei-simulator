@@ -1,5 +1,7 @@
 # 開発再開時の入口
 
+2026-12-26：画面28のN01〜N05・決定済みF01を通常画面へ反映。3＋2カード（対象年は売却年）・余白24px・万円小数1桁・閉状態でも3税目説明と実支払合計／未払税短文を表示・売却手取り／保有累計／初期自己負担合計／総損益の太字・初期自己負担は合計先行・ROI／CCR見出し開閉（比率・分子・分母は常時表示）を整備。参考価格の反映確認は比較用プレビューの確認例で実データ反映は未接続と確認。通常1440/480・開閉・共通計算一致・保存非変更を検証。指定タスクをfinishへ移動。対象SVG36件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-28-sale-basis_new.md)。検証入口：scripts/check-v2-28-alignment.mjs、check-v2-28-completion.mjs。
+
 2026-12-26：画面27のN01〜N06を通常画面へ反映。税務設定リンク全幅・税負担の増減を灰色枠内（閉状態でも表示）・還付説明の二重枠解消・万円小数1桁（-0回避、計算値不変）・償却比較合計と還付見込みの太字・余白調整を整備。通常1440/480・リンク遷移・details開閉・共通計算一致・保存非変更を検証。指定タスクをfinishへ移動。対象SVG2件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-27-tax-effects_new.md)。検証入口：scripts/check-v2-27-alignment.mjs、check-v2-27-completion.mjs。
 
 2026-12-26：画面26のN01〜N04・決定済みF01/F02を通常画面へ反映。3＋2カード・月額3区分枠維持・緑説明（予測込み月額目安に整合）・シミュレーション増減5行表（合計は月額増減合計と一致）・Footer文言修正を整備。通常1440/480・8費目保持・480初期表示2列と表内横スクロール・保存非変更を検証。指定タスクをfinishへ移動。対象SVG6件のui/finish移動は未実施（sparse checkoutでui/除外）。完全ピクセル一致ではない。[完了記録](../tasks/finish/v2-svg-align-26-operating-basis_new.md)。検証入口：scripts/check-v2-26-alignment.mjs、check-v2-26-completion.mjs。
