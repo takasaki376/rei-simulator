@@ -827,3 +827,30 @@
  .rei-v2 .v2-depreciation29-actions .v2-button{width:100%}
 }
 @media(max-width:640px){.rei-v2 .v2-depreciation29{margin-inline:8px}}
+
+/* 画面32 (2026-12-26): 24px side margin, nested warranty white card, readonly light green, stacked impact table. */
+.rei-v2 .v2-company32{margin-inline:-8px}
+.rei-v2 .v2-company32 .v2-input-wrap.readonly{background:#eef6f1}
+.rei-v2 .v2-company32 .company-equipment-warranty{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin:18px 0 0}
+.rei-v2 .v2-company32 .company-equipment-warranty h3{margin-top:0}
+.rei-v2 .v2-company32 .v2-maintenance-panel{margin:12px 0}
+.rei-v2 .v2-company32-legacy{margin-top:16px}
+.rei-v2 .v2-company32-legacy summary{cursor:pointer;font-weight:700;font-size:13px}
+.rei-v2 .v2-company32-legacy-line{font-size:13px;line-height:1.8;margin:8px 0}
+.rei-v2 .v2-company32-impact{overflow-x:auto}
+.rei-v2 .v2-company32-impact table{width:100%;border-collapse:collapse}
+.rei-v2 .v2-company32-impact caption{text-align:left;font-weight:700;padding:8px 0}
+.rei-v2 .v2-company32-impact th,.rei-v2 .v2-company32-impact td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;font-size:13px}
+@media(max-width:1100px){.rei-v2 .v2-company32{margin-inline:0}}
+@media(max-width:700px){
+ .rei-v2 .v2-company32 .v2-grid.two{grid-template-columns:1fr}
+ .rei-v2 .v2-company32-impact{overflow-x:visible}
+ .rei-v2 .v2-company32-impact thead{display:none}
+ .rei-v2 .v2-company32-impact tr{display:block;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:12px 0}
+ .rei-v2 .v2-company32-impact th,.rei-v2 .v2-company32-impact td{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:8px 0}
+ .rei-v2 .v2-company32-impact th:last-child,.rei-v2 .v2-company32-impact td:last-child{border-bottom:0}
+ .rei-v2 .v2-company32-impact th::before,.rei-v2 .v2-company32-impact td::before{content:attr(data-label);color:var(--muted);font-weight:700}
+ .rei-v2 .v2-company32-actions{flex-direction:column;align-items:stretch}
+ .rei-v2 .v2-company32-actions .v2-button{width:100%}
+}
+@media(max-width:640px){.rei-v2 .v2-company32{margin-inline:8px}}

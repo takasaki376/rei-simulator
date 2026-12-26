@@ -2,8 +2,8 @@
 import {useEffect,useId,useRef,useState,type ReactNode} from 'react';
 import {CalendarDays} from 'lucide-react';
 import {useData} from "../data/DataContext";
-export function Input({label,displayLabel,value,onChange,unit='',numeric=false,grouped=false,optional=false,min=0,max=1e15,integer=false,type='text',readOnly=false,id,errors,hint,invalid:externalInvalid=false}:{label:string;displayLabel?:string;value:any;onChange?:(v:any)=>void;unit?:string;numeric?:boolean;grouped?:boolean;optional?:boolean;min?:number;max?:number;integer?:boolean;type?:string;readOnly?:boolean;id?:string;errors?:{required?:string;integer?:string;range?:string};hint?:string;invalid?:boolean}){
- const display=(v:any)=>v==null?'':grouped&&numeric?Number(v).toLocaleString('ja-JP',{maximumFractionDigits:20}):String(v);
+export function Input({label,displayLabel,value,onChange,unit='',numeric=false,grouped=false,optional=false,min=0,max=1e15,integer=false,type='text',readOnly=false,id,errors,hint,invalid:externalInvalid=false,fractionDigits=0}:{label:string;displayLabel?:string;value:any;onChange?:(v:any)=>void;unit?:string;numeric?:boolean;grouped?:boolean;optional?:boolean;min?:number;max?:number;integer?:boolean;type?:string;readOnly?:boolean;id?:string;errors?:{required?:string;integer?:string;range?:string};hint?:string;invalid?:boolean;fractionDigits?:number}){
+ const display=(v:any)=>v==null?'':grouped&&numeric?Number(v).toLocaleString('ja-JP',{minimumFractionDigits:fractionDigits,maximumFractionDigits:Math.max(20,fractionDigits)}):String(v);
  const c=useData(),instance=useId(),key=id??instance;const [text,setText]=useState(display(value)),ref=useRef<HTMLInputElement>(null);
  useEffect(()=>setText(display(value)),[value,c.revision]);
  const plain=grouped?text.replaceAll(',',''):text,validGrouping=!grouped||!text.includes(',')||/^[-+]?\d{1,3}(?:,\d{3})+(?:\.\d*)?$/.test(text);

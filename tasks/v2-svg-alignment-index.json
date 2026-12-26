@@ -740,7 +740,7 @@
       "number": "32",
       "title": "管理会社の費用・保証条件",
       "route": "/v2/companies/edit",
-      "file": "tasks/v2-svg-align-32-edit_new.md",
+      "file": "tasks/finish/v2-svg-align-32-edit_new.md",
       "svgFiles": [
         "ui/32-以前の物件別登録値-1440.svg",
         "ui/32-以前の物件別登録値-480.svg",
