@@ -913,7 +913,7 @@
       "number": "47",
       "title": "Excelコピー・PDF出力",
       "route": "/v2/export",
-      "file": "tasks/v2-svg-align-47-export_new.md",
+      "file": "tasks/finish/v2-svg-align-47-export_new.md",
       "svgFiles": [
         "ui/47-参照先-1440.svg"
       ],
