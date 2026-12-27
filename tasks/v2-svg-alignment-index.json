@@ -923,7 +923,7 @@
       "number": "48（新設）",
       "title": "購入時の条件",
       "route": "/v2/purchase-conditions",
-      "file": "tasks/v2-svg-align-48-purchase-conditions_new.md",
+      "file": "tasks/finish/v2-svg-align-48-purchase-conditions_new.md",
       "svgFiles": [
         "ui/購入時の条件（新設）-会社の保証提供なし-1440.svg",
         "ui/購入時の条件（新設）-会社の保証提供なし-480.svg",

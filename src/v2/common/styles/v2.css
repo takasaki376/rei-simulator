@@ -1033,3 +1033,27 @@
  .rei-v2 .v2-export47 .v2-paper{padding:16px}
  .rei-v2 .v2-export47 .v2-card>.v2-button{width:100%}
 }
+/* Screen 48 purchase conditions alignment (2026-12-27): full-width date, vertical warranty fields, period table widths; autosave unchanged. */
+.rei-v2 .v2-purchase48>.v2-page-heading{min-height:0;margin-bottom:18px}
+.rei-v2 .v2-purchase48>.v2-card{padding:24px;margin-bottom:24px}
+.rei-v2 .v2-purchase48-lead{color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 18px}
+.rei-v2 .v2-purchase48-date{width:100%}
+.rei-v2 .v2-purchase48-date .v2-field{width:100%}
+.rei-v2 .v2-purchase48 .v2-input-wrap input{min-width:0;flex:1}
+.rei-v2 .v2-purchase48 [data-property-warranty-enrollment]>.form-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+.rei-v2 .v2-purchase48 [data-property-warranty-enrollment] .v2-maintenance-panel{margin-top:16px}
+.rei-v2 .v2-purchase48 .reserve-contribution-editor{margin:0}
+.rei-v2 .v2-purchase48 .reserve-contribution-editor>summary{display:flex;align-items:center;gap:8px;list-style:none}
+.rei-v2 .v2-purchase48 .reserve-contribution-editor>summary::-webkit-details-marker{display:none}
+.rei-v2 .v2-purchase48 .reserve-contribution-editor>summary::before{content:'⌄';font-size:20px;line-height:1;color:var(--green)}
+.rei-v2 .v2-purchase48 .reserve-contribution-editor[open]>summary::before{content:'⌃'}
+.rei-v2 .v2-purchase48 .reserve-contribution-scroll table{min-width:640px}
+.rei-v2 .v2-purchase48 .reserve-contribution-scroll th:nth-child(1){width:27%}
+.rei-v2 .v2-purchase48 .reserve-contribution-scroll th:nth-child(2){width:29%}
+.rei-v2 .v2-purchase48 .reserve-contribution-scroll th:nth-child(3){width:28%}
+.rei-v2 .v2-purchase48 .reserve-contribution-scroll th:nth-child(4){width:16%}
+@media(max-width:700px){
+ .rei-v2 .v2-purchase48{margin-inline:8px}
+ .rei-v2 .v2-purchase48>.v2-card{padding:18px}
+ .rei-v2 .v2-purchase48 fieldset .v2-grid.two{grid-template-columns:minmax(0,1fr)}
+}
