@@ -57,7 +57,7 @@
 | 48 | [/v2/help](../src/app/v2/help/page.tsx) | [src/v2/common/route-entries/CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx) | [src/v2/common/route-entries/CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx) |
 | 49 | [/v2/document-preview](../src/app/v2/document-preview/page.tsx) | [src/v2/common/data/PropertyListDataPage.tsx](../src/v2/common/data/PropertyListDataPage.tsx)：`SavedResultsPage` | [src/v2/common/route-entries/CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx) |
 | 50 | [/v2/sale-reference/confirm](../src/app/v2/sale-reference/confirm/page.tsx) | [src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage` | [src/app/v2/sale-reference/confirm/page.tsx](../src/app/v2/sale-reference/confirm/page.tsx) |
-| 51 | [/v2/sale-applied](../src/app/v2/sale-applied/page.tsx) | [src/v2/common/data/PropertyListDataPage.tsx](../src/v2/common/data/PropertyListDataPage.tsx)：`SavedResultsPage` | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) |
+| 51 | [/v2/sale-applied](../src/app/v2/sale-applied/page.tsx) | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) |
 | 48 | [/v2/purchase-conditions](../src/app/v2/purchase-conditions/page.tsx) | [PurchaseConditions48Page](../src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx) | 利用者依頼による新規画面（SVGなし） |
 
 ## 共通フォルダの用途

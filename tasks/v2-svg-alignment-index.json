@@ -964,7 +964,7 @@
       "number": "51",
       "title": "参考価格の反映後",
       "route": "/v2/sale-applied",
-      "file": "tasks/v2-svg-align-51-sale-applied_new.md",
+      "file": "tasks/finish/v2-svg-align-51-sale-applied_new.md",
       "svgFiles": [
         "ui/51-1440.svg",
         "ui/51-480.svg"

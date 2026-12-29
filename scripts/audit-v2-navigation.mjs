@@ -11,7 +11,7 @@ const audit={date,scope:'v2 design preview; browser anchor/button inventory at 1
   'All current App Router v2 entries are included. Preview is explicitly selected with ?preview=design.',
   'Anchor links and visible button labels are browser observations. onClick destinations are not inferred from labels or historical handlers, and are not included in the reachability graph.',
   'Redirect entries have no independent page content. httpStatus is the initial response; finalRoute and redirectTo identify the destination.',
-  'This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs. Retired renewal-costs regression: scripts/check-v2-30-redirect.mjs.',
+  'This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs. Retired renewal-costs regression: scripts/check-v2-30-redirect.mjs. Retired sale-applied regression: scripts/check-v2-51-deletion.mjs.',
 ]};
 const {port,cdp,evaluate,wait,close}=await startBrowserCheck();
 const origin=`http://127.0.0.1:${port}`;
@@ -45,10 +45,10 @@ try{
   while(size!==reachable.size){size=reachable.size;for(const edge of audit.edges)if(reachable.has(edge.from)&&known.has(edge.to))reachable.add(edge.to);}
   audit.unreachable=routes.filter(route=>!reachable.has(route));
   assert.deepEqual(audit.missing,[],'Internal anchor/redirect targets must exist');
-  assert.ok(!audit.edges.some(e=>e.kind!=='redirect'&&['/v2/financing','/v2/renewal-costs'].some(r=>e.from===r||e.to===r)),'Retired screens must not have content links');
+  assert.ok(!audit.edges.some(e=>e.kind!=='redirect'&&['/v2/financing','/v2/renewal-costs','/v2/sale-applied'].some(r=>e.from===r||e.to===r)),'Retired screens must not have content links');
   for(const route of ['/v2/pl','/v2/cf'])assert.ok(audit.pages.find(p=>p.route===route).links.some(l=>l.text==='融資条件・自己負担を確認'&&l.href==='/v2/finance-conditions'),route);
   assert.ok(!audit.pages.find(p=>p.route==='/v2/maintenance').links.some(l=>l.text==='融資・運用の詳細へ戻る'));
-  for(const [route,destination] of [['/v2/financing','/v2/finance-conditions'],['/v2/renewal-costs','/v2/conditions']]){
+  for(const [route,destination] of [['/v2/financing','/v2/finance-conditions'],['/v2/renewal-costs','/v2/conditions'],['/v2/sale-applied','/v2']]){
     const retired=audit.pages.find(p=>p.route===route);
     assert.equal(retired.httpStatus,307,route);assert.equal(retired.finalRoute,destination,route);assert.equal(retired.links.length,0,route);
   }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "scope": "v2 design preview; browser anchor/button inventory at 1440px",
   "mode": "design",
   "width": 1440,
@@ -4266,170 +4266,12 @@
       "route": "/v2/sale-applied",
       "source": "ui/finish/【1440】51 参考価格の反映後.svg",
       "requestedUrl": "/v2/sale-applied?preview=design",
-      "httpStatus": 200,
-      "finalRoute": "/v2/sale-applied",
-      "title": "中野レジデンス区分マンション",
-      "links": [
-        {
-          "text": "rei.",
-          "href": "/v2",
-          "kind": "header"
-        },
-        {
-          "text": "使い方・ヘルプ",
-          "href": "/v2/help",
-          "kind": "header"
-        },
-        {
-          "text": "登録物件",
-          "href": "/v2",
-          "kind": "sidebar"
-        },
-        {
-          "text": "物件を比較",
-          "href": "/v2/compare",
-          "kind": "sidebar"
-        },
-        {
-          "text": "購入計画",
-          "href": "/v2/purchase-plan",
-          "kind": "sidebar"
-        },
-        {
-          "text": "管理会社",
-          "href": "/v2/companies",
-          "kind": "sidebar"
-        },
-        {
-          "text": "共通設定",
-          "href": "/v2/settings",
-          "kind": "sidebar"
-        },
-        {
-          "text": "Excel用コピー",
-          "href": "/v2/export?from=%2Fv2%2Fsale-applied",
-          "kind": "content"
-        },
-        {
-          "text": "PDF出力",
-          "href": "/v2/export?from=%2Fv2%2Fsale-applied",
-          "kind": "content"
-        },
-        {
-          "text": "シミュレーション結果",
-          "href": "/v2",
-          "kind": "content"
-        },
-        {
-          "text": "条件を入力",
-          "href": "/v2/conditions",
-          "kind": "content"
-        },
-        {
-          "text": "物件評価・書類",
-          "href": "/v2/assessment",
-          "kind": "content"
-        },
-        {
-          "text": "運営費用の内訳・計算根拠を見る →",
-          "href": "/v2/operating-basis",
-          "kind": "content"
-        },
-        {
-          "text": "翌年の税効果・計算根拠を見る →",
-          "href": "/v2/tax-effects",
-          "kind": "content"
-        },
-        {
-          "text": "月次・年次の明細を見る →",
-          "href": "/v2/timeline",
-          "kind": "content"
-        },
-        {
-          "text": "年次 / 月次一覧 ↗",
-          "href": "/v2/annual",
-          "kind": "content"
-        },
-        {
-          "text": "BS / PL / CF ↗",
-          "href": "/v2/bs",
-          "kind": "content"
-        },
-        {
-          "text": "家賃・支出の明細 ↗",
-          "href": "/v2/income-details",
-          "kind": "content"
-        },
-        {
-          "text": "計算前提 ↗",
-          "href": "/v2/scenario-settings",
-          "kind": "content"
-        },
-        {
-          "text": "参考価格を見る・モデル詳細 →",
-          "href": "/v2/sale-reference",
-          "kind": "content"
-        },
-        {
-          "text": "総損益 +166万円 / 根拠を見る →",
-          "href": "/v2/sale-basis",
-          "kind": "content"
-        }
-      ],
-      "buttons": [
-        {
-          "text": "個人ワークスペース⌄",
-          "disabled": false
-        },
-        {
-          "text": "",
-          "disabled": true
-        },
-        {
-          "text": "",
-          "disabled": true
-        },
-        {
-          "text": "悲観",
-          "disabled": false
-        },
-        {
-          "text": "標準",
-          "disabled": false
-        },
-        {
-          "text": "楽観",
-          "disabled": false
-        },
-        {
-          "text": "累計CF",
-          "disabled": false
-        },
-        {
-          "text": "年間CF",
-          "disabled": false
-        },
-        {
-          "text": "年末売却時の総損益",
-          "disabled": false
-        },
-        {
-          "text": "NISAと比較",
-          "disabled": false
-        },
-        {
-          "text": "",
-          "disabled": false
-        },
-        {
-          "text": "売却条件を再計算",
-          "disabled": false
-        },
-        {
-          "text": "反映を取り消す",
-          "disabled": false
-        }
-      ]
+      "httpStatus": 307,
+      "finalRoute": "/v2",
+      "redirectTo": "/v2?preview=design",
+      "title": null,
+      "links": [],
+      "buttons": []
     },
     {
       "route": "/v2/sale-basis",
@@ -9318,149 +9160,9 @@
     {
       "from": "/v2/sale-applied",
       "to": "/v2",
-      "label": "rei.",
-      "kind": "header",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/help",
-      "label": "使い方・ヘルプ",
-      "kind": "header",
-      "href": "/v2/help"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2",
-      "label": "登録物件",
-      "kind": "sidebar",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/compare",
-      "label": "物件を比較",
-      "kind": "sidebar",
-      "href": "/v2/compare"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/purchase-plan",
-      "label": "購入計画",
-      "kind": "sidebar",
-      "href": "/v2/purchase-plan"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/companies",
-      "label": "管理会社",
-      "kind": "sidebar",
-      "href": "/v2/companies"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/settings",
-      "label": "共通設定",
-      "kind": "sidebar",
-      "href": "/v2/settings"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/export",
-      "label": "Excel用コピー",
-      "kind": "content",
-      "href": "/v2/export?from=%2Fv2%2Fsale-applied"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/export",
-      "label": "PDF出力",
-      "kind": "content",
-      "href": "/v2/export?from=%2Fv2%2Fsale-applied"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2",
-      "label": "シミュレーション結果",
-      "kind": "content",
-      "href": "/v2"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/conditions",
-      "label": "条件を入力",
-      "kind": "content",
-      "href": "/v2/conditions"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/assessment",
-      "label": "物件評価・書類",
-      "kind": "content",
-      "href": "/v2/assessment"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/operating-basis",
-      "label": "運営費用の内訳・計算根拠を見る →",
-      "kind": "content",
-      "href": "/v2/operating-basis"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/tax-effects",
-      "label": "翌年の税効果・計算根拠を見る →",
-      "kind": "content",
-      "href": "/v2/tax-effects"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/timeline",
-      "label": "月次・年次の明細を見る →",
-      "kind": "content",
-      "href": "/v2/timeline"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/annual",
-      "label": "年次 / 月次一覧 ↗",
-      "kind": "content",
-      "href": "/v2/annual"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/bs",
-      "label": "BS / PL / CF ↗",
-      "kind": "content",
-      "href": "/v2/bs"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/income-details",
-      "label": "家賃・支出の明細 ↗",
-      "kind": "content",
-      "href": "/v2/income-details"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/scenario-settings",
-      "label": "計算前提 ↗",
-      "kind": "content",
-      "href": "/v2/scenario-settings"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/sale-reference",
-      "label": "参考価格を見る・モデル詳細 →",
-      "kind": "content",
-      "href": "/v2/sale-reference"
-    },
-    {
-      "from": "/v2/sale-applied",
-      "to": "/v2/sale-basis",
-      "label": "総損益 +166万円 / 根拠を見る →",
-      "kind": "content",
-      "href": "/v2/sale-basis"
+      "label": "Redirect",
+      "kind": "redirect",
+      "href": "/v2?preview=design"
     },
     {
       "from": "/v2/sale-basis",
@@ -10301,6 +10003,6 @@
     "All current App Router v2 entries are included. Preview is explicitly selected with ?preview=design.",
     "Anchor links and visible button labels are browser observations. onClick destinations are not inferred from labels or historical handlers, and are not included in the reachability graph.",
     "Redirect entries have no independent page content. httpStatus is the initial response; finalRoute and redirectTo identify the destination.",
-    "This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs. Retired renewal-costs regression: scripts/check-v2-30-redirect.mjs."
+    "This inventory does not certify SVG layout matching, normal-mode data connections, or every link click. Normal financing regression: scripts/check-v2-financing-redirect.mjs. Retired renewal-costs regression: scripts/check-v2-30-redirect.mjs. Retired sale-applied regression: scripts/check-v2-51-deletion.mjs."
   ]
 }

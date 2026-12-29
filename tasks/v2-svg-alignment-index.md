@@ -66,7 +66,7 @@
 | 46         | [購入計画の変更履歴](finish/v2-svg-align-46-history_new.md)                        | /v2/purchase-plan/history                         | 1     |
 | 47         | [Excelコピー・PDF出力](finish/v2-svg-align-47-export_new.md)                       | /v2/export                                        | 1     |
 | 48（新設） | [購入時の条件](finish/v2-svg-align-48-purchase-conditions_new.md)                  | /v2/purchase-conditions                           | 32    |
-| 51         | [参考価格の反映後](v2-svg-align-51-sale-applied_new.md)                     | /v2/sale-applied                                  | 2     |
+| 51         | [参考価格の反映後](finish/v2-svg-align-51-sale-applied_new.md)                     | /v2/sale-applied                                  | 2     |
 | 共通       | [物件切替・削除ダイアログ](v2-svg-align-common-property-dialog_new.md)      | /v2（物件切替アイコンから開く。独立URLなし）      | 6     |
 
 計33経路＋共通ダイアログの34ファイル、675 SVGを漏れなく各ファイル内の個別見出しへ収録した。主状態以外には未確認の状態もあり、各タスクで再確認する。全SVGが未実装だという意味ではない。既に一致した項目は対応不要として記録できる。

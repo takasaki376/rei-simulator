@@ -1589,7 +1589,7 @@
       "summary": "同じ購入計画の繰上返済あり／なしのCF等を比較。",
       "scope": "購入計画",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/common/purchase-plan/PlanResultsDataPages.tsx](../src/v2/common/purchase-plan/PlanResultsDataPages.tsx)：`RepaymentComparisonDataPage`",
+      "normal": "[src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx](../src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx)：`RepaymentComparisonDataPage`",
       "preview": "[src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx)"
     },
     {
@@ -1817,7 +1817,7 @@
     },
     {
       "number": "51",
-      "title": "参考価格の反映後",
+      "title": "廃止：参考価格の反映後",
       "route": "/v2/sale-applied",
       "svg": "ui/finish/【1440】51 参考価格の反映後.svg",
       "mobile": null,
@@ -1842,10 +1842,10 @@
           "variant": "screen"
         }
       ],
-      "summary": "反映後結果のデザイン。通常モードは汎用保存情報表示で専用画面未接続。",
-      "scope": "物件",
-      "note": "専用結果・取消表示は未接続。",
-      "normal": "[src/v2/common/data/PropertyListDataPage.tsx](../src/v2/common/data/PropertyListDataPage.tsx)：`SavedResultsPage`",
+      "summary": "旧URLは画面01へ転送。反映後の状態は画面01で表示し、専用画面は廃止。",
+      "scope": "画面01を参照",
+      "note": "専用画面は廃止。旧URLは画面01への転送入口だけを維持。",
+      "normal": "[src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx)",
       "preview": "[src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx)"
     }
   ]

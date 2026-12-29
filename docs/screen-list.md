@@ -56,7 +56,7 @@
 | 48（新設） | **購入時の条件**<br>[/v2/purchase-conditions](<../src/app/v2/purchase-conditions/page.tsx>) | finish未移動（受領SVGを参照） | [1440px](<../ui/finish/購入時の条件（新設）-通常-1440.svg>) ／ [480px](<../ui/finish/購入時の条件（新設）-通常-480.svg>) | 確定購入日・金利・初期自己負担合計・保証加入日、管理費／修繕積立金の将来計画を入力。 | 物件／購入後の確定条件。新設SVGを受領済み・finish未移動。旧48ヘルプとは別。購入確定日を計算起算日に使用。 |
 | 49 | **確認書類のプレビュー**<br>[/v2/document-preview](<../src/app/v2/document-preview/page.tsx>) | [【1440】49 確認書類のプレビュー.svg](<../ui/finish/【1440】49 確認書類のプレビュー.svg>) | 今回の追加なし | 書類プレビューのデザイン。通常モードは汎用保存情報表示。 | 物件／未接続書類。実ファイル保存・専用プレビュー未接続。 |
 | 50 | **参考価格の反映確認**<br>[/v2/sale-reference/confirm](<../src/app/v2/sale-reference/confirm/page.tsx>) | [【1440】50 参考価格の反映確認.svg](<../ui/finish/【1440】50 参考価格の反映確認.svg>) | 今回の追加なし | 参考売却価格反映の確認デザイン。通常モードは12と同じモデル画面へ接続。 | 物件／地域モデル。専用確認デザインと通常ルートの実装を混同しない。 |
-| 51 | **参考価格の反映後**<br>[/v2/sale-applied](<../src/app/v2/sale-applied/page.tsx>) | [【1440】51 参考価格の反映後.svg](<../ui/finish/【1440】51 参考価格の反映後.svg>) | [1440px](<../ui/51-1440.svg>) ／ [480px](<../ui/51-480.svg>) | 反映後結果のデザイン。通常モードは汎用保存情報表示で専用画面未接続。 | 物件。専用結果・取消表示は未接続。 |
+| 51 | **廃止：参考価格の反映後**<br>[/v2/sale-applied](<../src/app/v2/sale-applied/page.tsx>) | [【1440】51 参考価格の反映後.svg](<../ui/finish/【1440】51 参考価格の反映後.svg>) | [1440px](<../ui/51-1440.svg>) ／ [480px](<../ui/51-480.svg>) | 旧URLは画面01へ転送。反映後の状態は画面01で表示し、専用画面は廃止。 | 画面01を参照。専用画面は廃止。旧URLは画面01への転送入口だけを維持。 |
 
 ## 実装を編集するときの入口
 
@@ -98,7 +98,7 @@
 | 40 | `/v2/purchase-plan/plans` | [src/v2/screens/40-plan-management/PlanManagement40Page.tsx](../src/v2/screens/40-plan-management/PlanManagement40Page.tsx)：`PlanManagement40DataPage` | [src/v2/screens/40-plan-management/PlanManagement40Page.tsx](../src/v2/screens/40-plan-management/PlanManagement40Page.tsx) |
 | 41 | `/v2/purchase-plan/property` | [src/v2/screens/41-plan-property/PlanProperty41Page.tsx](../src/v2/screens/41-plan-property/PlanProperty41Page.tsx)：`PlanProperty41DataPage` | [src/v2/screens/41-plan-property/PlanProperty41Page.tsx](../src/v2/screens/41-plan-property/PlanProperty41Page.tsx) |
 | 42 | `/v2/purchase-plan/transfers` | [src/v2/screens/42-prepayment/Prepayment42DataPage.tsx](../src/v2/screens/42-prepayment/Prepayment42DataPage.tsx)：`Prepayment42DataPage` | [src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx](../src/v2/screens/42-prepayment/PrepaymentDesignPage.tsx) |
-| 43 | `/v2/purchase-plan/repayment-comparison` | [src/v2/common/purchase-plan/PlanResultsDataPages.tsx](../src/v2/common/purchase-plan/PlanResultsDataPages.tsx)：`RepaymentComparisonDataPage` | [src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx) |
+| 43 | `/v2/purchase-plan/repayment-comparison` | [src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx](../src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx)：`RepaymentComparisonDataPage` | [src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx) |
 | 44 | `/v2/purchase-plan/statements` | [src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx](../src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx)：`PlanStatementsDataPage` | [src/v2/common/financial/StatementPages.tsx](../src/v2/common/financial/StatementPages.tsx) |
 | 45 | `/v2/purchase-plan/contributions` | [src/v2/screens/45-contributions/Contributions45Page.tsx](../src/v2/screens/45-contributions/Contributions45Page.tsx)：`Contributions45Page` | [src/v2/screens/45-contributions/Contributions45Page.tsx](../src/v2/screens/45-contributions/Contributions45Page.tsx) |
 | 46 | `/v2/purchase-plan/history` | [src/v2/screens/46-history/History46DataPage.tsx](../src/v2/screens/46-history/History46DataPage.tsx)：`History46DataPage` | [src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx) |
@@ -107,7 +107,7 @@
 | 48（新設） | `/v2/purchase-conditions` | [PurchaseConditions48Page](../src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx) | 利用者依頼による新規画面（SVGなし） |
 | 49 | `/v2/document-preview` | [src/v2/common/data/PropertyListDataPage.tsx](../src/v2/common/data/PropertyListDataPage.tsx)：`SavedResultsPage` | [src/v2/common/route-entries/CompletionPages.tsx](../src/v2/common/route-entries/CompletionPages.tsx) |
 | 50 | `/v2/sale-reference/confirm` | [src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage` | [src/app/v2/sale-reference/confirm/page.tsx](../src/app/v2/sale-reference/confirm/page.tsx) |
-| 51 | `/v2/sale-applied` | [src/v2/common/data/PropertyListDataPage.tsx](../src/v2/common/data/PropertyListDataPage.tsx)：`SavedResultsPage` | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) |
+| 51 | `/v2/sale-applied` | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) | [src/app/v2/sale-applied/page.tsx](../src/app/v2/sale-applied/page.tsx) |
 
 ## 状態別SVG・共通操作
 
