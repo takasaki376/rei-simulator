@@ -5895,6 +5895,26 @@
       "route": "/v2/financing",
       "redirect": "/v2/finance-conditions",
       "reason": "専用画面廃止。旧SVGと過去の確認証跡は履歴として保持。新SVGの反映認定ではない。"
+    },
+    "30": {
+      "date": "2026-12-26",
+      "route": "/v2/renewal-costs",
+      "redirect": "/v2/conditions",
+      "reason": "画面02と重複するため専用画面廃止。更新料入力は画面02で維持。旧SVGと過去の確認証跡は履歴として保持。"
+    },
+    "51": {
+      "date": "2026-12-29",
+      "route": "/v2/sale-applied",
+      "redirect": "/v2",
+      "reason": "通常モードから遷移できず実データ反映・再計算・取消が未接続のため専用画面廃止。反映後の状態表示は画面01。旧SVGと過去の確認証跡は履歴として保持。"
     }
+  },
+  "ledgerNotes20261229": {
+    "scope": "本台帳は2026-11-28時点の主原本台帳（43画面）で、archiveはui/finish配下の相対パス。ui/finishはGit管理外のローカル保管でGitHubには登録されていない。",
+    "unregistered": [
+      "48（新設）購入時の条件 /v2/purchase-conditions：SVG32件は2026-12-29にui/finishへ移動済み（docs/svg-finish-moves-45-48-2026-12-29.json）。主原本の選定は未実施のためscreensへ追加していない。",
+      "2026-12-29受領の購入計画関連SVG53件（画面04・43・44・45・46＋共通注記）：単体と購入計画のUI統一用で未反映。内訳はtasks/purchase-plan-screen-svg-index.md、画面一覧への反映はdocs/screen-list.jsonのplanReceipt20261229。"
+    ],
+    "retired": "廃止画面13・30・51はretiredScreensに記録。screens内の旧エントリは履歴として保持する。"
   }
 }

@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24",
-  "source": "docs/v2-design-sources.json + doc/v2-file-organization.md + src/app/v2",
+  "updated": "2026-12-29",
+  "source": "docs/v2-design-sources.json + doc/v2-file-organization.md + tasks/purchase-plan-screen-svg-index.md + src/app/v2",
+  "purchasePlanReceipt20261229": {
+    "total": 53,
+    "commonNote": "ui/購入計画の結果-画面遷移と実装時の注記.svg",
+    "index": "tasks/purchase-plan-screen-svg-index.md",
+    "comparison": "tasks/single-vs-purchase-plan-screen-comparison.md",
+    "note": "単体と購入計画でシミュレーション部分のUIを揃えるためFigmaへ依頼した未反映SVG。分割計画04→04・52・53、44→54〜58は未実装。"
+  },
   "screens": [
     {
       "number": "01",
@@ -33,10 +40,11 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "月額収支・利回り・税参考・売却損益・統合グラフを表示。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/screens/01-property-results/SimulationResults01Layout.tsx](../src/v2/screens/01-property-results/SimulationResults01Layout.tsx)：`SimulationResultsDataPage`",
+      "normal": "[src/v2/screens/01-property-results/SimulationResults01Layout.tsx](../src/v2/screens/01-property-results/SimulationResults01Layout.tsx)：`SimulationResults01Layout`",
       "preview": "[src/v2/common/preview/ResultsPage.tsx](../src/v2/common/preview/ResultsPage.tsx)"
     },
     {
@@ -129,6 +137,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "価格・家賃・月額費用・建築情報・地域・駅・更新料等を表示し自動保存。",
       "scope": "物件",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -161,6 +170,7 @@
         "ui/finish/03-表内スクロール-480.svg"
       ],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "複数物件の一覧比較、条件検索、一括選択、表内スクロール。",
       "scope": "全物件／比較選択",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -169,7 +179,7 @@
     },
     {
       "number": "04",
-      "title": "複数物件の購入計画",
+      "title": "購入計画の結果",
       "route": "/v2/purchase-plan",
       "svg": "ui/finish/04-通常・１件目展開-1440.svg",
       "mobile": "ui/finish/04-通常・１件目展開-480.svg",
@@ -250,9 +260,147 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-1物件・同一条件.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-一部売却済み・赤字.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-繰上返済月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-結果なし.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-購入月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-購入前.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-算定不可.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-入力エラー.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-売却月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-1440-複数物件・黒字.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-1物件・同一条件.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-一部売却済み・赤字.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-繰上返済月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-結果なし.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-購入月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-購入前.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-算定不可.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-入力エラー.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-売却月.svg"
+        },
+        {
+          "plannedScreen": "04",
+          "file": "ui/04-購入計画の結果-480-複数物件・黒字.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-年次グラフ-1440-計画全期間.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-年次グラフ-480-計画全期間.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-月次グラフ-1440-購入月.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-月次グラフ-1440-物件別寄与.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-月次グラフ-480-購入月.svg"
+        },
+        {
+          "plannedScreen": "52",
+          "file": "ui/04-月次グラフ-480-物件別寄与.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-1440-実入出金.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-1440-通常月.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-1440-物件別.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-1440-平均.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-480-実入出金.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-480-通常月.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-480-物件別.svg"
+        },
+        {
+          "plannedScreen": "53",
+          "file": "ui/04-費目明細-480-平均.svg"
+        }
+      ],
       "summary": "購入・売却・初期自己負担・資金充当を設定し、合算CFを確認。",
       "scope": "購入計画",
-      "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
+      "note": "現行は購入・売却条件の設定と合算結果を含む。単体01に合わせた結果画面への分割（04・52・53）は計画で未実装。",
       "normal": "[src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx](../src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx)：`PurchasePlan04Page`",
       "preview": "[src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx](../src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx)"
     },
@@ -286,10 +434,11 @@
         "ui/finish/12-面積帯・参照表示-480.svg"
       ],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "地域モデルの条件・推論結果・参考上下限と根拠を表示。割合への反映操作。",
       "scope": "物件／地域モデル",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage`",
+      "normal": "[src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`Model12DataPage`",
       "preview": "[src/v2/screens/12-sale-reference/SaleReferencePage.tsx](../src/v2/screens/12-sale-reference/SaleReferencePage.tsx)"
     },
     {
@@ -355,6 +504,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "旧URLは画面15へリダイレクト。専用画面・メンテ計画カードは廃止。",
       "scope": "画面15を参照",
       "note": "専用画面は廃止。SVGは履歴保持で、新版の反映完了とは扱わない。",
@@ -415,6 +565,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "評価、確認状態、書類、設備・入居条件、長期資金計画を表示・編集。",
       "scope": "物件／共通評価基準",
       "note": "実ファイル保管は未実装。",
@@ -481,6 +632,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "頭金・金利・返済年数・空室率・借入組込・会社を設定。",
       "scope": "管理委託先共通",
       "note": "会社共通値を物件へコピーしない。方式選択等の保留あり。",
@@ -527,6 +679,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "対象台数、故障予定、旧メンテ予定と物件の保証加入を設定。",
       "scope": "物件／共通メンテ対象",
       "note": "保証内容は会社32、加入と加入日は物件。",
@@ -600,6 +753,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "年・月のCFと累計、各年末売却時の損益をグラフで比較。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -668,6 +822,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "年ごとの資産・負債・収支・税等を一覧表示し、明細へ遷移。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -739,6 +894,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "月ごとの収入・支出・積立・残債等を表示。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -782,6 +938,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "指定年末の資産・負債・純資産と内部積立を表示・コピー。",
       "scope": "物件／選択年",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -825,6 +982,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "指定年の賃貸PLを4列・開閉3表で表示・コピー。売却取引と譲渡税は別表。",
       "scope": "物件／選択年",
       "note": "通常1440/480で開閉3表と売却別表・年状態を検証。除外旧版・算定不可SVGは未一致。",
@@ -868,10 +1026,11 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "実支払月基準の通常収支と購入・売却等の一時収支を表示・コピー。",
       "scope": "物件／選択年",
       "note": "通常モードの明細配置はSVG展開配置と完全一致ではない。",
-      "normal": "[src/app/v2/cf/page.tsx](../src/app/v2/cf/page.tsx)：`PropertyStatementDataPage`",
+      "normal": "[src/v2/screens/22-cf/Cf22Page.tsx](../src/v2/screens/22-cf/Cf22Page.tsx)：`Cf22Page`",
       "preview": "[src/app/v2/cf/page.tsx](../src/app/v2/cf/page.tsx)"
     },
     {
@@ -907,6 +1066,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "月額平均・年額・月別支払、費目別３区分と全期間コピー。",
       "scope": "物件／選択年・予測",
       "note": "月額平均は年額÷12。端数年は契約月額とは異なる。",
@@ -992,10 +1152,11 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "試算期間、個別売却条件、家賃・金利の予測変動を表示・更新。",
       "scope": "物件／予測別",
       "note": "標準はUIのみ。保存・計算は未接続。",
-      "normal": "[src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx](../src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx)：`ForecastDataPage`",
+      "normal": "[src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx](../src/v2/screens/24-scenario-settings/Forecast24DataPage.tsx)：`Forecast24DataPage`",
       "preview": "[src/v2/screens/24-scenario-settings/Scenario24Preview.tsx](../src/v2/screens/24-scenario-settings/Scenario24Preview.tsx)"
     },
     {
@@ -1029,6 +1190,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "不動産投資とNISA積立の比較結果を表示。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1066,6 +1228,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "通常月の収入・費用・返済・積立と計算根拠を表示。",
       "scope": "物件／選択予測",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1108,6 +1271,7 @@
         "ui/finish/27-２年分が試算対象外-480.svg"
       ],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "取得年と翌年の税効果、減価償却、損益通算等の根拠を表示。",
       "scope": "物件／全体税務設定参照",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1177,6 +1341,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "売却価格・諸費用・残債・譲渡税と累計損益を表示。",
       "scope": "物件／売却条件",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1236,6 +1401,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "土地持分、建物割合、消費税、取得日、償却方式等を表示・更新。",
       "scope": "物件",
       "note": "敷地面積等はfactsへ保存。確定購入日を優先。",
@@ -1272,6 +1438,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "旧URLは画面02へ転送。更新料等の入力は画面02へ統一。",
       "scope": "画面02を参照",
       "note": "専用画面は廃止。旧URLは画面02への転送入口だけを維持。",
@@ -1286,6 +1453,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "管理委託先の一覧・登録・編集入口。",
       "scope": "管理委託先",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1328,6 +1496,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "共通料金・更新料受取割合・保証提供有無・保証料・補償内容を編集。",
       "scope": "管理委託先共通",
       "note": "物件の加入／加入日とは分離。",
@@ -1379,6 +1548,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "税務入力、費用改定、路線・駅候補など全体設定を表示・更新。",
       "scope": "全物件共通／個人税務",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1393,10 +1563,11 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "メンテ対象、交換費用・周期等の共通マスターを管理。",
       "scope": "全物件共通",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx](../src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx)：`MaintenanceMaster34DataPage`",
+      "normal": "[src/v2/screens/34-maintenance-master/MaintenanceMaster34DataPage.tsx](../src/v2/screens/34-maintenance-master/MaintenanceMaster34DataPage.tsx)：`MaintenanceMaster34DataPage`",
       "preview": "[src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx](../src/v2/screens/34-maintenance-master/MaintenanceMasterPage.tsx)"
     },
     {
@@ -1407,6 +1578,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "物件ごとの収支・売却結果を横並びに比較。",
       "scope": "比較対象物件",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1421,6 +1593,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "融資条件と修繕・管理等の評価を比較。",
       "scope": "比較対象物件／会社参照",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1435,6 +1608,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "物件比較の検索条件と表示列を設定。物件一覧の重複表示はしない。",
       "scope": "比較表示設定",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1449,6 +1623,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "物件を複製・削除。購入計画使用中と最後の１件を削除保護。",
       "scope": "物件／購入計画参照",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1482,6 +1657,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "購入計画の切替・新規作成・名称等を管理。",
       "scope": "購入計画一覧",
       "note": "更新日時の記録は未実装。",
@@ -1496,6 +1672,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "計画内の物件条件・購入売却時期等を表示・編集。",
       "scope": "購入計画の物件",
       "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
@@ -1549,6 +1726,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "返済先・原資・資金元を設定し、充当額と実行時期を表示。",
       "scope": "購入計画",
       "note": "現行は返済額軽減型。最新SVGの短縮型表記と相違。",
@@ -1586,10 +1764,20 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [
+        {
+          "plannedScreen": "43",
+          "file": "ui/43-繰上返済あり・なし比較-1440.svg"
+        },
+        {
+          "plannedScreen": "43",
+          "file": "ui/43-繰上返済あり・なし比較-480.svg"
+        }
+      ],
       "summary": "同じ購入計画の繰上返済あり／なしのCF等を比較。",
       "scope": "購入計画",
-      "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
-      "normal": "[src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx](../src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx)：`RepaymentComparisonDataPage`",
+      "note": "2026-12-29受領SVGは未反映（索引参照）。",
+      "normal": "[src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx](../src/v2/screens/43-repayment-comparison/RepaymentComparison43DataPage.tsx)：`RepaymentComparison43DataPage`",
       "preview": "[src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx)"
     },
     {
@@ -1629,10 +1817,64 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [
+        {
+          "plannedScreen": "54",
+          "file": "ui/44-年次一覧-1440-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "54",
+          "file": "ui/44-年次一覧-480-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "55",
+          "file": "ui/44-月次一覧-1440-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "55",
+          "file": "ui/44-月次一覧-480-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "55",
+          "file": "ui/44-月次一覧-480-表の右端.svg"
+        },
+        {
+          "plannedScreen": "56",
+          "file": "ui/44-BS-1440-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "56",
+          "file": "ui/44-BS-1440-中野レジデンス.svg"
+        },
+        {
+          "plannedScreen": "56",
+          "file": "ui/44-BS-480-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "56",
+          "file": "ui/44-BS-480-中野レジデンス.svg"
+        },
+        {
+          "plannedScreen": "57",
+          "file": "ui/44-PL-1440-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "57",
+          "file": "ui/44-PL-480-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "58",
+          "file": "ui/44-CF-1440-全物件合計.svg"
+        },
+        {
+          "plannedScreen": "58",
+          "file": "ui/44-CF-480-全物件合計.svg"
+        }
+      ],
       "summary": "合算／物件別の年次BS・PL・CFを表示し全期間コピー。",
       "scope": "購入計画／選択年",
-      "note": "上部CF比較等と表示年・区分操作は利用者指定で維持。",
-      "normal": "[src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx](../src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx)：`PlanStatementsDataPage`",
+      "note": "上部CF比較等と表示年・区分操作は利用者指定で維持。単体18〜22に合わせた分割（54〜58、44廃止方向）は計画で未実装。",
+      "normal": "[src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx](../src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx)：`PlanStatements44DataPage`",
       "preview": "[src/v2/common/financial/StatementPages.tsx](../src/v2/common/financial/StatementPages.tsx)"
     },
     {
@@ -1702,9 +1944,19 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [
+        {
+          "plannedScreen": "45",
+          "file": "ui/45-オーナー拠出の内訳-1440.svg"
+        },
+        {
+          "plannedScreen": "45",
+          "file": "ui/45-オーナー拠出の内訳-480.svg"
+        }
+      ],
       "summary": "指定年までの累計拠出を費目・原資・購入時明細と円グラフで確認。",
       "scope": "購入計画／選択年",
-      "note": "接続状況・既知の差分は現行仕様と残課題を参照。",
+      "note": "2026-12-29受領SVGは未反映（索引参照）。",
       "normal": "[src/v2/screens/45-contributions/Contributions45Page.tsx](../src/v2/screens/45-contributions/Contributions45Page.tsx)：`Contributions45Page`",
       "preview": "[src/v2/screens/45-contributions/Contributions45Page.tsx](../src/v2/screens/45-contributions/Contributions45Page.tsx)"
     },
@@ -1716,9 +1968,15 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [
+        {
+          "plannedScreen": "46",
+          "file": "ui/46-購入計画の変更履歴-1440-共通タブ.svg"
+        }
+      ],
       "summary": "履歴画面の空状態を表示。履歴記録機能は未実装。",
       "scope": "購入計画",
-      "note": "過去履歴を架空作成しない。",
+      "note": "過去履歴を架空作成しない。2026-12-29受領SVG（共通タブ）は未反映で、履歴保存の実装を意味しない。",
       "normal": "[src/v2/screens/46-history/History46DataPage.tsx](../src/v2/screens/46-history/History46DataPage.tsx)：`History46DataPage`",
       "preview": "[src/v2/common/purchase-plan/PlanDetailPages.tsx](../src/v2/common/purchase-plan/PlanDetailPages.tsx)"
     },
@@ -1730,6 +1988,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "この画面の対象・予測・収録指定で既存Excel／PDF出力を実行。",
       "scope": "出力対象・収録条件",
       "note": "未対応の新規収録章は有効扱いにしない。",
@@ -1744,6 +2003,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "操作説明を表示。新設の購入条件画面とは別。",
       "scope": "ヘルプ",
       "note": "番号48は購入条件と重複。URLで識別。",
@@ -1781,11 +2041,12 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "確定購入日・金利・初期自己負担合計・保証加入日、管理費／修繕積立金の将来計画を入力。",
       "scope": "物件／購入後の確定条件",
-      "note": "新設SVGを受領済み・finish未移動。旧48ヘルプとは別。購入確定日を計算起算日に使用。",
+      "note": "新設SVG32件は2026-12-29にui/finishへ移動済み（Git管理外、移動台帳docs/svg-finish-moves-45-48-2026-12-29.json）。原本台帳には未登録のため受領欄の通常SVGを参照。旧48ヘルプとは別。購入確定日を計算起算日に使用。",
       "normal": "[PurchaseConditions48Page](../src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx)",
-      "preview": "利用者依頼による新規画面（SVGなし）"
+      "preview": "新設SVG32件は2026-12-29にui/finishへ移動済み（Git管理外）"
     },
     {
       "number": "49",
@@ -1795,6 +2056,7 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "書類プレビューのデザイン。通常モードは汎用保存情報表示。",
       "scope": "物件／未接続書類",
       "note": "実ファイル保存・専用プレビュー未接続。",
@@ -1809,10 +2071,11 @@
       "mobile": null,
       "variants": [],
       "newer": [],
+      "planReceipt20261229": [],
       "summary": "参考売却価格反映の確認デザイン。通常モードは12と同じモデル画面へ接続。",
       "scope": "物件／地域モデル",
       "note": "専用確認デザインと通常ルートの実装を混同しない。",
-      "normal": "[src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`ModelDataPage`",
+      "normal": "[src/v2/screens/12-sale-reference/Model12DataPage.tsx](../src/v2/screens/12-sale-reference/Model12DataPage.tsx)：`Model12DataPage`",
       "preview": "[src/app/v2/sale-reference/confirm/page.tsx](../src/app/v2/sale-reference/confirm/page.tsx)"
     },
     {
@@ -1842,6 +2105,7 @@
           "variant": "screen"
         }
       ],
+      "planReceipt20261229": [],
       "summary": "旧URLは画面01へ転送。反映後の状態は画面01で表示し、専用画面は廃止。",
       "scope": "画面01を参照",
       "note": "専用画面は廃止。旧URLは画面01への転送入口だけを維持。",
