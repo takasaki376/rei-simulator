@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {skipMissingExternalSvg} from './lib/external-svg-storage.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {startBrowserCheck} from './lib/browser-check.mjs';
@@ -11,6 +12,7 @@ const b=await startBrowserCheck(),results=[];try{
  await b.cdp('Page.enable');await b.cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
  await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`try{if(!sessionStorage.getItem('audit-seed')){localStorage.setItem('rei-portfolio-v2',${JSON.stringify(JSON.stringify(p))});localStorage.setItem('rei-profile-v1',${JSON.stringify(JSON.stringify(defaultProfile))});localStorage.setItem('rei-projection-v1',${JSON.stringify(JSON.stringify(projection))});sessionStorage.setItem('audit-seed','1');}}catch{}window.__errors=[];addEventListener('error',e=>__errors.push(e.message));`});
  for(const [i,s]of screens.entries()){
+  if(skipMissingExternalSvg(s.archive))continue;
   const base=String(i+1).padStart(2,'0');await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${s.route}`});await b.wait(`!!document.querySelector('[data-connected-page]')&&document.querySelector('.rei-v2')?.dataset.ready==='true'`,'page '+s.route);await b.evaluate('new Promise(r=>setTimeout(r,60))');
   const info=await b.evaluate(`(()=>{const heading=document.querySelector('main h1'),h=heading?.getBoundingClientRect();const visible=e=>!e.closest('details:not([open])')&&e.getBoundingClientRect().width>0;const buttons=Array.from(document.querySelectorAll('main button')).filter(e=>/再読込|再読み込/.test(e.textContent)&&visible(e));return {title:heading?.textContent??'',headingY:h?.y??null,topGenericToolbar:Array.from(document.querySelectorAll('main .v2-data-toolbar')).some(e=>visible(e)&&(!h||e.getBoundingClientRect().top<h.top)),reloads:buttons.map(e=>({text:e.textContent,y:e.getBoundingClientRect().y})),placeholder:document.querySelector('main')?.innerText.includes('保存済みの物件情報'),errors:window.__errors};})()`);
   const actual=await b.cdp('Page.captureScreenshot',{format:'png'});fs.writeFileSync(`${folder}/${base}-actual.png`,Buffer.from(actual.data,'base64'));

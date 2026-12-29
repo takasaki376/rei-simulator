@@ -1,10 +1,11 @@
+import {archiveDirectoryEntries} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
 const b=await startBrowserCheck();
 const routeFor=f=>f.startsWith('02')?'/v2/conditions':f.startsWith('15')?'/v2/finance-conditions':f.startsWith('29')?'/v2/depreciation':'/v2/companies/edit';
 const files=fs.readdirSync('ui').filter(f=>/^(02|15|29|32)-.*\.svg$/.test(f)&&!f.includes('-土地建物-'));
-const sources=files.length?files:fs.readdirSync('ui/finish').filter(f=>/^(02|15|29|32)-.*\.svg$/.test(f)&&!f.includes('-土地建物-'));
+const sources=files.length?files:archiveDirectoryEntries('ui/finish').filter(f=>/^(02|15|29|32)-.*\.svg$/.test(f)&&!f.includes('-土地建物-'));
 try{
  await b.cdp('Page.enable');await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`window.__errors=[];addEventListener('error',e=>__errors.push(e.message));localStorage.setItem('rei-portfolio-v2','cost-design-sentinel');`});
  const go=async route=>{await b.cdp('Page.navigate',{url:'http://127.0.0.1:'+b.port+route});await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true'`,'hydration');await b.evaluate(`new Promise(r=>setTimeout(r,80))`);};

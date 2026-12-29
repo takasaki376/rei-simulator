@@ -1,3 +1,4 @@
+import {referenceAvailableOrExternal} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
@@ -36,6 +37,6 @@ try{
   assert.deepEqual(await b.evaluate('window.__errors'),[]);
   assert.equal(await b.evaluate(`localStorage.getItem('rei-portfolio-v2')`),'02-revision-sentinel');
  }
- for(const record of [screen,...screen.variants])assert.ok(fs.existsSync(record.archive));
+ for(const record of [screen,...screen.variants])assert.ok(referenceAvailableOrExternal(record.archive));
  console.log('PASS: 12 design states x 3 widths; split inputs, 0/empty, month unset, scale choice, autosave states, no storage writes; 59 SVG references.');
 }finally{b.close();}

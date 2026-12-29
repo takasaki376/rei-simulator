@@ -1,10 +1,11 @@
+import {archiveDirectoryEntries} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
 const b=await startBrowserCheck();
 try{
  await b.cdp('Page.enable');await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`localStorage.setItem('rei-portfolio-v2','land-units-sentinel');window.__errors=[];addEventListener('error',e=>__errors.push(e.message));`});
- const filesAt=dir=>fs.readdirSync(dir).filter(f=>/^(02|29)-土地建物-.*\.svg$/.test(f));const pending=filesAt('ui'),files=pending.length?pending:filesAt('ui/finish');
+ const filesAt=dir=>archiveDirectoryEntries(dir).filter(f=>/^(02|29)-土地建物-.*\.svg$/.test(f));const pending=filesAt('ui'),files=pending.length?pending:filesAt('ui/finish');
  const go=async route=>{await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${route}`});await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true'`,'hydration');await b.evaluate('new Promise(r=>setTimeout(r,60))');};
  const field=label=>`document.querySelector('[data-land-allocation] input[aria-label=${JSON.stringify(label)}]')`;
  const read=label=>b.evaluate(`${field(label)}.value`);

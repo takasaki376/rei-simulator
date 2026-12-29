@@ -1,13 +1,18 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {referenceAvailableOrExternal} from './lib/external-svg-storage.mjs';
 
 const manifest=JSON.parse(fs.readFileSync('docs/v2-design-sources.json','utf8'));
 const receipt=fs.existsSync('doc/latest-ui-receipt.json')?JSON.parse(fs.readFileSync('doc/latest-ui-receipt.json','utf8')):null;
+const archivedMoves=new Map(fs.readdirSync('docs').filter(f=>/^svg-finish-moves.*\.json$/.test(f)).flatMap(f=>JSON.parse(fs.readFileSync('docs/'+f,'utf8')).moves.map(m=>[m.from,m.to])));
+const previousInventory=fs.existsSync('docs/screen-list.json')?JSON.parse(fs.readFileSync('docs/screen-list.json','utf8')).screens:[];
+const knownArchives=new Set(manifest.screens.flatMap(s=>[s,...(s.variants??[])].map(r=>r.archive)).concat([...archivedMoves.values()],previousInventory.flatMap(s=>[s.svg,s.mobile,...s.variants,...s.newer.map(f=>f.file)])));
+const resolveReceived=f=>{const archived=archivedMoves.get(f.file)??f.file.replace(/^ui\//,'ui/finish/');return !fs.existsSync(f.file)&&(knownArchives.has(archived)||fs.existsSync(archived))?{...f,file:archived}:f;};
 const receivedFor=route=>{
- const files=(receipt?.files.filter(f=>f.route===route)??[]).map(f=>{const archived=f.file.replace(/^ui\//,'ui/finish/');return !fs.existsSync(f.file)&&fs.existsSync(archived)?{...f,file:archived}:f;});
+ const files=(receipt?.files.filter(f=>f.route===route)??[]).map(resolveReceived);
  const normal=files.filter(f=>/通常-(1440|480)\.svg$/.test(f.file));
- return normal.length?normal.map(f=>({...f,variant:'screen'})):(manifest.latestComparison?.files??[]).filter(f=>f.route===route);
+ return normal.length?normal.map(f=>({...f,variant:'screen'})):(manifest.latestComparison?.files??[]).filter(f=>f.route===route).map(resolveReceived);
 };
 const organization=fs.readFileSync('doc/v2-file-organization.md','utf8');
 const descriptions={
@@ -81,11 +86,11 @@ const sourceRows=new Map(organization.split('\n').filter(line=>/^\| \d{2} \|/.te
 const rows=manifest.screens.map(screen=>{
  const number=path.basename(screen.source).match(/(?:】|^)(\d{2})/)?.[1];assert.ok(descriptions[number],screen.route);
  const [title,summary,scope]=descriptions[number];
- assert.ok(fs.existsSync(screen.archive),screen.archive);
- const variants=(screen.variants??[]).filter(v=>v.archive?.startsWith('ui/finish/')&&fs.existsSync(v.archive));
+ assert.ok(referenceAvailableOrExternal(screen.archive),screen.archive);
+ const variants=(screen.variants??[]).filter(v=>v.archive?.startsWith('ui/finish/'));
  const mobile=screen.archive.replace('-1440.svg','-480.svg');
  const newer=receivedFor(screen.route);
- return {number,title,route:screen.route,svg:screen.archive,mobile:mobile!==screen.archive&&fs.existsSync(mobile)?mobile:null,variants:variants.map(v=>v.archive),newer,summary,scope,note:notes[number]??'接続状況・既知の差分は現行仕様と残課題を参照。',...sourceRows.get(screen.route)};
+ return {number,title,route:screen.route,svg:screen.archive,mobile:mobile!==screen.archive&&(knownArchives.has(mobile)||fs.existsSync(mobile))?mobile:null,variants:variants.map(v=>v.archive),newer,summary,scope,note:notes[number]??'接続状況・既知の差分は現行仕様と残課題を参照。',...sourceRows.get(screen.route)};
 });
 rows.push({number:'48（新設）',title:'購入時の条件',route:'/v2/purchase-conditions',svg:null,mobile:null,variants:[],newer:receivedFor('/v2/purchase-conditions'),summary:'確定購入日・金利・初期自己負担合計・保証加入日、管理費／修繕積立金の将来計画を入力。',scope:'物件／購入後の確定条件',note:'新設SVGを受領済み・finish未移動。旧48ヘルプとは別。購入確定日を計算起算日に使用。',...sourceRows.get('/v2/purchase-conditions')});
 rows.sort((a,b)=>parseInt(a.number)-parseInt(b.number)||a.route.localeCompare(b.route));

@@ -1,3 +1,4 @@
+import {assertArchiveHash,isExternalSvgPath} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -5,14 +6,15 @@ import assert from 'node:assert/strict';
 const report=JSON.parse(fs.readFileSync('doc/latest-ui-comparison.json','utf8'));
 const supplied=fs.readdirSync('ui').filter(file=>file.endsWith('.svg')).map(file=>'ui/'+file).sort();
 const latestReceipt=fs.existsSync('doc/latest-ui-receipt.json')?JSON.parse(fs.readFileSync('doc/latest-ui-receipt.json','utf8')):null;
-assert.deepEqual((latestReceipt?.files??report.files.filter(file=>!file.originalFile)).map(file=>file.file).sort(),supplied,'Current receipt inventory must match top-level files');
+const external=new Set(JSON.parse(fs.readFileSync('docs/external-svg-index.json','utf8')).files);
+const resolved=file=>!fs.existsSync(file)&&external.has(file.replace(/^ui\//,'ui/finish/'))?file.replace(/^ui\//,'ui/finish/'):file;
+assert.deepEqual((latestReceipt?.files??report.files.filter(file=>!file.originalFile)).map(file=>resolved(file.file)).filter(file=>!isExternalSvgPath(file)).sort(),supplied,'Current unarchived receipt inventory must match top-level files');
 for(const file of latestReceipt?.files??[]){
- assert.equal(crypto.createHash('sha256').update(fs.readFileSync(file.file)).digest('hex'),file.sha256,file.file);
+ assertArchiveHash(resolved(file.file),file.sha256,file.file);
 }
 assert.equal(report.implementationChanged,false);
 for(const file of report.files){
- const bytes=fs.readFileSync(file.file);
- assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),file.sha256,file.file);
+ assertArchiveHash(resolved(file.file),file.sha256,file.file);
  assert.ok(file.width>0&&file.height>0,file.file+' dimensions');
 }
 const routes=new Map(report.files.filter(file=>file.route).map(file=>[file.screen,file.route]));

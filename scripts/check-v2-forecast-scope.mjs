@@ -1,3 +1,4 @@
+import {archiveDirectoryEntries} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
@@ -9,7 +10,7 @@ try{
  const change=async(label,value)=>b.evaluate(`(()=>{const el=document.querySelector('[aria-label=${JSON.stringify(label)}]');if(!el)throw Error('Missing input '+${JSON.stringify(label)});if(el.tagName==='SELECT'){el.value=${JSON.stringify(value)};el.dispatchEvent(new Event('change',{bubbles:true}));}else{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(el,${JSON.stringify(value)});el.dispatchEvent(new Event('input',{bubbles:true}));}})()`);
  fs.mkdirSync('tmp/v2-forecast-scope',{recursive:true});
  const inputFiles=fs.readdirSync('ui').filter(f=>/^(04|24|33)-.*\.svg$/.test(f));
- const files=inputFiles.length?inputFiles:fs.readdirSync('ui/finish').filter(f=>/^(04-使用予測|24-(通常・登録|金利期間の詳細|入力エラー・期間|未保存確認)|33-費用改定の共有範囲).*\.svg$/.test(f));
+ const files=inputFiles.length?inputFiles:archiveDirectoryEntries('ui/finish').filter(f=>/^(04-使用予測|24-(通常・登録|金利期間の詳細|入力エラー・期間|未保存確認)|33-費用改定の共有範囲).*\.svg$/.test(f));
  for(const [i,f] of files.entries()){
   const route=f.startsWith('04')?'/v2/purchase-plan':f.startsWith('33')?'/v2/settings':'/v2/scenario-settings';await go(route+'?design='+encodeURIComponent(f));
   if(f.includes('未保存'))await b.wait(`!!document.querySelector('.v2-forecast-dialog[open]')`,'unsaved fixture');

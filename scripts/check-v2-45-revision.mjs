@@ -1,3 +1,4 @@
+import {assertArchiveHash} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -12,7 +13,7 @@ const b=await startBrowserCheck();try{
 
  const go=async url=>{await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${url}`});await b.wait(`!!document.querySelector('.v2-owner45') && document.querySelector('.rei-v2')?.dataset.ready==='true'`,'screen45');await b.evaluate('new Promise(r=>setTimeout(r,80))');};
  fs.mkdirSync('tmp/v2-45-check',{recursive:true});
- for(const r of records){if(r.sha256&&fs.existsSync(r.archive))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(r.archive)).digest('hex'),r.sha256);const file=r.archive.split('/').at(-1),width=file.includes('480')?480:1440;await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});await go(r.previewUrl);
+ for(const r of records){if(r.sha256)assertArchiveHash(r.archive,r.sha256);const file=r.archive.split('/').at(-1),width=file.includes('480')?480:1440;await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});await go(r.previewUrl);
  assert.ok(await b.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),'overflow '+file);
  const pending=/未算出|更新中|取得エラー|入力不足|未登録|入力エラー/.test(file),empty=/拠出なし|集計対象なし/.test(file);
  assert.equal(await b.evaluate(`!!document.querySelector('.v2-owner45-chart')`),!pending&&!empty,file);

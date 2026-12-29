@@ -1,3 +1,4 @@
+import {skipMissingExternalSvg} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -62,7 +63,7 @@ try{
  // Render received SVGs independently for human visual review, not as proof of equality.
  if(seed)await b.cdp('Page.removeScriptToEvaluateOnNewDocument',{identifier:seed});
  const moves=fs.existsSync('docs/svg-finish-moves-18-2026-12-22.json')?JSON.parse(fs.readFileSync('docs/svg-finish-moves-18-2026-12-22.json','utf8')).moves:[];
- const sources=[...fs.readdirSync('ui').filter(n=>/^18-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moves.map(m=>({name:m.from.split('/').at(-1),file:m.to}))];
+ const sources=[...fs.readdirSync('ui').filter(n=>/^18-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moves.map(m=>({name:m.from.split('/').at(-1),file:m.to}))].filter(r=>!skipMissingExternalSvg(r.file));
  for(const {name,file}of sources){const width=Number(name.match(/-(\d+)\.svg$/)[1]);await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1100,deviceScaleFactor:1,mobile:false});await b.cdp('Page.navigate',{url:pathToFileURL(path.resolve(file)).href});await b.wait('document.documentElement.tagName.toLowerCase()==="svg"','SVG');const d=await b.evaluate('({width:document.documentElement.width.baseVal.value,height:document.documentElement.height.baseVal.value})');fs.writeFileSync(`${folder}/svg-${name.replace('.svg','.png')}`,Buffer.from((await b.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width:d.width,height:d.height,scale:1}})).data,'base64'));}
  fs.writeFileSync(`${folder}/verification.json`,JSON.stringify({date:'2026-12-22',mode:'normal',records,renderedSources:sources.length,notes:['No synthetic normal-mode states.','Missing input/unregistered are rejected by existing saved-data loader, without sample replacement.','SVG renders still require visual review.']},null,2));
  console.log('PASS screen 18: normal 1440/480, standard/optimistic/pessimistic, units, columns, period, details, summary, navigation, error/load rejection, no saved forecast writes.');

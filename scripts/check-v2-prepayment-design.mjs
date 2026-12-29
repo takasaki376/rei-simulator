@@ -1,3 +1,4 @@
+import {archiveDirectoryEntries} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
@@ -7,7 +8,7 @@ try{
  const go=async route=>{if(!route.includes('preview='))route+=(route.includes('?')?'&':'?')+'preview=design';await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${route}`});await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true'`,'hydration');await b.evaluate('new Promise(r=>setTimeout(r,80))');};
  const change=async(label,value)=>b.evaluate(`(()=>{const e=document.querySelector('[aria-label=${JSON.stringify(label)}]');if(!e)throw Error('Missing input '+${JSON.stringify(label)});if(e.tagName==='SELECT'){e.value=${JSON.stringify(value)};e.dispatchEvent(new Event('change',{bubbles:true}));}else if(e.type==='checkbox'){e.click();}else{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(e,${JSON.stringify(value)});e.dispatchEvent(new Event('input',{bubbles:true}));}})()`);
  const click=async label=>b.evaluate(`(()=>{const e=[...document.querySelectorAll('button')].find(e=>e.textContent.trim()===${JSON.stringify(label)});if(!e)throw Error('Missing button');e.click();})()`);
- const at=dir=>fs.readdirSync(dir).filter(f=>/^(04-繰上返済|42-).*\.svg$/.test(f)),pending=at('ui'),files=pending.length?pending:at('ui/finish');
+ const at=dir=>archiveDirectoryEntries(dir).filter(f=>/^(04-繰上返済|42-).*\.svg$/.test(f)),pending=at('ui'),files=pending.length?pending:at('ui/finish');
  fs.mkdirSync('tmp/v2-prepayment-design',{recursive:true});
  for(const [i,f] of files.entries()){
   const route=f.startsWith('04')?'/v2/purchase-plan':'/v2/purchase-plan/transfers';await go(route+'?prepayment='+encodeURIComponent(f));

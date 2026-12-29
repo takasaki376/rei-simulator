@@ -1,3 +1,4 @@
+import {skipMissingExternalSvg} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -57,7 +58,7 @@ try{
  }
  // Render all current received SVGs, including the two excluded old guarantee layouts.
  const moved=fs.existsSync('docs/svg-finish-moves-16-2026-12-21.json')?JSON.parse(fs.readFileSync('docs/svg-finish-moves-16-2026-12-21.json','utf8')).moves:[];
- const svgs=[...fs.readdirSync('ui').filter(n=>/^16-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moved.map(x=>({name:x.from.split('/').at(-1),file:x.to}))];
+ const svgs=[...fs.readdirSync('ui').filter(n=>/^16-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moved.map(x=>({name:x.from.split('/').at(-1),file:x.to}))].filter(r=>!skipMissingExternalSvg(r.file));
  for(const {name,file} of svgs){const width=Number(name.match(/-(\d+)\.svg$/)[1]);await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1100,deviceScaleFactor:1,mobile:false});await b.cdp('Page.navigate',{url:pathToFileURL(path.resolve(file)).href});await b.wait('document.documentElement.tagName.toLowerCase()==="svg"&&decodeURIComponent(location.pathname).endsWith('+q('/'+file.split('/').at(-1))+')','svg');const d=await b.evaluate('({width:document.documentElement.width.baseVal.value,height:document.documentElement.height.baseVal.value})');fs.writeFileSync(`${folder}/svg-${name.replace('.svg','.png')}`,Buffer.from((await b.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width:d.width,height:d.height,scale:1}})).data,'base64'));}
  console.log(`PASS normal 1440/480; 13 data states, default folds, layouts, disabled enrollment preservation, errors, multiline memo, zero amounts, add/delete, autosave/reload, legacy/unknown fields retained; ${svgs.length} SVG renders.`);
 }finally{b.close();}

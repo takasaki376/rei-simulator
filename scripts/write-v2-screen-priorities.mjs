@@ -1,3 +1,4 @@
+import {referenceAvailableOrExternal} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 const manifest=JSON.parse(fs.readFileSync('docs/v2-design-sources.json','utf8'));
@@ -151,7 +152,7 @@ if(screens.length!==manifest.screens.length||new Set(screens.map(s=>s[0])).size!
 for(const s of manifest.screens)if(!screens.some(x=>x[0]===s.route))throw Error('Unreviewed route '+s.route);
 const esc=s=>String(s).replaceAll('|','\\|');
 const source=route=>manifest.screens.find(s=>s.route===route);
-const svgLink=route=>{const s=source(route);if(!s||!fs.existsSync(s.archive))throw Error(route);return `[${path.basename(s.archive)}](../${encodeURI(s.archive)})`;};
+const svgLink=route=>{const s=source(route);if(!s||!referenceAvailableOrExternal(s.archive))throw Error(route);return `[${path.basename(s.archive)}](../${encodeURI(s.archive)})`;};
 // Request eligibility, design work, and timing are independent from progress.
 const requests={};
 function classify(ids,required,work,timing){for(const id of ids.split(' '))requests[id]={required,work,timing};}

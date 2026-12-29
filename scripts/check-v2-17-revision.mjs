@@ -1,3 +1,4 @@
+import {assertArchiveHash} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -9,7 +10,7 @@ try{
  fs.mkdirSync('tmp/v2-17-check',{recursive:true});
  const go=async url=>{await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${url}`});await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true' && document.querySelector('.v2-timeline-page')?.dataset.timelineConnected===${JSON.stringify(url.includes('?')?'false':'true')}`,'17 design');await b.evaluate('new Promise(r=>setTimeout(r,80))');};
  for(const r of records){
-  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(r.archive)).digest('hex'),r.sha256);await go(r.previewUrl);
+  assertArchiveHash(r.archive,r.sha256);await go(r.previewUrl);
   const file=r.archive,width=Number(file.match(/-(\d+)\.svg$/)[1]);
   await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert.ok(await b.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),file+' overflow');
   const unavailable=/取得エラー|結果更新中|結果未算出|試算対象外|入力エラー|入力不足|表示期間未登録/.test(file);

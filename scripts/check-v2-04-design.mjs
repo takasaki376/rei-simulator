@@ -1,3 +1,4 @@
+import {assertArchiveHash} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -9,7 +10,7 @@ try{
  await b.cdp('Page.enable');await b.cdp('Page.addScriptToEvaluateOnNewDocument',{source:`localStorage.setItem('rei-portfolio-v2','04-design-sentinel');window.__errors=[];addEventListener('error',e=>__errors.push(e.message));`});
  fs.mkdirSync('tmp/v2-04-design',{recursive:true});
  for(const r of records){
-  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(r.archive)).digest('hex'),r.sha256);
+  assertArchiveHash(r.archive,r.sha256);
   await b.cdp('Page.navigate',{url:`http://127.0.0.1:${b.port}${r.previewUrl}`});await b.wait(`document.querySelector('.rei-v2')?.dataset.ready==='true' && !!document.querySelector('.v2-purchase04')`,'04 design');await b.evaluate('new Promise(r=>setTimeout(r,80))');
   const file=r.archive,width=Number(file.match(/-(\d+)\.svg$/)[1]);
   await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});

@@ -1,3 +1,7 @@
+2026-12-29 外部保管SVGの検証：Markdown・JSONの ui/finish/ 参照は保持する。通常時に原本がない場合、共通処理 scripts/lib/external-svg-storage.mjs により存在・ハッシュ・画像化の対象をSKIPとして報告し、原本不在だけでは失敗しない。ui/finish/以外の欠落や、戻した原本のハッシュ不一致は従来どおりエラー。画面一覧生成は既存一覧・移動台帳から参照を保持する。アプリ・計算・保存・出力は変更なし。検証入口：scripts/check-external-svg-storage.mjs（実ファイルを移動せず、不在・復元・不一致・範囲外欠落・一覧リンク保持を検証）。ファイル移動・Git管理解除・pushは行わない。
+
+2026-12-29 保管方針のみ記録：ui/finish/は所有者がGoogleドライブへ移動後、GitHubへ削除をpushし、以後Git管理対象外とする予定。今回はファイル移動・Git管理解除・ignore設定変更・コミット・pushは実施しない。既存の原本相対パスは維持する。詳細：[完了SVGの外部保管](../docs/svg-external-storage.md)。
+
 2026-12-26：利用者の画面43・44対応完了の連絡に基づき、画面44のSVG11件をui/finishへ移動。画面43の4件は移動済みのため再移動なし。参照・台帳を同期し、移動先のSHA-256一致を確認。台帳：docs/svg-finish-moves-44-2026-12-26.json。実装・計算・保存・出力に変更はないため、動作仕様・保存辞書の改訂とビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-44-svgs.mjs、check-svg-recheck-records.mjs、check-current-docs.mjs。
 
 2026-12-26：利用者の画面42・43対応完了の連絡に基づき、対象SVG各4件（計8件）をui/finishへ移動。参照と台帳を同期し、8件のSHA-256一致を確認。移動台帳：docs/svg-finish-moves-42-43-2026-12-26.json。実装・計算・保存・出力に変更はなく、新たな画面仕様・データ辞書の改訂やビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-42-43-svgs.mjs、check-v2-42-completion.mjs、check-v2-43-completion.mjs。

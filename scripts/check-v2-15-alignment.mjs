@@ -1,3 +1,4 @@
+import {skipMissingExternalSvg} from './lib/external-svg-storage.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {startBrowserCheck} from './lib/browser-check.mjs';
@@ -59,7 +60,7 @@ try{
   assert.equal(await b.evaluate('[...document.querySelectorAll(".v2-finance-bottom a")].map(x=>x.getAttribute("href")).join(",")'),'/v2/conditions,/v2/maintenance');
  }
  // Render every received SVG as a separate artifact for manual comparison.
- const moved=fs.existsSync('docs/svg-finish-moves-15-2026-12-21.json')?JSON.parse(fs.readFileSync('docs/svg-finish-moves-15-2026-12-21.json','utf8')).moves:[]; const svgs=[...fs.readdirSync('ui').filter(n=>/^15-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moved.map(x=>({name:x.from.split('/').at(-1),file:x.to}))];
+ const moved=fs.existsSync('docs/svg-finish-moves-15-2026-12-21.json')?JSON.parse(fs.readFileSync('docs/svg-finish-moves-15-2026-12-21.json','utf8')).moves:[]; const svgs=[...fs.readdirSync('ui').filter(n=>/^15-.*\.svg$/.test(n)).map(name=>({name,file:'ui/'+name})),...moved.map(x=>({name:x.from.split('/').at(-1),file:x.to}))].filter(r=>!skipMissingExternalSvg(r.file));
  for(const {name,file} of svgs){const text=fs.readFileSync(file,'utf8'),width=Number(name.match(/-(\d+)\.svg$/)[1]);await b.cdp('Emulation.setDeviceMetricsOverride',{width,height:1100,deviceScaleFactor:1,mobile:false});await b.cdp('Page.navigate',{url:'data:image/svg+xml;base64,'+Buffer.from(text).toString('base64')});await b.wait('document.documentElement.tagName.toLowerCase()==="svg"','svg');const dimensions=await b.evaluate('({width:document.documentElement.width.baseVal.value,height:document.documentElement.height.baseVal.value})');fs.writeFileSync(`${folder}/svg-${name.replace('.svg','.png')}`,Buffer.from((await b.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width:dimensions.width,height:dimensions.height,scale:1}})).data,'base64'));}
  console.log('PASS: normal 1440/480, 6 data states, shared close, auto/manual/legacy 50, validation, saving/failure/conflict, input retention/reload, company/property changes, common results, no view writes; rendered '+svgs.length+' SVGs.');
 }finally{b.close();}
