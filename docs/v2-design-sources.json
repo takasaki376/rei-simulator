@@ -5008,7 +5008,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-2040%E5%B9%B4%E6%9C%AB%E3%83%BB%E8%B2%BB%E7%9B%AE%E5%88%A5%E5%86%85%E8%A8%B3-480.svg"
         },
         {
-          "source": "ui/45-2045年末までの累計を選択-1440.svg",
+          "source": "ui/finish/45-2045年末までの累計を選択-1440.svg",
           "archive": "ui/finish/45-2045年末までの累計を選択-1440.svg",
           "sha256": "d4bd4c09e3968359527382dcbd74986563fcf51cdccf42e9ac438c49a5569bc8",
           "route": "/v2/purchase-plan/contributions",
@@ -5016,7 +5016,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-2045%E5%B9%B4%E6%9C%AB%E3%81%BE%E3%81%A7%E3%81%AE%E7%B4%AF%E8%A8%88%E3%82%92%E9%81%B8%E6%8A%9E-1440.svg"
         },
         {
-          "source": "ui/45-2045年末までの累計を選択-480.svg",
+          "source": "ui/finish/45-2045年末までの累計を選択-480.svg",
           "archive": "ui/finish/45-2045年末までの累計を選択-480.svg",
           "sha256": "ed5e6fc6f3b22a94b9255d718efec4ee519bba2cb1c4dfe2d1a64fd950434993",
           "route": "/v2/purchase-plan/contributions",
@@ -5024,7 +5024,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-2045%E5%B9%B4%E6%9C%AB%E3%81%BE%E3%81%A7%E3%81%AE%E7%B4%AF%E8%A8%88%E3%82%92%E9%81%B8%E6%8A%9E-480.svg"
         },
         {
-          "source": "ui/45-ローン利息のホバー・タップ内訳-1440.svg",
+          "source": "ui/finish/45-ローン利息のホバー・タップ内訳-1440.svg",
           "archive": "ui/finish/45-ローン利息のホバー・タップ内訳-1440.svg",
           "sha256": "2a4606d489adcad2bb58aad32e4f85c5628419adf404d9382c0d1edb520dec7e",
           "route": "/v2/purchase-plan/contributions",
@@ -5032,7 +5032,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E3%83%AD%E3%83%BC%E3%83%B3%E5%88%A9%E6%81%AF%E3%81%AE%E3%83%9B%E3%83%90%E3%83%BC%E3%83%BB%E3%82%BF%E3%83%83%E3%83%97%E5%86%85%E8%A8%B3-1440.svg"
         },
         {
-          "source": "ui/45-ローン利息のホバー・タップ内訳-480.svg",
+          "source": "ui/finish/45-ローン利息のホバー・タップ内訳-480.svg",
           "archive": "ui/finish/45-ローン利息のホバー・タップ内訳-480.svg",
           "sha256": "e8dad73054e4ce95305037e9a311e7330db2b2abfeb06fe813f70c1c3f7d7d81",
           "route": "/v2/purchase-plan/contributions",
@@ -5040,7 +5040,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E3%83%AD%E3%83%BC%E3%83%B3%E5%88%A9%E6%81%AF%E3%81%AE%E3%83%9B%E3%83%90%E3%83%BC%E3%83%BB%E3%82%BF%E3%83%83%E3%83%97%E5%86%85%E8%A8%B3-480.svg"
         },
         {
-          "source": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+          "source": "ui/finish/45-入力不足・購入年月の参照待ち-1440.svg",
           "archive": "ui/finish/45-入力不足・購入年月の参照待ち-1440.svg",
           "sha256": "27dd390092a556ea85602f6420cf8248a1c1d600c3ba35d330b2272626b8150c",
           "route": "/v2/purchase-plan/contributions",
@@ -5048,7 +5048,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%85%A5%E5%8A%9B%E4%B8%8D%E8%B6%B3%E3%83%BB%E8%B3%BC%E5%85%A5%E5%B9%B4%E6%9C%88%E3%81%AE%E5%8F%82%E7%85%A7%E5%BE%85%E3%81%A1-1440.svg"
         },
         {
-          "source": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+          "source": "ui/finish/45-入力不足・購入年月の参照待ち-480.svg",
           "archive": "ui/finish/45-入力不足・購入年月の参照待ち-480.svg",
           "sha256": "fbc1e7d44bbef10bfd9b1e1527490938cf5340a5b988e3e2dedeceb4830b89d9",
           "route": "/v2/purchase-plan/contributions",
@@ -5056,7 +5056,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%85%A5%E5%8A%9B%E4%B8%8D%E8%B6%B3%E3%83%BB%E8%B3%BC%E5%85%A5%E5%B9%B4%E6%9C%88%E3%81%AE%E5%8F%82%E7%85%A7%E5%BE%85%E3%81%A1-480.svg"
         },
         {
-          "source": "ui/45-全明細と集計対象の説明を展開-1440.svg",
+          "source": "ui/finish/45-全明細と集計対象の説明を展開-1440.svg",
           "archive": "ui/finish/45-全明細と集計対象の説明を展開-1440.svg",
           "sha256": "c549326fbac36df4258fb2d2a9975990b91ee12ae53ef45c67f85da0c347b028",
           "route": "/v2/purchase-plan/contributions",
@@ -5064,7 +5064,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%85%A8%E6%98%8E%E7%B4%B0%E3%81%A8%E9%9B%86%E8%A8%88%E5%AF%BE%E8%B1%A1%E3%81%AE%E8%AA%AC%E6%98%8E%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-全明細と集計対象の説明を展開-480.svg",
+          "source": "ui/finish/45-全明細と集計対象の説明を展開-480.svg",
           "archive": "ui/finish/45-全明細と集計対象の説明を展開-480.svg",
           "sha256": "e2afdd6b96ecb8ebdeadebea3c3b997dd75bce976e79dc041aae74f692513f6c",
           "route": "/v2/purchase-plan/contributions",
@@ -5072,7 +5072,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%85%A8%E6%98%8E%E7%B4%B0%E3%81%A8%E9%9B%86%E8%A8%88%E5%AF%BE%E8%B1%A1%E3%81%AE%E8%AA%AC%E6%98%8E%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-出力・コピーの選択肢展開-1440.svg",
+          "source": "ui/finish/45-出力・コピーの選択肢展開-1440.svg",
           "archive": "ui/finish/45-出力・コピーの選択肢展開-1440.svg",
           "sha256": "956e14e9f51520b52d4d3a66a0e5339edd9788d80216c8c20f512dcd1d489a69",
           "route": "/v2/purchase-plan/contributions",
@@ -5080,7 +5080,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%87%BA%E5%8A%9B%E3%83%BB%E3%82%B3%E3%83%94%E3%83%BC%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-出力・コピーの選択肢展開-480.svg",
+          "source": "ui/finish/45-出力・コピーの選択肢展開-480.svg",
           "archive": "ui/finish/45-出力・コピーの選択肢展開-480.svg",
           "sha256": "82c855f4ac5f48b5d4c20c231bfeeeb05d74ddbcbf054183384d83deec889e9f",
           "route": "/v2/purchase-plan/contributions",
@@ -5088,7 +5088,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E5%87%BA%E5%8A%9B%E3%83%BB%E3%82%B3%E3%83%94%E3%83%BC%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-指定年までの集計対象なし-1440.svg",
+          "source": "ui/finish/45-指定年までの集計対象なし-1440.svg",
           "archive": "ui/finish/45-指定年までの集計対象なし-1440.svg",
           "sha256": "78df929ae81d31394dde2f52f596da4473484591ea806942a4f9bd38d6e170cd",
           "route": "/v2/purchase-plan/contributions",
@@ -5096,7 +5096,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E6%8C%87%E5%AE%9A%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%9B%86%E8%A8%88%E5%AF%BE%E8%B1%A1%E3%81%AA%E3%81%97-1440.svg"
         },
         {
-          "source": "ui/45-指定年までの集計対象なし-480.svg",
+          "source": "ui/finish/45-指定年までの集計対象なし-480.svg",
           "archive": "ui/finish/45-指定年までの集計対象なし-480.svg",
           "sha256": "dfe32237c9a576146b03fe0b1caed0effabb6486dd820b99237ff5185c8b112c",
           "route": "/v2/purchase-plan/contributions",
@@ -5104,7 +5104,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E6%8C%87%E5%AE%9A%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E9%9B%86%E8%A8%88%E5%AF%BE%E8%B1%A1%E3%81%AA%E3%81%97-480.svg"
         },
         {
-          "source": "ui/45-物件からの資金充当明細を展開-1440.svg",
+          "source": "ui/finish/45-物件からの資金充当明細を展開-1440.svg",
           "archive": "ui/finish/45-物件からの資金充当明細を展開-1440.svg",
           "sha256": "7f7bc522cb61520ca3247dda5f6804d0ad890b974e0c8c6d13ada8d38e7ca729",
           "route": "/v2/purchase-plan/contributions",
@@ -5112,7 +5112,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E7%89%A9%E4%BB%B6%E3%81%8B%E3%82%89%E3%81%AE%E8%B3%87%E9%87%91%E5%85%85%E5%BD%93%E6%98%8E%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-物件からの資金充当明細を展開-480.svg",
+          "source": "ui/finish/45-物件からの資金充当明細を展開-480.svg",
           "archive": "ui/finish/45-物件からの資金充当明細を展開-480.svg",
           "sha256": "d328fac743c0349c354b1463661d0aa5ff5547a0be0e70c7c00364819f3bcd9e",
           "route": "/v2/purchase-plan/contributions",
@@ -5120,7 +5120,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E7%89%A9%E4%BB%B6%E3%81%8B%E3%82%89%E3%81%AE%E8%B3%87%E9%87%91%E5%85%85%E5%BD%93%E6%98%8E%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-算定済み0円・拠出なし-1440.svg",
+          "source": "ui/finish/45-算定済み0円・拠出なし-1440.svg",
           "archive": "ui/finish/45-算定済み0円・拠出なし-1440.svg",
           "sha256": "1e997357527f1d487c57b424fc2463de318758463a01b8b95339aee5078439d1",
           "route": "/v2/purchase-plan/contributions",
@@ -5128,7 +5128,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E7%AE%97%E5%AE%9A%E6%B8%88%E3%81%BF0%E5%86%86%E3%83%BB%E6%8B%A0%E5%87%BA%E3%81%AA%E3%81%97-1440.svg"
         },
         {
-          "source": "ui/45-算定済み0円・拠出なし-480.svg",
+          "source": "ui/finish/45-算定済み0円・拠出なし-480.svg",
           "archive": "ui/finish/45-算定済み0円・拠出なし-480.svg",
           "sha256": "9688e2390b7489c6c285044832a7d3b1bae2e78420710ff3f6b83d4bdc698dbb",
           "route": "/v2/purchase-plan/contributions",
@@ -5136,7 +5136,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E7%AE%97%E5%AE%9A%E6%B8%88%E3%81%BF0%E5%86%86%E3%83%BB%E6%8B%A0%E5%87%BA%E3%81%AA%E3%81%97-480.svg"
         },
         {
-          "source": "ui/45-計算結果の取得エラー-1440.svg",
+          "source": "ui/finish/45-計算結果の取得エラー-1440.svg",
           "archive": "ui/finish/45-計算結果の取得エラー-1440.svg",
           "sha256": "b36ed9238856881124c66ae07ee5273714182f803beae89e9a902edc5fb43e2a",
           "route": "/v2/purchase-plan/contributions",
@@ -5144,7 +5144,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%81%AE%E5%8F%96%E5%BE%97%E3%82%A8%E3%83%A9%E3%83%BC-1440.svg"
         },
         {
-          "source": "ui/45-計算結果の取得エラー-480.svg",
+          "source": "ui/finish/45-計算結果の取得エラー-480.svg",
           "archive": "ui/finish/45-計算結果の取得エラー-480.svg",
           "sha256": "d07f0931ad9fa5866b323850ffa397675ff464e39018e0cf2e3255362705b6de",
           "route": "/v2/purchase-plan/contributions",
@@ -5152,7 +5152,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%A8%88%E7%AE%97%E7%B5%90%E6%9E%9C%E3%81%AE%E5%8F%96%E5%BE%97%E3%82%A8%E3%83%A9%E3%83%BC-480.svg"
         },
         {
-          "source": "ui/45-費目別内訳更新中-1440.svg",
+          "source": "ui/finish/45-費目別内訳更新中-1440.svg",
           "archive": "ui/finish/45-費目別内訳更新中-1440.svg",
           "sha256": "a2e5e06050a8522a61add2674568b6d6eb639870d8033d117cfbaae90f32d2c9",
           "route": "/v2/purchase-plan/contributions",
@@ -5160,7 +5160,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B2%BB%E7%9B%AE%E5%88%A5%E5%86%85%E8%A8%B3%E6%9B%B4%E6%96%B0%E4%B8%AD-1440.svg"
         },
         {
-          "source": "ui/45-費目別内訳更新中-480.svg",
+          "source": "ui/finish/45-費目別内訳更新中-480.svg",
           "archive": "ui/finish/45-費目別内訳更新中-480.svg",
           "sha256": "6c549137687c197aac4d85fd0ae78e10d5cff8513f7a16ed217f51a35af42ca1",
           "route": "/v2/purchase-plan/contributions",
@@ -5168,7 +5168,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B2%BB%E7%9B%AE%E5%88%A5%E5%86%85%E8%A8%B3%E6%9B%B4%E6%96%B0%E4%B8%AD-480.svg"
         },
         {
-          "source": "ui/45-費目別内訳未算出-1440.svg",
+          "source": "ui/finish/45-費目別内訳未算出-1440.svg",
           "archive": "ui/finish/45-費目別内訳未算出-1440.svg",
           "sha256": "a325cbbce10631e8b2c942d5272e92c1fdd96f8ca3bbced669f9e83f364038b5",
           "route": "/v2/purchase-plan/contributions",
@@ -5176,7 +5176,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B2%BB%E7%9B%AE%E5%88%A5%E5%86%85%E8%A8%B3%E6%9C%AA%E7%AE%97%E5%87%BA-1440.svg"
         },
         {
-          "source": "ui/45-費目別内訳未算出-480.svg",
+          "source": "ui/finish/45-費目別内訳未算出-480.svg",
           "archive": "ui/finish/45-費目別内訳未算出-480.svg",
           "sha256": "0d72657020385512dd9684799fbf103f5d2b20dda05ffe405dcfe773a6c87dc7",
           "route": "/v2/purchase-plan/contributions",
@@ -5184,7 +5184,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B2%BB%E7%9B%AE%E5%88%A5%E5%86%85%E8%A8%B3%E6%9C%AA%E7%AE%97%E5%87%BA-480.svg"
         },
         {
-          "source": "ui/45-資金源別の構成を展開-1440.svg",
+          "source": "ui/finish/45-資金源別の構成を展開-1440.svg",
           "archive": "ui/finish/45-資金源別の構成を展開-1440.svg",
           "sha256": "2c3d6c99b8c318719f42f0eedf7d94f322b515bbd77e3c5ec49e43ad77c4ef82",
           "route": "/v2/purchase-plan/contributions",
@@ -5192,7 +5192,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B3%87%E9%87%91%E6%BA%90%E5%88%A5%E3%81%AE%E6%A7%8B%E6%88%90%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-資金源別の構成を展開-480.svg",
+          "source": "ui/finish/45-資金源別の構成を展開-480.svg",
           "archive": "ui/finish/45-資金源別の構成を展開-480.svg",
           "sha256": "088ab24753215187d3c3acffa4f3008556f95eaa2ad1377a7bbb79ad21413661",
           "route": "/v2/purchase-plan/contributions",
@@ -5200,7 +5200,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B3%87%E9%87%91%E6%BA%90%E5%88%A5%E3%81%AE%E6%A7%8B%E6%88%90%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-購入時の自己負担明細を展開-1440.svg",
+          "source": "ui/finish/45-購入時の自己負担明細を展開-1440.svg",
           "archive": "ui/finish/45-購入時の自己負担明細を展開-1440.svg",
           "sha256": "090eb44ceddc8ea32d887048a72910763a356fa7824446a3eeb3ef889715bb92",
           "route": "/v2/purchase-plan/contributions",
@@ -5208,7 +5208,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B3%BC%E5%85%A5%E6%99%82%E3%81%AE%E8%87%AA%E5%B7%B1%E8%B2%A0%E6%8B%85%E6%98%8E%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-購入時の自己負担明細を展開-480.svg",
+          "source": "ui/finish/45-購入時の自己負担明細を展開-480.svg",
           "archive": "ui/finish/45-購入時の自己負担明細を展開-480.svg",
           "sha256": "ec6a6882ea87dccfa078e3c16c569a53711cc9a212af5072b17f76f717585345",
           "route": "/v2/purchase-plan/contributions",
@@ -5216,7 +5216,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E8%B3%BC%E5%85%A5%E6%99%82%E3%81%AE%E8%87%AA%E5%B7%B1%E8%B2%A0%E6%8B%85%E6%98%8E%E7%B4%B0%E3%82%92%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-集計年の入力エラー-1440.svg",
+          "source": "ui/finish/45-集計年の入力エラー-1440.svg",
           "archive": "ui/finish/45-集計年の入力エラー-1440.svg",
           "sha256": "ebce689deb35a280f542209572e229d3c25746f39039fd7a3d3bd2733b83d194",
           "route": "/v2/purchase-plan/contributions",
@@ -5224,7 +5224,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-1440.svg"
         },
         {
-          "source": "ui/45-集計年の入力エラー-480.svg",
+          "source": "ui/finish/45-集計年の入力エラー-480.svg",
           "archive": "ui/finish/45-集計年の入力エラー-480.svg",
           "sha256": "0f61f40a11d90b699bd9cd1ea7736ed78218ae9b34b3c80f8fe05f08947a07a6",
           "route": "/v2/purchase-plan/contributions",
@@ -5232,7 +5232,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E3%81%AE%E5%85%A5%E5%8A%9B%E3%82%A8%E3%83%A9%E3%83%BC-480.svg"
         },
         {
-          "source": "ui/45-集計年の選択肢展開-1440.svg",
+          "source": "ui/finish/45-集計年の選択肢展開-1440.svg",
           "archive": "ui/finish/45-集計年の選択肢展開-1440.svg",
           "sha256": "e409eff77441e5ceee05791b3869bb5412150dd7fd993b49519a360a4b2e9951",
           "route": "/v2/purchase-plan/contributions",
@@ -5240,7 +5240,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-1440.svg"
         },
         {
-          "source": "ui/45-集計年の選択肢展開-480.svg",
+          "source": "ui/finish/45-集計年の選択肢展開-480.svg",
           "archive": "ui/finish/45-集計年の選択肢展開-480.svg",
           "sha256": "db165b0ef101cd30554115d7622bd0cf2c168389bf412e66b6dac167eeb15029",
           "route": "/v2/purchase-plan/contributions",
@@ -5248,7 +5248,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E3%81%AE%E9%81%B8%E6%8A%9E%E8%82%A2%E5%B1%95%E9%96%8B-480.svg"
         },
         {
-          "source": "ui/45-集計年未登録-1440.svg",
+          "source": "ui/finish/45-集計年未登録-1440.svg",
           "archive": "ui/finish/45-集計年未登録-1440.svg",
           "sha256": "778986a330af7ea6d28258a51da476f03814206460b74201c63b85d5e2d7b17a",
           "route": "/v2/purchase-plan/contributions",
@@ -5256,7 +5256,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E6%9C%AA%E7%99%BB%E9%8C%B2-1440.svg"
         },
         {
-          "source": "ui/45-集計年未登録-480.svg",
+          "source": "ui/finish/45-集計年未登録-480.svg",
           "archive": "ui/finish/45-集計年未登録-480.svg",
           "sha256": "5f86ad303e830a52d679a232a1d750fdd3c392cae62a0cda3c124d73a7989127",
           "route": "/v2/purchase-plan/contributions",
@@ -5264,7 +5264,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%9B%86%E8%A8%88%E5%B9%B4%E6%9C%AA%E7%99%BB%E9%8C%B2-480.svg"
         },
         {
-          "source": "ui/45-頭金のホバー・タップ内訳-1440.svg",
+          "source": "ui/finish/45-頭金のホバー・タップ内訳-1440.svg",
           "archive": "ui/finish/45-頭金のホバー・タップ内訳-1440.svg",
           "sha256": "da0ac3332c6d60f98e1c5f3006adbb01da39fa3f4705e781bdd3bc3a5216b7be",
           "route": "/v2/purchase-plan/contributions",
@@ -5272,7 +5272,7 @@
           "previewUrl": "/v2/purchase-plan/contributions?state=45-%E9%A0%AD%E9%87%91%E3%81%AE%E3%83%9B%E3%83%90%E3%83%BC%E3%83%BB%E3%82%BF%E3%83%83%E3%83%97%E5%86%85%E8%A8%B3-1440.svg"
         },
         {
-          "source": "ui/45-頭金のホバー・タップ内訳-480.svg",
+          "source": "ui/finish/45-頭金のホバー・タップ内訳-480.svg",
           "archive": "ui/finish/45-頭金のホバー・タップ内訳-480.svg",
           "sha256": "42bdc8d1a48b9014b5539ef557f7d9ad22af0239455b64010229c8b890acb8eb",
           "route": "/v2/purchase-plan/contributions",

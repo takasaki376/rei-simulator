@@ -1,3 +1,5 @@
+2026-12-29：画面45〜48のSVG計72件（45：38、46：1、47：1、新設48購入時の条件：32）をui/finishへ移動し、文書・一覧・検証スクリプトの参照を同期。全72件の移動先SHA-256一致と移動元不在を確認。台帳：docs/svg-finish-moves-45-48-2026-12-29.json。Googleドライブへの移動は所有者が後から実施する。アプリ・計算・保存・出力の仕様変更はなく、ビルド・ブラウザ検証・新たな視覚一致判定は対象外。最終更新：2026-12-29。検証入口：scripts/archive-45-48-svgs.mjs、scripts/check-current-docs.mjs、scripts/check-screen-list.mjs。
+
 2026-12-26：利用者の画面43・44対応完了の連絡に基づき、画面44のSVG11件をui/finishへ移動。画面43の4件は移動済みのため再移動なし。参照・台帳を同期し、移動先のSHA-256一致を確認。台帳：docs/svg-finish-moves-44-2026-12-26.json。実装・計算・保存・出力に変更はないため、動作仕様・保存辞書の改訂とビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-44-svgs.mjs、check-svg-recheck-records.mjs、check-current-docs.mjs。
 
 2026-12-26：利用者の画面42・43対応完了の連絡に基づき、対象SVG各4件（計8件）をui/finishへ移動。参照と台帳を同期し、8件のSHA-256一致を確認。移動台帳：docs/svg-finish-moves-42-43-2026-12-26.json。実装・計算・保存・出力に変更はなく、新たな画面仕様・データ辞書の改訂やビルドは不要。全状態の視覚的一致は今回検証していない。検証入口：scripts/archive-42-43-svgs.mjs、check-v2-42-completion.mjs、check-v2-43-completion.mjs。
@@ -70,3 +72,5 @@
 移動先：[ui/finish/45-1440.svg](<../ui/finish/45-1440.svg>) ／ [ui/finish/45-480.svg](<../ui/finish/45-480.svg>)。元データと移動記録は[比較JSON](../doc/latest-ui-comparison.json)のfinishMoves。台帳の既存主原本・状態バリエーションは削除せず保持する。未移動画面のUI修正を今回追加実施したものではない。
 
 2026-12-21：画面15の現行28 SVGをfinishへ移動（旧版2件は除外して保持）。N01〜N09・F01/F02決定の通常モード反映と章・状態別照合による判定。既存原本を上書きせず、完全ピクセル一致とは区別する。[台帳](svg-finish-moves-15-2026-12-21.json)。
+
+2026-12-29の実行結果：check-current-docsとcheck-screen-listはPASS（今回対象外の外部保管原本不在はSKIP）。check-svg-recheck-records 45 46 47は40記録でPASS。48を含めた検査は既存のtasks/v2-svg-recheck-48-states.json不在で停止したため48の照合記録検査は未実施。移動対象72原本はすべて移動先のSHA-256一致を確認済み。

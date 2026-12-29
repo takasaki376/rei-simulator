@@ -260,7 +260,7 @@
     {
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
-      "file": "ui/45-通常-1440.svg",
+      "file": "ui/finish/45-通常-1440.svg",
       "status": "layout-difference",
       "reason": "３区分サマリーと、年選択・主要指標の順序が異なる。",
       "reference": "tmp/finish-review/svg-45.png",
@@ -269,7 +269,7 @@
     {
       "number": "46",
       "route": "/v2/purchase-plan/history",
-      "file": "ui/46-参照先-1440.svg",
+      "file": "ui/finish/46-参照先-1440.svg",
       "status": "not-certified-state-or-detail-incomplete",
       "reason": "SVGはサンプル履歴あり、通常画面は履歴なしの空状態。対応状態の一致を確認できない。",
       "reference": "tmp/finish-review/svg-46.png",
@@ -278,7 +278,7 @@
     {
       "number": "47",
       "route": "/v2/export",
-      "file": "ui/47-参照先-1440.svg",
+      "file": "ui/finish/47-参照先-1440.svg",
       "status": "layout-difference",
       "reason": "PDF収録指定に通常画面だけの追加チェックがあり、左パネルとプレビューの配置幅も異なる。",
       "reference": "tmp/finish-review/svg-47.png",
@@ -287,7 +287,7 @@
     {
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
-      "file": "ui/購入時の条件（新設）-通常-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-通常-1440.svg",
       "status": "layout-difference",
       "reason": "購入日欄の幅、確定情報の説明枠、保証加入欄の横／縦配置が異なる。",
       "reference": "tmp/finish-review/svg-48-purchase.png",
@@ -5081,7 +5081,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-2045年末までの累計を選択-1440.svg",
+      "file": "ui/finish/45-2045年末までの累計を選択-1440.svg",
       "sha256": "61f21f27daaabb6efc8cb43851d539a48b08e419896c68ebe1c7f02e961386d4",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5089,7 +5089,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-2045年末までの累計を選択-480.svg",
+      "file": "ui/finish/45-2045年末までの累計を選択-480.svg",
       "sha256": "32d53094c37ff069be428fe1d93adba0fcd094b84ea5a1109011717d302f0875",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5097,7 +5097,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-ローン利息のホバー・タップ内訳-1440.svg",
+      "file": "ui/finish/45-ローン利息のホバー・タップ内訳-1440.svg",
       "sha256": "70aec54760e6a8c09853af9e7d182f8923b327e2da248634375f58dfc951f52d",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5105,7 +5105,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-ローン利息のホバー・タップ内訳-480.svg",
+      "file": "ui/finish/45-ローン利息のホバー・タップ内訳-480.svg",
       "sha256": "d234739a6aa202916f4c39044acacd657fb6938ec9296aff7129c843d9e53bb2",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5113,7 +5113,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-1440.svg",
       "sha256": "7a3d937828c844e1485227fdbf87dacedf29e4edfa6ebcfa87e7f0edc2dab6a7",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5121,7 +5121,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-480.svg",
       "sha256": "5d8d7c8b83f82d1b5ed20343ea296d93d578ec54664144e74817b38359a60fa6",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5129,7 +5129,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-全明細と集計対象の説明を展開-1440.svg",
+      "file": "ui/finish/45-全明細と集計対象の説明を展開-1440.svg",
       "sha256": "190e5410b77b2a6adf1ee86341690c9a447fb92f19a5be95ce3a3d59040fe909",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5137,7 +5137,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-全明細と集計対象の説明を展開-480.svg",
+      "file": "ui/finish/45-全明細と集計対象の説明を展開-480.svg",
       "sha256": "d00c1c12506ca6f41e54f8f3d4269094b55db68ad189bc9d07a6fc13e1892e8b",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5145,7 +5145,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-1440.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-1440.svg",
       "sha256": "e6208cabfeee7e0d2e8073093d0ba2f69773661177ef04dd07710dc1de9f460f",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5153,7 +5153,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-480.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-480.svg",
       "sha256": "535ae8e9fcdeceb901b4ebda4874d10a737fc618932262fd069a12eaf3d76ace",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5161,7 +5161,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-指定年までの集計対象なし-1440.svg",
+      "file": "ui/finish/45-指定年までの集計対象なし-1440.svg",
       "sha256": "1524d8f47c4d553c0604acb747cd402488ad7d70eb1abc2c90d46601fef564e8",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5169,7 +5169,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-指定年までの集計対象なし-480.svg",
+      "file": "ui/finish/45-指定年までの集計対象なし-480.svg",
       "sha256": "1bff009eeb4aa219b0e63eb18d09e4ec82e2d4871bb4578fd5bb7c87f050e453",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5177,7 +5177,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-物件からの資金充当明細を展開-1440.svg",
+      "file": "ui/finish/45-物件からの資金充当明細を展開-1440.svg",
       "sha256": "d9f6ec76e8a963e3c6b188e8366ad127e9b03b3ea6bd9ad2af04959bd975c168",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5185,7 +5185,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-物件からの資金充当明細を展開-480.svg",
+      "file": "ui/finish/45-物件からの資金充当明細を展開-480.svg",
       "sha256": "65d4ea062385e661136f67e483c023a67ca21db7bdf463fdf92e9e3275d48ae9",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5193,7 +5193,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-算定済み0円・拠出なし-1440.svg",
+      "file": "ui/finish/45-算定済み0円・拠出なし-1440.svg",
       "sha256": "81e82ddce6a4373fb4fe1a3f97ee00d48086c3f2a4001438ed7929f70f04ee4c",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5201,7 +5201,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-算定済み0円・拠出なし-480.svg",
+      "file": "ui/finish/45-算定済み0円・拠出なし-480.svg",
       "sha256": "b8efc19b52ea7fd1fd7ad1473727bfd634d8f4b86a0e614da14d89d00420eba8",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5209,7 +5209,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-1440.svg",
       "sha256": "85a8c4384e9ab34170f81bf0c5994b3e0c22c08563a30aaa910279d72a775e8a",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5217,7 +5217,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-480.svg",
       "sha256": "2e7c47efab7f6902bf5b55bed111371ed1ee3a073484cb29b70d5ea3bb1607b1",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5225,7 +5225,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-費目別内訳更新中-1440.svg",
+      "file": "ui/finish/45-費目別内訳更新中-1440.svg",
       "sha256": "dd86c2d4b96d0526178677423114fac7574accfdaff45cf1200c3122cce54162",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5233,7 +5233,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-費目別内訳更新中-480.svg",
+      "file": "ui/finish/45-費目別内訳更新中-480.svg",
       "sha256": "ac78d14f2f56d3fea72d24b23cb9262a93af8b0583e125ef20f6a350950e10c6",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5241,7 +5241,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-費目別内訳未算出-1440.svg",
+      "file": "ui/finish/45-費目別内訳未算出-1440.svg",
       "sha256": "28496bc11ccb667e501430b56869ab5d907146581fb5e878c5b1a1e9c2435659",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5249,7 +5249,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-費目別内訳未算出-480.svg",
+      "file": "ui/finish/45-費目別内訳未算出-480.svg",
       "sha256": "8b91a217f8c5dc797c9428ecc4f430b6ecd075372ab770f5c8a4062f4e4849b7",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5257,7 +5257,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-資金源別の構成を展開-1440.svg",
+      "file": "ui/finish/45-資金源別の構成を展開-1440.svg",
       "sha256": "fabcc9329c197c2779539fc10489dd70c44b1a8fbee5331d92df35adda3c2221",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5265,7 +5265,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-資金源別の構成を展開-480.svg",
+      "file": "ui/finish/45-資金源別の構成を展開-480.svg",
       "sha256": "0e3c08b711d9346fb7709c1acced5966469dd1b767b463519349e3674094a349",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5273,7 +5273,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-購入時の自己負担明細を展開-1440.svg",
+      "file": "ui/finish/45-購入時の自己負担明細を展開-1440.svg",
       "sha256": "fbb057a724fd996d2e093f949fbc2675066c3e664e4916ddff89d7fc9bb18244",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5281,7 +5281,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-購入時の自己負担明細を展開-480.svg",
+      "file": "ui/finish/45-購入時の自己負担明細を展開-480.svg",
       "sha256": "097d4609c935bebaf20872c755503077c51fad85c6d0fef6c8fe5c1b0f718665",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5289,7 +5289,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-通常-1440.svg",
+      "file": "ui/finish/45-通常-1440.svg",
       "sha256": "bb4e562ad809958727b7633d8874500b047587893f8f32ac08e7f35d64dfcf44",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5297,7 +5297,7 @@
       "reason": "３区分サマリーと、年選択・主要指標の順序が異なる。"
     },
     {
-      "file": "ui/45-通常-480.svg",
+      "file": "ui/finish/45-通常-480.svg",
       "sha256": "baad793e0c530dc7e73ba3ab664a75af386d3b7357b3e9f86f71cd848e5f83b8",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5305,7 +5305,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年の入力エラー-1440.svg",
+      "file": "ui/finish/45-集計年の入力エラー-1440.svg",
       "sha256": "e0e0e52d2af454039677728f635ef94fdf7a43611c36d3fde7a39d3ef2d781eb",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5313,7 +5313,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年の入力エラー-480.svg",
+      "file": "ui/finish/45-集計年の入力エラー-480.svg",
       "sha256": "76547371943692de7256405eefd1c64d5b339eb7f1ab06fc7766e2a24c502746",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5321,7 +5321,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-1440.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-1440.svg",
       "sha256": "a091c5bc8eea239657b3d94db64ce31595e2cf2d70f6b8ea82d2ac4b8d867b4a",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5329,7 +5329,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-480.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-480.svg",
       "sha256": "e6dd4e678fd36d2500a10d879041a37e65076cd4dd1138e5cf25ad3f1e0413cd",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5337,7 +5337,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年未登録-1440.svg",
+      "file": "ui/finish/45-集計年未登録-1440.svg",
       "sha256": "f9b114a108a61a6b871b3b31cdfe9d489333d7ab653f6d7b02da4ecfebb4ae12",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5345,7 +5345,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-集計年未登録-480.svg",
+      "file": "ui/finish/45-集計年未登録-480.svg",
       "sha256": "8a6f0f26edf7282e164825ee14e8d7c861bc93429cbbc5df072fc332ae31dd3c",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5353,7 +5353,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-頭金のホバー・タップ内訳-1440.svg",
+      "file": "ui/finish/45-頭金のホバー・タップ内訳-1440.svg",
       "sha256": "b2f01c38e7ea2ff2768966957295df4434a382aec1de36e226c70c43b6be735d",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5361,7 +5361,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-頭金のホバー・タップ内訳-480.svg",
+      "file": "ui/finish/45-頭金のホバー・タップ内訳-480.svg",
       "sha256": "b8ab0cb9ee4e1138c760f6a9fe8cfcf35c92b218d706c86c430615d0abeaf5e0",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5369,7 +5369,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-３区分内訳展開-1440.svg",
+      "file": "ui/finish/45-３区分内訳展開-1440.svg",
       "sha256": "9c4a60727e82c2a4d16659cf559c179cd756da5106372ab6f865028e01b91a72",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5377,7 +5377,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/45-３区分内訳展開-480.svg",
+      "file": "ui/finish/45-３区分内訳展開-480.svg",
       "sha256": "51603606ce4d0cecbad9bba943e14a50e268f07b1add9af7acb3ebd5142cffe7",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
@@ -5385,7 +5385,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/46-参照先-1440.svg",
+      "file": "ui/finish/46-参照先-1440.svg",
       "sha256": "303cf91df3242bc6afc0b13e5b83352f55de6402f8ed5331f4cfdc900f5dc01d",
       "number": "46",
       "route": "/v2/purchase-plan/history",
@@ -5393,7 +5393,7 @@
       "reason": "SVGはサンプル履歴あり、通常画面は履歴なしの空状態。対応状態の一致を確認できない。"
     },
     {
-      "file": "ui/47-参照先-1440.svg",
+      "file": "ui/finish/47-参照先-1440.svg",
       "sha256": "2af8180e8c30cda1c0825b4ad5ee0d8b65d5a9bf01858368812647246a87da4c",
       "number": "47",
       "route": "/v2/export",
@@ -5465,7 +5465,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-会社の保証提供なし-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-会社の保証提供なし-1440.svg",
       "sha256": "62af03310f10a388ee98895f069ec8d7db57a2cedb8f16c284c833a52cd5af64",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5473,7 +5473,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-会社の保証提供なし-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-会社の保証提供なし-480.svg",
       "sha256": "33b3652a3734485715dbaebee51df97b26a1c6161f1e039a5e754921d6691c31",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5481,7 +5481,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-保証未加入-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-保証未加入-1440.svg",
       "sha256": "1317c4f803f73882673af88f189a9e2d4c27d34ecb94d05fa2c5e3acc378f1e1",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5489,7 +5489,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-保証未加入-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-保証未加入-480.svg",
       "sha256": "4eb5c6a57f3c0530f5b6f2c795b94a952b852aacdf48f8c516955d3a4b4d94bb",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5497,7 +5497,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-修繕積立金年選択-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-修繕積立金年選択-1440.svg",
       "sha256": "5f68779403999db108e4845c354dde15700935bb802e563d5cfb673dbd1eca4b",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5505,7 +5505,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-修繕積立金年選択-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-修繕積立金年選択-480.svg",
       "sha256": "a01263187608348dda41fcc3241bacdf91df24522944ec252a964c1861b311a6",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5513,7 +5513,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-変更期間2行-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-変更期間2行-1440.svg",
       "sha256": "cd99bf2886d334025c0615dc0eda76b98829596fdc8689ef8a16dd48c80c4f30",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5521,7 +5521,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-変更期間2行-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-変更期間2行-480.svg",
       "sha256": "d53905e301cee7e3958c8aed53308a73d61a844ef0428cb3cfbafbaf477609cf",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5529,7 +5529,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-委託先未設定-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-委託先未設定-1440.svg",
       "sha256": "40348d38b39648983de4127093080ade31eea1c175b1bbab237541c1815bde57",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5537,7 +5537,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-委託先未設定-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-委託先未設定-480.svg",
       "sha256": "799bdee812a8519f0be0d018ce3a14067cb737b795457bd80cac2c797b82882b",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5545,7 +5545,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-将来の保証加入-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-将来の保証加入-1440.svg",
       "sha256": "afdfd1aa0758aaafde76a364cb9875689ec8fa933cea974270627693aff16fd6",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5553,7 +5553,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-将来の保証加入-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-将来の保証加入-480.svg",
       "sha256": "799392fa1bdfa4fc364e0d1986ff8185f686a31698965d7e39bccec5df34c084",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5561,7 +5561,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-日付カレンダー-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-日付カレンダー-1440.svg",
       "sha256": "d4312c2759e7fec7a7e205c732b17d2c94e469372a88ed0a47d5ce2600382a47",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5569,7 +5569,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-日付カレンダー-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-日付カレンダー-480.svg",
       "sha256": "079d14ba938c5186b00d7d48b91a0895e799dd195d31ee5da3b3ba3d4d102609",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5577,7 +5577,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間未登録-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間未登録-1440.svg",
       "sha256": "a2160e933e994c66e05175a5f787f2ce4ed6a62a450acc850718769f06198c29",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5585,7 +5585,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間未登録-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間未登録-480.svg",
       "sha256": "05e24962d509ba32bacf5a91cb8e3a55915828fa13f49fc4f92ed05ae5cec472",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5593,7 +5593,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間重複エラー-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間重複エラー-1440.svg",
       "sha256": "84421169257e75d2f28377e47df5a3d2c393742ea1c2ea3d4bfb1afc5993143a",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5601,7 +5601,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間重複エラー-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間重複エラー-480.svg",
       "sha256": "c0e91c5beb8b12f50d8fc02fcbfa5129a4a7dd05a47e44b741d1ba2920ddb637",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5609,7 +5609,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値0-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値0-1440.svg",
       "sha256": "2ca8834d7dc7a9a1a21ce7611848df6fad51740e9d8e3f3fa350f57b0847313d",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5617,7 +5617,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値0-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値0-480.svg",
       "sha256": "ff0cd54f7a983707da53812b069c7e0645247d490501f059cb9736a972a5e024",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5625,7 +5625,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値空欄-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値空欄-1440.svg",
       "sha256": "1192da22797a9842123e5fd92ee61e2a88e7e9d4bfc77f5083ae1d1a003c43a7",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5633,7 +5633,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値空欄-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値空欄-480.svg",
       "sha256": "218c68a4a3e5e72dd8c7f3ab9a88fd6ca576ec3499b1b0e7aa7c804709dbdafe",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5641,7 +5641,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-管理費年月選択-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-管理費年月選択-1440.svg",
       "sha256": "b644d3cf2812022cb6401dbcc8160197ef1a11a6224f048fa6bae07ab6c7904a",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5649,7 +5649,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-管理費年月選択-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-管理費年月選択-480.svg",
       "sha256": "187c323154ace57f2d6a08c6d15174606b82a42c406f362b8e45e8e228f37d48",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5657,7 +5657,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画OFF-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画OFF-1440.svg",
       "sha256": "e6e73f2abeffc140614191c5cb437d62fbfba19f4308299d8d0b6e3274aa9bd9",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5665,7 +5665,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画OFF-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画OFF-480.svg",
       "sha256": "d79dfd8254706b73d628616a9311336d9a87d67baa43b29cc387e740228e273c",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5673,7 +5673,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画を閉じる-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画を閉じる-1440.svg",
       "sha256": "31cd6e216df8cf9da446e4173e8add9d887fa64a5b47ba537cc30289b684bb23",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5681,7 +5681,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画を閉じる-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画を閉じる-480.svg",
       "sha256": "42fafe66cec8c6723e84c16bf2ecc087bcb10e221677eff4f6d6f3f74a175685",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5689,7 +5689,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-購入日未登録-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-購入日未登録-1440.svg",
       "sha256": "b451785eead9976f47adf0785f73e564e3dab41de090da9126dfe212aa73920c",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5697,7 +5697,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-購入日未登録-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-購入日未登録-480.svg",
       "sha256": "13e9a2ec1d7f91da1f449237390ce9c6726bbadc59bdfb0084e64153a0e94f20",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5705,7 +5705,7 @@
       "reason": "このファイルに対応する幅・入力・展開状態のレイアウト一致は未確認。通常状態と同じと推測して移動しない。"
     },
     {
-      "file": "ui/購入時の条件（新設）-通常-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-通常-1440.svg",
       "sha256": "083f230496588167fe66928b2de1273ee9531a50375a88ec6221f0e2eaf9c9aa",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
@@ -5713,7 +5713,7 @@
       "reason": "購入日欄の幅、確定情報の説明枠、保証加入欄の横／縦配置が異なる。"
     },
     {
-      "file": "ui/購入時の条件（新設）-通常-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-通常-480.svg",
       "sha256": "621ab092be4c8567e88e66476c17707e82f577c46d82e8108ee4de1a9cab00bd",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",

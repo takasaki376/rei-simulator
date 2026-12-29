@@ -10,7 +10,7 @@ for(const id of ['N01','N02','N03']){
  assert.ok(task.includes('- [x] **'+id+' '),'task checked '+id);
 }
 assert.ok(task.includes('実施記録'),'task implementation record');
-assert.ok(task.includes('ui/finish')&&task.includes('未実施'),'SVG move not done recorded');
+assert.ok(task.includes('ui/finish')&&task.includes('移動済み'),'SVG move completed recorded');
 assert.ok(task.includes('完全ピクセル一致')&&task.includes('認定していない'),'pixel match not certified');
 assert.ok(task.includes('/v2/purchase-conditions'),'identified by URL');
 assert.ok(task.includes('../../src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx'),'relative link fixed after move');
@@ -45,7 +45,7 @@ for(const editor of ['src/ManagementFeePlanEditor.tsx','src/ReserveContributionP
 
 const readme=read('doc/README.md');
 assert.ok(readme.includes('画面48（新設）購入時の条件'),'doc README record');
-assert.ok(readme.includes('ui/finish/` 移動は')&&readme.includes('未実施'),'doc README SVG move not done');
+assert.ok(readme.includes('svg-finish-moves-45-48-2026-12-29.json'),'doc README SVG relocation ledger');
 
 const current=read('doc/current-screen-specification.md');
 assert.ok(current.includes('48（新設） `/v2/purchase-conditions`'),'current spec 48 purchase row');
@@ -59,4 +59,4 @@ assert.ok(requirements.includes('自動保存され、保存ボタンは置か�
 for(const script of ['scripts/check-v2-48-purchase-conditions-alignment.mjs','scripts/check-v2-48-purchase-conditions-completion.mjs']){
  assert.ok(fs.existsSync(script),'script exists '+script);
 }
-console.log('PASS screen48 purchase-conditions completion: task finished and checked, index synced, layout/grouped-input implementation, docs updated, SVG move recorded as not done, help screen kept separate.');
+console.log('PASS screen48 purchase-conditions completion: task finished and checked, index synced, layout/grouped-input implementation, docs updated, SVG relocation recorded, help screen kept separate.');

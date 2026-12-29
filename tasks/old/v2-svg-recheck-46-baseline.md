@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/purchase-plan/history`。原本：[受領1440](../../ui/46-参照先-1440.svg)／[finish1440](../../ui/finish/【1440】46%20購入計画の変更履歴.svg)。実装：`src/v2/screens/46-history/History46DataPage.tsx`。両SVGと通常実画面の全体を目視。ui直下は１件で480原本なし。アプリ変更なし。
+確認日：2026-12-06。URL：`/v2/purchase-plan/history`。原本：[受領1440](../../ui/finish/46-参照先-1440.svg)／[finish1440](../../ui/finish/【1440】46%20購入計画の変更履歴.svg)。実装：`src/v2/screens/46-history/History46DataPage.tsx`。両SVGと通常実画面の全体を目視。ui直下は１件で480原本なし。アプリ変更なし。
 
 ## B01 共通構成とヘッダー余白
 - [ ] 対応不要（チェックでこの変更を省略）

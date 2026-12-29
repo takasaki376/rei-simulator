@@ -5954,7 +5954,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-2045年末までの累計を選択-1440.svg",
+      "file": "ui/finish/45-2045年末までの累計を選択-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -5964,7 +5964,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-2045年末までの累計を選択-480.svg",
+      "file": "ui/finish/45-2045年末までの累計を選択-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -5974,7 +5974,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-ローン利息のホバー・タップ内訳-1440.svg",
+      "file": "ui/finish/45-ローン利息のホバー・タップ内訳-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -5984,7 +5984,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-ローン利息のホバー・タップ内訳-480.svg",
+      "file": "ui/finish/45-ローン利息のホバー・タップ内訳-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -5994,7 +5994,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6004,7 +6004,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6014,7 +6014,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-全明細と集計対象の説明を展開-1440.svg",
+      "file": "ui/finish/45-全明細と集計対象の説明を展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6024,7 +6024,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-全明細と集計対象の説明を展開-480.svg",
+      "file": "ui/finish/45-全明細と集計対象の説明を展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6034,7 +6034,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-1440.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6044,7 +6044,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-480.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6054,7 +6054,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-指定年までの集計対象なし-1440.svg",
+      "file": "ui/finish/45-指定年までの集計対象なし-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6064,7 +6064,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-指定年までの集計対象なし-480.svg",
+      "file": "ui/finish/45-指定年までの集計対象なし-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6074,7 +6074,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-物件からの資金充当明細を展開-1440.svg",
+      "file": "ui/finish/45-物件からの資金充当明細を展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6084,7 +6084,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-物件からの資金充当明細を展開-480.svg",
+      "file": "ui/finish/45-物件からの資金充当明細を展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6094,7 +6094,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-算定済み0円・拠出なし-1440.svg",
+      "file": "ui/finish/45-算定済み0円・拠出なし-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6104,7 +6104,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-算定済み0円・拠出なし-480.svg",
+      "file": "ui/finish/45-算定済み0円・拠出なし-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6114,7 +6114,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6124,7 +6124,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6134,7 +6134,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-費目別内訳更新中-1440.svg",
+      "file": "ui/finish/45-費目別内訳更新中-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6144,7 +6144,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-費目別内訳更新中-480.svg",
+      "file": "ui/finish/45-費目別内訳更新中-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6154,7 +6154,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-費目別内訳未算出-1440.svg",
+      "file": "ui/finish/45-費目別内訳未算出-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6164,7 +6164,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-費目別内訳未算出-480.svg",
+      "file": "ui/finish/45-費目別内訳未算出-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6174,7 +6174,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-資金源別の構成を展開-1440.svg",
+      "file": "ui/finish/45-資金源別の構成を展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6184,7 +6184,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-資金源別の構成を展開-480.svg",
+      "file": "ui/finish/45-資金源別の構成を展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6194,7 +6194,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-購入時の自己負担明細を展開-1440.svg",
+      "file": "ui/finish/45-購入時の自己負担明細を展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6204,7 +6204,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-購入時の自己負担明細を展開-480.svg",
+      "file": "ui/finish/45-購入時の自己負担明細を展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6214,7 +6214,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-通常-1440.svg",
+      "file": "ui/finish/45-通常-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6224,7 +6224,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-通常-480.svg",
+      "file": "ui/finish/45-通常-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6234,7 +6234,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年の入力エラー-1440.svg",
+      "file": "ui/finish/45-集計年の入力エラー-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6244,7 +6244,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年の入力エラー-480.svg",
+      "file": "ui/finish/45-集計年の入力エラー-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6254,7 +6254,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-1440.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6264,7 +6264,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-480.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6274,7 +6274,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年未登録-1440.svg",
+      "file": "ui/finish/45-集計年未登録-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6284,7 +6284,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-集計年未登録-480.svg",
+      "file": "ui/finish/45-集計年未登録-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6294,7 +6294,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-頭金のホバー・タップ内訳-1440.svg",
+      "file": "ui/finish/45-頭金のホバー・タップ内訳-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6304,7 +6304,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-頭金のホバー・タップ内訳-480.svg",
+      "file": "ui/finish/45-頭金のホバー・タップ内訳-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6314,7 +6314,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-３区分内訳展開-1440.svg",
+      "file": "ui/finish/45-３区分内訳展開-1440.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 1440,
@@ -6324,7 +6324,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/45-３区分内訳展開-480.svg",
+      "file": "ui/finish/45-３区分内訳展開-480.svg",
       "number": "45",
       "route": "/v2/purchase-plan/contributions",
       "width": 480,
@@ -6334,7 +6334,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/46-参照先-1440.svg",
+      "file": "ui/finish/46-参照先-1440.svg",
       "number": "46",
       "route": "/v2/purchase-plan/history",
       "width": 1440,
@@ -6344,7 +6344,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/47-参照先-1440.svg",
+      "file": "ui/finish/47-参照先-1440.svg",
       "number": "47",
       "route": "/v2/export",
       "width": 1440,
@@ -6434,7 +6434,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-会社の保証提供なし-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-会社の保証提供なし-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6444,7 +6444,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-会社の保証提供なし-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-会社の保証提供なし-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6454,7 +6454,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-保証未加入-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-保証未加入-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6464,7 +6464,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-保証未加入-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-保証未加入-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6474,7 +6474,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-修繕積立金年選択-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-修繕積立金年選択-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6484,7 +6484,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-修繕積立金年選択-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-修繕積立金年選択-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6494,7 +6494,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-変更期間2行-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-変更期間2行-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6504,7 +6504,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-変更期間2行-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-変更期間2行-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6514,7 +6514,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-委託先未設定-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-委託先未設定-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6524,7 +6524,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-委託先未設定-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-委託先未設定-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6534,7 +6534,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-将来の保証加入-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-将来の保証加入-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6544,7 +6544,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-将来の保証加入-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-将来の保証加入-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6554,7 +6554,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-日付カレンダー-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-日付カレンダー-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6564,7 +6564,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-日付カレンダー-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-日付カレンダー-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6574,7 +6574,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間未登録-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間未登録-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6584,7 +6584,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間未登録-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間未登録-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6594,7 +6594,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間重複エラー-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間重複エラー-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6604,7 +6604,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-期間重複エラー-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-期間重複エラー-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6614,7 +6614,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値0-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値0-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6624,7 +6624,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値0-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値0-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6634,7 +6634,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値空欄-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値空欄-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6644,7 +6644,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-確定値空欄-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-確定値空欄-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6654,7 +6654,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-管理費年月選択-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-管理費年月選択-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6664,7 +6664,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-管理費年月選択-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-管理費年月選択-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6674,7 +6674,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画OFF-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画OFF-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6684,7 +6684,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画OFF-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画OFF-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6694,7 +6694,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画を閉じる-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画を閉じる-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6704,7 +6704,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-計画を閉じる-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-計画を閉じる-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6714,7 +6714,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-購入日未登録-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-購入日未登録-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6724,7 +6724,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-購入日未登録-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-購入日未登録-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6734,7 +6734,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-通常-1440.svg",
+      "file": "ui/finish/購入時の条件（新設）-通常-1440.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 1440,
@@ -6744,7 +6744,7 @@
       "review": "received-not-certified-as-fully-implemented"
     },
     {
-      "file": "ui/購入時の条件（新設）-通常-480.svg",
+      "file": "ui/finish/購入時の条件（新設）-通常-480.svg",
       "number": "48（新設）",
       "route": "/v2/purchase-conditions",
       "width": 480,
@@ -6927,25 +6927,25 @@
       "number": "45",
       "count": 38,
       "route": "/v2/purchase-plan/contributions",
-      "primary": "ui/45-通常-1440.svg"
+      "primary": "ui/finish/45-通常-1440.svg"
     },
     {
       "number": "46",
       "count": 1,
       "route": "/v2/purchase-plan/history",
-      "primary": "ui/46-参照先-1440.svg"
+      "primary": "ui/finish/46-参照先-1440.svg"
     },
     {
       "number": "47",
       "count": 1,
       "route": "/v2/export",
-      "primary": "ui/47-参照先-1440.svg"
+      "primary": "ui/finish/47-参照先-1440.svg"
     },
     {
       "number": "48（新設）",
       "count": 32,
       "route": "/v2/purchase-conditions",
-      "primary": "ui/購入時の条件（新設）-通常-1440.svg"
+      "primary": "ui/finish/購入時の条件（新設）-通常-1440.svg"
     },
     {
       "number": "51",

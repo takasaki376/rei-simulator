@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/46-参照先-1440.svg",
+      "file": "ui/finish/46-参照先-1440.svg",
       "svgDelta": "finish原本と同じ４履歴・選択充当のサンプル。罫線・ヘッダー右上と縦配置に描画差。",
       "currentObservation": "SVG両方と通常画面の全体を目視。現在は履歴保存がないため空表示・操作disabled。履歴あり状態は再現不可で、後対応の利用者指定を維持。B01〜B02を参照。",
       "status": "difference-recorded",

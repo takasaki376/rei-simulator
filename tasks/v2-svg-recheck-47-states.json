@@ -3,7 +3,7 @@
   "completed": false,
   "records": [
     {
-      "file": "ui/47-参照先-1440.svg",
+      "file": "ui/finish/47-参照先-1440.svg",
       "svgDelta": "finish版と同じ２列・コピー後の完了帯・PDFプレビュー。受領版のグラフは右端を切り抜き、finish版は2036終点まで表示。",
       "currentObservation": "両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。",
       "status": "additional-verification-required",

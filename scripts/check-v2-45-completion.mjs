@@ -9,7 +9,7 @@ for(const id of ['N01','N02','N03','N04','N05','F01','F02']){
  assert.match(task,new RegExp('- \\[x\\] \\*\\*'+id+'\\b'),'task checked '+id);
 }
 assert.ok(task.includes('実施記録'),'task implementation record');
-assert.ok(task.includes('ui/finish')&&task.includes('未実施'),'SVG move not done recorded');
+assert.ok(task.includes('ui/finish')&&task.includes('移動済み'),'SVG move completed recorded');
 assert.ok(task.includes('完全ピクセル一致')&&task.includes('認定していない'),'pixel match not certified');
 
 const indexMd=read('tasks/v2-svg-alignment-index.md');
@@ -44,7 +44,7 @@ assert.ok(css.includes('attr(data-label)'),'480 row card labels css');
 const readme=read('doc/README.md');
 assert.ok(readme.includes('画面45オーナー拠出内訳'),'doc README record');
 assert.ok(readme.includes('tasks/finish/'),'doc README finish');
-assert.ok(readme.includes('ui/finish/` 移動は')&&readme.includes('未実施'),'doc README SVG move not done');
+assert.ok(readme.includes('svg-finish-moves-45-48-2026-12-29.json'),'doc README SVG relocation ledger');
 
 const current=read('doc/current-screen-specification.md');
 assert.ok(current.includes('45 `/v2/purchase-plan/contributions`'),'current spec 45 row');
@@ -60,4 +60,4 @@ assert.ok(requirements.includes('対象SVG38件'),'requirements SVG count');
 for(const script of ['scripts/check-v2-45-alignment.mjs','scripts/check-v2-45-completion.mjs','scripts/check-v2-45-revision.mjs','scripts/check-v2-45-accordions.mjs']){
  assert.ok(fs.existsSync(script),'script exists '+script);
 }
-console.log('PASS screen45 completion: task finished and checked, index synced, cumulative summary/Excel-only implementation, docs updated, SVG move recorded as not done.');
+console.log('PASS screen45 completion: task finished and checked, index synced, cumulative summary/Excel-only implementation, docs updated, SVG relocation recorded.');

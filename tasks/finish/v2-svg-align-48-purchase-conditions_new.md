@@ -13,7 +13,7 @@
 
 - URLパス：`/v2/purchase-conditions`（通常モードで検証する）
 - 実装入口：[src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx](../../src/v2/screens/48-purchase-conditions/PurchaseConditions48Page.tsx)
-- 対象SVG：`ui/購入時の条件（新設）-*.svg` 32件
+- 対象SVG：`ui/finish/購入時の条件（新設）-*.svg` 32件
 - 保存・共有の範囲：物件／購入後の確定条件。
 - 制約：計算は共通計算の結果を参照し、表示先で再計算しない。サンプル値との差は修正理由にしない。
 
@@ -56,4 +56,4 @@
 - N03：管理費（開始年月／終了年月／確定月額）と修繕積立金（開始年／終了年／月額）の期間表の列幅を整え、開閉マークと追加・削除を維持した。月額は3桁区切り表示でカンマ付き入力を受け付ける。上昇リスクカードは2つの期間計画の後に置いた。期間未登録・重複エラー・確定値0・空欄を確認し、エラー時は保存済み計画で計算してエラー内容を保存しない。
 - 自動保存は維持し、SVGの保存ボタンは合わせていない。番号48は使い方・ヘルプ画面と重複するためURL `/v2/purchase-conditions` で識別し、検証スクリプト名も `check-v2-48-purchase-conditions-*` としてヘルプ画面48と混同しないようにした。
 - 検証：`scripts/check-v2-48-purchase-conditions-alignment.mjs`（通常1440/480、日付入力、保証切替、期間追加削除、重複・空欄エラー、自動保存・再読込、閲覧時保存非変更、証跡 `tmp/purchase48-alignment/`）、`scripts/check-v2-48-purchase-conditions-completion.mjs`、build、test:node。
-- 対象SVG32件の `ui/finish/` 移動は未実施（現在のsparse checkoutで `ui/` を除外）。完全ピクセル一致は認定していない。
+- 対象SVG32件は2026-12-29に `ui/finish/` へ移動済み。台帳：docs/svg-finish-moves-45-48-2026-12-29.json。完全ピクセル一致は認定していない。

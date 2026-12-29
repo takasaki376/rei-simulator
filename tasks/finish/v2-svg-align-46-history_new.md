@@ -12,7 +12,7 @@
 
 - URLパス：`/v2/purchase-plan/history`（通常モードで検証する）
 - 実装入口：画面一覧と現行ソースで確認する（`src/app/v2/purchase-plan/history/page.tsx`）
-- 対象SVG：`ui/46-*.svg` 1件
+- 対象SVG：`ui/finish/46-*.svg` 1件
 - 保存・共有の範囲：購入計画。履歴記録機能は未実装。
 - 制約：過去履歴を架空作成しない。SVGの日時・変更前後・充当額を実履歴として作らない。履歴データを持たない現状でサンプルの年を実データとして出さない。
 
@@ -51,4 +51,4 @@
 - 履歴記録機能は未実装のままで、架空履歴は作らず、履歴保存も追加していない。実データから表示するのは選択中の購入計画名のみ。
 - 仕様書更新：`doc/README.md`、`doc/current-screen-specification.md`（46行）、`docs/requirements-and-specification.md`（画面46節を新設し旧節より優先と明記）。索引 `tasks/v2-svg-alignment-index.md/.json` をfinishへ同期。
 - 検証：`bun run build` 成功、`bun run test:node`、`scripts/check-v2-46-alignment.mjs`（通常1440/480空状態、5列見出し、カード保持、disabled維持、間隔・表幅・空行高、サンプル履歴なし、ヘルプ保持、閲覧時保存非変更、戻るリンク。証跡 `tmp/history46-alignment/`、git管理外）、`scripts/check-v2-46-completion.mjs`、既存 `scripts/check-v2-46-empty.mjs`。
-- 未実施・未確認：対象SVG1件の `ui/finish/` 移動は未実施（sparse checkoutで `ui/` 除外）。480原本は未受領のため480原本照合は未実施。履歴あり状態は保存機能がないため再現しておらず、反映済みとしていない。完全ピクセル一致は認定していない。本人のローカル／実機確認は未実施。
+- 未実施・未確認：対象SVG1件は2026-12-29に `ui/finish/` へ移動済み。台帳：docs/svg-finish-moves-45-48-2026-12-29.json。480原本は未受領のため480原本照合は未実施。履歴あり状態は保存機能がないため再現しておらず、反映済みとしていない。完全ピクセル一致は認定していない。本人のローカル／実機確認は未実施。

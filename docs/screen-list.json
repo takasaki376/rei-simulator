@@ -1680,7 +1680,7 @@
       ],
       "newer": [
         {
-          "file": "ui/45-通常-1440.svg",
+          "file": "ui/finish/45-通常-1440.svg",
           "number": "45",
           "route": "/v2/purchase-plan/contributions",
           "width": 1440,
@@ -1691,7 +1691,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/45-通常-480.svg",
+          "file": "ui/finish/45-通常-480.svg",
           "number": "45",
           "route": "/v2/purchase-plan/contributions",
           "width": 480,
@@ -1759,7 +1759,7 @@
       "variants": [],
       "newer": [
         {
-          "file": "ui/購入時の条件（新設）-通常-1440.svg",
+          "file": "ui/finish/購入時の条件（新設）-通常-1440.svg",
           "number": "48（新設）",
           "route": "/v2/purchase-conditions",
           "width": 1440,
@@ -1770,7 +1770,7 @@
           "variant": "screen"
         },
         {
-          "file": "ui/購入時の条件（新設）-通常-480.svg",
+          "file": "ui/finish/購入時の条件（新設）-通常-480.svg",
           "number": "48（新設）",
           "route": "/v2/purchase-conditions",
           "width": 480,

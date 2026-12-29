@@ -34,10 +34,10 @@ SVG 675件、番号・共通状態の分類 34群。以前の比較記録とハ�
 | 42 | /v2/purchase-plan/transfers | 4 | [42-通常-1440.svg](<../ui/finish/42-通常-1440.svg>) |
 | 43 | /v2/purchase-plan/repayment-comparison | 4 | [43-通常-1440.svg](<../ui/finish/43-通常-1440.svg>) |
 | 44 | /v2/purchase-plan/statements | 11 | [44-通常-1440.svg](<../ui/finish/44-通常-1440.svg>) |
-| 45 | /v2/purchase-plan/contributions | 38 | [45-通常-1440.svg](<../ui/45-通常-1440.svg>) |
-| 46 | /v2/purchase-plan/history | 1 | [46-参照先-1440.svg](<../ui/46-参照先-1440.svg>) |
-| 47 | /v2/export | 1 | [47-参照先-1440.svg](<../ui/47-参照先-1440.svg>) |
-| 48（新設） | /v2/purchase-conditions | 32 | [購入時の条件（新設）-通常-1440.svg](<../ui/購入時の条件（新設）-通常-1440.svg>) |
+| 45 | /v2/purchase-plan/contributions | 38 | [45-通常-1440.svg](<../ui/finish/45-通常-1440.svg>) |
+| 46 | /v2/purchase-plan/history | 1 | [46-参照先-1440.svg](<../ui/finish/46-参照先-1440.svg>) |
+| 47 | /v2/export | 1 | [47-参照先-1440.svg](<../ui/finish/47-参照先-1440.svg>) |
+| 48（新設） | /v2/purchase-conditions | 32 | [購入時の条件（新設）-通常-1440.svg](<../ui/finish/購入時の条件（新設）-通常-1440.svg>) |
 | 51 | /v2/sale-applied | 2 | [51-1440.svg](<../ui/51-1440.svg>) |
 | 共通 | 独立URLなし | 6 | [dialog-0-1440.svg](<../ui/dialog-0-1440.svg>) |
 

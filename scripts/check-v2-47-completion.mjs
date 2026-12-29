@@ -9,7 +9,7 @@ for(const id of ['N01','N02','N03','N04']){
  assert.ok(task.includes('- [x] **'+id+' '),'task checked '+id);
 }
 assert.ok(task.includes('実施記録'),'task implementation record');
-assert.ok(task.includes('ui/finish')&&task.includes('未実施'),'SVG move not done recorded');
+assert.ok(task.includes('ui/finish')&&task.includes('移動済み'),'SVG move completed recorded');
 assert.ok(task.includes('480原本')&&task.includes('未受領'),'480 original not received recorded');
 assert.ok(task.includes('完全ピクセル一致')&&task.includes('認定していない'),'pixel match not certified');
 assert.ok(task.includes('全期間を維持'),'full period recorded');
@@ -42,7 +42,7 @@ assert.ok(css.includes('.v2-export47{margin-inline:8px}'),'480 margin css');
 
 const readme=read('doc/README.md');
 assert.ok(readme.includes('画面47 Excelコピー・PDF出力'),'doc README record');
-assert.ok(readme.includes('ui/finish/` 移動は')&&readme.includes('未実施'),'doc README SVG move not done');
+assert.ok(readme.includes('svg-finish-moves-45-48-2026-12-29.json'),'doc README SVG relocation ledger');
 assert.ok(readme.includes('480原本は未受領'),'doc README 480 original');
 
 const current=read('doc/current-screen-specification.md');
@@ -59,4 +59,4 @@ assert.ok(requirements.includes('480原本は未受領'),'requirements 480 origi
 for(const script of ['scripts/check-v2-47-alignment.mjs','scripts/check-v2-47-completion.mjs','scripts/check-v2-47.mjs']){
  assert.ok(fs.existsSync(script),'script exists '+script);
 }
-console.log('PASS screen47 completion: task finished and checked, index synced, copy band/chart/footer implementation, docs updated, SVG move and 480 original recorded as not done.');
+console.log('PASS screen47 completion: task finished and checked, index synced, copy band/chart/footer implementation, docs updated, SVG relocation recorded; 480 original remains unavailable.');

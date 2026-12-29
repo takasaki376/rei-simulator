@@ -9,7 +9,7 @@
 - 完了報告には変更点・更新した仕様書・実行した検証・未確認事項と、移動したSVGおよびタスク文書の移動先を示す。指定された1件を完了して停止する。
 
 
-確認日：2026-12-06。URL：`/v2/purchase-plan/contributions`。原本：[1440](../../ui/45-通常-1440.svg)／[480](../../ui/45-通常-480.svg)。実装：`src/v2/screens/45-contributions/Contributions45Page.tsx`。通常URLに３物件・売却資金充当１件、2040年を指定。SVG通常両幅と実画面両幅全体、SVG38件の固有部分を１件ずつ目視。アプリ変更なし。
+確認日：2026-12-06。URL：`/v2/purchase-plan/contributions`。原本：[1440](../../ui/finish/45-通常-1440.svg)／[480](../../ui/finish/45-通常-480.svg)。実装：`src/v2/screens/45-contributions/Contributions45Page.tsx`。通常URLに３物件・売却資金充当１件、2040年を指定。SVG通常両幅と実画面両幅全体、SVG38件の固有部分を１件ずつ目視。アプリ変更なし。
 
 ## B01 ３区分サマリーの配置・期間
 - [ ] 対応不要（チェックでこの変更を省略）

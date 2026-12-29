@@ -1732,7 +1732,7 @@
       "section": "R009"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-1440.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-1440.svg",
       "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
       "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
       "status": "additional-verification-required",
@@ -1753,7 +1753,7 @@
       "section": "R005"
     },
     {
-      "file": "ui/45-入力不足・購入年月の参照待ち-480.svg",
+      "file": "ui/finish/45-入力不足・購入年月の参照待ち-480.svg",
       "svgDelta": "金額—、購入年月の不足案内と購入計画の条件を確認ボタン。",
       "currentObservation": "購入物件０件の別の入力不足条件で再取得し両幅全体を目視。金額は—、グラフなし、上部に「購入する物件を追加してください。」を表示するが、カード説明と円見出しが「0年末まで」になる。SVGの不足項目「購入年月」・条件確認ボタン付き灰色枠はない。購入年月不足そのものの同時条件は未再現なので、その確認は残す。",
       "status": "additional-verification-required",
@@ -1774,7 +1774,7 @@
       "section": "R006"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-1440.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-1440.svg",
       "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
       "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
       "status": "additional-verification-required",
@@ -1801,7 +1801,7 @@
       "section": "R009"
     },
     {
-      "file": "ui/45-出力・コピーの選択肢展開-480.svg",
+      "file": "ui/finish/45-出力・コピーの選択肢展開-480.svg",
       "svgDelta": "集計年カード内にExcel用コピーとPDF出力を縦に追加。",
       "currentObservation": "メニューを開いて両幅目視。現行はナビ直下の独立カードで、全期間コピーと閉じるのみ。PDFボタンはない。実出力は未確認。",
       "status": "additional-verification-required",
@@ -1828,7 +1828,7 @@
       "section": "R010"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-1440.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-1440.svg",
       "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
       "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
       "status": "additional-verification-required",
@@ -1849,7 +1849,7 @@
       "section": "R017"
     },
     {
-      "file": "ui/45-計算結果の取得エラー-480.svg",
+      "file": "ui/finish/45-計算結果の取得エラー-480.svg",
       "svgDelta": "金額—、グラフなし、赤字で「内訳を表示できませんでした」。",
       "currentObservation": "正常値で取得。計算結果取得エラーは未再現。通常画面にpreview用stateを指定して再現したとは扱わない。",
       "status": "additional-verification-required",
@@ -1870,7 +1870,7 @@
       "section": "R018"
     },
     {
-      "file": "ui/45-費目別内訳更新中-1440.svg",
+      "file": "ui/finish/45-費目別内訳更新中-1440.svg",
       "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
       "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
       "status": "additional-verification-required",
@@ -1891,7 +1891,7 @@
       "section": "R019"
     },
     {
-      "file": "ui/45-費目別内訳更新中-480.svg",
+      "file": "ui/finish/45-費目別内訳更新中-480.svg",
       "svgDelta": "金額—、内訳を更新しています・変更前の結果を出さない案内。",
       "currentObservation": "正常値で取得。更新中を停止して同じ表示にする再現は未完了。",
       "status": "additional-verification-required",
@@ -1912,7 +1912,7 @@
       "section": "R020"
     },
     {
-      "file": "ui/45-費目別内訳未算出-1440.svg",
+      "file": "ui/finish/45-費目別内訳未算出-1440.svg",
       "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
       "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
       "status": "additional-verification-required",
@@ -1933,7 +1933,7 @@
       "section": "R021"
     },
     {
-      "file": "ui/45-費目別内訳未算出-480.svg",
+      "file": "ui/finish/45-費目別内訳未算出-480.svg",
       "svgDelta": "金額—、円なし、「— 未算出」と費目別明細未接続の説明。",
       "currentObservation": "正常値で取得。同じ未算出状態は未再現。現行の通常計算結果を—へ戻す指示ではない。",
       "status": "additional-verification-required",
@@ -1954,7 +1954,7 @@
       "section": "R022"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-1440.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-1440.svg",
       "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
       "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
       "status": "additional-verification-required",
@@ -1985,7 +1985,7 @@
       "section": "R031"
     },
     {
-      "file": "ui/45-集計年の選択肢展開-480.svg",
+      "file": "ui/finish/45-集計年の選択肢展開-480.svg",
       "svgDelta": "集計年select直下に2030・2035・2040・2045・2050・2056の候補リスト、2040に選択チェック。",
       "currentObservation": "native selectを開く操作を実施。現行候補は計算期間の各年。SVG型のページ内リストではない。native候補の撮影・最終目視は未完了。",
       "status": "additional-verification-required",
@@ -2016,7 +2016,7 @@
       "section": "R032"
     },
     {
-      "file": "ui/47-参照先-1440.svg",
+      "file": "ui/finish/47-参照先-1440.svg",
       "svgDelta": "finish版と同じ２列・コピー後の完了帯・PDFプレビュー。受領版のグラフは右端を切り抜き、finish版は2036終点まで表示。",
       "currentObservation": "両SVGと通常画面全体を目視。２列構成はある。グラフ軸・年・点の説明がなく、追加補足と明示依頼のBS/PL/CFチェックがある。コピー完了状態と実PDF出力は未確認。B01〜B04を参照。",
       "status": "additional-verification-required",
