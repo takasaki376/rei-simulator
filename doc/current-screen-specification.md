@@ -1,3 +1,9 @@
+## 結果詳細の余白統一（最終更新：2026-12-29）
+
+画面17を基準に18・21・22・23・24・28の見出しと上下タブの余白を揃える。18の下段タブは上下padding 18px、21・22のタブ上marginは24pxとする。23の左右marginと24の左右paddingは0にし、共通mainの余白を使う。28の左右marginとタイトル上marginを0にし、共通ヘッダ寸法（28pxタイトル、戻るリンクの行高1.65・下margin 4px、後続ヘッダ最小高72.2px）を適用する。狭幅ではタイトルの自然な折返しを維持するため、異なる文言による高さの違いは許容する。19・26・20・25の固有指定は変更しない。計算・保存型・Excel・PDF出力処理は変更しない。
+
+実装：`src/v2/common/styles/v2.css`、`src/v2/common/layout/V2Shell.tsx`。検証入口：`scripts/check-v2-result-spacing.mjs`（通常表示11画面、1690/1440/480pxのヘッダ・上下タブ位置と横はみ出し）、`npm run build`、`scripts/check-current-docs.mjs`。
+
 2026-12-29：画面45〜48のSVG計72件（45：38、46：1、47：1、新設48購入時の条件：32）をui/finishへ移動し、文書・一覧・検証スクリプトの参照を同期。全72件の移動先SHA-256一致と移動元不在を確認。台帳：docs/svg-finish-moves-45-48-2026-12-29.json。Googleドライブへの移動は所有者が後から実施する。アプリ・計算・保存・出力の仕様変更はなく、ビルド・ブラウザ検証・新たな視覚一致判定は対象外。最終更新：2026-12-29。検証入口：scripts/archive-45-48-svgs.mjs、scripts/check-current-docs.mjs、scripts/check-screen-list.mjs。
 
 2026-12-29 外部保管SVGの検証：Markdown・JSONの ui/finish/ 参照は保持する。通常時に原本がない場合、共通処理 scripts/lib/external-svg-storage.mjs により存在・ハッシュ・画像化の対象をSKIPとして報告し、原本不在だけでは失敗しない。ui/finish/以外の欠落や、戻した原本のハッシュ不一致は従来どおりエラー。画面一覧生成は既存一覧・移動台帳から参照を保持する。アプリ・計算・保存・出力は変更なし。検証入口：scripts/check-external-svg-storage.mjs（実ファイルを移動せず、不在・復元・不一致・範囲外欠落・一覧リンク保持を検証）。ファイル移動・Git管理解除・pushは行わない。
