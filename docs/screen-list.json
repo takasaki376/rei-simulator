@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "source": "docs/v2-design-sources.json + doc/v2-file-organization.md + tasks/purchase-plan-screen-svg-index.md + src/app/v2",
   "purchasePlanReceipt20261229": {
     "total": 53,
     "commonNote": "ui/購入計画の結果-画面遷移と実装時の注記.svg",
     "index": "tasks/purchase-plan-screen-svg-index.md",
     "comparison": "tasks/single-vs-purchase-plan-screen-comparison.md",
-    "note": "単体と購入計画でシミュレーション部分のUIを揃えるためFigmaへ依頼した未反映SVG。分割計画04→04・52・53、44→54〜58は未実装。"
+    "note": "単体と購入計画でシミュレーション部分のUIを揃えるためFigmaへ依頼した未反映SVG。分割計画04→52・53・54（入力は既存41・42）、44→55〜59は未実装。2027-01-01に52〜59へ番号を振りなおした。"
   },
   "screens": [
     {
@@ -262,145 +262,145 @@
       ],
       "planReceipt20261229": [
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-1物件・同一条件.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-一部売却済み・赤字.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-繰上返済月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-結果なし.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-購入月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-購入前.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-算定不可.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-入力エラー.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-売却月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-1440-複数物件・黒字.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-1物件・同一条件.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-一部売却済み・赤字.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-繰上返済月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-結果なし.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-購入月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-購入前.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-算定不可.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-入力エラー.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-売却月.svg"
         },
         {
-          "plannedScreen": "04",
+          "plannedScreen": "52",
           "file": "ui/04-購入計画の結果-480-複数物件・黒字.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-年次グラフ-1440-計画全期間.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-年次グラフ-480-計画全期間.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-月次グラフ-1440-購入月.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-月次グラフ-1440-物件別寄与.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-月次グラフ-480-購入月.svg"
         },
         {
-          "plannedScreen": "52",
+          "plannedScreen": "53",
           "file": "ui/04-月次グラフ-480-物件別寄与.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-1440-実入出金.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-1440-通常月.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-1440-物件別.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-1440-平均.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-480-実入出金.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-480-通常月.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-480-物件別.svg"
         },
         {
-          "plannedScreen": "53",
+          "plannedScreen": "54",
           "file": "ui/04-費目明細-480-平均.svg"
         }
       ],
       "summary": "購入・売却・初期自己負担・資金充当を設定し、合算CFを確認。",
       "scope": "購入計画",
-      "note": "現行は購入・売却条件の設定と合算結果を含む。単体01に合わせた結果画面への分割（04・52・53）は計画で未実装。",
+      "note": "現行は購入・売却条件の設定と合算結果を含む。分割計画（結果52、入力は既存41・42、グラフ53、明細54。04廃止方向）は未実装。",
       "normal": "[src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx](../src/v2/screens/04-purchase-plan/PurchasePlan04Page.tsx)：`PurchasePlan04Page`",
       "preview": "[src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx](../src/v2/screens/04-purchase-plan/PurchasePlanPage.tsx)"
     },
@@ -1819,61 +1819,61 @@
       ],
       "planReceipt20261229": [
         {
-          "plannedScreen": "54",
+          "plannedScreen": "55",
           "file": "ui/44-年次一覧-1440-全物件合計.svg"
         },
         {
-          "plannedScreen": "54",
+          "plannedScreen": "55",
           "file": "ui/44-年次一覧-480-全物件合計.svg"
         },
         {
-          "plannedScreen": "55",
+          "plannedScreen": "56",
           "file": "ui/44-月次一覧-1440-全物件合計.svg"
         },
         {
-          "plannedScreen": "55",
+          "plannedScreen": "56",
           "file": "ui/44-月次一覧-480-全物件合計.svg"
         },
         {
-          "plannedScreen": "55",
+          "plannedScreen": "56",
           "file": "ui/44-月次一覧-480-表の右端.svg"
         },
         {
-          "plannedScreen": "56",
+          "plannedScreen": "57",
           "file": "ui/44-BS-1440-全物件合計.svg"
         },
         {
-          "plannedScreen": "56",
+          "plannedScreen": "57",
           "file": "ui/44-BS-1440-中野レジデンス.svg"
         },
         {
-          "plannedScreen": "56",
+          "plannedScreen": "57",
           "file": "ui/44-BS-480-全物件合計.svg"
         },
         {
-          "plannedScreen": "56",
+          "plannedScreen": "57",
           "file": "ui/44-BS-480-中野レジデンス.svg"
         },
         {
-          "plannedScreen": "57",
+          "plannedScreen": "58",
           "file": "ui/44-PL-1440-全物件合計.svg"
         },
         {
-          "plannedScreen": "57",
+          "plannedScreen": "58",
           "file": "ui/44-PL-480-全物件合計.svg"
         },
         {
-          "plannedScreen": "58",
+          "plannedScreen": "59",
           "file": "ui/44-CF-1440-全物件合計.svg"
         },
         {
-          "plannedScreen": "58",
+          "plannedScreen": "59",
           "file": "ui/44-CF-480-全物件合計.svg"
         }
       ],
       "summary": "合算／物件別の年次BS・PL・CFを表示し全期間コピー。",
       "scope": "購入計画／選択年",
-      "note": "上部CF比較等と表示年・区分操作は利用者指定で維持。単体18〜22に合わせた分割（54〜58、44廃止方向）は計画で未実装。",
+      "note": "上部CF比較等と表示年・区分操作は利用者指定で維持。単体18〜22に合わせた分割（55〜59、44廃止方向、旧URLは55へ転送する案）は計画で未実装。",
       "normal": "[src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx](../src/v2/screens/44-plan-statements/PlanStatements44DataPage.tsx)：`PlanStatements44DataPage`",
       "preview": "[src/v2/common/financial/StatementPages.tsx](../src/v2/common/financial/StatementPages.tsx)"
     },
